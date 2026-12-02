@@ -54,5 +54,6 @@ var searchData=
   ['number_5fconvertible_51',['number_convertible',['../d8/d89/conceptdl7_1_1config_1_1number__convertible.html',1,'dl7::config']]],
   ['numberbase_52',['NumberBase',['../df/d89/namespacecl7_1_1text_1_1format.html#af6818f5dda3ee9dd0dd31efefcb61f81',1,'cl7::text::format']]],
   ['numberbinding_53',['NumberBinding',['../dc/d96/structdl7_1_1config_1_1NumberBinding.html',1,'dl7::config']]],
-  ['numberbinding_3c_20fl7_3a_3agui_3a_3apadding_20_3e_54',['NumberBinding&lt; fl7::gui::Padding &gt;',['../d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4.html',1,'dl7::config']]]
+  ['numberbinding_3c_20fl7_3a_3agui_3a_3apadding_20_3e_54',['NumberBinding&lt; fl7::gui::Padding &gt;',['../d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4.html',1,'dl7::config']]],
+  ['numberbinding_3c_20ml7_3a_3avector2_3c_20t_20_3e_20_3e_55',['NumberBinding&lt; ml7::Vector2&lt; T &gt; &gt;',['../d8/d47/structdl7_1_1config_1_1NumberBinding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html',1,'dl7::config']]]
 ];

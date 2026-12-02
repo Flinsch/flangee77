@@ -231,7 +231,7 @@ var searchData=
   ['config_2ecpp_228',['Config.cpp',['../de/da7/Config_8cpp.html',1,'']]],
   ['config_2eh_229',['Config.h',['../d5/de3/Config_8h.html',1,'']]],
   ['config_5fprovider_230',['config_provider',['../dc/d6e/namespacexl7.html#a58605100da8a99eeb6cb70292761c4be',1,'xl7']]],
-  ['configbinding_2eh_231',['ConfigBinding.h',['../d0/dce/FaceLabs_2gui_2ConfigBinding_8h.html',1,'(Global Namespace)'],['../d5/df7/XiaoLabs_2ConfigBinding_8h.html',1,'(Global Namespace)'],['../d7/dd0/XiaoLabs_2graphics_2ConfigBinding_8h.html',1,'(Global Namespace)']]],
+  ['configbinding_2eh_231',['ConfigBinding.h',['../d0/dce/FaceLabs_2gui_2ConfigBinding_8h.html',1,'(Global Namespace)'],['../da/d10/MathLabs_2ConfigBinding_8h.html',1,'(Global Namespace)'],['../d5/df7/XiaoLabs_2ConfigBinding_8h.html',1,'(Global Namespace)'],['../d7/dd0/XiaoLabs_2graphics_2ConfigBinding_8h.html',1,'(Global Namespace)']]],
   ['configprovider_232',['ConfigProvider',['../d9/d8f/classxl7_1_1ConfigProvider.html',1,'xl7']]],
   ['configprovider_2ecpp_233',['ConfigProvider.cpp',['../da/dea/ConfigProvider_8cpp.html',1,'']]],
   ['configprovider_2eh_234',['ConfigProvider.h',['../d5/d6e/ConfigProvider_8h.html',1,'']]],

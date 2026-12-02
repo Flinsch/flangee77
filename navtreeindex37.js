@@ -65,6 +65,10 @@ var NAVTREEINDEX37 =
 "d8/d44/ResourceManager_8cpp.html":[8,0,7,3,6],
 "d8/d47/codepoint_8h.html":[8,0,1,8,0,4],
 "d8/d47/codepoint_8h_source.html":[8,0,1,8,0,4],
+"d8/d47/structdl7_1_1config_1_1NumberBinding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html":[5,0,2,1,12],
+"d8/d47/structdl7_1_1config_1_1NumberBinding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html":[7,0,2,1,12],
+"d8/d47/structdl7_1_1config_1_1NumberBinding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html#a59611617f04bb7036b43fc0537fac9fd":[5,0,2,1,12,0],
+"d8/d47/structdl7_1_1config_1_1NumberBinding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html#a59611617f04bb7036b43fc0537fac9fd":[7,0,2,1,12,0],
 "d8/d48/TextMetrics_8h.html":[8,0,3,0,20],
 "d8/d48/TextMetrics_8h_source.html":[8,0,3,0,20],
 "d8/d48/config_2Value_8h.html":[8,0,2,1,7],
@@ -125,8 +129,8 @@ var NAVTREEINDEX37 =
 "d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html#aa3f0bb04890db31cdf77ea032a5069aa":[7,0,1,0,2,1,2],
 "d8/d5a/Collection_8cpp.html":[8,0,3,1,3],
 "d8/d5c/AbstractTextureAtlasBasedRenderer_8cpp.html":[8,0,3,0,2,2],
-"d8/d5c/functions_8h.html":[8,0,4,8],
-"d8/d5c/functions_8h_source.html":[8,0,4,8],
+"d8/d5c/functions_8h.html":[8,0,4,9],
+"d8/d5c/functions_8h_source.html":[8,0,4,9],
 "d8/d60/CubemapWrite_8h.html":[8,0,7,1,7,6],
 "d8/d60/CubemapWrite_8h_source.html":[8,0,7,1,7,6],
 "d8/d64/SourceAwareDiagnostics_8h.html":[8,0,2,4,29],
@@ -245,9 +249,5 @@ var NAVTREEINDEX37 =
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a9b2204dc71a9a9abc3f43b0be847bcf5a92b09c7c48c520c3c55e497875da437c":[7,0,3,0,17,0,2],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a9b2204dc71a9a9abc3f43b0be847bcf5a945d5e233cf7d6240f6b783b36a374ff":[5,0,3,0,18,0,0],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a9b2204dc71a9a9abc3f43b0be847bcf5a945d5e233cf7d6240f6b783b36a374ff":[7,0,3,0,17,0,0],
-"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ab1c104dd0bbf49807b3059a1d4734c4c":[5,0,3,0,18,3],
-"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ab1c104dd0bbf49807b3059a1d4734c4c":[7,0,3,0,17,3],
-"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458b":[5,0,3,0,18,1],
-"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458b":[7,0,3,0,17,1],
-"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458ba2ad9d63b69c4a10a5cc9cad923133bc4":[5,0,3,0,18,1,2]
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ab1c104dd0bbf49807b3059a1d4734c4c":[5,0,3,0,18,3]
 };

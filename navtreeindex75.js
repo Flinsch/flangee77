@@ -1,5 +1,15 @@
 var NAVTREEINDEX75 =
 {
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a2e50a894b197008055b2e7aa7c9156e2":[5,0,8,2,1,0,9,3],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a2e50a894b197008055b2e7aa7c9156e2":[7,0,8,1,1,0,7,3],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a3887b0ec24d71167e44b064bbd46bbc0":[5,0,8,2,1,0,9,4],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a3887b0ec24d71167e44b064bbd46bbc0":[7,0,8,1,1,0,7,4],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a3a790c3d01e551fe7d96ac0f783f31fb":[5,0,8,2,1,0,9,12],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a3a790c3d01e551fe7d96ac0f783f31fb":[7,0,8,1,1,0,7,12],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a49e1b732d96c0e331dde6867f2ce0ff1":[5,0,8,2,1,0,9,11],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a49e1b732d96c0e331dde6867f2ce0ff1":[7,0,8,1,1,0,7,11],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a99a02a81f8b184137fd5e905be96c58a":[5,0,8,2,1,0,9,1],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a99a02a81f8b184137fd5e905be96c58a":[7,0,8,1,1,0,7,1],
 "df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#ab2a772a8ab4900ccd72ee5b5c366ab65":[5,0,8,2,1,0,9,2],
 "df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#ab2a772a8ab4900ccd72ee5b5c366ab65":[7,0,8,1,1,0,7,2],
 "df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#abcf77677484e726f95e3112583c0374e":[5,0,8,2,1,0,9,7],
@@ -50,8 +60,8 @@ var NAVTREEINDEX75 =
 "df/da4/structdl7_1_1config_1_1EnumNames.html":[7,0,2,1,5],
 "df/da7/Utf32Codec_8cpp.html":[8,0,1,8,0,25],
 "df/daa/namespacexl7_1_1graphics_1_1impl_1_1shared_1_1shaders.html":[5,0,8,2,1,2,2],
-"df/db1/math_8h.html":[8,0,4,13],
-"df/db1/math_8h_source.html":[8,0,4,13],
+"df/db1/math_8h.html":[8,0,4,14],
+"df/db1/math_8h_source.html":[8,0,4,14],
 "df/db2/namespacecl7_1_1memory.html":[5,0,1,7],
 "df/db2/namespacecl7_1_1memory.html#a52ff4ff0cae6b516a3028d74f580cafa":[5,0,1,7,2],
 "df/db2/namespacecl7_1_1memory.html#a6c396ea26cdb8106e06b70208f03c202":[5,0,1,7,0],
@@ -239,15 +249,5 @@ var NAVTREEINDEX75 =
 "df/dd2/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl_1_1Attorney.html#a45edafe1022499570caa1111c306c0a3":[7,0,8,1,1,0,1,3,0,0],
 "df/dd2/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl_1_1Attorney.html#aee0ae5c2cbf8491ecbb8de9c55213580":[5,0,8,2,1,0,3,3,0,1],
 "df/dd2/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl_1_1Attorney.html#aee0ae5c2cbf8491ecbb8de9c55213580":[7,0,8,1,1,0,1,3,0,1],
-"df/dd2/structdl7_1_1json_1_1Format_1_1SingleLineOptions.html":[5,0,2,3,2,0],
-"df/dd2/structdl7_1_1json_1_1Format_1_1SingleLineOptions.html":[7,0,2,3,2,0],
-"df/dd2/structdl7_1_1json_1_1Format_1_1SingleLineOptions.html#a2063169c120a0128ddd89e9b8188f3bb":[5,0,2,3,2,0,0],
-"df/dd2/structdl7_1_1json_1_1Format_1_1SingleLineOptions.html#a2063169c120a0128ddd89e9b8188f3bb":[7,0,2,3,2,0,0],
-"df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html":[5,0,8,2,1,0,2,0],
-"df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html":[7,0,8,1,1,0,0,0],
-"df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html#a00aad3b8c6fc81378b58cb0d30e42538":[5,0,8,2,1,0,2,0,10],
-"df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html#a00aad3b8c6fc81378b58cb0d30e42538":[7,0,8,1,1,0,0,0,10],
-"df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html#a017d37c3eb52a763474823ab90b269c2":[5,0,8,2,1,0,2,0,4],
-"df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html#a017d37c3eb52a763474823ab90b269c2":[7,0,8,1,1,0,0,0,4],
-"df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html#a174969c6ed094cca6be82f6e7b3f63bd":[5,0,8,2,1,0,2,0,7]
+"df/dd2/structdl7_1_1json_1_1Format_1_1SingleLineOptions.html":[5,0,2,3,2,0]
 };

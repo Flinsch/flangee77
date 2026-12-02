@@ -7,5 +7,6 @@ var searchData=
   ['node_4',['Node',['../d2/d24/classdl7_1_1xml_1_1Node.html',1,'dl7::xml']]],
   ['nonliteralsymbol_5',['NonLiteralSymbol',['../d8/d79/structdl7_1_1syntax_1_1NonLiteralSymbol.html',1,'dl7::syntax']]],
   ['numberbinding_6',['NumberBinding',['../dc/d96/structdl7_1_1config_1_1NumberBinding.html',1,'dl7::config']]],
-  ['numberbinding_3c_20fl7_3a_3agui_3a_3apadding_20_3e_7',['NumberBinding&lt; fl7::gui::Padding &gt;',['../d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4.html',1,'dl7::config']]]
+  ['numberbinding_3c_20fl7_3a_3agui_3a_3apadding_20_3e_7',['NumberBinding&lt; fl7::gui::Padding &gt;',['../d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4.html',1,'dl7::config']]],
+  ['numberbinding_3c_20ml7_3a_3avector2_3c_20t_20_3e_20_3e_8',['NumberBinding&lt; ml7::Vector2&lt; T &gt; &gt;',['../d8/d47/structdl7_1_1config_1_1NumberBinding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html',1,'dl7::config']]]
 ];

@@ -1,5 +1,9 @@
 var NAVTREEINDEX43 =
 {
+"d9/d58/namespacedl7_1_1toml_1_1detail.html#a48f6ae72c9dac29ef592e9169e1f8678a82b149fbf6c62168fe8291cc344b772b":[5,0,2,5,0,6,1],
+"d9/d58/namespacedl7_1_1toml_1_1detail.html#a48f6ae72c9dac29ef592e9169e1f8678aadd255d83ba8a3b85e23a01a3591b1f5":[5,0,2,5,0,6,6],
+"d9/d58/namespacedl7_1_1toml_1_1detail.html#a48f6ae72c9dac29ef592e9169e1f8678ad87d77709acfe5a55581bb99d2996b74":[5,0,2,5,0,6,3],
+"d9/d58/namespacedl7_1_1toml_1_1detail.html#a48f6ae72c9dac29ef592e9169e1f8678ad97b73f0d41865782b3d5c346cd59256":[5,0,2,5,0,6,5],
 "d9/d58/namespacedl7_1_1toml_1_1detail.html#a48f6ae72c9dac29ef592e9169e1f8678aed3f0008b4b041d00f79b88d9397d8c1":[5,0,2,5,0,6,9],
 "d9/d59/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl_1_1Attorney.html":[5,0,8,2,1,1,9,0],
 "d9/d59/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl_1_1Attorney.html":[7,0,8,1,1,1,7,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX43 =
 "d9/d99/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Vertex.html#af05ac388e9bab530989e3b598fd468b4":[7,0,3,0,2,1,4,2],
 "d9/d9b/direct3d11_2states_2RasterizerStateImpl_8cpp.html":[8,0,7,1,1,0,2,4],
 "d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html":[5,0,2,6,0,2],
-"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html":[7,0,2,6,0,2],
-"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a22a6115a22ec023c45c814fb6e1b23b5":[5,0,2,6,0,2,2],
-"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a22a6115a22ec023c45c814fb6e1b23b5":[7,0,2,6,0,2,2],
-"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a526c819fb133a6784316792ad7903985":[5,0,2,6,0,2,1],
-"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a526c819fb133a6784316792ad7903985":[7,0,2,6,0,2,1]
+"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html":[7,0,2,6,0,2]
 };

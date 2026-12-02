@@ -11,6 +11,8 @@ var namespacedl7_1_1config =
     [ "Value", "d7/de1/classdl7_1_1config_1_1Value.html", "d7/de1/classdl7_1_1config_1_1Value" ],
     [ "Binding&lt; fl7::gui::Padding &gt;", "d3/d7a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1Padding_01_4.html", "d3/d7a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1Padding_01_4" ],
     [ "NumberBinding&lt; fl7::gui::Padding &gt;", "d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4.html", "d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4" ],
+    [ "Binding&lt; ml7::Vector2&lt; T &gt; &gt;", "de/d78/structdl7_1_1config_1_1Binding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html", "de/d78/structdl7_1_1config_1_1Binding_3_01ml7_1_1Vector2_3_01T_01_4_01_4" ],
+    [ "NumberBinding&lt; ml7::Vector2&lt; T &gt; &gt;", "d8/d47/structdl7_1_1config_1_1NumberBinding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html", "d8/d47/structdl7_1_1config_1_1NumberBinding_3_01ml7_1_1Vector2_3_01T_01_4_01_4" ],
     [ "EnumNames&lt; xl7::Config::Video::PresentationMode &gt;", "d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html", "d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4" ],
     [ "Binding&lt; xl7::Config::General &gt;", "d2/d8b/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1General_01_4.html", "d2/d8b/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1General_01_4" ],
     [ "Binding&lt; xl7::Config::Video &gt;", "d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html", "d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4" ],

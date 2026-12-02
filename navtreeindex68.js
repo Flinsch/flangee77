@@ -1,5 +1,11 @@
 var NAVTREEINDEX68 =
 {
+"de/d22/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1VertexShaderImpl.html#ae41c77b0a81ad3f06686c9a4eb8e89b3":[5,0,8,2,1,0,3,4,13],
+"de/d22/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1VertexShaderImpl.html#ae41c77b0a81ad3f06686c9a4eb8e89b3":[7,0,8,1,1,0,1,4,13],
+"de/d22/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1VertexShaderImpl.html#afb2ad0070b284a022ba44e30d8339115":[5,0,8,2,1,0,3,4,4],
+"de/d22/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1VertexShaderImpl.html#afb2ad0070b284a022ba44e30d8339115":[7,0,8,1,1,0,1,4,4],
+"de/d22/structxl7_1_1graphics_1_1shaders_1_1ShaderWrite.html":[5,0,8,2,4,21],
+"de/d22/structxl7_1_1graphics_1_1shaders_1_1ShaderWrite.html":[7,0,8,1,4,21],
 "de/d22/structxl7_1_1graphics_1_1shaders_1_1ShaderWrite.html#a3631129866d6467d0295abf1fa01cc9e":[5,0,8,2,4,21,0],
 "de/d22/structxl7_1_1graphics_1_1shaders_1_1ShaderWrite.html#a3631129866d6467d0295abf1fa01cc9e":[7,0,8,1,4,21,0],
 "de/d22/structxl7_1_1graphics_1_1shaders_1_1ShaderWrite.html#a8198cb212c51eba679efac560c49e29b":[5,0,8,2,4,21,1],
@@ -63,8 +69,8 @@ var NAVTREEINDEX68 =
 "de/d30/classxl7_1_1graphics_1_1images_1_1ImageWriter.html#ad2e591e33f9ad53221b4cd1801cf71fc":[7,0,8,1,0,9,3],
 "de/d30/classxl7_1_1graphics_1_1images_1_1ImageWriter.html#ae039540acdc7d13e47612a95a2ddc022":[5,0,8,2,0,9,2],
 "de/d30/classxl7_1_1graphics_1_1images_1_1ImageWriter.html#ae039540acdc7d13e47612a95a2ddc022":[7,0,8,1,0,9,2],
-"de/d31/LineSegment2_8h.html":[8,0,4,11],
-"de/d31/LineSegment2_8h_source.html":[8,0,4,11],
+"de/d31/LineSegment2_8h.html":[8,0,4,12],
+"de/d31/LineSegment2_8h_source.html":[8,0,4,12],
 "de/d31/namespacecl7_1_1text_1_1transform.html":[5,0,1,11,4],
 "de/d31/namespacecl7_1_1text_1_1transform.html#a0e9488e9f37146f005ab5e90852635e8":[5,0,1,11,4,23],
 "de/d31/namespacecl7_1_1text_1_1transform.html#a136d80b190444887359f4a6aca8ee280":[5,0,1,11,4,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX68 =
 "de/d49/platform_2detail_2windows_2memory_8h_source.html":[8,0,1,5,0,1,5],
 "de/d4a/CoutLogger_8cpp.html":[8,0,6,1,0],
 "de/d4e/Buffer1d_8h.html":[8,0,2,10],
-"de/d4e/Buffer1d_8h_source.html":[8,0,2,10],
-"de/d51/ResourceManager_8h.html":[8,0,7,3,7],
-"de/d51/ResourceManager_8h_source.html":[8,0,7,3,7],
-"de/d51/structfl7_1_1gui_1_1layout_1_1GridLayout_1_1Span.html":[5,0,3,1,1,2,0],
-"de/d51/structfl7_1_1gui_1_1layout_1_1GridLayout_1_1Span.html":[7,0,3,1,1,2,0],
-"de/d51/structfl7_1_1gui_1_1layout_1_1GridLayout_1_1Span.html#a093a34c597b874ac876cc1f26b0bad9e":[5,0,3,1,1,2,0,1],
-"de/d51/structfl7_1_1gui_1_1layout_1_1GridLayout_1_1Span.html#a093a34c597b874ac876cc1f26b0bad9e":[7,0,3,1,1,2,0,1]
+"de/d4e/Buffer1d_8h_source.html":[8,0,2,10]
 };

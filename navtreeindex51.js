@@ -1,5 +1,11 @@
 var NAVTREEINDEX51 =
 {
+"da/db8/classfl7_1_1gui_1_1faces_1_1ListBox_1_1Panel.html":[5,0,3,1,0,5,2],
+"da/db8/classfl7_1_1gui_1_1faces_1_1ListBox_1_1Panel.html":[7,0,3,1,0,5,2],
+"da/db8/classfl7_1_1gui_1_1faces_1_1ListBox_1_1Panel.html#abed3cd687732169bcc9b23c6d3181c28":[5,0,3,1,0,5,2,0],
+"da/db8/classfl7_1_1gui_1_1faces_1_1ListBox_1_1Panel.html#abed3cd687732169bcc9b23c6d3181c28":[7,0,3,1,0,5,2,0],
+"da/db8/namespaceml7_1_1detail_1_1subdivide.html":[5,0,4,0,1],
+"da/db8/namespaceml7_1_1detail_1_1subdivide.html#a627cd2d45ceb250f8d8bbde39ffbd5eb":[5,0,4,0,1,0],
 "da/db8/namespaceml7_1_1detail_1_1subdivide.html#ab92f1fe98f45b5d7fa8fd946c4a295e2":[5,0,4,0,1,1],
 "da/db8/netpbm_2Reader_8h.html":[8,0,7,1,0,0,0,1],
 "da/db8/netpbm_2Reader_8h_source.html":[8,0,7,1,0,0,0,1],
@@ -81,7 +87,7 @@ var NAVTREEINDEX51 =
 "da/de1/MeshBufferDesc_8h_source.html":[8,0,7,1,2,13],
 "da/de2/BitmapRenderer_8h.html":[8,0,3,0,2,5],
 "da/de2/BitmapRenderer_8h_source.html":[8,0,3,0,2,5],
-"da/de7/conceptdl7_1_1config_1_1named__enum.html":[5,0,2,1,18],
+"da/de7/conceptdl7_1_1config_1_1named__enum.html":[5,0,2,1,20],
 "da/de7/conceptdl7_1_1config_1_1named__enum.html":[6,1,0,2],
 "da/de8/find__roots__by__sign__change__and__newton_8h.html":[8,0,0,0,4],
 "da/de8/find__roots__by__sign__change__and__newton_8h_source.html":[8,0,0,0,4],
@@ -91,7 +97,7 @@ var NAVTREEINDEX51 =
 "da/de9/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#a86224caf8efeee374e6b4db5d7431c2b":[7,0,8,1,1,1,2,2,0,0],
 "da/de9/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#aa6d860d65cc0083a5bd02c9493097cd7":[5,0,8,2,1,1,4,2,0,1],
 "da/de9/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#aa6d860d65cc0083a5bd02c9493097cd7":[7,0,8,1,1,1,2,2,0,1],
-"da/de9/conceptdl7_1_1config_1_1bound__struct.html":[5,0,2,1,17],
+"da/de9/conceptdl7_1_1config_1_1bound__struct.html":[5,0,2,1,19],
 "da/de9/conceptdl7_1_1config_1_1bound__struct.html":[6,1,0,1],
 "da/dea/ConfigProvider_8cpp.html":[8,0,7,12],
 "da/deb/classal7_1_1packing_1_1AbstractFreeRectPacker.html":[5,0,0,1,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX51 =
 "db/d02/classtl7_1_1reporting_1_1CoutLogger.html#a5e2a043d472e20743b4e9d442ad3c7ae":[7,0,7,1,0,9],
 "db/d02/classtl7_1_1reporting_1_1CoutLogger.html#a7790f127335336b8247a2694df40f439":[5,0,7,2,0,3],
 "db/d02/classtl7_1_1reporting_1_1CoutLogger.html#a7790f127335336b8247a2694df40f439":[7,0,7,1,0,3],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#a8d663f6dd5450e938f9a626c3f773775":[5,0,7,2,0,14],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#a8d663f6dd5450e938f9a626c3f773775":[7,0,7,1,0,14],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#a9add260b77017bb953a82090d0099924":[5,0,7,2,0,10],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#a9add260b77017bb953a82090d0099924":[7,0,7,1,0,10],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#aa5d346e0e7907fc0f68d1515b989ddcf":[5,0,7,2,0,2],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#aa5d346e0e7907fc0f68d1515b989ddcf":[7,0,7,1,0,2],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#ab5b41766cdae43ad4b4410584f6dbef9":[5,0,7,2,0,11]
+"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#a8d663f6dd5450e938f9a626c3f773775":[5,0,7,2,0,14]
 };

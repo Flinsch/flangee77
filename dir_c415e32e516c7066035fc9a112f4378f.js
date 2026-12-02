@@ -2,6 +2,7 @@ var dir_c415e32e516c7066035fc9a112f4378f =
 [
     [ "detail", "dir_4a09a306997223c6be01d0fb8f511332.html", "dir_4a09a306997223c6be01d0fb8f511332" ],
     [ "Angle.h", "d0/d53/Angle_8h.html", "d0/d53/Angle_8h" ],
+    [ "ConfigBinding.h", "da/d10/MathLabs_2ConfigBinding_8h.html", "da/d10/MathLabs_2ConfigBinding_8h" ],
     [ "constants.h", "d2/d6f/constants_8h.html", "d2/d6f/constants_8h" ],
     [ "CubicBezier2.h", "d5/d3a/CubicBezier2_8h.html", "d5/d3a/CubicBezier2_8h" ],
     [ "CubicBezier3.h", "da/d7a/CubicBezier3_8h.html", "da/d7a/CubicBezier3_8h" ],
