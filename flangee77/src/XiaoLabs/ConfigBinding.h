@@ -1,6 +1,15 @@
 #ifndef XL7_CONFIGBINDING_H
 #define XL7_CONFIGBINDING_H
 
+// Describes how the "X" pre-config structure maps onto a configuration value, so it
+// can be read from and written to any format `dl7::config` converts. Kept apart
+// from `Config.h`, which knows nothing of any of this. The keys are the member
+// names, the enumeration names their values in snake case.
+//
+// (Not a doc comment on purpose: attached to `namespace dl7::config`, a doc tool
+// would otherwise fold this file's own purpose into that namespace's general
+// documentation, wherever else it is reopened.)
+
 #include "./Config.h"
 
 #include <DataLabs/config/Binding.h>
@@ -9,12 +18,6 @@
 
 
 
-/**
- * Describes how the "X" pre-config structure maps onto a configuration value, so it
- * can be read from and written to any format `dl7::config` converts. Kept apart
- * from `Config.h`, which knows nothing of any of this. The keys are the member
- * names, the enumeration names their values in snake case.
- */
 namespace dl7::config {
 
 

@@ -3,6 +3,9 @@
 
 #include "./ChannelOrder.h"
 
+#include <CoreLabs/string.h>
+#include <CoreLabs/text/format.h>
+
 #include <span>
 
 
@@ -136,6 +139,27 @@ struct Color
 
     std::span<const float, 4> get_rgba() const { return std::span<const float, 4>{&r, 4}; }
     std::span<float, 4> get_rgba() { return std::span<float, 4>{&r, 4}; }
+
+
+
+    // #############################################################################
+    // String Conversion
+    // #############################################################################
+
+    /**
+     * Converts this color to a hexadecimal string ("rrggbb", or "rrggbbaa" if
+     * `with_alpha` is true), without any leading prefix (e.g., no "#"), in either
+     * letter case.
+     */
+    cl7::u8string to_hex_string(bool with_alpha = true, cl7::text::format::HexCase hex_case = cl7::text::format::HexCase::Lower) const;
+
+    /**
+     * Parses a 6- or 8-digit hexadecimal string ("rrggbb" or "rrggbbaa", without
+     * any leading prefix) into `target`. A 6-digit string leaves alpha fully opaque.
+     * Returns false, leaving `target` untouched, if the string is not one of those
+     * two shapes.
+     */
+    static bool from_hex_string(cl7::u8string_view string, Color& target);
 
 
 

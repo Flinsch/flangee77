@@ -2,8 +2,16 @@
 #include <TestLabs/TestSuite.h>
 
 #include <XiaoLabs/graphics/Color.h>
+#include <XiaoLabs/graphics/ConfigBinding.h>
+
+#include <DataLabs/config/Binder.h>
+#include <DataLabs/config/Value.h>
+
+#include <CoreLabs/text/format.h>
 
 #include "../shared.h"
+
+#include <vector>
 
 
 
@@ -108,4 +116,142 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  Color" )
     TESTLABS_CHECK( !(xl7::graphics::Color( 0.125f, 0.25f, 0.5f, 1.0f ) == xl7::graphics::Color( 0.25f, 0.5f, 1.0f, 2.0f )) );
     TESTLABS_CHECK( xl7::graphics::Color( 0.125f, 0.25f, 0.5f, 1.0f ) != xl7::graphics::Color( 0.25f, 0.5f, 1.0f, 2.0f ) );
     TESTLABS_CHECK( !(xl7::graphics::Color( 0.125f, 0.25f, 0.5f, 1.0f ) != xl7::graphics::Color( 0.125f, 0.25f, 0.5f, 1.0f )) );
+}
+
+
+// #############################################################################
+// Hex string conversion (unprefixed; see `XiaoLabs/graphics/ConfigBinding.h` for
+// the "#"-prefixed form it is itself built on).
+// #############################################################################
+
+TESTLABS_CASE( u8"XiaoLabs:  graphics:  Color:  to_hex_string / from_hex_string" )
+{
+    const xl7::graphics::Color color( uint8_t(0x3f), uint8_t(0x7f), uint8_t(0xff), uint8_t(0x80) );
+
+    TESTLABS_CHECK_EQ( color.to_hex_string(), u8"3f7fff80" );
+    TESTLABS_CHECK_EQ( color.to_hex_string( false ), u8"3f7fff" );
+    TESTLABS_CHECK_EQ( color.to_hex_string( true, cl7::text::format::HexCase::Upper ), u8"3F7FFF80" );
+
+    xl7::graphics::Color parsed;
+    TESTLABS_CHECK( xl7::graphics::Color::from_hex_string( u8"3f7fff80", parsed ) );
+    TESTLABS_CHECK_EQ( parsed, color );
+
+    TESTLABS_CHECK( xl7::graphics::Color::from_hex_string( u8"3f7fff", parsed ) );
+    TESTLABS_CHECK_EQ( parsed, xl7::graphics::Color( uint8_t(0x3f), uint8_t(0x7f), uint8_t(0xff) ) ); // alpha defaults to fully opaque
+
+    TESTLABS_CHECK( xl7::graphics::Color::from_hex_string( u8"3F7FFF80", parsed ) ); // case-insensitive
+    TESTLABS_CHECK_EQ( parsed, color );
+
+    // Keeps whatever it already held if the string is invalid.
+    parsed = xl7::graphics::Color( uint8_t(1), uint8_t(2), uint8_t(3), uint8_t(4) );
+    TESTLABS_CHECK( !xl7::graphics::Color::from_hex_string( u8"3f7f", parsed ) ); // wrong length
+    TESTLABS_CHECK_EQ( parsed, xl7::graphics::Color( uint8_t(1), uint8_t(2), uint8_t(3), uint8_t(4) ) );
+    TESTLABS_CHECK( !xl7::graphics::Color::from_hex_string( u8"3f7fzz", parsed ) ); // not hexadecimal
+    TESTLABS_CHECK_EQ( parsed, xl7::graphics::Color( uint8_t(1), uint8_t(2), uint8_t(3), uint8_t(4) ) );
+}
+
+
+// #############################################################################
+// Binding as a hex string (see `XiaoLabs/graphics/ConfigBinding.h`).
+// #############################################################################
+
+namespace color_binding_test {
+
+    struct Holder
+    {
+        xl7::graphics::Color color;
+
+        bool operator==(const Holder&) const = default;
+    };
+
+} // namespace color_binding_test
+
+namespace dl7::config {
+
+    template <>
+    struct Binding<color_binding_test::Holder>
+    {
+        static constexpr auto fields = std::make_tuple(
+            field( u8"color", &color_binding_test::Holder::color ) );
+    };
+
+} // namespace dl7::config
+
+TESTLABS_CASE( u8"XiaoLabs:  graphics:  Color:  ConfigBinding:  load (a 6- or 8-digit hex string, case-insensitive)" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+
+    dl7::config::Binder binder;
+    color_binding_test::Holder holder;
+
+    binder.load( Value( mapping_t{ { u8"color", Value( u8"#3f7fff" ) } } ), holder );
+    TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
+    TESTLABS_CHECK_EQ( holder.color, xl7::graphics::Color( uint8_t(0x3f), uint8_t(0x7f), uint8_t(0xff) ) ); // alpha defaults to fully opaque
+
+    binder.load( Value( mapping_t{ { u8"color", Value( u8"#3f7fff80" ) } } ), holder );
+    TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
+    TESTLABS_CHECK_EQ( holder.color, xl7::graphics::Color( uint8_t(0x3f), uint8_t(0x7f), uint8_t(0xff), uint8_t(0x80) ) );
+
+    binder.load( Value( mapping_t{ { u8"color", Value( u8"#3F7FFF80" ) } } ), holder );
+    TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
+    TESTLABS_CHECK_EQ( holder.color, xl7::graphics::Color( uint8_t(0x3f), uint8_t(0x7f), uint8_t(0xff), uint8_t(0x80) ) );
+}
+
+TESTLABS_CASE( u8"XiaoLabs:  graphics:  Color:  ConfigBinding:  load (what gets reported, keeping the field as it was)" )
+{
+    struct Entry
+    {
+        cl7::u8string label;
+        dl7::config::Value value;
+        cl7::u8string expected_message;
+    } entry;
+
+    const std::vector<Entry> container{
+        { u8"missing the leading '#'", dl7::config::Value( u8"3f7fff" ), u8"color: This string is not valid here." },
+        { u8"the wrong number of digits", dl7::config::Value( u8"#3f7f" ), u8"color: This string is not valid here." },
+        { u8"not hexadecimal", dl7::config::Value( u8"#3f7fzz" ), u8"color: This string is not valid here." },
+        { u8"not a string at all", dl7::config::Value( 1 ), u8"color: A string is expected here." },
+    };
+
+    TESTLABS_SUBCASE_BATCH_WITH_DATA_STRING( u8"", container, entry, entry.label )
+    {
+        dl7::config::Binder binder;
+        color_binding_test::Holder holder;
+        holder.color = xl7::graphics::Color( uint8_t(1), uint8_t(2), uint8_t(3), uint8_t(4) );
+
+        binder.load( dl7::config::Value( dl7::config::mapping_t{ { u8"color", entry.value } } ), holder );
+
+        TESTLABS_CHECK_EQ( binder.get_diagnostics().get_error_count(), 1 );
+        if ( !binder.get_diagnostics().get_all().empty() )
+            TESTLABS_CHECK_EQ( binder.get_diagnostics().get_all().front().message, entry.expected_message );
+        TESTLABS_CHECK_EQ( holder.color, xl7::graphics::Color( uint8_t(1), uint8_t(2), uint8_t(3), uint8_t(4) ) );
+    }
+}
+
+TESTLABS_CASE( u8"XiaoLabs:  graphics:  Color:  ConfigBinding:  save (always 8 lowercase hex digits, alpha included)" )
+{
+    color_binding_test::Holder holder;
+    holder.color = xl7::graphics::Color( uint8_t(0x3f), uint8_t(0x7f), uint8_t(0xff) ); // alpha defaults to fully opaque (0xff)
+
+    dl7::config::Binder binder;
+    const auto value = binder.save( holder );
+
+    TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
+    TESTLABS_CHECK_EQ( value.at( u8"color" ).as_string(), u8"#3f7fffff" );
+}
+
+TESTLABS_CASE( u8"XiaoLabs:  graphics:  Color:  ConfigBinding:  round trip" )
+{
+    color_binding_test::Holder source;
+    source.color = xl7::graphics::Color( uint8_t(0x11), uint8_t(0x22), uint8_t(0x33), uint8_t(0x44) );
+
+    dl7::config::Binder binder;
+    const auto value = binder.save( source );
+
+    color_binding_test::Holder target;
+    binder.load( value, target );
+
+    TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
+    TESTLABS_CHECK( target == source );
 }

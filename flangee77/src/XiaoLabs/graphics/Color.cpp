@@ -2,6 +2,12 @@
 
 #include <MathLabs/functions.h>
 
+#include <CoreLabs/byte_span.h>
+#include <CoreLabs/byte_view.h>
+#include <CoreLabs/text/format.h>
+
+#include <array>
+
 
 
 namespace xl7::graphics {
@@ -30,6 +36,60 @@ namespace xl7::graphics {
         std::swap(g, other.g);
         std::swap(b, other.b);
         std::swap(a, other.a);
+    }
+
+
+
+    // #############################################################################
+    // String Conversion
+    // #############################################################################
+
+    /**
+     * Converts this color to a hexadecimal string ("rrggbb", or "rrggbbaa" if
+     * `with_alpha` is true), without any leading prefix (e.g., no "#"), in either
+     * letter case.
+     */
+    cl7::u8string Color::to_hex_string(bool with_alpha, cl7::text::format::HexCase hex_case) const
+    {
+        const std::array<std::byte, 4> bytes{
+            static_cast<std::byte>(get_r()),
+            static_cast<std::byte>(get_g()),
+            static_cast<std::byte>(get_b()),
+            static_cast<std::byte>(get_a()),
+        };
+
+        return cl7::text::format::to_hex(cl7::byte_view{bytes.data(), with_alpha ? bytes.size() : bytes.size() - 1}, hex_case);
+    }
+
+    /**
+     * Parses a 6- or 8-digit hexadecimal string ("rrggbb" or "rrggbbaa", without
+     * any leading prefix) into `target`. A 6-digit string leaves alpha fully opaque.
+     * Returns false, leaving `target` untouched, if the string is not one of those
+     * two shapes.
+     */
+    bool Color::from_hex_string(cl7::u8string_view string, Color& target)
+    {
+        if (string.size() != 6 && string.size() != 8)
+            return false;
+
+        std::array<std::byte, 4> bytes{
+            std::byte{0x00},
+            std::byte{0x00},
+            std::byte{0x00},
+            std::byte{0xff},
+        };
+
+        if (!cl7::text::format::parse_hex(string, cl7::byte_span{bytes.data(), string.size() / 2}))
+            return false;
+
+        target = Color{
+            static_cast<uint8_t>(bytes[0]),
+            static_cast<uint8_t>(bytes[1]),
+            static_cast<uint8_t>(bytes[2]),
+            static_cast<uint8_t>(bytes[3]),
+        };
+
+        return true;
     }
 
 
