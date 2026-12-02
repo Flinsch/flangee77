@@ -5,11 +5,14 @@
 #include "./inspect.h"
 #include "./transform.h"
 
+#include <CoreLabs/byte_span.h>
+#include <CoreLabs/byte_view.h>
 #include <CoreLabs/string.h>
 
 #include <algorithm>
 #include <charconv>
 #include <cstring>
+#include <vector>
 
 
 
@@ -1156,6 +1159,76 @@ struct FloatFormatOptions
         }
 
         return sign ? -val : val;
+    }
+
+
+
+    // #############################################################################
+    // Converting raw bytes to/from a hexadecimal string, as opposed to a single
+    // integer's own hexadecimal representation above (e.g., for a color or a GUID).
+    // #############################################################################
+
+    /**
+     * Converts a sequence of bytes to a hexadecimal string, two digits per byte, in
+     * the given order.
+     *
+     * Always returns an owned string, never a view: unlike a single integer's own
+     * hexadecimal representation above, a byte sequence has no compile-time bound
+     * on its length, so there is no fixed-size buffer a view could safely point
+     * into.
+     */
+    template <any_char Tchar = u8char_t>
+    std::basic_string<Tchar> to_hex(byte_view bytes, HexCase hex_case = HexCase::Upper)
+    {
+        std::basic_string<Tchar> string;
+        string.reserve(bytes.size() * 2);
+
+        for (const std::byte byte : bytes)
+        {
+            const auto value = static_cast<unsigned>(byte);
+            const unsigned hi = (value >> 4) & 0xfu;
+            const unsigned lo = value & 0xfu;
+            string.push_back(static_cast<Tchar>(hi < 0xa ? Tchar{'0'} + hi : static_cast<Tchar>(hex_case) + hi - 0xa));
+            string.push_back(static_cast<Tchar>(lo < 0xa ? Tchar{'0'} + lo : static_cast<Tchar>(hex_case) + lo - 0xa));
+        }
+
+        return string;
+    }
+
+    /**
+     * Parses a hexadecimal string into exactly as many bytes as the given span
+     * holds, two digits per byte, in the same order, accepting either letter case.
+     * Returns false, leaving the bytes untouched, if the string's length doesn't
+     * match or it contains anything but hex digits.
+     */
+    template <any_string_or_view Tstring_or_view>
+    bool parse_hex(Tstring_or_view&& s, byte_span bytes)
+    {
+        using Tchar = std::remove_cvref_t<Tstring_or_view>::value_type;
+        using Tstring_view = std::basic_string_view<Tchar>;
+        Tstring_view sv{std::forward<Tstring_or_view>(s)};
+
+        if (sv.size() != bytes.size() * 2)
+            return false;
+
+        const auto nibble = [](Tchar c) {
+            return inspect::is_digit(c) ? static_cast<unsigned>(c) - 0x30u : (static_cast<unsigned>(c) | 0x20u) - 0x57u;
+        };
+
+        std::vector<std::byte> parsed(bytes.size());
+
+        for (size_t i = 0; i < parsed.size(); ++i)
+        {
+            const Tchar hi = sv[i * 2];
+            const Tchar lo = sv[i * 2 + 1];
+            if (!inspect::is_hex_digit(hi) || !inspect::is_hex_digit(lo))
+                return false;
+
+            parsed[i] = static_cast<std::byte>((nibble(hi) << 4u) | nibble(lo));
+        }
+
+        std::ranges::copy(parsed, bytes.begin());
+        return true;
     }
 
 

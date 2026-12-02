@@ -3,6 +3,8 @@
 
 #include <CoreLabs/text/format.h>
 
+#include <CoreLabs/byte_vector.h>
+
 #include "../../shared.h"
 
 #include <vector>
@@ -432,6 +434,46 @@ TESTLABS_CASE( u8"CoreLabs:  text:  format:  parse hex" )
         TESTLABS_CHECK_EQ( cl7::text::format::parse_hex<signed>( cl7::u8string_view(u8"-0x4d") ), -77 );
         TESTLABS_CHECK_EQ( cl7::text::format::parse_hex<signed>( cl7::u8string_view(u8"+0x4d") ), +77 );
     }
+}
+
+TESTLABS_CASE( u8"CoreLabs:  text:  format:  to hex (raw bytes, as opposed to a single integer)" )
+{
+    const auto bytes = cl7::make_bytes( 0x00, 0xbf, 0xff, 0x12 );
+
+    TESTLABS_CHECK_EQ( cl7::text::format::to_hex( cl7::make_byte_view( bytes ) ), u8"00BFFF12" );
+    TESTLABS_CHECK_EQ( cl7::text::format::to_hex( cl7::make_byte_view( bytes ), cl7::text::format::HexCase::Lower ), u8"00bfff12" );
+    TESTLABS_CHECK_EQ( cl7::text::format::to_hex( cl7::byte_view{} ), u8"" );
+}
+
+TESTLABS_CASE( u8"CoreLabs:  text:  format:  parse hex (raw bytes, as opposed to a single integer)" )
+{
+    cl7::byte_vector bytes( 4 );
+
+    TESTLABS_CHECK( cl7::text::format::parse_hex( cl7::u8string_view( u8"00bfff12" ), cl7::make_byte_span( bytes ) ) );
+    TESTLABS_CHECK( bytes == cl7::make_bytes( 0x00, 0xbf, 0xff, 0x12 ) );
+
+    TESTLABS_CHECK( cl7::text::format::parse_hex( cl7::u8string_view( u8"00BFFF12" ), cl7::make_byte_span( bytes ) ) );
+    TESTLABS_CHECK( bytes == cl7::make_bytes( 0x00, 0xbf, 0xff, 0x12 ) );
+
+    // Keeps whatever it already held if the string is the wrong length or contains a non-hex character.
+    bytes = cl7::make_bytes( 1, 2, 3, 4 );
+    TESTLABS_CHECK( !cl7::text::format::parse_hex( cl7::u8string_view( u8"00bfff" ), cl7::make_byte_span( bytes ) ) ); // too short
+    TESTLABS_CHECK( bytes == cl7::make_bytes( 1, 2, 3, 4 ) );
+    TESTLABS_CHECK( !cl7::text::format::parse_hex( cl7::u8string_view( u8"00bfff1200" ), cl7::make_byte_span( bytes ) ) ); // too long
+    TESTLABS_CHECK( bytes == cl7::make_bytes( 1, 2, 3, 4 ) );
+    TESTLABS_CHECK( !cl7::text::format::parse_hex( cl7::u8string_view( u8"00bfffzz" ), cl7::make_byte_span( bytes ) ) ); // not hexadecimal
+    TESTLABS_CHECK( bytes == cl7::make_bytes( 1, 2, 3, 4 ) );
+}
+
+TESTLABS_CASE( u8"CoreLabs:  text:  format:  to hex / parse hex (raw bytes): round trip" )
+{
+    const auto source = cl7::make_bytes( 0x00, 0x11, 0x22, 0xab, 0xcd, 0xef, 0xff );
+
+    const auto hex = cl7::text::format::to_hex( cl7::make_byte_view( source ) );
+
+    cl7::byte_vector target( source.size() );
+    TESTLABS_CHECK( cl7::text::format::parse_hex( hex, cl7::make_byte_span( target ) ) );
+    TESTLABS_CHECK( target == source );
 }
 
 TESTLABS_CASE( u8"CoreLabs:  text:  format:  parse octal" )
