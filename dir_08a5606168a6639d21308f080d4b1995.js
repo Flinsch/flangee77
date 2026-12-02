@@ -4,6 +4,7 @@ var dir_08a5606168a6639d21308f080d4b1995 =
     [ "raster", "dir_8cfac9e1fef9b7187e17e75ff50b2f0a.html", "dir_8cfac9e1fef9b7187e17e75ff50b2f0a" ],
     [ "render", "dir_e32cf352326e06de150659197e062a8b.html", "dir_e32cf352326e06de150659197e062a8b" ],
     [ "BoundingBox.h", "d4/d41/BoundingBox_8h.html", "d4/d41/BoundingBox_8h" ],
+    [ "ConfigBinding.h", "dc/dde/FaceLabs_2fonts_2ConfigBinding_8h.html", "dc/dde/FaceLabs_2fonts_2ConfigBinding_8h" ],
     [ "Contour.cpp", "de/dc0/Contour_8cpp.html", null ],
     [ "Contour.h", "db/d08/Contour_8h.html", "db/d08/Contour_8h" ],
     [ "Font.cpp", "d8/d0c/Font_8cpp.html", null ],

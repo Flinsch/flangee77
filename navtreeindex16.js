@@ -1,5 +1,13 @@
 var NAVTREEINDEX16 =
 {
+"d3/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1ConstantBufferImpl.html#ae2b0a0299927443ea151db97cec8f8e3":[5,0,8,2,1,0,3,0,3],
+"d3/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1ConstantBufferImpl.html#ae2b0a0299927443ea151db97cec8f8e3":[7,0,8,1,1,0,1,0,3],
+"d3/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1ConstantBufferImpl.html#aee82d4cc1fc0a5434d1ec1d7c83b871d":[5,0,8,2,1,0,3,0,8],
+"d3/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1ConstantBufferImpl.html#aee82d4cc1fc0a5434d1ec1d7c83b871d":[7,0,8,1,1,0,1,0,8],
+"d3/dfc/CoutLogHandler_8h.html":[8,0,1,4,3],
+"d3/dfc/CoutLogHandler_8h_source.html":[8,0,1,4,3],
+"d4/d01/structml7_1_1ops_1_1clamp.html":[5,0,4,3,0],
+"d4/d01/structml7_1_1ops_1_1clamp.html":[7,0,4,3,0],
 "d4/d01/structml7_1_1ops_1_1clamp.html#ad83ad7d10b01431e73de44047a031895":[5,0,4,3,0,0],
 "d4/d01/structml7_1_1ops_1_1clamp.html#ad83ad7d10b01431e73de44047a031895":[7,0,4,3,0,0],
 "d4/d02/RadioGroup_8cpp.html":[8,0,3,1,21],
@@ -124,10 +132,10 @@ var NAVTREEINDEX16 =
 "d4/d43/classxl7_1_1graphics_1_1shaders_1_1ShaderManager.html#afd2af6957b67bbfeefc5c265f1ac4111":[7,0,8,1,4,20,1],
 "d4/d46/conceptcl7_1_1any__string__or__span.html":[5,0,1,42],
 "d4/d46/conceptcl7_1_1any__string__or__span.html":[6,0,7],
-"d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html":[5,0,2,1,15],
-"d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html":[7,0,2,1,15],
-"d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html#aba30a1c8dfe7b1e7fe692a00a5a669ea":[5,0,2,1,15,0],
-"d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html#aba30a1c8dfe7b1e7fe692a00a5a669ea":[7,0,2,1,15,0],
+"d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html":[5,0,2,1,19],
+"d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html":[7,0,2,1,19],
+"d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html#aba30a1c8dfe7b1e7fe692a00a5a669ea":[5,0,2,1,19,0],
+"d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html#aba30a1c8dfe7b1e7fe692a00a5a669ea":[7,0,2,1,19,0],
 "d4/d47/structxl7_1_1graphics_1_1RenderingContext_1_1ResolvedShaderStates.html":[5,0,8,2,13,4],
 "d4/d47/structxl7_1_1graphics_1_1RenderingContext_1_1ResolvedShaderStates.html":[7,0,8,1,13,4],
 "d4/d47/structxl7_1_1graphics_1_1RenderingContext_1_1ResolvedShaderStates.html#a185fc91e5d54409c1432dd92dc8e20db":[5,0,8,2,13,4,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX16 =
 "d4/d63/classxl7_1_1graphics_1_1textures_1_1Texture2D.html#adbdf1267dacc76ae902ac6462c1850fa":[7,0,8,1,7,10,0],
 "d4/d63/classxl7_1_1graphics_1_1textures_1_1Texture2D.html#aff4ebfa6859ce3cb81ee467daa21d599":[5,0,8,2,7,10,4],
 "d4/d63/classxl7_1_1graphics_1_1textures_1_1Texture2D.html#aff4ebfa6859ce3cb81ee467daa21d599":[7,0,8,1,7,10,4],
-"d4/d64/SelectionHelper_8cpp.html":[8,0,3,1,2,10],
-"d4/d65/ClippedQuad_8cpp.html":[8,0,7,1,2,0],
-"d4/d65/ProductionRule_8h.html":[8,0,2,4,25],
-"d4/d65/ProductionRule_8h_source.html":[8,0,2,4,25],
-"d4/d65/direct3d9_2shaders_2VertexShaderImpl_8cpp.html":[8,0,7,1,1,1,1,6],
-"d4/d67/subdivide_8h.html":[8,0,4,0,1],
-"d4/d67/subdivide_8h_source.html":[8,0,4,0,1],
-"d4/d68/Vocabulary_8cpp.html":[8,0,2,4,42],
-"d4/d6a/Control_8h.html":[8,0,3,1,9]
+"d4/d64/SelectionHelper_8cpp.html":[8,0,3,1,2,10]
 };
