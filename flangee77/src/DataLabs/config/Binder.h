@@ -108,6 +108,11 @@ namespace detail {
  * A field can also be any type with a `StringBinding` specialization, for a scalar
  * that is not a struct of named fields but still reads from and writes as a single
  * string (e.g., a color as a hex string) rather than a mapping.
+ *
+ * A struct that also has a `NumberBinding` specialization additionally accepts a
+ * plain number as a shorthand on load (e.g., a uniform `Padding`), for the common
+ * case where its fields would all end up the same anyway; this only ever applies
+ * to reading, `save()` always writing the full mapping.
  */
 class Binder
 {
@@ -203,7 +208,20 @@ private:
         if constexpr (detail::bound_optional<T>)
             _load_optional(value, target, path);
         else if constexpr (bound_struct<T>)
+        {
+            // A structure that also has a `NumberBinding` accepts a plain number as
+            // a shorthand, but only when the value isn't a mapping to begin with.
+            // A mapping always goes through the structure's own fields as usual.
+            if constexpr (number_convertible<T>)
+            {
+                if (!value.is_mapping())
+                {
+                    _load_number_convertible(value, target, path);
+                    return;
+                }
+            }
             _load_struct(value, target, path);
+        }
         else if constexpr (named_enum<T>)
             _load_enum(value, target, path);
         else if constexpr (std::same_as<T, string_t>)
@@ -359,6 +377,26 @@ private:
     }
 
     /**
+     * Reads a `number_convertible` structure's shorthand number, reached only when
+     * the value wasn't a mapping to begin with (see `_load_value`): its
+     * `NumberBinding::from_number` decides whether the number is valid, the field
+     * keeping whatever it already had if not.
+     */
+    template <number_convertible T>
+    void _load_number_convertible(const Value& value, T& target, const string_t& path)
+    {
+        float_t number = 0.0;
+        if (!_try_read_float(value, number))
+        {
+            _error(u8"A mapping or number is expected here.", path);
+            return;
+        }
+
+        if (!NumberBinding<T>::from_number(number, target))
+            _error(u8"This number is not valid here.", path);
+    }
+
+    /**
      * Reads a scalar as an integer, accepting a string that reads as one. Returns
      * false (having reported) if the value is neither.
      */
@@ -370,6 +408,13 @@ private:
      * none of those.
      */
     bool _read_float(const Value& value, float_t& target, const string_t& path);
+
+    /**
+     * Same number reading as `_read_float`, but without reporting on failure: used
+     * where the caller still has another shape to fall back on (a mapping) and
+     * wants to word the error itself.
+     */
+    bool _try_read_float(const Value& value, float_t& target);
 
 
 

@@ -137,6 +137,43 @@ concept string_convertible = requires(const T& value, T& target, cl7::u8string_v
 
 
 
+/**
+ * Describes how a plain number reads as a shorthand for a structure that
+ * would otherwise only read from a mapping of its own named fields (e.g., a
+ * uniform `Padding`, the same way its own C++ constructor already accepts a
+ * single float for "the same on every side"). Specialize it and give it
+ * `from_number`:
+ *
+ *     namespace dl7::config {
+ *         template <>
+ *         struct NumberBinding<fl7::gui::Padding>
+ *         {
+ *             static bool from_number(float_t number, fl7::gui::Padding& target);
+ *         };
+ *     }
+ *
+ * Only ever consulted on load, and only when the value isn't a mapping to
+ * begin with: a mapping always goes through the structure's own `Binding`
+ * fields as usual, the number being purely a shorthand for the common case
+ * where they would all end up the same anyway. `from_number` returns whether
+ * the number was valid, leaving the target untouched if not, same as any
+ * other field that fails to read. There is no corresponding write side:
+ * `Binder::save()` always writes the full mapping, never collapses it back
+ * into a number.
+ */
+template <typename T>
+struct NumberBinding;
+
+/**
+ * Satisfied by a type with a `NumberBinding` specialization.
+ */
+template <typename T>
+concept number_convertible = requires(float_t number, T& target) {
+    { NumberBinding<T>::from_number(number, target) } -> std::convertible_to<bool>;
+};
+
+
+
 } // namespace dl7::config
 
 #endif // DL7_CONFIG_BINDING_H

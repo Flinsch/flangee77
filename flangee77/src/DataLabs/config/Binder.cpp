@@ -79,6 +79,20 @@ namespace dl7::config {
      */
     bool Binder::_read_float(const Value& value, float_t& target, const string_t& path)
     {
+        if (_try_read_float(value, target))
+            return true;
+
+        _error(u8"A number is expected here.", path);
+        return false;
+    }
+
+    /**
+     * Same number reading as `_read_float`, but without reporting on failure: used
+     * where the caller still has another shape to fall back on (a mapping) and
+     * wants to word the error itself.
+     */
+    bool Binder::_try_read_float(const Value& value, float_t& target)
+    {
         if (value.is_number())
         {
             target = value.as_number<float_t>();
@@ -94,7 +108,6 @@ namespace dl7::config {
                 return true;
         }
 
-        _error(u8"A number is expected here.", path);
         return false;
     }
 

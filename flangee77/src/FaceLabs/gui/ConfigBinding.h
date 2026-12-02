@@ -23,6 +23,21 @@ namespace dl7::config {
             field(u8"bottom", &fl7::gui::Padding::bottom));
     };
 
+    /**
+     * Lets a plain number stand in for a uniform `Padding` on load (e.g.,
+     * `padding: 8` instead of `padding: { left: 8, top: 8, right: 8, bottom: 8 }`),
+     * the same shorthand `Padding`'s own single-float constructor offers in C++.
+     */
+    template <>
+    struct NumberBinding<fl7::gui::Padding>
+    {
+        static bool from_number(float_t number, fl7::gui::Padding& target)
+        {
+            target = fl7::gui::Padding(static_cast<float>(number));
+            return true;
+        }
+    };
+
 
 
 } // namespace dl7::config
