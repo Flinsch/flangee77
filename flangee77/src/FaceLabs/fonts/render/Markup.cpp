@@ -1,5 +1,6 @@
 #include "Markup.h"
 
+#include <CoreLabs/text/codec.h>
 #include <CoreLabs/text/codec/Encoder.h>
 
 #include <charconv>
@@ -50,41 +51,13 @@ namespace {
         return result.ec == std::errc{} && result.ptr == s.data() + s.size();
     }
 
-    bool _parse_hex_digit(char c, unsigned& out)
-    {
-        if (c >= '0' && c <= '9') { out = static_cast<unsigned>(c - '0'); return true; }
-        if (c >= 'a' && c <= 'f') { out = static_cast<unsigned>(c - 'a' + 10); return true; }
-        if (c >= 'A' && c <= 'F') { out = static_cast<unsigned>(c - 'A' + 10); return true; }
-        return false;
-    }
-
-    bool _parse_hex_byte(std::string_view s, size_t offset, uint8_t& out)
-    {
-        unsigned hi = 0;
-        unsigned lo = 0;
-        if (!_parse_hex_digit(s[offset], hi) || !_parse_hex_digit(s[offset + 1], lo))
-            return false;
-        out = static_cast<uint8_t>((hi << 4u) | lo);
-        return true;
-    }
-
     // #RRGGBB or #RRGGBBAA.
     bool _parse_color(std::string_view s, xl7::graphics::Color& out)
     {
-        if ((s.size() != 7 && s.size() != 9) || s[0] != '#')
+        if (s.empty() || s[0] != '#')
             return false;
 
-        uint8_t r = 0;
-        uint8_t g = 0;
-        uint8_t b = 0;
-        uint8_t a = 0xff;
-        if (!_parse_hex_byte(s, 1, r) || !_parse_hex_byte(s, 3, g) || !_parse_hex_byte(s, 5, b))
-            return false;
-        if (s.size() == 9 && !_parse_hex_byte(s, 7, a))
-            return false;
-
-        out = xl7::graphics::Color(r, g, b, a);
-        return true;
+        return xl7::graphics::Color::from_hex_string(cl7::text::codec::reinterpret_utf8(s.substr(1)), out);
     }
 
     // `name` is plain ASCII (constrained by _is_tag_char), compared byte-wise
