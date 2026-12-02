@@ -50,7 +50,7 @@ var NAVTREEINDEX4 =
 "d1/d62/classxl7_1_1graphics_1_1images_1_1codecs_1_1netpbm_1_1Reader.html#af583e759e7e1da1fc6dfcba19ccc4805":[7,0,8,1,0,0,0,0,9],
 "d1/d62/classxl7_1_1graphics_1_1images_1_1codecs_1_1netpbm_1_1Reader.html#afb04e25c4cdb36b3f33865fd20c08901":[5,0,8,2,0,0,0,0,3],
 "d1/d62/classxl7_1_1graphics_1_1images_1_1codecs_1_1netpbm_1_1Reader.html#afb04e25c4cdb36b3f33865fd20c08901":[7,0,8,1,0,0,0,0,3],
-"d1/d63/QuadRenderer_8cpp.html":[8,0,7,1,22],
+"d1/d63/QuadRenderer_8cpp.html":[8,0,7,1,23],
 "d1/d65/direct3d9_2meshes_2VertexBufferImpl_8h.html":[8,0,7,1,1,1,0,3],
 "d1/d65/direct3d9_2meshes_2VertexBufferImpl_8h_source.html":[8,0,7,1,1,1,0,3],
 "d1/d67/classfl7_1_1gui_1_1HasText.html":[5,0,3,1,13],

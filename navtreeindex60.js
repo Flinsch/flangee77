@@ -1,5 +1,13 @@
 var NAVTREEINDEX60 =
 {
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a9f2b3fcdc20ce8a0eee73c51d79807ca":[7,0,2,4,26,6],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#aa90e32d42e170fcad12c4981a2dbadd2":[5,0,2,4,26,0],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#aa90e32d42e170fcad12c4981a2dbadd2":[7,0,2,4,26,0],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#acc65410c0ad592f808a8b14577ecf552":[5,0,2,4,26,8],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#acc65410c0ad592f808a8b14577ecf552":[7,0,2,4,26,8],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#ad0a1408ac4bbcc021311403d3274d7d2":[5,0,2,4,26,4],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#ad0a1408ac4bbcc021311403d3274d7d2":[7,0,2,4,26,4],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#ae461ee221fba7dc169c4609c31a1abe3":[5,0,2,4,26,7],
 "dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#ae461ee221fba7dc169c4609c31a1abe3":[7,0,2,4,26,7],
 "dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#ae5563a0a5c7db7c17fde5571f36e5b19":[5,0,2,4,26,2],
 "dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#ae5563a0a5c7db7c17fde5571f36e5b19":[7,0,2,4,26,2],
@@ -21,8 +29,8 @@ var NAVTREEINDEX60 =
 "dc/d87/structdl7_1_1json_1_1detail_1_1UnescaperErrorHandler.html#af8ada34b7288f275ebdc1293cee55e59":[7,0,2,3,0,4,0],
 "dc/d88/TextureSamplerDeclaration_8h.html":[8,0,7,1,4,35],
 "dc/d88/TextureSamplerDeclaration_8h_source.html":[8,0,7,1,4,35],
-"dc/d89/IResourceFactory_8h.html":[8,0,7,1,17],
-"dc/d89/IResourceFactory_8h_source.html":[8,0,7,1,17],
+"dc/d89/IResourceFactory_8h.html":[8,0,7,1,18],
+"dc/d89/IResourceFactory_8h_source.html":[8,0,7,1,18],
 "dc/d8b/IndexBufferUpdater_8cpp.html":[8,0,7,1,2,7],
 "dc/d8d/namespacexl7_1_1graphics_1_1states.html":[5,0,8,2,5],
 "dc/d8d/namespacexl7_1_1graphics_1_1states.html#a11bd1b51cb737b5f85dddf45e40114d6":[5,0,8,2,5,19],
@@ -241,13 +249,5 @@ var NAVTREEINDEX60 =
 "dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a1c7362a4b7c1086c7802de5c7478ab7f":[5,0,2,5,0,1,6],
 "dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a1c7362a4b7c1086c7802de5c7478ab7f":[7,0,2,5,0,1,6],
 "dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a2712d1dfc372f22e7e4ded9b3f7f0bcb":[5,0,2,5,0,1,18],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a2712d1dfc372f22e7e4ded9b3f7f0bcb":[7,0,2,5,0,1,18],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a28de0267150e5ee0603b01024cfb6014":[5,0,2,5,0,1,2],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a28de0267150e5ee0603b01024cfb6014":[7,0,2,5,0,1,2],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a3de65a20a136c0c6c6270023e0b95c8a":[5,0,2,5,0,1,14],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a3de65a20a136c0c6c6270023e0b95c8a":[7,0,2,5,0,1,14],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a4b42cfdf8edf0522a3975c26be1594d5":[5,0,2,5,0,1,13],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a4b42cfdf8edf0522a3975c26be1594d5":[7,0,2,5,0,1,13],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a4f20a18090f515feb0f0f4b0652a2465":[5,0,2,5,0,1,11],
-"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a4f20a18090f515feb0f0f4b0652a2465":[7,0,2,5,0,1,11]
+"dc/dc3/classdl7_1_1toml_1_1detail_1_1Builder.html#a2712d1dfc372f22e7e4ded9b3f7f0bcb":[7,0,2,5,0,1,18]
 };

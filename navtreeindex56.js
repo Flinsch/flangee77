@@ -1,5 +1,13 @@
 var NAVTREEINDEX56 =
 {
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a17178dcf844313df60c3dfed19f000":[5,0,8,4,7,0,1],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a17178dcf844313df60c3dfed19f000":[7,0,8,3,7,0,1],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a6a52c404b7fa68bc0fcf80d3ad8dfa":[5,0,8,4,7,0,2],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a6a52c404b7fa68bc0fcf80d3ad8dfa":[7,0,8,3,7,0,2],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a6f50f6a296a7d8dda68c37235acce01c":[5,0,8,4,7,0,3],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a6f50f6a296a7d8dda68c37235acce01c":[7,0,8,3,7,0,3],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a90e55e88d31a686da1f068022ca5b96b":[5,0,8,4,7,0,8],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a90e55e88d31a686da1f068022ca5b96b":[7,0,8,3,7,0,8],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#afe3389a50f185101dad8d53e228aac70":[5,0,8,4,7,0,6],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#afe3389a50f185101dad8d53e228aac70":[7,0,8,3,7,0,6],
 "db/dc3/structfl7_1_1gui_1_1layout_1_1GridLayout_1_1TrackExtents.html":[5,0,3,1,1,2,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX56 =
 "db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html":[7,0,4,0,0,3],
 "db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a22afb99c7d7e6d001cf1eb36849d4db1":[5,0,4,0,0,3,1],
 "db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a22afb99c7d7e6d001cf1eb36849d4db1":[7,0,4,0,0,3,1],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a52d4a8a0326ebef245bd6839bba65749":[5,0,4,0,0,3,0],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a52d4a8a0326ebef245bd6839bba65749":[7,0,4,0,0,3,0],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a870628bf2c7cc3afea9993bfc1fdf7ad":[5,0,4,0,0,3,2],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a870628bf2c7cc3afea9993bfc1fdf7ad":[7,0,4,0,0,3,2],
-"db/df3/structdl7_1_1xml_1_1Format.html":[5,0,2,6,5],
-"db/df3/structdl7_1_1xml_1_1Format.html":[7,0,2,6,5],
-"db/df3/structdl7_1_1xml_1_1Format.html#a4341409e6b1533b55948507924fbd987":[5,0,2,6,5,3],
-"db/df3/structdl7_1_1xml_1_1Format.html#a4341409e6b1533b55948507924fbd987":[7,0,2,6,5,3],
-"db/df3/structdl7_1_1xml_1_1Format.html#a5ac5b916825792080234e9f65391bbfb":[5,0,2,6,5,5]
+"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a52d4a8a0326ebef245bd6839bba65749":[5,0,4,0,0,3,0]
 };

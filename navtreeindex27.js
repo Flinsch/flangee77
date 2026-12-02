@@ -1,5 +1,7 @@
 var NAVTREEINDEX27 =
 {
+"d6/dbf/classdl7_1_1Buffer3d.html":[7,0,2,11],
+"d6/dbf/classdl7_1_1Buffer3d.html#a059ce3270736065ad7680da1766598a7":[5,0,2,11,13],
 "d6/dbf/classdl7_1_1Buffer3d.html#a059ce3270736065ad7680da1766598a7":[7,0,2,11,13],
 "d6/dbf/classdl7_1_1Buffer3d.html#a15a7f6b00e551f49861e2f039ae58a39":[5,0,2,11,18],
 "d6/dbf/classdl7_1_1Buffer3d.html#a15a7f6b00e551f49861e2f039ae58a39":[7,0,2,11,18],
@@ -119,6 +121,12 @@ var NAVTREEINDEX27 =
 "d6/ddf/BlockScalarHeaderMatcher_8h.html":[8,0,2,7,0,3],
 "d6/ddf/BlockScalarHeaderMatcher_8h_source.html":[8,0,2,7,0,3],
 "d6/dea/VertexBuffer_8cpp.html":[8,0,7,1,2,23],
+"d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4.html":[5,0,2,1,13],
+"d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4.html":[7,0,2,1,13],
+"d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4.html#a34a1ab60c82cd0b78a759e98d4df0426":[5,0,2,1,13,0],
+"d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4.html#a34a1ab60c82cd0b78a759e98d4df0426":[7,0,2,1,13,0],
+"d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4.html#ae5169dc8dfb222d2123aad0baafbfb9c":[5,0,2,1,13,1],
+"d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4.html#ae5169dc8dfb222d2123aad0baafbfb9c":[7,0,2,1,13,1],
 "d6/ded/TestRenderer_8h.html":[8,0,3,0,2,14],
 "d6/ded/TestRenderer_8h_source.html":[8,0,3,0,2,14],
 "d6/def/MeshBufferUpdater_8h.html":[8,0,7,1,2,15],
@@ -241,13 +249,5 @@ var NAVTREEINDEX27 =
 "d7/d2c/ImageConverter_8h_source.html":[8,0,7,1,0,8],
 "d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html":[5,0,0,1,4],
 "d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html":[7,0,0,0,4],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a01766024fcf14b3650786409ea43970b":[5,0,0,1,4,5],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a01766024fcf14b3650786409ea43970b":[7,0,0,0,4,5],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a39db4fe657a94ab220802c35c3297450":[5,0,0,1,4,6],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a39db4fe657a94ab220802c35c3297450":[7,0,0,0,4,6],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a3de176b99b8c1a06854c1aeb4703aea9":[5,0,0,1,4,0],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a3de176b99b8c1a06854c1aeb4703aea9":[7,0,0,0,4,0],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a4407af921eb59534b4866ea6bb968f04":[5,0,0,1,4,2],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a4407af921eb59534b4866ea6bb968f04":[7,0,0,0,4,2],
-"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a4d7abd25a721ae3a01eaace929d21861":[5,0,0,1,4,7]
+"d7/d31/classal7_1_1packing_1_1NaiveRowPacker.html#a01766024fcf14b3650786409ea43970b":[5,0,0,1,4,5]
 };

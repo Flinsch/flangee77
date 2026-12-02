@@ -131,6 +131,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a00538dcdca13734bbeb15661ea8af854" id="r_a00538dcdca13734bbeb15661ea8af854"><td class="memItemLeft" align="right" valign="top">constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00538dcdca13734bbeb15661ea8af854">to_bgra32</a> () const</td></tr>
 <tr class="memitem:a25b0335f798035be65f181f02aa7d3e1" id="r_a25b0335f798035be65f181f02aa7d3e1"><td class="memItemLeft" align="right" valign="top">std::span&lt; const float, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a25b0335f798035be65f181f02aa7d3e1">get_rgba</a> () const</td></tr>
 <tr class="memitem:a7a34409ba602f28ba00363fb8934396e" id="r_a7a34409ba602f28ba00363fb8934396e"><td class="memItemLeft" align="right" valign="top">std::span&lt; float, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a34409ba602f28ba00363fb8934396e">get_rgba</a> ()</td></tr>
+<tr class="memitem:ad1a2f2805b34fbd11e0723b00d1ebbaa" id="r_ad1a2f2805b34fbd11e0723b00d1ebbaa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1a2f2805b34fbd11e0723b00d1ebbaa">to_hex_string</a> (bool with_alpha=true, <a class="el" href="../../df/d89/namespacecl7_1_1text_1_1format.html#ab0397c702edb2cba1e22c3d0b4b1c4a3">cl7::text::format::HexCase</a> hex_case=<a class="el" href="../../df/d89/namespacecl7_1_1text_1_1format.html#ab0397c702edb2cba1e22c3d0b4b1c4a3ab75fcdd2d72d9e000beab48622402d93">cl7::text::format::HexCase::Lower</a>) const</td></tr>
 <tr class="memitem:a32d067132bae9f65631865bb175cac21" id="r_a32d067132bae9f65631865bb175cac21"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32d067132bae9f65631865bb175cac21">get_hue</a> () const</td></tr>
 <tr class="memitem:a22b31c9b2972372763be5ba5d87e0e7e" id="r_a22b31c9b2972372763be5ba5d87e0e7e"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22b31c9b2972372763be5ba5d87e0e7e">get_saturation</a> () const</td></tr>
 <tr class="memitem:a2e67f0c2d5713943dac7f8736f56279d" id="r_a2e67f0c2d5713943dac7f8736f56279d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e67f0c2d5713943dac7f8736f56279d">get_lightness</a> () const</td></tr>
@@ -158,6 +159,7 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a86786680c718db328603f3ad818625a9" id="r_a86786680c718db328603f3ad818625a9"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86786680c718db328603f3ad818625a9">from_hex_string</a> (<a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a> string, <a class="el" href="#ae4ad39284908e136d66863e7e46ba029">Color</a> &amp;target)</td></tr>
 <tr class="memitem:a3453cb27ab1a3b21cf5cd23b475758bc" id="r_a3453cb27ab1a3b21cf5cd23b475758bc"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae4ad39284908e136d66863e7e46ba029">Color</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3453cb27ab1a3b21cf5cd23b475758bc">from_hsv</a> (float hue, float saturation, float brightness)</td></tr>
 <tr class="memitem:abc7da1f4b54dbd3530cb3aaac0bc8546" id="r_abc7da1f4b54dbd3530cb3aaac0bc8546"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae4ad39284908e136d66863e7e46ba029">Color</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc7da1f4b54dbd3530cb3aaac0bc8546">from_hsl</a> (float hue, float saturation, float lightness)</td></tr>
 <tr class="memitem:a961bccac85d0a57ae89178bc93285a56" id="r_a961bccac85d0a57ae89178bc93285a56"><td class="memItemLeft" align="right" valign="top">static constexpr uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a961bccac85d0a57ae89178bc93285a56">float_to_uint8</a> (float x)</td></tr>
@@ -339,6 +341,36 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a86786680c718db328603f3ad818625a9" name="a86786680c718db328603f3ad818625a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86786680c718db328603f3ad818625a9">&#9670;&#160;</a></span>from_hex_string()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool xl7::graphics::Color::from_hex_string </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a></td>          <td class="paramname"><span class="paramname"><em>string</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ae4ad39284908e136d66863e7e46ba029">Color</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>target</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Parses a 6- or 8-digit hexadecimal string ("rrggbb" or "rrggbbaa", without any leading prefix) into <span class="tt">target</span>. A 6-digit string leaves alpha fully opaque. Returns false, leaving <span class="tt">target</span> untouched, if the string is not one of those two shapes. </p>
 
 </div>
 </div>
@@ -1320,6 +1352,28 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad1a2f2805b34fbd11e0723b00d1ebbaa" name="ad1a2f2805b34fbd11e0723b00d1ebbaa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1a2f2805b34fbd11e0723b00d1ebbaa">&#9670;&#160;</a></span>to_hex_string()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a> xl7::graphics::Color::to_hex_string </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>with_alpha</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/d89/namespacecl7_1_1text_1_1format.html#ab0397c702edb2cba1e22c3d0b4b1c4a3">cl7::text::format::HexCase</a></td>          <td class="paramname"><span class="paramname"><em>hex_case</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="../../df/d89/namespacecl7_1_1text_1_1format.html#ab0397c702edb2cba1e22c3d0b4b1c4a3ab75fcdd2d72d9e000beab48622402d93">cl7::text::format::HexCase::Lower</a></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Converts this color to a hexadecimal string ("rrggbb", or "rrggbbaa" if <span class="tt">with_alpha</span> is true), without any leading prefix (e.g., no "#"), in either letter case. </p>
 
 </div>
 </div>

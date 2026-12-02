@@ -206,6 +206,10 @@ requires (std::same_as&lt;typename std::remove_cvref_t&lt;Tstring_or_view_out&gt
 <tr class="memitem:a040092dec9dee0a166f893de5ada654e template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">u8string_view</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a040092dec9dee0a166f893de5ada654e">to_0b_binary</a> (Tval val, unsigned zero_pad_width=0)</td></tr>
 <tr class="memitem:aa9daaf3e7e9842332a7c116ecee01367" id="r_aa9daaf3e7e9842332a7c116ecee01367"><td class="memTemplParams" colspan="2">template&lt;std::floating_point Tval = float, any_string_or_view Tstring_or_view&gt; </td></tr>
 <tr class="memitem:aa9daaf3e7e9842332a7c116ecee01367 template"><td class="memItemLeft" align="right" valign="top">Tval&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9daaf3e7e9842332a7c116ecee01367">parse_float</a> (Tstring_or_view &amp;&amp;s)</td></tr>
+<tr class="memitem:abecb5b089c9f19cb90e85522494d7027" id="r_abecb5b089c9f19cb90e85522494d7027"><td class="memTemplParams" colspan="2">template&lt;any_char Tchar = u8char_t&gt; </td></tr>
+<tr class="memitem:abecb5b089c9f19cb90e85522494d7027 template"><td class="memItemLeft" align="right" valign="top">std::basic_string&lt; Tchar &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abecb5b089c9f19cb90e85522494d7027">to_hex</a> (<a class="el" href="../../d1/d2e/namespacecl7.html#acf0834458db57238903bc252a0364df8">byte_view</a> bytes, <a class="el" href="#ab0397c702edb2cba1e22c3d0b4b1c4a3">HexCase</a> hex_case=<a class="el" href="#ab0397c702edb2cba1e22c3d0b4b1c4a3a19de5b94f7b83900d4b296d9fa491aec">HexCase::Upper</a>)</td></tr>
+<tr class="memitem:ab50b86897150de8e366520ce9e20377b" id="r_ab50b86897150de8e366520ce9e20377b"><td class="memTemplParams" colspan="2">template&lt;any_string_or_view Tstring_or_view&gt; </td></tr>
+<tr class="memitem:ab50b86897150de8e366520ce9e20377b template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab50b86897150de8e366520ce9e20377b">parse_hex</a> (Tstring_or_view &amp;&amp;s, <a class="el" href="../../d1/d2e/namespacecl7.html#a772e968b9572dba4c6449bb72bd2c20a">byte_span</a> bytes)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -403,7 +407,7 @@ template&lt;std::floating_point Tval = float, any_string_or_view Tstring_or_view
 </div>
 </div>
 <a id="a4c62b474e35008bbd1fa880b1723f948" name="a4c62b474e35008bbd1fa880b1723f948"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4c62b474e35008bbd1fa880b1723f948">&#9670;&#160;</a></span>parse_hex()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c62b474e35008bbd1fa880b1723f948">&#9670;&#160;</a></span>parse_hex() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -419,6 +423,30 @@ template&lt;std::integral Tval = unsigned, any_string_or_view Tstring_or_view&gt
       </table>
 </div><div class="memdoc">
 <p>Converts a hexadecimal string representation to an integer value. </p>
+
+</div>
+</div>
+<a id="ab50b86897150de8e366520ce9e20377b" name="ab50b86897150de8e366520ce9e20377b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab50b86897150de8e366520ce9e20377b">&#9670;&#160;</a></span>parse_hex() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;any_string_or_view Tstring_or_view&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool cl7::text::format::parse_hex </td>
+          <td>(</td>
+          <td class="paramtype">Tstring_or_view &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d2e/namespacecl7.html#a772e968b9572dba4c6449bb72bd2c20a">byte_span</a></td>          <td class="paramname"><span class="paramname"><em>bytes</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Parses a hexadecimal string into exactly as many bytes as the given span holds, two digits per byte, in the same order, accepting either letter case. Returns false, leaving the bytes untouched, if the string's length doesn't match or it contains anything but hex digits. </p>
 
 </div>
 </div>
@@ -882,8 +910,33 @@ template&lt;any_string_or_view Tstring_or_view, std::floating_point Tval&gt; </d
 
 </div>
 </div>
+<a id="abecb5b089c9f19cb90e85522494d7027" name="abecb5b089c9f19cb90e85522494d7027"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abecb5b089c9f19cb90e85522494d7027">&#9670;&#160;</a></span>to_hex() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;any_char Tchar = u8char_t&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::basic_string&lt; Tchar &gt; cl7::text::format::to_hex </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/d2e/namespacecl7.html#acf0834458db57238903bc252a0364df8">byte_view</a></td>          <td class="paramname"><span class="paramname"><em>bytes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ab0397c702edb2cba1e22c3d0b4b1c4a3">HexCase</a></td>          <td class="paramname"><span class="paramname"><em>hex_case</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#ab0397c702edb2cba1e22c3d0b4b1c4a3a19de5b94f7b83900d4b296d9fa491aec">HexCase::Upper</a></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Converts a sequence of bytes to a hexadecimal string, two digits per byte, in the given order.</p>
+<p>Always returns an owned string, never a view: unlike a single integer's own hexadecimal representation above, a byte sequence has no compile-time bound on its length, so there is no fixed-size buffer a view could safely point into. </p>
+
+</div>
+</div>
 <a id="ae892330bedda4219774c8017749d264c" name="ae892330bedda4219774c8017749d264c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae892330bedda4219774c8017749d264c">&#9670;&#160;</a></span>to_hex() <span class="overload">[1/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae892330bedda4219774c8017749d264c">&#9670;&#160;</a></span>to_hex() <span class="overload">[2/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -907,7 +960,7 @@ template&lt;std::integral Tval&gt; </div>
 </div>
 </div>
 <a id="aba0b14c39e69b7acbef93ef8f2e929cc" name="aba0b14c39e69b7acbef93ef8f2e929cc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aba0b14c39e69b7acbef93ef8f2e929cc">&#9670;&#160;</a></span>to_hex() <span class="overload">[2/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aba0b14c39e69b7acbef93ef8f2e929cc">&#9670;&#160;</a></span>to_hex() <span class="overload">[3/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -931,7 +984,7 @@ template&lt;any_string_or_view Tstring_or_view, std::integral Tval&gt; </div>
 </div>
 </div>
 <a id="a8b68456f314d9077bdf0443a8e79b827" name="a8b68456f314d9077bdf0443a8e79b827"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8b68456f314d9077bdf0443a8e79b827">&#9670;&#160;</a></span>to_hex() <span class="overload">[3/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b68456f314d9077bdf0443a8e79b827">&#9670;&#160;</a></span>to_hex() <span class="overload">[4/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -962,7 +1015,7 @@ template&lt;std::integral Tval&gt; </div>
 </div>
 </div>
 <a id="a98e3055b4af21fd5368354e9bf662201" name="a98e3055b4af21fd5368354e9bf662201"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a98e3055b4af21fd5368354e9bf662201">&#9670;&#160;</a></span>to_hex() <span class="overload">[4/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a98e3055b4af21fd5368354e9bf662201">&#9670;&#160;</a></span>to_hex() <span class="overload">[5/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

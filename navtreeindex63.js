@@ -1,5 +1,13 @@
 var NAVTREEINDEX63 =
 {
+"dd/d1f/Viewport_8h.html":[8,0,7,1,29],
+"dd/d1f/Viewport_8h_source.html":[8,0,7,1,29],
+"dd/d21/structxl7_1_1graphics_1_1QuadRenderer_1_1ClipRect.html":[5,0,8,2,12,4],
+"dd/d21/structxl7_1_1graphics_1_1QuadRenderer_1_1ClipRect.html":[7,0,8,1,12,4],
+"dd/d21/structxl7_1_1graphics_1_1QuadRenderer_1_1ClipRect.html#a0aed3c907db02d37657c5f43a34ab455":[5,0,8,2,12,4,1],
+"dd/d21/structxl7_1_1graphics_1_1QuadRenderer_1_1ClipRect.html#a0aed3c907db02d37657c5f43a34ab455":[7,0,8,1,12,4,1],
+"dd/d21/structxl7_1_1graphics_1_1QuadRenderer_1_1ClipRect.html#a51d4306a448f9da8f11e7e37f9ead0dc":[5,0,8,2,12,4,0],
+"dd/d21/structxl7_1_1graphics_1_1QuadRenderer_1_1ClipRect.html#a51d4306a448f9da8f11e7e37f9ead0dc":[7,0,8,1,12,4,0],
 "dd/d23/SdfRasterizer_8cpp.html":[8,0,3,0,1,16],
 "dd/d23/classxl7_1_1graphics_1_1shaders_1_1Shader_1_1Attorney.html":[5,0,8,2,4,16,0],
 "dd/d23/classxl7_1_1graphics_1_1shaders_1_1Shader_1_1Attorney.html":[7,0,8,1,4,16,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX63 =
 "dd/d42/classcl7_1_1ordered__map.html#ab71a41d4355ef321e7b9d1b8ae764f59":[7,0,1,14,33],
 "dd/d42/classcl7_1_1ordered__map.html#abd73aacc62b243303972c7e898ae7af8":[5,0,1,16,41],
 "dd/d42/classcl7_1_1ordered__map.html#abd73aacc62b243303972c7e898ae7af8":[7,0,1,14,41],
-"dd/d42/classcl7_1_1ordered__map.html#abe0f40771d9787444919e7f7f7767c77":[5,0,1,16,71],
-"dd/d42/classcl7_1_1ordered__map.html#abe0f40771d9787444919e7f7f7767c77":[7,0,1,14,71],
-"dd/d42/classcl7_1_1ordered__map.html#abe54eccab8741627691bea49dfb4a1be":[5,0,1,16,38],
-"dd/d42/classcl7_1_1ordered__map.html#abe54eccab8741627691bea49dfb4a1be":[7,0,1,14,38],
-"dd/d42/classcl7_1_1ordered__map.html#abe7084196b40900f13be146115cb2c92":[5,0,1,16,48],
-"dd/d42/classcl7_1_1ordered__map.html#abe7084196b40900f13be146115cb2c92":[7,0,1,14,48],
-"dd/d42/classcl7_1_1ordered__map.html#ad00b548a15cae78cf6809a07eec476e1":[5,0,1,16,34],
-"dd/d42/classcl7_1_1ordered__map.html#ad00b548a15cae78cf6809a07eec476e1":[7,0,1,14,34],
-"dd/d42/classcl7_1_1ordered__map.html#ad2e93a368d4a166370337e6502ebfe98":[5,0,1,16,74]
+"dd/d42/classcl7_1_1ordered__map.html#abe0f40771d9787444919e7f7f7767c77":[5,0,1,16,71]
 };

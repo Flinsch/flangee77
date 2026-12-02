@@ -13,6 +13,7 @@ var namespacedl7_1_1config =
     [ "Binding&lt; xl7::Config::Video &gt;", "d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html", "d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4" ],
     [ "Binding&lt; xl7::Config::Input &gt;", "d7/d63/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Input_01_4.html", "d7/d63/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Input_01_4" ],
     [ "Binding&lt; xl7::Config &gt;", "db/d37/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_01_4.html", "db/d37/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_01_4" ],
+    [ "StringBinding&lt; xl7::graphics::Color &gt;", "d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4.html", "d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4" ],
     [ "bound_struct", "da/de9/conceptdl7_1_1config_1_1bound__struct.html", null ],
     [ "named_enum", "da/de7/conceptdl7_1_1config_1_1named__enum.html", null ],
     [ "string_convertible", "d3/dd0/conceptdl7_1_1config_1_1string__convertible.html", null ],

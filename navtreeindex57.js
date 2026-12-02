@@ -1,5 +1,13 @@
 var NAVTREEINDEX57 =
 {
+"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a52d4a8a0326ebef245bd6839bba65749":[7,0,4,0,0,3,0],
+"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a870628bf2c7cc3afea9993bfc1fdf7ad":[5,0,4,0,0,3,2],
+"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a870628bf2c7cc3afea9993bfc1fdf7ad":[7,0,4,0,0,3,2],
+"db/df3/structdl7_1_1xml_1_1Format.html":[5,0,2,6,5],
+"db/df3/structdl7_1_1xml_1_1Format.html":[7,0,2,6,5],
+"db/df3/structdl7_1_1xml_1_1Format.html#a4341409e6b1533b55948507924fbd987":[5,0,2,6,5,3],
+"db/df3/structdl7_1_1xml_1_1Format.html#a4341409e6b1533b55948507924fbd987":[7,0,2,6,5,3],
+"db/df3/structdl7_1_1xml_1_1Format.html#a5ac5b916825792080234e9f65391bbfb":[5,0,2,6,5,5],
 "db/df3/structdl7_1_1xml_1_1Format.html#a5ac5b916825792080234e9f65391bbfb":[7,0,2,6,5,5],
 "db/df3/structdl7_1_1xml_1_1Format.html#a79cbbb2f423475c561be08709a473cde":[5,0,2,6,5,2],
 "db/df3/structdl7_1_1xml_1_1Format.html#a79cbbb2f423475c561be08709a473cde":[7,0,2,6,5,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX57 =
 "dc/d3a/classdl7_1_1ini_1_1Section.html#ac568bc1588ea263d932b72742c442aad":[5,0,2,2,5,7],
 "dc/d3a/classdl7_1_1ini_1_1Section.html#ac568bc1588ea263d932b72742c442aad":[7,0,2,2,5,7],
 "dc/d3a/classdl7_1_1ini_1_1Section.html#aca946cb374ae0c98ae05356cf4bfb991":[5,0,2,2,5,12],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#aca946cb374ae0c98ae05356cf4bfb991":[7,0,2,2,5,12],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#ad38e37c1379e18f8e7c9d0048fee2ac9":[5,0,2,2,5,10],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#ad38e37c1379e18f8e7c9d0048fee2ac9":[7,0,2,2,5,10],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#ad7729c4794ede95ce73eb635fe45384c":[5,0,2,2,5,5],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#ad7729c4794ede95ce73eb635fe45384c":[7,0,2,2,5,5],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#ade8a40dbe39abcd425897c109bf6e8da":[5,0,2,2,5,11],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#ade8a40dbe39abcd425897c109bf6e8da":[7,0,2,2,5,11],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#aefd480f43a707a9e8a884d495cb9b2e7":[5,0,2,2,5,6],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#aefd480f43a707a9e8a884d495cb9b2e7":[7,0,2,2,5,6]
+"dc/d3a/classdl7_1_1ini_1_1Section.html#aca946cb374ae0c98ae05356cf4bfb991":[7,0,2,2,5,12]
 };

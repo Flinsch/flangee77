@@ -1,5 +1,7 @@
 var NAVTREEINDEX22 =
 {
+"d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html#aa203706a38b7ea4e6aef578f5c496d6d":[5,0,3,0,1,5,0,2],
+"d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html#aa203706a38b7ea4e6aef578f5c496d6d":[7,0,3,0,1,4,0,2],
 "d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html#abc259a369eb4b1c649d3a6d02c8ed06c":[5,0,3,0,1,5,0,0],
 "d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html#abc259a369eb4b1c649d3a6d02c8ed06c":[7,0,3,0,1,4,0,0],
 "d5/db6/SubcaseBranchSwitch_8cpp.html":[8,0,6,16],
@@ -161,8 +163,8 @@ var NAVTREEINDEX22 =
 "d5/dff/TextureUpdater_8h.html":[8,0,7,1,7,42],
 "d5/dff/TextureUpdater_8h_source.html":[8,0,7,1,7,42],
 "d6/d01/yaml_2detail_2Lexer_8cpp.html":[8,0,2,7,0,8],
-"d6/d04/PixelFormat_8h.html":[8,0,7,1,19],
-"d6/d04/PixelFormat_8h_source.html":[8,0,7,1,19],
+"d6/d04/PixelFormat_8h.html":[8,0,7,1,20],
+"d6/d04/PixelFormat_8h_source.html":[8,0,7,1,20],
 "d6/d0b/structfl7_1_1gui_1_1Image.html":[5,0,3,1,14],
 "d6/d0b/structfl7_1_1gui_1_1Image.html":[7,0,3,1,14],
 "d6/d0b/structfl7_1_1gui_1_1Image.html#a6e8decf506eaf2a996aa5c152b06579c":[5,0,3,1,14,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "d6/d14/structml7_1_1Matrix3x3.html#a63094320fee5b54d775e19978dc74c28":[7,0,4,14,41],
 "d6/d14/structml7_1_1Matrix3x3.html#a69bce1acbb56542c830ec4464f450784":[5,0,4,14,5],
 "d6/d14/structml7_1_1Matrix3x3.html#a69bce1acbb56542c830ec4464f450784":[7,0,4,14,5],
-"d6/d14/structml7_1_1Matrix3x3.html#a6db8ba9790b00d5539d086be67ead268":[5,0,4,14,43],
-"d6/d14/structml7_1_1Matrix3x3.html#a6db8ba9790b00d5539d086be67ead268":[7,0,4,14,43],
-"d6/d14/structml7_1_1Matrix3x3.html#a746cd6ac808b42bbd7e9c2406a46945a":[5,0,4,14,6]
+"d6/d14/structml7_1_1Matrix3x3.html#a6db8ba9790b00d5539d086be67ead268":[5,0,4,14,43]
 };
