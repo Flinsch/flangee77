@@ -1,5 +1,9 @@
 #include "Guid.h"
 
+#include <CoreLabs/byte_span.h>
+#include <CoreLabs/byte_view.h>
+#include <CoreLabs/text/format.h>
+
 #ifdef _WIN32
 #include <objbase.h>
 #else
@@ -47,25 +51,16 @@ namespace cl7 {
      */
     cl7::u8string Guid::to_string(bool uppercase) const
     {
-        cl7::u8string string(36, u8'-');
+        const auto hex = cl7::text::format::to_hex(cl7::make_byte_view(bytes), uppercase ? cl7::text::format::HexCase::Upper : cl7::text::format::HexCase::Lower);
 
-        for (size_t i = 0; i < 16; ++i)
+        // 8-4-4-4-12 hex digits, dashes in between.
+        cl7::u8string string;
+        string.reserve(36);
+        for (size_t i = 0; i < hex.size(); ++i)
         {
-            size_t skip;
-            if (i < 4)
-                skip = 0;
-            else if (i >= 10)
-                skip = 4;
-            else
-                skip = (i - 2) / 2;
-
-            auto x = static_cast<uint8_t>(bytes[i]);
-            uint8_t x0 = (x & 0xf0) >> 4;
-            uint8_t x1 = (x & 0x0f);
-            auto ch0 = static_cast<cl7::u8char_t>((x0 >= 10 ? (uppercase ? u8'A' : u8'a') - 10 : u8'0') + x0);
-            auto ch1 = static_cast<cl7::u8char_t>((x1 >= 10 ? (uppercase ? u8'A' : u8'a') - 10 : u8'0') + x1);
-            string[i * 2 + skip + 0] = ch0;
-            string[i * 2 + skip + 1] = ch1;
+            if (i == 8 || i == 12 || i == 16 || i == 20)
+                string.push_back(u8'-');
+            string.push_back(hex[i]);
         }
 
         return string;
@@ -116,34 +111,24 @@ namespace cl7 {
      */
     Guid Guid::parse(cl7::u8string_view string)
     {
-        std::array<std::byte, 16> bytes{{std::byte{0}}};
-
         if (string.length() != 36)
             return {};
-        if (string[8+0] != u8'-' || string[12+1] != u8'-' || string[16+2] != u8'-' || string[20+3] != u8'-')
+        if (string[8] != u8'-' || string[13] != u8'-' || string[18] != u8'-' || string[23] != u8'-')
             return {};
 
-        for (size_t i = 0; i < 16; ++i)
+        // Strip the dashes back out, leaving the 32 hex digits `parse_hex` expects.
+        cl7::u8string hex;
+        hex.reserve(32);
+        for (size_t i = 0; i < string.size(); ++i)
         {
-            size_t skip;
-            if (i < 4)
-                skip = 0;
-            else if (i >= 10)
-                skip = 4;
-            else
-                skip = (i - 2) / 2;
-
-            cl7::u8char_t ch0 = string[i * 2 + skip + 0];
-            cl7::u8char_t ch1 = string[i * 2 + skip + 1];
-            if ((ch0 < u8'0' || ch0 > u8'9') && ((ch0 | 32) < u8'a' || (ch0 | 32) > u8'f')) return {};
-            if ((ch1 < u8'0' || ch1 > u8'9') && ((ch1 | 32) < u8'a' || (ch1 | 32) > u8'f')) return {};
-            auto x0 = static_cast<uint8_t>(ch0 > u8'9' ? (ch0 | 32) - u8'a' + 10 : ch0 - u8'0');
-            auto x1 = static_cast<uint8_t>(ch1 > u8'9' ? (ch1 | 32) - u8'a' + 10 : ch1 - u8'0');
-            assert(x0 < 16);
-            assert(x1 < 16);
-            uint8_t x = (x0 << 4) | x1;
-            bytes[i] = static_cast<std::byte>(x);
+            if (i == 8 || i == 13 || i == 18 || i == 23)
+                continue;
+            hex.push_back(string[i]);
         }
+
+        std::array<std::byte, 16> bytes{};
+        if (!cl7::text::format::parse_hex(hex, cl7::make_byte_span(bytes)))
+            return {};
 
         return Guid(bytes);
     }
