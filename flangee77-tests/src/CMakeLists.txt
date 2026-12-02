@@ -88,6 +88,7 @@ target_sources(flangee77-tests
     MathLabs/functions.cpp
     MathLabs/ops.cpp
     MathLabs/Angle.cpp
+    MathLabs/ConfigBinding.cpp
     MathLabs/Vector2.cpp
     MathLabs/Vector3.cpp
     MathLabs/Vector4.cpp
