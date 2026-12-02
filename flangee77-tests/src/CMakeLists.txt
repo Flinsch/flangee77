@@ -51,6 +51,7 @@ target_sources(flangee77-tests
     DataLabs/xml.cpp
 
 
+    FaceLabs/fonts/ConfigBinding.cpp
     FaceLabs/fonts/TextLayout.cpp
     FaceLabs/fonts/raster/GlyphRasterCache.cpp
     FaceLabs/fonts/raster/scratch_inspect.cpp
