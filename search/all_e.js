@@ -51,5 +51,8 @@ var searchData=
   ['nullrepresentation_48',['NullRepresentation',['../d1/db1/structdl7_1_1yaml_1_1Format.html#a5394e05ec1f72592e180f47fa1d4c913',1,'dl7::yaml::Format']]],
   ['num_5fglyphs_49',['num_glyphs',['../db/dae/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1MaximumProfile.html#a7b13810b9742cf897c6ba54204eb39a7',1,'fl7::fonts::detail::ttf::TrueTypeFontLoader::MaximumProfile']]],
   ['num_5ftables_50',['num_tables',['../d9/db1/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1OffsetSubtable.html#a34191a8b4aee4c77650633a50db9b434',1,'fl7::fonts::detail::ttf::TrueTypeFontLoader::OffsetSubtable']]],
-  ['numberbase_51',['NumberBase',['../df/d89/namespacecl7_1_1text_1_1format.html#af6818f5dda3ee9dd0dd31efefcb61f81',1,'cl7::text::format']]]
+  ['number_5fconvertible_51',['number_convertible',['../d8/d89/conceptdl7_1_1config_1_1number__convertible.html',1,'dl7::config']]],
+  ['numberbase_52',['NumberBase',['../df/d89/namespacecl7_1_1text_1_1format.html#af6818f5dda3ee9dd0dd31efefcb61f81',1,'cl7::text::format']]],
+  ['numberbinding_53',['NumberBinding',['../dc/d96/structdl7_1_1config_1_1NumberBinding.html',1,'dl7::config']]],
+  ['numberbinding_3c_20fl7_3a_3agui_3a_3apadding_20_3e_54',['NumberBinding&lt; fl7::gui::Padding &gt;',['../d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4.html',1,'dl7::config']]]
 ];

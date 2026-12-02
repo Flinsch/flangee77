@@ -1,5 +1,11 @@
 var NAVTREEINDEX21 =
 {
+"d5/d7b/classxl7_1_1resources_1_1Resource.html#afca02301d56eceb9f4fc115360592f25":[7,0,8,3,1,21],
+"d5/d80/structml7_1_1Vector3_1_1less.html":[5,0,4,23,0],
+"d5/d80/structml7_1_1Vector3_1_1less.html":[7,0,4,23,0],
+"d5/d80/structml7_1_1Vector3_1_1less.html#a4e9790ef80ef9b35e970869d1c394fe7":[5,0,4,23,0,0],
+"d5/d80/structml7_1_1Vector3_1_1less.html#a4e9790ef80ef9b35e970869d1c394fe7":[7,0,4,23,0,0],
+"d5/d84/FileLogHandler_8cpp.html":[8,0,1,4,4],
 "d5/d85/TextureUpdater_8cpp.html":[8,0,7,1,7,41],
 "d5/d85/structml7_1_1LineSegment3.html":[5,0,4,11],
 "d5/d85/structml7_1_1LineSegment3.html":[7,0,4,11],
@@ -146,7 +152,7 @@ var NAVTREEINDEX21 =
 "d5/d99/classcl7_1_1profiling_1_1Registry.html#af31ab6dfde3b9baded17260c52d7eff6":[7,0,1,7,1,3],
 "d5/d99/classcl7_1_1profiling_1_1Registry.html#afc4216c7ab836b941353e4f3b582546c":[5,0,1,9,1,7],
 "d5/d99/classcl7_1_1profiling_1_1Registry.html#afc4216c7ab836b941353e4f3b582546c":[7,0,1,7,1,7],
-"d5/d9d/Container_8cpp.html":[8,0,3,1,6],
+"d5/d9d/Container_8cpp.html":[8,0,3,1,7],
 "d5/da0/classdl7_1_1yaml_1_1detail_1_1Builder_1_1NestingGuard.html":[5,0,2,7,0,2,1],
 "d5/da0/classdl7_1_1yaml_1_1detail_1_1Builder_1_1NestingGuard.html":[7,0,2,7,0,2,1],
 "d5/da0/classdl7_1_1yaml_1_1detail_1_1Builder_1_1NestingGuard.html#a03a0cf6af7108730e77e5fb49d843936":[5,0,2,7,0,2,1,1],
@@ -178,8 +184,8 @@ var NAVTREEINDEX21 =
 "d5/da5/ChannelFlags_8h.html":[8,0,7,1,8],
 "d5/da5/ChannelFlags_8h_source.html":[8,0,7,1,8],
 "d5/da9/MultilineStringMatcher_8cpp.html":[8,0,2,5,0,10],
-"d5/da9/ScrollBarVisibility_8h.html":[8,0,3,1,22],
-"d5/da9/ScrollBarVisibility_8h_source.html":[8,0,3,1,22],
+"d5/da9/ScrollBarVisibility_8h.html":[8,0,3,1,23],
+"d5/da9/ScrollBarVisibility_8h_source.html":[8,0,3,1,23],
 "d5/daa/structfl7_1_1fonts_1_1TextLine.html":[5,0,3,0,14],
 "d5/daa/structfl7_1_1fonts_1_1TextLine.html":[7,0,3,0,13],
 "d5/daa/structfl7_1_1fonts_1_1TextLine.html#a30067104867256ebcc242e1ec35f8931":[5,0,3,0,14,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX21 =
 "d5/db1/classal7_1_1packing_1_1SkylinePacker.html#adb98ad70df06131772abd4733bce28d9":[7,0,0,0,10,5],
 "d5/db1/classal7_1_1packing_1_1SkylinePacker.html#aeb495645735687116be587eb6fb091ec":[5,0,0,1,10,6],
 "d5/db1/classal7_1_1packing_1_1SkylinePacker.html#aeb495645735687116be587eb6fb091ec":[7,0,0,0,10,6],
-"d5/db2/Utf8Reader_8cpp.html":[8,0,1,3,20],
-"d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html":[5,0,3,0,1,5,0],
-"d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html":[7,0,3,0,1,4,0],
-"d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html#a4ead82225f8724d66f4ea1c35990eb06":[5,0,3,0,1,5,0,3],
-"d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html#a4ead82225f8724d66f4ea1c35990eb06":[7,0,3,0,1,4,0,3],
-"d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html#a898558a446ad7c9a5992917de81ca978":[5,0,3,0,1,5,0,1],
-"d5/db2/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1ColoredSegment.html#a898558a446ad7c9a5992917de81ca978":[7,0,3,0,1,4,0,1]
+"d5/db2/Utf8Reader_8cpp.html":[8,0,1,3,20]
 };

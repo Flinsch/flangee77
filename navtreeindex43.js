@@ -1,5 +1,17 @@
 var NAVTREEINDEX43 =
 {
+"d9/d58/namespacedl7_1_1toml_1_1detail.html#a48f6ae72c9dac29ef592e9169e1f8678aed3f0008b4b041d00f79b88d9397d8c1":[5,0,2,5,0,6,9],
+"d9/d59/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl_1_1Attorney.html":[5,0,8,2,1,1,9,0],
+"d9/d59/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl_1_1Attorney.html":[7,0,8,1,1,1,7,0],
+"d9/d59/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl_1_1Attorney.html#a6e49d19d06d48be0c82ac41c79714f7b":[5,0,8,2,1,1,9,0,0],
+"d9/d59/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl_1_1Attorney.html#a6e49d19d06d48be0c82ac41c79714f7b":[7,0,8,1,1,1,7,0,0],
+"d9/d59/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl_1_1Attorney.html#a71660db6f5fb63a3baa73c6d3fa72e82":[5,0,8,2,1,1,9,0,1],
+"d9/d59/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl_1_1Attorney.html#a71660db6f5fb63a3baa73c6d3fa72e82":[7,0,8,1,1,1,7,0,1],
+"d9/d59/json_2detail_2UnescaperErrorHandler_8h.html":[8,0,2,3,0,10],
+"d9/d59/json_2detail_2UnescaperErrorHandler_8h_source.html":[8,0,2,3,0,10],
+"d9/d5a/classcl7_1_1io_1_1EndianAwareReader.html":[5,0,1,5,4],
+"d9/d5a/classcl7_1_1io_1_1EndianAwareReader.html":[7,0,1,4,4],
+"d9/d5a/classcl7_1_1io_1_1EndianAwareReader.html#a1aedfc2fe596cde8d2d477915e206aa0":[5,0,1,5,4,3],
 "d9/d5a/classcl7_1_1io_1_1EndianAwareReader.html#a1aedfc2fe596cde8d2d477915e206aa0":[7,0,1,4,4,3],
 "d9/d5a/classcl7_1_1io_1_1EndianAwareReader.html#a2b4c076188cfb725e7531ecc0aeb2a91":[5,0,1,5,4,2],
 "d9/d5a/classcl7_1_1io_1_1EndianAwareReader.html#a2b4c076188cfb725e7531ecc0aeb2a91":[7,0,1,4,4,2],
@@ -237,17 +249,5 @@ var NAVTREEINDEX43 =
 "d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a22a6115a22ec023c45c814fb6e1b23b5":[5,0,2,6,0,2,2],
 "d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a22a6115a22ec023c45c814fb6e1b23b5":[7,0,2,6,0,2,2],
 "d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a526c819fb133a6784316792ad7903985":[5,0,2,6,0,2,1],
-"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a526c819fb133a6784316792ad7903985":[7,0,2,6,0,2,1],
-"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#ab2b7bd853cd98f33206558bf4b24d366":[5,0,2,6,0,2,0],
-"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#ab2b7bd853cd98f33206558bf4b24d366":[7,0,2,6,0,2,0],
-"d9/d9e/ClearFlags_8h.html":[8,0,7,1,11],
-"d9/d9e/ClearFlags_8h_source.html":[8,0,7,1,11],
-"d9/d9e/direct3d11_2states_2BlendStateImpl_8h.html":[8,0,7,1,1,0,2,1],
-"d9/d9e/direct3d11_2states_2BlendStateImpl_8h_source.html":[8,0,7,1,1,0,2,1],
-"d9/da7/XmlWriter_8cpp.html":[8,0,2,6,16],
-"d9/da8/BlendStateDesc_8h.html":[8,0,7,1,5,5],
-"d9/da8/BlendStateDesc_8h_source.html":[8,0,7,1,5,5],
-"d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html":[5,0,3,0,2,4],
-"d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html":[7,0,3,0,2,4],
-"d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html#a4b691c58c53a15ba815e9e7dc097f26a":[5,0,3,0,2,4,1]
+"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#a526c819fb133a6784316792ad7903985":[7,0,2,6,0,2,1]
 };

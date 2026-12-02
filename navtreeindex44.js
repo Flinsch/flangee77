@@ -1,5 +1,17 @@
 var NAVTREEINDEX44 =
 {
+"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#ab2b7bd853cd98f33206558bf4b24d366":[5,0,2,6,0,2,0],
+"d9/d9c/classdl7_1_1xml_1_1detail_1_1Lexer.html#ab2b7bd853cd98f33206558bf4b24d366":[7,0,2,6,0,2,0],
+"d9/d9e/ClearFlags_8h.html":[8,0,7,1,11],
+"d9/d9e/ClearFlags_8h_source.html":[8,0,7,1,11],
+"d9/d9e/direct3d11_2states_2BlendStateImpl_8h.html":[8,0,7,1,1,0,2,1],
+"d9/d9e/direct3d11_2states_2BlendStateImpl_8h_source.html":[8,0,7,1,1,0,2,1],
+"d9/da7/XmlWriter_8cpp.html":[8,0,2,6,16],
+"d9/da8/BlendStateDesc_8h.html":[8,0,7,1,5,5],
+"d9/da8/BlendStateDesc_8h_source.html":[8,0,7,1,5,5],
+"d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html":[5,0,3,0,2,4],
+"d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html":[7,0,3,0,2,4],
+"d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html#a4b691c58c53a15ba815e9e7dc097f26a":[5,0,3,0,2,4,1],
 "d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html#a4b691c58c53a15ba815e9e7dc097f26a":[7,0,3,0,2,4,1],
 "d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html#ac44c9b66805e278407e5e56ab83e1867":[5,0,3,0,2,4,0],
 "d9/da9/structfl7_1_1fonts_1_1render_1_1ParsedMarkup.html#ac44c9b66805e278407e5e56ab83e1867":[7,0,3,0,2,4,0],
@@ -237,17 +249,5 @@ var NAVTREEINDEX44 =
 "d9/dcb/namespacedl7_1_1toml.html#aa3e340b96312842a5799d5c7ecc631a6":[5,0,2,5,8],
 "d9/dcb/namespacedl7_1_1toml.html#aa956114c253e1c59dd1a4cb4fe451b78":[5,0,2,5,11],
 "d9/dcb/namespacedl7_1_1toml.html#ad0bb653b6f56400886e4e5398dafd883":[5,0,2,5,6],
-"d9/dcb/namespacedl7_1_1toml.html#aed77836f70fe2e32215a5d547b8f0b77":[5,0,2,5,9],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html":[5,0,1,6,3],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html":[7,0,1,5,3],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a13c808b878d961f0881f84eee31f78be":[5,0,1,6,3,9],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a13c808b878d961f0881f84eee31f78be":[7,0,1,5,3,9],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a1a29b4db8907eb16acb9b4677d2d3273":[5,0,1,6,3,5],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a1a29b4db8907eb16acb9b4677d2d3273":[7,0,1,5,3,5],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a3f2593587f305129f56ee4875001a539":[5,0,1,6,3,6],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a3f2593587f305129f56ee4875001a539":[7,0,1,5,3,6],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a4991dc13bda279bfaaaf549f87660eff":[5,0,1,6,3,2],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a4991dc13bda279bfaaaf549f87660eff":[7,0,1,5,3,2],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a718853e52024a19383e2e81dcce7424e":[5,0,1,6,3,3],
-"d9/dce/classcl7_1_1logging_1_1HtmlLogHandler.html#a718853e52024a19383e2e81dcce7424e":[7,0,1,5,3,3]
+"d9/dcb/namespacedl7_1_1toml.html#aed77836f70fe2e32215a5d547b8f0b77":[5,0,2,5,9]
 };

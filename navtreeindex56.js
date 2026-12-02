@@ -1,5 +1,17 @@
 var NAVTREEINDEX56 =
 {
+"db/dbc/structtl7_1_1TestSuite_1_1Settings.html#aac951c340b7d14a21657a92706cc115c":[7,0,7,11,0,0],
+"db/dbe/TextureManager_8cpp.html":[8,0,7,1,7,37],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html":[5,0,8,4,7,0],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html":[7,0,8,3,7,0],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a04a1741a432dfba8b987e98b0c6ffa79":[5,0,8,4,7,0,0],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a04a1741a432dfba8b987e98b0c6ffa79":[7,0,8,3,7,0,0],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a0a0baac1b35dd775e5b2684679f30f32":[5,0,8,4,7,0,7],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a0a0baac1b35dd775e5b2684679f30f32":[7,0,8,3,7,0,7],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a24859ccfa32085715891dd9a421f1b01":[5,0,8,4,7,0,5],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a24859ccfa32085715891dd9a421f1b01":[7,0,8,3,7,0,5],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a33a98d4dd89c59d3b5d19b870639608e":[5,0,8,4,7,0,4],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a33a98d4dd89c59d3b5d19b870639608e":[7,0,8,3,7,0,4],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a17178dcf844313df60c3dfed19f000":[5,0,8,4,7,0,1],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a17178dcf844313df60c3dfed19f000":[7,0,8,3,7,0,1],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a6a52c404b7fa68bc0fcf80d3ad8dfa":[5,0,8,4,7,0,2],
@@ -237,17 +249,5 @@ var NAVTREEINDEX56 =
 "db/de4/Encoder_8h.html":[8,0,1,8,0,11],
 "db/de4/Encoder_8h_source.html":[8,0,1,8,0,11],
 "db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[5,0,8,2,4,6],
-"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[7,0,8,1,4,6],
-"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html#a16b87d566f4741d7a754b3f99f273d99":[5,0,8,2,4,6,0],
-"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html#a16b87d566f4741d7a754b3f99f273d99":[7,0,8,1,4,6,0],
-"db/de4/direct3d11_2RenderingDeviceImpl_8h.html":[8,0,7,1,1,0,14],
-"db/de4/direct3d11_2RenderingDeviceImpl_8h_source.html":[8,0,7,1,1,0,14],
-"db/de6/TextField_8h.html":[8,0,3,1,0,23],
-"db/de6/TextField_8h_source.html":[8,0,3,1,0,23],
-"db/dee/namespacedl7_1_1compression.html":[5,0,2,0],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html":[5,0,4,0,0,3],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html":[7,0,4,0,0,3],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a22afb99c7d7e6d001cf1eb36849d4db1":[5,0,4,0,0,3,1],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a22afb99c7d7e6d001cf1eb36849d4db1":[7,0,4,0,0,3,1],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html#a52d4a8a0326ebef245bd6839bba65749":[5,0,4,0,0,3,0]
+"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[7,0,8,1,4,6]
 };

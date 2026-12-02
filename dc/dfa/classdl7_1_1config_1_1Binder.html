@@ -144,8 +144,11 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:aaaa5ee34202e59cde298258cce87b368 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaaa5ee34202e59cde298258cce87b368">_load_map</a> (const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a> &amp;value, Tmap &amp;target, const <a class="el" href="../../df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471">string_t</a> &amp;path)</td></tr>
 <tr class="memitem:ab304c307d2d723da01b3049c6cf83415" id="r_ab304c307d2d723da01b3049c6cf83415"><td class="memTemplParams" colspan="2">template&lt;string_convertible T&gt; </td></tr>
 <tr class="memitem:ab304c307d2d723da01b3049c6cf83415 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab304c307d2d723da01b3049c6cf83415">_load_string_convertible</a> (const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a> &amp;value, T &amp;target, const <a class="el" href="../../df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471">string_t</a> &amp;path)</td></tr>
+<tr class="memitem:a9762f7bf2059a1da77f95242a92fd977" id="r_a9762f7bf2059a1da77f95242a92fd977"><td class="memTemplParams" colspan="2">template&lt;number_convertible T&gt; </td></tr>
+<tr class="memitem:a9762f7bf2059a1da77f95242a92fd977 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9762f7bf2059a1da77f95242a92fd977">_load_number_convertible</a> (const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a> &amp;value, T &amp;target, const <a class="el" href="../../df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471">string_t</a> &amp;path)</td></tr>
 <tr class="memitem:a187b1db32ddfd714c266467a66be48a6" id="r_a187b1db32ddfd714c266467a66be48a6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a187b1db32ddfd714c266467a66be48a6">_read_integer</a> (const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a> &amp;value, <a class="el" href="../../df/d08/namespacedl7_1_1config.html#a5941fbfd60d926128e906ced2479ac80">integer_t</a> &amp;target, const <a class="el" href="../../df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471">string_t</a> &amp;path)</td></tr>
 <tr class="memitem:a62c498fae439d7fcee2af5f940529a61" id="r_a62c498fae439d7fcee2af5f940529a61"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a62c498fae439d7fcee2af5f940529a61">_read_float</a> (const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a> &amp;value, <a class="el" href="../../df/d08/namespacedl7_1_1config.html#a835f5861f57be96781df30e0c205d7f1">float_t</a> &amp;target, const <a class="el" href="../../df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471">string_t</a> &amp;path)</td></tr>
+<tr class="memitem:aec9bc0188e91c2df21e353789464bbf9" id="r_aec9bc0188e91c2df21e353789464bbf9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec9bc0188e91c2df21e353789464bbf9">_try_read_float</a> (const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a> &amp;value, <a class="el" href="../../df/d08/namespacedl7_1_1config.html#a835f5861f57be96781df30e0c205d7f1">float_t</a> &amp;target)</td></tr>
 <tr class="memitem:acff2c5420117ea665452204765af2ed0" id="r_acff2c5420117ea665452204765af2ed0"><td class="memTemplParams" colspan="2">template&lt;bound_struct Tstruct&gt; </td></tr>
 <tr class="memitem:acff2c5420117ea665452204765af2ed0 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acff2c5420117ea665452204765af2ed0">_save_struct</a> (const Tstruct &amp;source)</td></tr>
 <tr class="memitem:a5ef5c6edc18f34243e025f7edd74047f" id="r_a5ef5c6edc18f34243e025f7edd74047f"><td class="memTemplParams" colspan="2">template&lt;typename Tstruct, typename Tfield&gt; </td></tr>
@@ -180,7 +183,8 @@ Private Attributes</h2></td></tr>
 <p>Scalars are read leniently where a format leaves no choice: INI and XML have no types to speak of and hand everything over as a string, so a string that reads as a number or a boolean is accepted for a field of that type.</p>
 <p>A field can also be <span class="tt">std::optional&lt;T&gt;</span>, for any bindable <span class="tt">T</span>: absence still means what it always means for that field (left as it was), while an explicit null resets it to not-set, letting one configuration layer deliberately undo what an earlier layer set rather than merely leaving it be. Saving an unset optional field leaves it out of the mapping entirely rather than writing it as an explicit null, the same "state only what differs" idea applied to writing.</p>
 <p>A field can also be an <span class="tt">std::unordered_map&lt;<a class="el" href="../../df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471">string_t</a>, T&gt;</span>, for entries whose keys are themselves part of what the configuration states rather than a fixed set a <span class="tt"><a class="el" href="../../d1/dd5/structdl7_1_1config_1_1Binding.html">Binding</a></span> could enumerate. Unlike a sequence (replaced wholesale, since stating a list means that list), a map is overlaid entry by entry, keyed by name: a key the value does not mention keeps whatever entry the map already had under it, and a key it does mention is loaded onto that entry (or a freshly default-constructed one, if there wasn't one yet) rather than replacing it outright, the same overlay the rest of this class gives struct fields.</p>
-<p>A field can also be any type with a <span class="tt"><a class="el" href="../../db/d25/structdl7_1_1config_1_1StringBinding.html">StringBinding</a></span> specialization, for a scalar that is not a struct of named fields but still reads from and writes as a single string (e.g., a color as a hex string) rather than a mapping. </p>
+<p>A field can also be any type with a <span class="tt"><a class="el" href="../../db/d25/structdl7_1_1config_1_1StringBinding.html">StringBinding</a></span> specialization, for a scalar that is not a struct of named fields but still reads from and writes as a single string (e.g., a color as a hex string) rather than a mapping.</p>
+<p>A struct that also has a <span class="tt"><a class="el" href="../../dc/d96/structdl7_1_1config_1_1NumberBinding.html">NumberBinding</a></span> specialization additionally accepts a plain number as a shorthand on load (e.g., a uniform <span class="tt">Padding</span>), for the common case where its fields would all end up the same anyway; this only ever applies to reading, <span class="tt"><a class="el" href="#adc4601f9d6e993b2c3e2da8020f47baf">save()</a></span> always writing the full mapping. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a54a3b965c1e0101fab9c76c238ca1665" name="a54a3b965c1e0101fab9c76c238ca1665"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a54a3b965c1e0101fab9c76c238ca1665">&#9670;&#160;</a></span>_error()</h2>
@@ -488,6 +492,43 @@ template&lt;detail::bound_map Tmap&gt; </div>
 </table>
 </div><div class="memdoc">
 <p>Reads a map field: each key the value mentions is loaded onto whatever entry the map already has under it, or a freshly default-constructed one if there wasn't one yet; a key the value does not mention keeps its entry untouched. Unlike a sequence, the map as a whole is never cleared first: its keys are themselves named things, not positions in a list the configuration restates wholesale. </p>
+
+</div>
+</div>
+<a id="a9762f7bf2059a1da77f95242a92fd977" name="a9762f7bf2059a1da77f95242a92fd977"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9762f7bf2059a1da77f95242a92fd977">&#9670;&#160;</a></span>_load_number_convertible()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;number_convertible T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dl7::config::Binder::_load_number_convertible </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>target</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471">string_t</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Reads a <span class="tt"><a class="el" href="../../d8/d89/conceptdl7_1_1config_1_1number__convertible.html">number_convertible</a></span> structure's shorthand number, reached only when the value wasn't a mapping to begin with (see <span class="tt"><a class="el" href="#a4185012907566f88242b21e089d125fb">_load_value</a></span>): its <span class="tt">NumberBinding::from_number</span> decides whether the number is valid, the field keeping whatever it already had if not. </p>
 
 </div>
 </div>
@@ -1033,6 +1074,36 @@ template&lt;typename T&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="aec9bc0188e91c2df21e353789464bbf9" name="aec9bc0188e91c2df21e353789464bbf9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec9bc0188e91c2df21e353789464bbf9">&#9670;&#160;</a></span>_try_read_float()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dl7::config::Binder::_try_read_float </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">Value</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/d08/namespacedl7_1_1config.html#a835f5861f57be96781df30e0c205d7f1">float_t</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>target</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Same number reading as <span class="tt"><a class="el" href="#a62c498fae439d7fcee2af5f940529a61">_read_float</a></span>, but without reporting on failure: used where the caller still has another shape to fall back on (a mapping) and wants to word the error itself. </p>
 
 </div>
 </div>

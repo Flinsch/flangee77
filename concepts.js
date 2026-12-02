@@ -21,7 +21,8 @@ var concepts =
         ] ],
         [ "bound_struct", "da/de9/conceptdl7_1_1config_1_1bound__struct.html", null ],
         [ "named_enum", "da/de7/conceptdl7_1_1config_1_1named__enum.html", null ],
-        [ "string_convertible", "d3/dd0/conceptdl7_1_1config_1_1string__convertible.html", null ]
+        [ "string_convertible", "d3/dd0/conceptdl7_1_1config_1_1string__convertible.html", null ],
+        [ "number_convertible", "d8/d89/conceptdl7_1_1config_1_1number__convertible.html", null ]
       ] ],
       [ "syntax", "db/d34/namespacedl7_1_1syntax.html", [
         [ "PrefixMatcher", "d7/d2b/conceptdl7_1_1syntax_1_1PrefixMatcher.html", null ]

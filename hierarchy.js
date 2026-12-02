@@ -133,6 +133,7 @@ var hierarchy =
     [ "dl7::Base64", "da/d3b/classdl7_1_1Base64.html", null ],
     [ "dl7::config::Binder", "dc/dfa/classdl7_1_1config_1_1Binder.html", null ],
     [ "dl7::config::Binding&lt; Tstruct &gt;", "d1/dd5/structdl7_1_1config_1_1Binding.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::Padding &gt;", "d3/d7a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1Padding_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config &gt;", "db/d37/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config::General &gt;", "d2/d8b/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1General_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config::Input &gt;", "d7/d63/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Input_01_4.html", null ],
@@ -555,6 +556,8 @@ var hierarchy =
       [ "dl7::xml::Element", "de/dc8/classdl7_1_1xml_1_1Element.html", null ],
       [ "dl7::xml::Text", "df/dd2/classdl7_1_1xml_1_1Text.html", null ]
     ] ],
+    [ "dl7::config::NumberBinding&lt; T &gt;", "dc/d96/structdl7_1_1config_1_1NumberBinding.html", null ],
+    [ "dl7::config::NumberBinding&lt; fl7::gui::Padding &gt;", "d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4.html", null ],
     [ "fl7::fonts::detail::ttf::TrueTypeFontLoader::OffsetSubtable", "d9/db1/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1OffsetSubtable.html", null ],
     [ "fl7::fonts::detail::ttf::TrueTypeFontLoader::OpenTypeFontMetric", "d6/d33/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1OpenTypeFontMetric.html", null ],
     [ "dl7::Base64::Options", "de/d56/structdl7_1_1Base64_1_1Options.html", null ],
