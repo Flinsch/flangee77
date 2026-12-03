@@ -3,8 +3,11 @@
 #include <DataLabs/config/Value.h>
 #include <DataLabs/config/Binder.h>
 #include <DataLabs/config/json.h>
+#include <DataLabs/config/yaml.h>
 #include <DataLabs/json/JsonReader.h>
 #include <DataLabs/json/JsonWriter.h>
+#include <DataLabs/yaml/YamlReader.h>
+#include <DataLabs/yaml/YamlWriter.h>
 
 #include "../shared.h"
 
@@ -1166,4 +1169,68 @@ TESTLABS_CASE( u8"DataLabs:  config:  from_json / to_json (through a JSON string
 
     // A whole float must come back as a float, not as an integer.
     TESTLABS_CHECK_EQ( dl7::config::from_json( dl7::json::JsonReader{}.parse( string ) ), value );
+}
+
+
+// #############################################################################
+// Converting between configuration values and YAML.
+// #############################################################################
+
+TESTLABS_CASE( u8"DataLabs:  config:  from_yaml / to_yaml" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+    using dl7::yaml::Yaml;
+
+    struct Entry
+    {
+        cl7::u8string label;
+        Value value;
+        Yaml yaml;
+    } entry;
+
+    const std::vector<Entry> container {
+        { u8"null", Value(), Yaml() },
+        { u8"boolean", Value( true ), Yaml( true ) },
+        { u8"integer", Value( -7 ), Yaml( -7 ) },
+        { u8"float", Value( 2.5 ), Yaml( 2.5 ) },
+        { u8"string", Value( u8"Hello World" ), Yaml( u8"Hello World" ) },
+        { u8"empty sequence", Value( sequence_t{} ), Yaml( dl7::yaml::sequence_t{} ) },
+        { u8"empty mapping", Value( mapping_t{} ), Yaml( dl7::yaml::mapping_t{} ) },
+        {
+            u8"nested",
+            Value( mapping_t{ { u8"a", Value( sequence_t{ Value( 1 ), Value( mapping_t{ { u8"b", Value( false ) } } ) } ) } } ),
+            Yaml( dl7::yaml::mapping_t{ { u8"a", Yaml( dl7::yaml::sequence_t{ Yaml( 1 ), Yaml( dl7::yaml::mapping_t{ { u8"b", Yaml( false ) } } ) } ) } } ),
+        },
+    };
+
+    TESTLABS_SUBCASE_BATCH_WITH_DATA_STRING( u8"", container, entry, entry.label )
+    {
+        TESTLABS_CHECK_EQ( dl7::config::from_yaml( entry.yaml ), entry.value );
+        TESTLABS_CHECK( dl7::config::to_yaml( entry.value ) == entry.yaml );
+    }
+}
+
+TESTLABS_CASE( u8"DataLabs:  config:  from_yaml / to_yaml (through a YAML string)" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    const Value value( mapping_t{
+        { u8"null", Value() },
+        { u8"boolean", Value( false ) },
+        { u8"integer", Value( 1920 ) },
+        { u8"float", Value( 0.25 ) },
+        { u8"whole float", Value( 7.0 ) },
+        { u8"string", Value( u8"Example" ) },
+        { u8"sequence", Value( sequence_t{ Value( 1 ), Value( u8"two" ) } ) },
+        { u8"mapping", Value( mapping_t{ { u8"nested", Value( true ) } } ) },
+    } );
+
+    const auto string = dl7::yaml::YamlWriter{}.to_string( dl7::config::to_yaml( value ) );
+
+    // A whole float must come back as a float, not as an integer.
+    TESTLABS_CHECK_EQ( dl7::config::from_yaml( dl7::yaml::YamlReader{}.parse( string ) ), value );
 }

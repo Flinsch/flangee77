@@ -48,14 +48,15 @@ namespace dl7::config {
 
             return Value{std::move(mapping)};
         }
-        }
+        } // switch type
 
         assert(false);
         return {};
     }
 
     /**
-     * Converts a configuration value into a JSON value, likewise without loss.
+     * Converts a configuration value into a JSON value, without any loss (the two
+     * type systems match exactly, same as for `from_json()`).
      */
     json::Json to_json(const Value& value)
     {
@@ -92,7 +93,7 @@ namespace dl7::config {
 
             return json::Json{std::move(object)};
         }
-        }
+        } // switch type
 
         assert(false);
         return json::Json{};

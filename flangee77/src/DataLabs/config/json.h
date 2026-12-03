@@ -19,7 +19,8 @@ namespace dl7::config {
     Value from_json(const json::Json& json);
 
     /**
-     * Converts a configuration value into a JSON value, likewise without loss.
+     * Converts a configuration value into a JSON value, without any loss (the two
+     * type systems match exactly, same as for `from_json()`).
      */
     json::Json to_json(const Value& value);
 
