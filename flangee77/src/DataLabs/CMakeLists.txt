@@ -8,6 +8,7 @@ target_sources(flangee77
     config/Binder.cpp
     config/Value.cpp
     config/json.cpp
+    config/toml.cpp
     config/yaml.cpp
 
     ini/Ini.cpp

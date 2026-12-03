@@ -3,9 +3,12 @@
 #include <DataLabs/config/Value.h>
 #include <DataLabs/config/Binder.h>
 #include <DataLabs/config/json.h>
+#include <DataLabs/config/toml.h>
 #include <DataLabs/config/yaml.h>
 #include <DataLabs/json/JsonReader.h>
 #include <DataLabs/json/JsonWriter.h>
+#include <DataLabs/toml/TomlReader.h>
+#include <DataLabs/toml/TomlWriter.h>
 #include <DataLabs/yaml/YamlReader.h>
 #include <DataLabs/yaml/YamlWriter.h>
 
@@ -1169,6 +1172,89 @@ TESTLABS_CASE( u8"DataLabs:  config:  from_json / to_json (through a JSON string
 
     // A whole float must come back as a float, not as an integer.
     TESTLABS_CHECK_EQ( dl7::config::from_json( dl7::json::JsonReader{}.parse( string ) ), value );
+}
+
+
+// #############################################################################
+// Converting between configuration values and TOML.
+// #############################################################################
+
+TESTLABS_CASE( u8"DataLabs:  config:  from_toml / to_toml" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+    using dl7::toml::Toml;
+
+    struct Entry
+    {
+        cl7::u8string label;
+        Value value;
+        dl7::toml::Value toml;
+    } entry;
+
+    const std::vector<Entry> container {
+        { u8"null", Value(), dl7::toml::Value() },
+        { u8"boolean", Value( true ), dl7::toml::Value( true ) },
+        { u8"integer", Value( -7 ), dl7::toml::Value( -7 ) },
+        { u8"float", Value( 2.5 ), dl7::toml::Value( 2.5 ) },
+        { u8"string", Value( u8"Hello World" ), dl7::toml::Value( u8"Hello World" ) },
+        { u8"empty sequence", Value( sequence_t{} ), dl7::toml::Value( dl7::toml::array_t{} ) },
+        { u8"empty mapping", Value( mapping_t{} ), dl7::toml::Value( dl7::toml::table_t{} ) },
+        {
+            u8"nested",
+            Value( mapping_t{ { u8"a", Value( sequence_t{ Value( 1 ), Value( mapping_t{ { u8"b", Value( false ) } } ) } ) } } ),
+            dl7::toml::Value( dl7::toml::table_t{ { u8"a", dl7::toml::Value( dl7::toml::array_t{ dl7::toml::Value( 1 ), dl7::toml::Value( dl7::toml::table_t{ { u8"b", dl7::toml::Value( false ) } } ) } ) } } ),
+        },
+    };
+
+    // Wrapped in an outer mapping for each entry, since a TOML document (unlike
+    // JSON/YAML) is always a table at its root, so `from_toml()`/`to_toml()`
+    // only operate at that document level.
+    TESTLABS_SUBCASE_BATCH_WITH_DATA_STRING( u8"", container, entry, entry.label )
+    {
+        const Value wrapped_value( mapping_t{ { u8"v", entry.value } } );
+        const Toml wrapped_toml( dl7::toml::table_t{ { u8"v", entry.toml } } );
+
+        TESTLABS_CHECK_EQ( dl7::config::from_toml( wrapped_toml ), wrapped_value );
+        TESTLABS_CHECK( dl7::config::to_toml( wrapped_value ) == wrapped_toml );
+    }
+}
+
+TESTLABS_CASE( u8"DataLabs:  config:  from_toml:  a date/time value is carried over as its string representation" )
+{
+    dl7::toml::TomlReader reader;
+    const auto document = reader.parse( u8"date = 1979-05-27T07:32:00Z\n" );
+
+    TESTLABS_CHECK_EQ( reader.get_diagnostics().get_count(), 0 );
+
+    const auto value = dl7::config::from_toml( document );
+
+    TESTLABS_CHECK( value.at( u8"date" ).is_string() );
+    if ( value.at( u8"date" ).is_string() )
+        TESTLABS_CHECK_EQ( value.at( u8"date" ).as_string(), document.at( u8"date" ).to_string() );
+}
+
+TESTLABS_CASE( u8"DataLabs:  config:  from_toml / to_toml (through a TOML string)" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    const Value value( mapping_t{
+        { u8"boolean", Value( false ) },
+        { u8"integer", Value( 1920 ) },
+        { u8"float", Value( 0.25 ) },
+        { u8"whole float", Value( 7.0 ) },
+        { u8"string", Value( u8"Example" ) },
+        { u8"sequence", Value( sequence_t{ Value( 1 ), Value( u8"two" ) } ) },
+        { u8"mapping", Value( mapping_t{ { u8"nested", Value( true ) } } ) },
+    } );
+
+    const auto string = dl7::toml::TomlWriter{}.to_string( dl7::config::to_toml( value ) );
+
+    // A whole float must come back as a float, not as an integer.
+    TESTLABS_CHECK_EQ( dl7::config::from_toml( dl7::toml::TomlReader{}.parse( string ) ), value );
 }
 
 
