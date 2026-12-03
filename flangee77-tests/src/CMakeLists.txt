@@ -60,6 +60,7 @@ target_sources(flangee77-tests
     FaceLabs/gui/ConfigBinding.cpp
     FaceLabs/gui/Container.cpp
     FaceLabs/gui/Face.cpp
+    FaceLabs/gui/NamedRegistry.cpp
     FaceLabs/gui/RadioGroup.cpp
     FaceLabs/gui/Shell.cpp
     FaceLabs/gui/Theme.cpp
