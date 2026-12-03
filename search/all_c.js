@@ -122,7 +122,7 @@ var searchData=
   ['literal_5fprefix_119',['literal_prefix',['../d3/d62/structdl7_1_1syntax_1_1PatternSymbol.html#ab65f0050f2ad84d5b6ccfd4338b0aef8',1,'dl7::syntax::PatternSymbol']]],
   ['literalsymbol_120',['LiteralSymbol',['../d7/d6d/structdl7_1_1syntax_1_1LiteralSymbol.html',1,'dl7::syntax::LiteralSymbol'],['../d7/d6d/structdl7_1_1syntax_1_1LiteralSymbol.html#a7016175c04556ff386fa354f12b16886',1,'dl7::syntax::LiteralSymbol::LiteralSymbol()']]],
   ['ln2_121',['ln2',['../d6/d9f/structml7_1_1constants.html#a6db3c88cc282d5188dd590ec7f07e6e7',1,'ml7::constants']]],
-  ['load_122',['load',['../dc/dfa/classdl7_1_1config_1_1Binder.html#ade504482d5859df0b9e62f8a064821c5',1,'dl7::config::Binder']]],
+  ['load_122',['load',['../dc/dfa/classdl7_1_1config_1_1Binder.html#ade504482d5859df0b9e62f8a064821c5',1,'dl7::config::Binder::load()'],['../d1/d4e/classfl7_1_1gui_1_1ThemeLoader.html#abf4f237e2be1c121145a3f791f5dddd5',1,'fl7::gui::ThemeLoader::load()']]],
   ['load_5ffrom_123',['load_from',['../d1/d72/classxl7_1_1graphics_1_1images_1_1ImageReader.html#a34b94c7371d1849a5493686158b32841',1,'xl7::graphics::images::ImageReader']]],
   ['load_5ffrom_5ffile_124',['load_from_file',['../d1/d72/classxl7_1_1graphics_1_1images_1_1ImageReader.html#aacb446e789416aa6660979ab6843360f',1,'xl7::graphics::images::ImageReader']]],
   ['load_5fglyph_125',['load_glyph',['../dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#a350d7da7b3ff6598b44f4efc9dc7a990',1,'fl7::fonts::detail::ttf::TrueTypeFontLoader::load_glyph()'],['../da/d82/classfl7_1_1fonts_1_1FontLoader.html#adc375f3b96cd554af2f8b8552866ce5f',1,'fl7::fonts::FontLoader::load_glyph()']]],

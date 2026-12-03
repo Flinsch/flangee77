@@ -19,6 +19,7 @@ var dir_a98f839c2f1a59e66420c1d4301613d1 =
     [ "HasSelection.h", "df/def/HasSelection_8h.html", "df/def/HasSelection_8h" ],
     [ "HasText.h", "dc/db6/HasText_8h.html", "dc/db6/HasText_8h" ],
     [ "Image.h", "d4/d31/FaceLabs_2gui_2Image_8h.html", "d4/d31/FaceLabs_2gui_2Image_8h" ],
+    [ "NamedRegistry.h", "d1/d54/NamedRegistry_8h.html", "d1/d54/NamedRegistry_8h" ],
     [ "NineSliceChrome.h", "d6/d55/NineSliceChrome_8h.html", "d6/d55/NineSliceChrome_8h" ],
     [ "Padding.h", "dd/d43/Padding_8h.html", "dd/d43/Padding_8h" ],
     [ "RadioGroup.cpp", "d4/d02/RadioGroup_8cpp.html", null ],
@@ -32,6 +33,8 @@ var dir_a98f839c2f1a59e66420c1d4301613d1 =
     [ "Theme.h", "d3/d96/Theme_8h.html", "d3/d96/Theme_8h" ],
     [ "ThemeConfig.h", "d7/d08/ThemeConfig_8h.html", "d7/d08/ThemeConfig_8h" ],
     [ "ThemeLevel.h", "db/dfe/ThemeLevel_8h.html", "db/dfe/ThemeLevel_8h" ],
+    [ "ThemeLoader.cpp", "d3/d56/ThemeLoader_8cpp.html", null ],
+    [ "ThemeLoader.h", "d8/d1c/ThemeLoader_8h.html", "d8/d1c/ThemeLoader_8h" ],
     [ "ThemeOverlay.h", "d3/d8b/ThemeOverlay_8h.html", "d3/d8b/ThemeOverlay_8h" ],
     [ "TrackControl.cpp", "de/d18/TrackControl_8cpp.html", null ],
     [ "TrackControl.h", "d6/df2/TrackControl_8h.html", "d6/df2/TrackControl_8h" ]

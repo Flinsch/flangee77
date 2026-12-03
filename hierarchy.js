@@ -558,6 +558,7 @@ var hierarchy =
     [ "dl7::json::Format::MultiLineOptions", "d5/dde/structdl7_1_1json_1_1Format_1_1MultiLineOptions.html", null ],
     [ "dl7::toml::detail::MultilineStringMatcher", "df/d3f/structdl7_1_1toml_1_1detail_1_1MultilineStringMatcher.html", null ],
     [ "fl7::fonts::render::NamedIcon", "d2/d64/structfl7_1_1fonts_1_1render_1_1NamedIcon.html", null ],
+    [ "fl7::gui::NamedRegistry&lt; T &gt;", "de/d58/classfl7_1_1gui_1_1NamedRegistry.html", null ],
     [ "dl7::yaml::detail::Builder::NestingGuard", "d5/da0/classdl7_1_1yaml_1_1detail_1_1Builder_1_1NestingGuard.html", null ],
     [ "fl7::gui::NineSliceChrome", "d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html", null ],
     [ "dl7::xml::Node", "d2/d24/classdl7_1_1xml_1_1Node.html", [
@@ -962,6 +963,7 @@ var hierarchy =
     [ "xl7::graphics::textures::TextureWrite", "d5/d33/structxl7_1_1graphics_1_1textures_1_1TextureWrite.html", null ],
     [ "fl7::gui::Theme", "d8/dc4/classfl7_1_1gui_1_1Theme.html", null ],
     [ "fl7::gui::ThemeConfig", "d8/d44/structfl7_1_1gui_1_1ThemeConfig.html", null ],
+    [ "fl7::gui::ThemeLoader", "d1/d4e/classfl7_1_1gui_1_1ThemeLoader.html", null ],
     [ "fl7::gui::ThemeOverlay", "db/db9/structfl7_1_1gui_1_1ThemeOverlay.html", [
       [ "fl7::gui::ThemeLevel", "d0/d60/structfl7_1_1gui_1_1ThemeLevel.html", null ]
     ] ],
