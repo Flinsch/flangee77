@@ -64,6 +64,7 @@ target_sources(flangee77-tests
     FaceLabs/gui/RadioGroup.cpp
     FaceLabs/gui/Shell.cpp
     FaceLabs/gui/Theme.cpp
+    FaceLabs/gui/ThemeLoader.cpp
     FaceLabs/gui/faces/Button.cpp
     FaceLabs/gui/faces/CheckBox.cpp
     FaceLabs/gui/faces/DropDown.cpp
