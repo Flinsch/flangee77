@@ -135,6 +135,9 @@ var hierarchy =
     [ "dl7::config::Binding&lt; Tstruct &gt;", "d1/dd5/structdl7_1_1config_1_1Binding.html", null ],
     [ "dl7::config::Binding&lt; fl7::fonts::TextStyle &gt;", "d1/d5c/structdl7_1_1config_1_1Binding_3_01fl7_1_1fonts_1_1TextStyle_01_4.html", null ],
     [ "dl7::config::Binding&lt; fl7::gui::Padding &gt;", "d3/d7a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1Padding_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::ThemeConfig &gt;", "d5/d7d/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1ThemeConfig_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::ThemeLevelConfig &gt;", "d0/df1/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1ThemeLevelConfig_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::ThemeOverlayConfig &gt;", "d9/d27/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1ThemeOverlayConfig_01_4.html", null ],
     [ "dl7::config::Binding&lt; ml7::Vector2&lt; T &gt; &gt;", "de/d78/structdl7_1_1config_1_1Binding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config &gt;", "db/d37/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config::General &gt;", "d2/d8b/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1General_01_4.html", null ],
@@ -958,8 +961,12 @@ var hierarchy =
     ] ],
     [ "xl7::graphics::textures::TextureWrite", "d5/d33/structxl7_1_1graphics_1_1textures_1_1TextureWrite.html", null ],
     [ "fl7::gui::Theme", "d8/dc4/classfl7_1_1gui_1_1Theme.html", null ],
+    [ "fl7::gui::ThemeConfig", "d8/d44/structfl7_1_1gui_1_1ThemeConfig.html", null ],
     [ "fl7::gui::ThemeOverlay", "db/db9/structfl7_1_1gui_1_1ThemeOverlay.html", [
       [ "fl7::gui::ThemeLevel", "d0/d60/structfl7_1_1gui_1_1ThemeLevel.html", null ]
+    ] ],
+    [ "fl7::gui::ThemeOverlayConfig", "d1/db5/structfl7_1_1gui_1_1ThemeOverlayConfig.html", [
+      [ "fl7::gui::ThemeLevelConfig", "d4/d12/structfl7_1_1gui_1_1ThemeLevelConfig.html", null ]
     ] ],
     [ "dl7::syntax::Token", "dc/d58/structdl7_1_1syntax_1_1Token.html", null ],
     [ "dl7::syntax::TokenReader", "db/d76/classdl7_1_1syntax_1_1TokenReader.html", [
