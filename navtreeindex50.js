@@ -1,5 +1,8 @@
 var NAVTREEINDEX50 =
 {
+"da/d4e/classcl7_1_1static__vector.html#a9995901e2281bf9b2fa106fb71004e1f":[5,0,1,19,23],
+"da/d4e/classcl7_1_1static__vector.html#a9995901e2281bf9b2fa106fb71004e1f":[7,0,1,17,23],
+"da/d4e/classcl7_1_1static__vector.html#a9cb7701f59444a0af58f2f1fbb0027a2":[5,0,1,19,49],
 "da/d4e/classcl7_1_1static__vector.html#a9cb7701f59444a0af58f2f1fbb0027a2":[7,0,1,17,49],
 "da/d4e/classcl7_1_1static__vector.html#aa149c0eee0f635cec882b5b728e70fe9":[5,0,1,19,0],
 "da/d4e/classcl7_1_1static__vector.html#aa149c0eee0f635cec882b5b728e70fe9":[7,0,1,17,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX50 =
 "da/d8c/platform_2memory_8cpp.html":[8,0,1,5,7],
 "da/d8f/SkylinePacker_8cpp.html":[8,0,0,1,15],
 "da/d92/GameController_8h.html":[8,0,7,2,6],
-"da/d92/GameController_8h_source.html":[8,0,7,2,6],
-"da/d99/structdl7_1_1config_1_1detail_1_1is__bound__map_3_01std_1_1unordered__map_3_01string__t_00_01Tva552d678962ae6fadc43e2dc64e2cf56d.html":[5,0,2,1,0,5],
-"da/d99/structdl7_1_1config_1_1detail_1_1is__bound__map_3_01std_1_1unordered__map_3_01string__t_00_01Tva552d678962ae6fadc43e2dc64e2cf56d.html":[7,0,2,1,0,5],
-"da/d9b/TextLayout_8cpp.html":[8,0,3,0,18]
+"da/d92/GameController_8h_source.html":[8,0,7,2,6]
 };

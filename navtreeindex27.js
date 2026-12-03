@@ -1,5 +1,7 @@
 var NAVTREEINDEX27 =
 {
+"d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#ab8e012fe42e420f602cf379764bbe292":[5,0,8,2,1,0,3,1,12],
+"d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#ab8e012fe42e420f602cf379764bbe292":[7,0,8,1,1,0,1,1,12],
 "d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#ab9dcbb1e72bbc9171ecdb136c078767f":[5,0,8,2,1,0,3,1,0],
 "d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#ab9dcbb1e72bbc9171ecdb136c078767f":[7,0,8,1,1,0,1,1,0],
 "d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#abf59093b5f28e4358f4218ba4b94776d":[5,0,8,2,1,0,3,1,23],
@@ -219,8 +221,8 @@ var NAVTREEINDEX27 =
 "d6/df0/MipFilterType_8h_source.html":[8,0,7,1,5,14],
 "d6/df1/IndexBufferUpdater_8h.html":[8,0,7,1,2,8],
 "d6/df1/IndexBufferUpdater_8h_source.html":[8,0,7,1,2,8],
-"d6/df2/TrackControl_8h.html":[8,0,3,1,37],
-"d6/df2/TrackControl_8h_source.html":[8,0,3,1,37],
+"d6/df2/TrackControl_8h.html":[8,0,3,1,39],
+"d6/df2/TrackControl_8h_source.html":[8,0,3,1,39],
 "d6/df3/classcl7_1_1profiling_1_1Registry_1_1Attorney.html":[5,0,1,9,1,0],
 "d6/df3/classcl7_1_1profiling_1_1Registry_1_1Attorney.html":[7,0,1,7,1,0],
 "d6/df3/classcl7_1_1profiling_1_1Registry_1_1Attorney.html#a183db5a91d01580113f39dd9f7e769a3":[5,0,1,9,1,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX27 =
 "d6/dfb/structfl7_1_1fonts_1_1raster_1_1RasterResult.html#a856a8c908c7e05f5a55221bc312d8fa9":[7,0,3,0,1,7,0],
 "d6/dfe/glyph__geometry_8cpp.html":[8,0,3,0,1,0,0],
 "d7/d02/json_2detail_2Symbol_8h.html":[8,0,2,3,0,8],
-"d7/d02/json_2detail_2Symbol_8h_source.html":[8,0,2,3,0,8],
-"d7/d03/ChunkReader_8h.html":[8,0,7,1,0,0,1,1],
-"d7/d03/ChunkReader_8h_source.html":[8,0,7,1,0,0,1,1]
+"d7/d02/json_2detail_2Symbol_8h_source.html":[8,0,2,3,0,8]
 };

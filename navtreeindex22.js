@@ -120,6 +120,8 @@ var NAVTREEINDEX22 =
 "d5/dc2/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#a842b1790113bafcbb788347a0cf2876a":[7,0,8,1,1,0,2,2,0,0],
 "d5/dc2/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#aee0ae5c2cbf8491ecbb8de9c55213580":[5,0,8,2,1,0,4,2,0,1],
 "d5/dc2/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#aee0ae5c2cbf8491ecbb8de9c55213580":[7,0,8,1,1,0,2,2,0,1],
+"d5/dc3/ThemeManager_8h.html":[8,0,3,1,36],
+"d5/dc3/ThemeManager_8h_source.html":[8,0,3,1,36],
 "d5/dc6/TestCase_8h.html":[8,0,6,21],
 "d5/dc6/TestCase_8h_source.html":[8,0,6,21],
 "d5/dc8/structal7_1_1packing_1_1SkylinePacker_1_1ScoredRect.html":[5,0,0,1,10,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "d5/dff/TextureUpdater_8h.html":[8,0,7,1,7,42],
 "d5/dff/TextureUpdater_8h_source.html":[8,0,7,1,7,42],
 "d6/d01/yaml_2detail_2Lexer_8cpp.html":[8,0,2,7,0,8],
-"d6/d04/PixelFormat_8h.html":[8,0,7,1,20],
-"d6/d04/PixelFormat_8h_source.html":[8,0,7,1,20],
-"d6/d0b/structfl7_1_1gui_1_1Image.html":[5,0,3,1,14]
+"d6/d04/PixelFormat_8h.html":[8,0,7,1,20]
 };

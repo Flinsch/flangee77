@@ -964,6 +964,7 @@ var hierarchy =
     [ "fl7::gui::Theme", "d8/dc4/classfl7_1_1gui_1_1Theme.html", null ],
     [ "fl7::gui::ThemeConfig", "d8/d44/structfl7_1_1gui_1_1ThemeConfig.html", null ],
     [ "fl7::gui::ThemeLoader", "d1/d4e/classfl7_1_1gui_1_1ThemeLoader.html", null ],
+    [ "fl7::gui::ThemeManager", "da/dc0/classfl7_1_1gui_1_1ThemeManager.html", null ],
     [ "fl7::gui::ThemeOverlay", "db/db9/structfl7_1_1gui_1_1ThemeOverlay.html", [
       [ "fl7::gui::ThemeLevel", "d0/d60/structfl7_1_1gui_1_1ThemeLevel.html", null ]
     ] ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX42 =
 {
+"d9/d1a/classfl7_1_1gui_1_1Face.html#a2d731b61049d1791f8afe409d89844a0":[5,0,3,1,7,37],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#a2d731b61049d1791f8afe409d89844a0":[7,0,3,1,7,37],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#a30ccb6571c13328f1dffdc4d9a259aa4":[5,0,3,1,7,68],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#a30ccb6571c13328f1dffdc4d9a259aa4":[7,0,3,1,7,68],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#a317b2937735edb98a4695428766a87da":[5,0,3,1,7,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX42 =
 "d9/d3c/structdl7_1_1syntax_1_1matchers_1_1IntegerLiteralMatcher.html":[7,0,2,4,0,2],
 "d9/d3c/structdl7_1_1syntax_1_1matchers_1_1IntegerLiteralMatcher.html#a70cda65f08ad84c4dd91d873b461550d":[5,0,2,4,0,2,1],
 "d9/d3c/structdl7_1_1syntax_1_1matchers_1_1IntegerLiteralMatcher.html#a70cda65f08ad84c4dd91d873b461550d":[7,0,2,4,0,2,1],
-"d9/d3c/structdl7_1_1syntax_1_1matchers_1_1IntegerLiteralMatcher.html#ad5d7d37e49843ee0cf9118d189fac59e":[5,0,2,4,0,2,0],
-"d9/d3c/structdl7_1_1syntax_1_1matchers_1_1IntegerLiteralMatcher.html#ad5d7d37e49843ee0cf9118d189fac59e":[7,0,2,4,0,2,0],
-"d9/d3e/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1WrapMode_01_4.html":[5,0,2,1,11]
+"d9/d3c/structdl7_1_1syntax_1_1matchers_1_1IntegerLiteralMatcher.html#ad5d7d37e49843ee0cf9118d189fac59e":[5,0,2,4,0,2,0]
 };

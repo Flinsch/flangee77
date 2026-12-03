@@ -414,6 +414,7 @@ var annotated_dup =
         [ "ThemeConfig", "d8/d44/structfl7_1_1gui_1_1ThemeConfig.html", "d8/d44/structfl7_1_1gui_1_1ThemeConfig" ],
         [ "ThemeLevel", "d0/d60/structfl7_1_1gui_1_1ThemeLevel.html", "d0/d60/structfl7_1_1gui_1_1ThemeLevel" ],
         [ "ThemeLoader", "d1/d4e/classfl7_1_1gui_1_1ThemeLoader.html", "d1/d4e/classfl7_1_1gui_1_1ThemeLoader" ],
+        [ "ThemeManager", "da/dc0/classfl7_1_1gui_1_1ThemeManager.html", "da/dc0/classfl7_1_1gui_1_1ThemeManager" ],
         [ "ThemeOverlay", "db/db9/structfl7_1_1gui_1_1ThemeOverlay.html", "db/db9/structfl7_1_1gui_1_1ThemeOverlay" ],
         [ "TrackControl", "d8/dac/classfl7_1_1gui_1_1TrackControl.html", "d8/dac/classfl7_1_1gui_1_1TrackControl" ]
       ] ]

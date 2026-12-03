@@ -35,6 +35,8 @@ var dir_a98f839c2f1a59e66420c1d4301613d1 =
     [ "ThemeLevel.h", "db/dfe/ThemeLevel_8h.html", "db/dfe/ThemeLevel_8h" ],
     [ "ThemeLoader.cpp", "d3/d56/ThemeLoader_8cpp.html", null ],
     [ "ThemeLoader.h", "d8/d1c/ThemeLoader_8h.html", "d8/d1c/ThemeLoader_8h" ],
+    [ "ThemeManager.cpp", "d9/dfc/ThemeManager_8cpp.html", null ],
+    [ "ThemeManager.h", "d5/dc3/ThemeManager_8h.html", "d5/dc3/ThemeManager_8h" ],
     [ "ThemeOverlay.h", "d3/d8b/ThemeOverlay_8h.html", "d3/d8b/ThemeOverlay_8h" ],
     [ "TrackControl.cpp", "de/d18/TrackControl_8cpp.html", null ],
     [ "TrackControl.h", "d6/df2/TrackControl_8h.html", "d6/df2/TrackControl_8h" ]

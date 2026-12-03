@@ -1,5 +1,7 @@
 var NAVTREEINDEX47 =
 {
+"d9/dfa/classxl7_1_1input_1_1Keyboard.html#ac38287dd66a7c9a0105d1586a78c92b3":[5,0,8,3,4,13],
+"d9/dfa/classxl7_1_1input_1_1Keyboard.html#ac38287dd66a7c9a0105d1586a78c92b3":[7,0,8,2,4,13],
 "d9/dfa/classxl7_1_1input_1_1Keyboard.html#ac788a2ab525436262b2cb9d68f0750b6":[5,0,8,3,4,11],
 "d9/dfa/classxl7_1_1input_1_1Keyboard.html#ac788a2ab525436262b2cb9d68f0750b6":[7,0,8,2,4,11],
 "d9/dfa/classxl7_1_1input_1_1Keyboard.html#ae803d6d990d2c1405f4880455875ee3e":[5,0,8,3,4,4],
@@ -76,6 +78,7 @@ var NAVTREEINDEX47 =
 "d9/dfb/structxl7_1_1Config.html#af6b214bb895c1e0bb06c77d2e6491adf":[7,0,8,7,4],
 "d9/dfb/structxl7_1_1Config.html#afa5df818a32d4b0ecf2a46321f3f1ce8":[5,0,8,8,3],
 "d9/dfb/structxl7_1_1Config.html#afa5df818a32d4b0ecf2a46321f3f1ce8":[7,0,8,7,3],
+"d9/dfc/ThemeManager_8cpp.html":[8,0,3,1,35],
 "d9/dfd/structdl7_1_1xml_1_1util_1_1Unescaper_1_1ErrorHandler.html":[5,0,2,6,1,1,0],
 "d9/dfd/structdl7_1_1xml_1_1util_1_1Unescaper_1_1ErrorHandler.html":[7,0,2,6,1,1,0],
 "d9/dfd/structdl7_1_1xml_1_1util_1_1Unescaper_1_1ErrorHandler.html#a142332d69a5ef2f7338f6cd757c3366b":[5,0,2,6,1,1,0,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX47 =
 "da/d29/classdl7_1_1ini_1_1Value.html#a6e562bd8f4143aa36ef93321b6f02a2e":[5,0,2,2,6,18],
 "da/d29/classdl7_1_1ini_1_1Value.html#a6e562bd8f4143aa36ef93321b6f02a2e":[7,0,2,2,6,18],
 "da/d29/classdl7_1_1ini_1_1Value.html#a71e113426c512fadf8e6955f87a5b03b":[5,0,2,2,6,17],
-"da/d29/classdl7_1_1ini_1_1Value.html#a71e113426c512fadf8e6955f87a5b03b":[7,0,2,2,6,17],
-"da/d29/classdl7_1_1ini_1_1Value.html#a72a16c1445ddc2fbe48adf6cacd1e15f":[5,0,2,2,6,27],
-"da/d29/classdl7_1_1ini_1_1Value.html#a72a16c1445ddc2fbe48adf6cacd1e15f":[7,0,2,2,6,27],
-"da/d29/classdl7_1_1ini_1_1Value.html#a756ded4a4e1f43e8187c23639d2dd690":[5,0,2,2,6,43]
+"da/d29/classdl7_1_1ini_1_1Value.html#a71e113426c512fadf8e6955f87a5b03b":[7,0,2,2,6,17]
 };
