@@ -38,6 +38,7 @@ target_sources(flangee77
     gui/Shell.cpp
     gui/Theme.cpp
     gui/ThemeLoader.cpp
+    gui/ThemeManager.cpp
     gui/TrackControl.cpp
 
     gui/faces/Button.cpp

@@ -66,6 +66,7 @@ target_sources(flangee77-tests
     FaceLabs/gui/Theme.cpp
     FaceLabs/gui/ThemeIntegration.cpp
     FaceLabs/gui/ThemeLoader.cpp
+    FaceLabs/gui/ThemeManager.cpp
     FaceLabs/gui/faces/Button.cpp
     FaceLabs/gui/faces/CheckBox.cpp
     FaceLabs/gui/faces/DropDown.cpp
