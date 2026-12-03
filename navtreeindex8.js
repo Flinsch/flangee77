@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#adaa76f670de050ba6c0cd7d9c29cdace":[5,0,2,4,18,3],
 "d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#adaa76f670de050ba6c0cd7d9c29cdace":[7,0,2,4,18,3],
 "d2/d57/TestCase_8cpp.html":[8,0,6,20],
 "d2/d57/structxl7_1_1graphics_1_1shaders_1_1ConstantBufferDesc.html":[5,0,8,2,4,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "d2/d7e/classxl7_1_1graphics_1_1states_1_1StateManager.html#a85eb6cf7121ac7211fdedb720e059850":[7,0,8,1,5,9,6],
 "d2/d7e/classxl7_1_1graphics_1_1states_1_1StateManager.html#a89c04c3de588e628677a675f5c4b1586":[5,0,8,2,5,9,13],
 "d2/d7e/classxl7_1_1graphics_1_1states_1_1StateManager.html#a89c04c3de588e628677a675f5c4b1586":[7,0,8,1,5,9,13],
-"d2/d7e/classxl7_1_1graphics_1_1states_1_1StateManager.html#a9600146cada303b529f2eb61174ef71c":[5,0,8,2,5,9,7],
-"d2/d7e/classxl7_1_1graphics_1_1states_1_1StateManager.html#a9600146cada303b529f2eb61174ef71c":[7,0,8,1,5,9,7]
+"d2/d7e/classxl7_1_1graphics_1_1states_1_1StateManager.html#a9600146cada303b529f2eb61174ef71c":[5,0,8,2,5,9,7]
 };

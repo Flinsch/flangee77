@@ -1,5 +1,11 @@
 var NAVTREEINDEX69 =
 {
+"de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a1352689bee7e47895949eb3af5098d6c":[7,0,3,1,1,0,8],
+"de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a3b66c706d84843cba89cc780b00984f1":[5,0,3,1,1,0,15],
+"de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a3b66c706d84843cba89cc780b00984f1":[7,0,3,1,1,0,15],
+"de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a50acd35da0f9ce4551361617c20546e6":[5,0,3,1,1,0,1],
+"de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a50acd35da0f9ce4551361617c20546e6":[7,0,3,1,1,0,1],
+"de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a5ef253b6dbd1862d599334a9d20b6df4":[5,0,3,1,1,0,13],
 "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a5ef253b6dbd1862d599334a9d20b6df4":[7,0,3,1,1,0,13],
 "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a735260044a6b3ba8e633815617c08ff4":[5,0,3,1,1,0,7],
 "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a735260044a6b3ba8e633815617c08ff4":[7,0,3,1,1,0,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX69 =
 "de/d82/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1BitInfo.html#adb0972e8881e704094a8810a780d96e4":[7,0,8,1,0,0,1,5,3,6],
 "de/d82/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1BitInfo.html#ae3a6fba36070bf25ff51a454f80ca9c1":[5,0,8,2,0,0,1,5,3,5],
 "de/d82/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1BitInfo.html#ae3a6fba36070bf25ff51a454f80ca9c1":[7,0,8,1,0,0,1,5,3,5],
-"de/d82/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1BitInfo.html#af447512e273b4621c88b0e67c5bdabf9":[5,0,8,2,0,0,1,5,3,0],
-"de/d82/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1BitInfo.html#af447512e273b4621c88b0e67c5bdabf9":[7,0,8,1,0,0,1,5,3,0],
-"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html":[5,0,8,2,1,1,9],
-"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html":[7,0,8,1,1,1,7],
-"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a1a5316d3177d852edb2a257971bfc1b6":[5,0,8,2,1,1,9,9],
-"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a1a5316d3177d852edb2a257971bfc1b6":[7,0,8,1,1,1,7,9],
-"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a1a7f823b410687b268f68393747c70a7":[5,0,8,2,1,1,9,10]
+"de/d82/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1BitInfo.html#af447512e273b4621c88b0e67c5bdabf9":[5,0,8,2,0,0,1,5,3,0]
 };

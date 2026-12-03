@@ -1,5 +1,9 @@
 var NAVTREEINDEX51 =
 {
+"da/d9c/ComparisonFunction_8h.html":[8,0,7,1,5,6],
+"da/d9c/ComparisonFunction_8h_source.html":[8,0,7,1,5,6],
+"da/d9c/MainWindow_8h.html":[8,0,7,21],
+"da/d9c/MainWindow_8h_source.html":[8,0,7,21],
 "da/d9c/structcl7_1_1text_1_1codec_1_1DecodeResult.html":[5,0,1,11,0,6],
 "da/d9c/structcl7_1_1text_1_1codec_1_1DecodeResult.html":[7,0,1,9,0,6],
 "da/d9c/structcl7_1_1text_1_1codec_1_1DecodeResult.html#a0f89154caaf422d7aead52130f09c99b":[5,0,1,11,0,6,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX51 =
 "da/df2/classxl7_1_1MainWindow.html#a13e66e4aff28b47c2bc00e7dc2a837e6":[7,0,8,11,4],
 "da/df2/classxl7_1_1MainWindow.html#a2243d6e5bf1a8e1a00091737e79dc5f5":[5,0,8,12,0],
 "da/df2/classxl7_1_1MainWindow.html#a2243d6e5bf1a8e1a00091737e79dc5f5":[7,0,8,11,0],
-"da/df2/classxl7_1_1MainWindow.html#a33e30390c5d83f75b59306ff0ead421a":[5,0,8,12,21],
-"da/df2/classxl7_1_1MainWindow.html#a33e30390c5d83f75b59306ff0ead421a":[7,0,8,11,21],
-"da/df2/classxl7_1_1MainWindow.html#a469724c1d5fdb7405b28a9781029deeb":[5,0,8,12,15],
-"da/df2/classxl7_1_1MainWindow.html#a469724c1d5fdb7405b28a9781029deeb":[7,0,8,11,15],
-"da/df2/classxl7_1_1MainWindow.html#a46cc630d8870bcf5bf8510d4ac92683f":[5,0,8,12,23]
+"da/df2/classxl7_1_1MainWindow.html#a33e30390c5d83f75b59306ff0ead421a":[5,0,8,12,21]
 };

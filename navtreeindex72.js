@@ -1,5 +1,11 @@
 var NAVTREEINDEX72 =
 {
+"de/df3/structxl7_1_1graphics_1_1Color.html#a39dc69ad3bc26b7967ba8d2e0ab9d808":[5,0,8,2,8,43],
+"de/df3/structxl7_1_1graphics_1_1Color.html#a39dc69ad3bc26b7967ba8d2e0ab9d808":[7,0,8,1,8,43],
+"de/df3/structxl7_1_1graphics_1_1Color.html#a3a89a873308c488dc1a0c7e67b45a975":[5,0,8,2,8,52],
+"de/df3/structxl7_1_1graphics_1_1Color.html#a3a89a873308c488dc1a0c7e67b45a975":[7,0,8,1,8,52],
+"de/df3/structxl7_1_1graphics_1_1Color.html#a49c13ae3a96514190c3051b1d3fefa08":[5,0,8,2,8,26],
+"de/df3/structxl7_1_1graphics_1_1Color.html#a49c13ae3a96514190c3051b1d3fefa08":[7,0,8,1,8,26],
 "de/df3/structxl7_1_1graphics_1_1Color.html#a4e140217f4f846a389343a5c373223f1":[5,0,8,2,8,25],
 "de/df3/structxl7_1_1graphics_1_1Color.html#a4e140217f4f846a389343a5c373223f1":[7,0,8,1,8,25],
 "de/df3/structxl7_1_1graphics_1_1Color.html#a4e25c691492b1e8a4ca10550b204f7aa":[5,0,8,2,8,49],
@@ -235,19 +241,13 @@ var NAVTREEINDEX72 =
 "df/d06/direct3d9_2shaders_2ConstantBufferImpl_8h.html":[8,0,7,1,1,1,1,1],
 "df/d06/direct3d9_2shaders_2ConstantBufferImpl_8h_source.html":[8,0,7,1,1,1,1,1],
 "df/d08/namespacedl7_1_1config.html":[5,0,2,1],
+"df/d08/namespacedl7_1_1config.html#a12df3757997bc46b787b7b81240a4dd6":[5,0,2,1,41],
+"df/d08/namespacedl7_1_1config.html#a1c888aa14c6b769dc9d5e1d1e8e85917":[5,0,2,1,44],
+"df/d08/namespacedl7_1_1config.html#a2a721dbcd187623d6a30f46b3079ad6b":[5,0,2,1,40],
 "df/d08/namespacedl7_1_1config.html#a5941fbfd60d926128e906ced2479ac80":[5,0,2,1,32],
 "df/d08/namespacedl7_1_1config.html#a7541f2868cc963a8aa69cb6c066fb19f":[5,0,2,1,34],
 "df/d08/namespacedl7_1_1config.html#a79b343cebce62a51100ebed14f906972":[5,0,2,1,30],
 "df/d08/namespacedl7_1_1config.html#a835f5861f57be96781df30e0c205d7f1":[5,0,2,1,31],
 "df/d08/namespacedl7_1_1config.html#a8663a9779925d54fbf83f6c920e4878e":[5,0,2,1,39],
-"df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471":[5,0,2,1,36],
-"df/d08/namespacedl7_1_1config.html#aae0e145f3023b81070ca84d38fdc0567":[5,0,2,1,38],
-"df/d08/namespacedl7_1_1config.html#aaf8f0de29322144b7f69dabcc75948a9":[5,0,2,1,35],
-"df/d08/namespacedl7_1_1config.html#aca9b0d8335e3ec1697b3cb071443d869":[5,0,2,1,40],
-"df/d08/namespacedl7_1_1config.html#acdfda8b1d2ece34266cdfc9137262259":[5,0,2,1,37],
-"df/d08/namespacedl7_1_1config.html#ae32137cc7224c585f33f68788e933f85":[5,0,2,1,33],
-"df/d0a/Clipboard_8cpp.html":[8,0,7,6],
-"df/d0a/namespaceml7_1_1distance3.html":[5,0,4,2],
-"df/d0a/namespaceml7_1_1distance3.html#a0ab2108c265812774cada330dcc59e0c":[5,0,4,2,3],
-"df/d0a/namespaceml7_1_1distance3.html#a0e9a7b790844042710dc9d9ef7913676":[5,0,4,2,6]
+"df/d08/namespacedl7_1_1config.html#aa9aeb62a66b006a8a8228813ff0f8ff5":[5,0,2,1,43]
 };

@@ -1,5 +1,15 @@
 var NAVTREEINDEX73 =
 {
+"df/d08/namespacedl7_1_1config.html#aac504f113ab16a047143979997126471":[5,0,2,1,36],
+"df/d08/namespacedl7_1_1config.html#aae0e145f3023b81070ca84d38fdc0567":[5,0,2,1,38],
+"df/d08/namespacedl7_1_1config.html#aaf8f0de29322144b7f69dabcc75948a9":[5,0,2,1,35],
+"df/d08/namespacedl7_1_1config.html#aca9b0d8335e3ec1697b3cb071443d869":[5,0,2,1,42],
+"df/d08/namespacedl7_1_1config.html#acdfda8b1d2ece34266cdfc9137262259":[5,0,2,1,37],
+"df/d08/namespacedl7_1_1config.html#ae32137cc7224c585f33f68788e933f85":[5,0,2,1,33],
+"df/d0a/Clipboard_8cpp.html":[8,0,7,6],
+"df/d0a/namespaceml7_1_1distance3.html":[5,0,4,2],
+"df/d0a/namespaceml7_1_1distance3.html#a0ab2108c265812774cada330dcc59e0c":[5,0,4,2,3],
+"df/d0a/namespaceml7_1_1distance3.html#a0e9a7b790844042710dc9d9ef7913676":[5,0,4,2,6],
 "df/d0a/namespaceml7_1_1distance3.html#a6eb4b5368c72453d448f03efb50e8b98":[5,0,4,2,2],
 "df/d0a/namespaceml7_1_1distance3.html#a71daaa649e02a954d2c2cb6fc75eed6d":[5,0,4,2,4],
 "df/d0a/namespaceml7_1_1distance3.html#ad1d6dad23d3db275d57957db76ea12b9":[5,0,4,2,5],
@@ -239,15 +249,5 @@ var NAVTREEINDEX73 =
 "df/d52/structdl7_1_1json_1_1Format.html#a7b4346aabdbd131ec8e0deee8e7ec2a7afd164995f9faf0774522eefdc3a73279":[5,0,2,3,2,2,0],
 "df/d52/structdl7_1_1json_1_1Format.html#a7b4346aabdbd131ec8e0deee8e7ec2a7afd164995f9faf0774522eefdc3a73279":[7,0,2,3,2,2,0],
 "df/d52/structdl7_1_1json_1_1Format.html#a7f251dde405cff77efb2fd272e4b0da0":[5,0,2,3,2,8],
-"df/d52/structdl7_1_1json_1_1Format.html#a7f251dde405cff77efb2fd272e4b0da0":[7,0,2,3,2,8],
-"df/d52/structdl7_1_1json_1_1Format.html#ab963d3ef9a119f1a850b38ec9d2f43fe":[5,0,2,3,2,7],
-"df/d52/structdl7_1_1json_1_1Format.html#ab963d3ef9a119f1a850b38ec9d2f43fe":[7,0,2,3,2,7],
-"df/d52/structdl7_1_1json_1_1Format.html#ad7303d31dbeb379b885aabe479d6d828":[5,0,2,3,2,9],
-"df/d52/structdl7_1_1json_1_1Format.html#ad7303d31dbeb379b885aabe479d6d828":[7,0,2,3,2,9],
-"df/d52/structdl7_1_1json_1_1Format.html#aeca34823985353f4319260f2a3ab3aea":[5,0,2,3,2,6],
-"df/d52/structdl7_1_1json_1_1Format.html#aeca34823985353f4319260f2a3ab3aea":[7,0,2,3,2,6],
-"df/d57/ResourceId_8h.html":[8,0,7,3,5],
-"df/d57/ResourceId_8h_source.html":[8,0,7,3,5],
-"df/d57/classfl7_1_1fonts_1_1render_1_1BitmapRenderer.html":[5,0,3,0,2,2],
-"df/d57/classfl7_1_1fonts_1_1render_1_1BitmapRenderer.html":[7,0,3,0,2,2]
+"df/d52/structdl7_1_1json_1_1Format.html#a7f251dde405cff77efb2fd272e4b0da0":[7,0,2,3,2,8]
 };

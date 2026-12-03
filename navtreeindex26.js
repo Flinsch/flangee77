@@ -1,5 +1,6 @@
 var NAVTREEINDEX26 =
 {
+"d6/d78/structxl7_1_1graphics_1_1textures_1_1TextureBox.html#abcdcee0530257f3d6c23ffb7348786c0":[7,0,8,1,7,22,3],
 "d6/d78/structxl7_1_1graphics_1_1textures_1_1TextureBox.html#ad8ad3eb03e386f5a42f0c3c9b5e6cecf":[5,0,8,2,7,22,1],
 "d6/d78/structxl7_1_1graphics_1_1textures_1_1TextureBox.html#ad8ad3eb03e386f5a42f0c3c9b5e6cecf":[7,0,8,1,7,22,1],
 "d6/d78/structxl7_1_1graphics_1_1textures_1_1TextureBox.html#ae7f65713786808d779f6c165e092ba3f":[5,0,8,2,7,22,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX26 =
 "d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#aa9c4ae7097baffc7a54d5b14cb6fcc02":[5,0,8,2,1,0,3,1,22],
 "d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#aa9c4ae7097baffc7a54d5b14cb6fcc02":[7,0,8,1,1,0,1,1,22],
 "d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#ab8e012fe42e420f602cf379764bbe292":[5,0,8,2,1,0,3,1,12],
-"d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#ab8e012fe42e420f602cf379764bbe292":[7,0,8,1,1,0,1,1,12],
-"d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#ab9dcbb1e72bbc9171ecdb136c078767f":[5,0,8,2,1,0,3,1,0]
+"d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html#ab8e012fe42e420f602cf379764bbe292":[7,0,8,1,1,0,1,1,12]
 };

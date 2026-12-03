@@ -40,5 +40,9 @@ var namespacedl7_1_1config =
     [ "enum_value", "df/d08/namespacedl7_1_1config.html#acdfda8b1d2ece34266cdfc9137262259", null ],
     [ "field", "df/d08/namespacedl7_1_1config.html#aae0e145f3023b81070ca84d38fdc0567", null ],
     [ "from_json", "df/d08/namespacedl7_1_1config.html#a8663a9779925d54fbf83f6c920e4878e", null ],
-    [ "to_json", "df/d08/namespacedl7_1_1config.html#aca9b0d8335e3ec1697b3cb071443d869", null ]
+    [ "from_toml", "df/d08/namespacedl7_1_1config.html#a2a721dbcd187623d6a30f46b3079ad6b", null ],
+    [ "from_yaml", "df/d08/namespacedl7_1_1config.html#a12df3757997bc46b787b7b81240a4dd6", null ],
+    [ "to_json", "df/d08/namespacedl7_1_1config.html#aca9b0d8335e3ec1697b3cb071443d869", null ],
+    [ "to_toml", "df/d08/namespacedl7_1_1config.html#aa9aeb62a66b006a8a8228813ff0f8ff5", null ],
+    [ "to_yaml", "df/d08/namespacedl7_1_1config.html#a1c888aa14c6b769dc9d5e1d1e8e85917", null ]
 ];

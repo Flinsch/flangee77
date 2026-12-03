@@ -1,5 +1,6 @@
 var NAVTREEINDEX21 =
 {
+"d5/d77/logging_8h.html#ad07681aa1df4afcab947dde13562f133":[8,0,1,24,11],
 "d5/d77/logging_8h.html#ad6b7e6d981e207f0104c902c7e0c45a0":[8,0,1,24,9],
 "d5/d77/logging_8h_source.html":[8,0,1,24],
 "d5/d79/json_2types_8h.html":[8,0,2,3,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX21 =
 "d5/da3/classdl7_1_1syntax_1_1GenericLexer.html":[7,0,2,4,10],
 "d5/da3/classdl7_1_1syntax_1_1GenericLexer.html#a15ca394f1141c63f583b71761b94215f":[5,0,2,4,10,0],
 "d5/da3/classdl7_1_1syntax_1_1GenericLexer.html#a15ca394f1141c63f583b71761b94215f":[7,0,2,4,10,0],
-"d5/da3/classdl7_1_1syntax_1_1GenericLexer.html#ab42d8388c60b5a182654234a69825c5f":[5,0,2,4,10,2],
-"d5/da3/classdl7_1_1syntax_1_1GenericLexer.html#ab42d8388c60b5a182654234a69825c5f":[7,0,2,4,10,2]
+"d5/da3/classdl7_1_1syntax_1_1GenericLexer.html#ab42d8388c60b5a182654234a69825c5f":[5,0,2,4,10,2]
 };

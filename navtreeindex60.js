@@ -1,5 +1,9 @@
 var NAVTREEINDEX60 =
 {
+"dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#af577f48f34820f2b6b335f4edfc8cd08":[7,0,8,1,14,3],
+"dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#af8a0e6445c88b6f9244e25b7f8bf3aae":[5,0,8,2,14,30],
+"dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#af8a0e6445c88b6f9244e25b7f8bf3aae":[7,0,8,1,14,30],
+"dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#afce97cc43911c214059f78a50387dcdb":[5,0,8,2,14,14],
 "dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#afce97cc43911c214059f78a50387dcdb":[7,0,8,1,14,14],
 "dc/d7b/XiaoLabs_2graphics_2impl_2direct3d9_2errors_8cpp.html":[8,0,7,1,1,1,4],
 "dc/d7b/classcl7_1_1VersionedId.html":[5,0,1,34],
@@ -245,9 +249,5 @@ var NAVTREEINDEX60 =
 "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html":[5,0,8,2,1,0,2,1],
 "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html":[7,0,8,1,1,0,0,1],
 "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a06b36295ba20006a5d9ef933b990b133":[5,0,8,2,1,0,2,1,9],
-"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a06b36295ba20006a5d9ef933b990b133":[7,0,8,1,1,0,0,1,9],
-"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a0f9d77ad168b3467adcd4897ae63f064":[5,0,8,2,1,0,2,1,11],
-"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a0f9d77ad168b3467adcd4897ae63f064":[7,0,8,1,1,0,0,1,11],
-"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a19054421cf62f644f1d044fee1d69c76":[5,0,8,2,1,0,2,1,6],
-"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a19054421cf62f644f1d044fee1d69c76":[7,0,8,1,1,0,0,1,6]
+"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a06b36295ba20006a5d9ef933b990b133":[7,0,8,1,1,0,0,1,9]
 };

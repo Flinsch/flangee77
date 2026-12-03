@@ -1,5 +1,9 @@
 var NAVTREEINDEX61 =
 {
+"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a0f9d77ad168b3467adcd4897ae63f064":[5,0,8,2,1,0,2,1,11],
+"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a0f9d77ad168b3467adcd4897ae63f064":[7,0,8,1,1,0,0,1,11],
+"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a19054421cf62f644f1d044fee1d69c76":[5,0,8,2,1,0,2,1,6],
+"dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a19054421cf62f644f1d044fee1d69c76":[7,0,8,1,1,0,0,1,6],
 "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a397c6e9ef1b02f046fe3da48d85632fd":[5,0,8,2,1,0,2,1,10],
 "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a397c6e9ef1b02f046fe3da48d85632fd":[7,0,8,1,1,0,0,1,10],
 "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html#a46b7ca2b62a6967664d75b76cf71cba3":[5,0,8,2,1,0,2,1,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX61 =
 "dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a1fd2f91ccb19addc7ac0253811e57c27":[5,0,8,4,6,12],
 "dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a1fd2f91ccb19addc7ac0253811e57c27":[7,0,8,3,6,12],
 "dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a1fecaaa66b55d33c0ef089f271037025":[5,0,8,4,6,8],
-"dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a1fecaaa66b55d33c0ef089f271037025":[7,0,8,3,6,8],
-"dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a26fed1a65eac1e17f9035b140d806197":[5,0,8,4,6,7],
-"dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a26fed1a65eac1e17f9035b140d806197":[7,0,8,3,6,7],
-"dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a29295106a7eae9c24be40ca862dce0c1":[5,0,8,4,6,6],
-"dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a29295106a7eae9c24be40ca862dce0c1":[7,0,8,3,6,6]
+"dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#a1fecaaa66b55d33c0ef089f271037025":[7,0,8,3,6,8]
 };

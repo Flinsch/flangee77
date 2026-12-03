@@ -1,5 +1,11 @@
 var NAVTREEINDEX70 =
 {
+"de/d82/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1BitInfo.html#af447512e273b4621c88b0e67c5bdabf9":[7,0,8,1,0,0,1,5,3,0],
+"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html":[5,0,8,2,1,1,9],
+"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html":[7,0,8,1,1,1,7],
+"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a1a5316d3177d852edb2a257971bfc1b6":[5,0,8,2,1,1,9,9],
+"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a1a5316d3177d852edb2a257971bfc1b6":[7,0,8,1,1,1,7,9],
+"de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a1a7f823b410687b268f68393747c70a7":[5,0,8,2,1,1,9,10],
 "de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a1a7f823b410687b268f68393747c70a7":[7,0,8,1,1,1,7,10],
 "de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a3c5abe8c2701b0ae9bcc1be34929dfbb":[5,0,8,2,1,1,9,11],
 "de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html#a3c5abe8c2701b0ae9bcc1be34929dfbb":[7,0,8,1,1,1,7,11],
@@ -243,11 +249,5 @@ var NAVTREEINDEX70 =
 "de/dbb/classcl7_1_1auto__invoke.html#a8efb122b081700fcffed3f4e79cad7f2":[7,0,1,10,8],
 "de/dbb/classcl7_1_1auto__invoke.html#ab40a5bbfd7b356b636ebbcf103193f86":[5,0,1,12,1],
 "de/dbb/classcl7_1_1auto__invoke.html#ab40a5bbfd7b356b636ebbcf103193f86":[7,0,1,10,1],
-"de/dbb/classcl7_1_1auto__invoke.html#ab7d8833d1ac446670b60f19d68c11e5e":[5,0,1,12,4],
-"de/dbb/classcl7_1_1auto__invoke.html#ab7d8833d1ac446670b60f19d68c11e5e":[7,0,1,10,4],
-"de/dbb/classcl7_1_1auto__invoke.html#ac1207ce380bef74480d63019e5326eac":[5,0,1,12,6],
-"de/dbb/classcl7_1_1auto__invoke.html#ac1207ce380bef74480d63019e5326eac":[7,0,1,10,6],
-"de/dbb/classcl7_1_1auto__invoke.html#aee7e3fa8a51039ff055673fae6c27010":[5,0,1,12,7],
-"de/dbb/classcl7_1_1auto__invoke.html#aee7e3fa8a51039ff055673fae6c27010":[7,0,1,10,7],
-"de/dbb/classcl7_1_1auto__invoke.html#afd5e9b1dfb7fa4a1104355e8839c10d2":[5,0,1,12,9]
+"de/dbb/classcl7_1_1auto__invoke.html#ab7d8833d1ac446670b60f19d68c11e5e":[5,0,1,12,4]
 };
