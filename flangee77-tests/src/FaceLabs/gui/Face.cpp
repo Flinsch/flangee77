@@ -9,14 +9,8 @@
 
 #include <XiaoLabs/graphics/Color.h>
 
+#include "../shared.h"
 #include "./shared.h"
-
-
-
-namespace tl7::internals {
-    inline
-    cl7::u8string to_string(const xl7::graphics::Color& color) { return u8"rgba(" + cl7::to_string(color.get_r()) + u8", " + cl7::to_string(color.get_g()) + u8", " + cl7::to_string(color.get_b()) + u8", " + cl7::to_string(color.get_a()) + u8")"; }
-}
 
 
 

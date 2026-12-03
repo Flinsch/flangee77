@@ -117,9 +117,6 @@ namespace tl7::internals {
 
     inline cl7::u8string to_string(bool val) { return cl7::to_string(val); }
 
-    template <typename T>
-    inline cl7::u8string to_string(const std::optional<T>& val) { return val.has_value() ? to_string(*val) : cl7::u8string(u8"(unset)"); }
-
     cl7::u8string to_string(const std::nullptr_t& null);
 
     cl7::u8string to_string(const std::string& val);
@@ -139,6 +136,15 @@ namespace tl7::internals {
     cl7::u8string to_string(const char8_t* val);
     cl7::u8string to_string(const char16_t* val);
     cl7::u8string to_string(const char32_t* val);
+
+    // Declared last so its own (non-dependent, unqualified) call to `to_string(*val)`
+    // already sees every overload above at this template's definition point: inside
+    // a template, ordinary unqualified lookup is fixed there, and argument-dependent
+    // lookup alone wouldn't find them for a type that's merely an alias for a
+    // standard type (e.g., `cl7::u8string` for `std::u8string`), which has no
+    // association with this namespace for ADL to find them through.
+    template <typename T>
+    inline cl7::u8string to_string(const std::optional<T>& val) { return val.has_value() ? to_string(*val) : cl7::u8string(u8"(unset)"); }
 
 
 
