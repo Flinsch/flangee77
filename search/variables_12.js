@@ -42,7 +42,7 @@ var searchData=
   ['source_5foffset_39',['source_offset',['../dc/d58/structdl7_1_1syntax_1_1Token.html#aea98731c04dc0b4c55b6d14caf04ff8f',1,'dl7::syntax::Token::source_offset'],['../d2/d58/structxl7_1_1graphics_1_1shaders_1_1ConstantMapping.html#a3d37a55debe9f50b8a2af3ba34bfe9e4',1,'xl7::graphics::shaders::ConstantMapping::source_offset']]],
   ['space_5faround_5fdelimiter_40',['space_around_delimiter',['../d9/db3/structdl7_1_1ini_1_1Format.html#abb9ff62d9dcfd635cbe97b0a3e7b276c',1,'dl7::ini::Format']]],
   ['space_5faround_5fequals_5fsign_41',['space_around_equals_sign',['../dc/d02/structdl7_1_1toml_1_1Format.html#a94268dcb0fd0d94dc5bba61ae787df36',1,'dl7::toml::Format']]],
-  ['sprite_5fsize_42',['sprite_size',['../d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html#a28694a005d63d5e6ca4bbed560e08418',1,'fl7::gui::NineSliceChrome']]],
+  ['sprite_5fsize_42',['sprite_size',['../d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html#a28694a005d63d5e6ca4bbed560e08418',1,'fl7::gui::NineSliceChrome::sprite_size'],['../d2/d54/structfl7_1_1gui_1_1NineSliceChromeConfig.html#afb27570154f6f0f8a3410f9c5045795f',1,'fl7::gui::NineSliceChromeConfig::sprite_size']]],
   ['sqrt2_43',['sqrt2',['../d6/d9f/structml7_1_1constants.html#a5fadb827f9fe7c4f3f9c441359694d12',1,'ml7::constants']]],
   ['sqrt3_44',['sqrt3',['../d6/d9f/structml7_1_1constants.html#ae9ef7d4f2515962e96ab9549639e79e5',1,'ml7::constants']]],
   ['square_5fonly_45',['square_only',['../dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a7e8cc6bb982830502e998a28ae21d603',1,'xl7::graphics::RenderingDevice::Capabilities']]],

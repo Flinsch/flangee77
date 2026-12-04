@@ -95,6 +95,16 @@ $(function(){initNavTree('d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html','../.
 <div class="contents">
 
 <p><code>#include &lt;<a class="el" href="../../d6/d55/NineSliceChrome_8h_source.html">NineSliceChrome.h</a>&gt;</code></p>
+<div class="dynheader">
+Collaboration diagram for fl7::gui::NineSliceChrome:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../de/d52/structfl7_1_1gui_1_1NineSliceChrome__coll__graph.png" border="0" usemap="#afl7_1_1gui_1_1NineSliceChrome_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="afl7_1_1gui_1_1NineSliceChrome_coll__map" id="afl7_1_1gui_1_1NineSliceChrome_coll__map">
+<area shape="rect" title=" " alt="" coords="5,106,191,134"/>
+<area shape="rect" href="../../d5/d8c/structfl7_1_1gui_1_1Padding.html" title=" " alt="" coords="36,5,160,33"/>
+<area shape="poly" title=" " alt="" coords="100,47,101,106,95,105,96,50"/>
+</map>
+<center><span class="legend">[<a target="top" href="../../graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -102,71 +112,23 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a8b3ab81bd8e3f566159078c73d54f27f" id="r_a8b3ab81bd8e3f566159078c73d54f27f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b3ab81bd8e3f566159078c73d54f27f">uv_min</a> {0.0f, 0.0f}</td></tr>
 <tr class="memitem:aa15fbef824898e9ad5ec203c53c9d5d8" id="r_aa15fbef824898e9ad5ec203c53c9d5d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa15fbef824898e9ad5ec203c53c9d5d8">uv_max</a> {1.0f, 1.0f}</td></tr>
 <tr class="memitem:a28694a005d63d5e6ca4bbed560e08418" id="r_a28694a005d63d5e6ca4bbed560e08418"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28694a005d63d5e6ca4bbed560e08418">sprite_size</a> {0.0f, 0.0f}</td></tr>
-<tr class="memitem:a9b9451ac1a35fd9ffe19aea611ee9ebb" id="r_a9b9451ac1a35fd9ffe19aea611ee9ebb"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b9451ac1a35fd9ffe19aea611ee9ebb">inset_left</a> = 0.0f</td></tr>
-<tr class="memitem:a4d0a7f36a89c9bb23e266041d9670ecd" id="r_a4d0a7f36a89c9bb23e266041d9670ecd"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d0a7f36a89c9bb23e266041d9670ecd">inset_top</a> = 0.0f</td></tr>
-<tr class="memitem:a8df22dacf1ba56a2db603939ab3b7296" id="r_a8df22dacf1ba56a2db603939ab3b7296"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8df22dacf1ba56a2db603939ab3b7296">inset_right</a> = 0.0f</td></tr>
-<tr class="memitem:a8e7a3cb86e53e2ef2f50595cc70f8008" id="r_a8e7a3cb86e53e2ef2f50595cc70f8008"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e7a3cb86e53e2ef2f50595cc70f8008">inset_bottom</a> = 0.0f</td></tr>
+<tr class="memitem:a00429e71b68b10dcb34ce48b767f2160" id="r_a00429e71b68b10dcb34ce48b767f2160"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d8c/structfl7_1_1gui_1_1Padding.html">Padding</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00429e71b68b10dcb34ce48b767f2160">inset</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A 9-slice-able chrome sprite: a rect within a texture (uv_min/uv_max, its native pixel size given by sprite_size), subdivided into a 3x3 grid via four insets (in the sprite's own pixel space, not normalized UV, for easier authoring). When drawn (see <span class="tt"><a class="el" href="../../d3/d11/classfl7_1_1gui_1_1render_1_1BackgroundHelper.html">render::BackgroundHelper</a></span>) onto an arbitrarily sized destination rect, corners are placed at native size, edges stretch along their one free axis, and the center stretches along both: the classic 9-slice/9-patch technique for scaling chrome (frame/panel backgrounds, button skins, etc.) without distorting borders or corners. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a8e7a3cb86e53e2ef2f50595cc70f8008" name="a8e7a3cb86e53e2ef2f50595cc70f8008"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8e7a3cb86e53e2ef2f50595cc70f8008">&#9670;&#160;</a></span>inset_bottom</h2>
+<a id="a00429e71b68b10dcb34ce48b767f2160" name="a00429e71b68b10dcb34ce48b767f2160"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00429e71b68b10dcb34ce48b767f2160">&#9670;&#160;</a></span>inset</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float fl7::gui::NineSliceChrome::inset_bottom = 0.0f</td>
+          <td class="memname"><a class="el" href="../../d5/d8c/structfl7_1_1gui_1_1Padding.html">Padding</a> fl7::gui::NineSliceChrome::inset</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>The bottom inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. </p>
-
-</div>
-</div>
-<a id="a9b9451ac1a35fd9ffe19aea611ee9ebb" name="a9b9451ac1a35fd9ffe19aea611ee9ebb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9b9451ac1a35fd9ffe19aea611ee9ebb">&#9670;&#160;</a></span>inset_left</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float fl7::gui::NineSliceChrome::inset_left = 0.0f</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>The left inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. </p>
-
-</div>
-</div>
-<a id="a8df22dacf1ba56a2db603939ab3b7296" name="a8df22dacf1ba56a2db603939ab3b7296"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8df22dacf1ba56a2db603939ab3b7296">&#9670;&#160;</a></span>inset_right</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float fl7::gui::NineSliceChrome::inset_right = 0.0f</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>The right inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. </p>
-
-</div>
-</div>
-<a id="a4d0a7f36a89c9bb23e266041d9670ecd" name="a4d0a7f36a89c9bb23e266041d9670ecd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4d0a7f36a89c9bb23e266041d9670ecd">&#9670;&#160;</a></span>inset_top</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float fl7::gui::NineSliceChrome::inset_top = 0.0f</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>The top inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. </p>
+<p>The inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. </p>
 
 </div>
 </div>

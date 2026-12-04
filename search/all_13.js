@@ -318,7 +318,7 @@ var searchData=
   ['span_315',['Span',['../de/d51/structfl7_1_1gui_1_1layout_1_1GridLayout_1_1Span.html',1,'fl7::gui::layout::GridLayout']]],
   ['spanentry_316',['SpanEntry',['../d5/d24/structfl7_1_1gui_1_1layout_1_1GridLayout_1_1SpanEntry.html',1,'fl7::gui::layout::GridLayout']]],
   ['splitheuristic_317',['SplitHeuristic',['../de/da8/classal7_1_1packing_1_1GuillotinePacker.html#ab6c59091ed685ae93304fed66250755c',1,'al7::packing::GuillotinePacker']]],
-  ['sprite_5fsize_318',['sprite_size',['../d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html#a28694a005d63d5e6ca4bbed560e08418',1,'fl7::gui::NineSliceChrome']]],
+  ['sprite_5fsize_318',['sprite_size',['../d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html#a28694a005d63d5e6ca4bbed560e08418',1,'fl7::gui::NineSliceChrome::sprite_size'],['../d2/d54/structfl7_1_1gui_1_1NineSliceChromeConfig.html#afb27570154f6f0f8a3410f9c5045795f',1,'fl7::gui::NineSliceChromeConfig::sprite_size']]],
   ['sqrt_319',['sqrt',['../d3/d53/namespaceml7.html#a8391a3126ee29ea3a2b9abd9c51e2e4d',1,'ml7']]],
   ['sqrt2_320',['sqrt2',['../d6/d9f/structml7_1_1constants.html#a5fadb827f9fe7c4f3f9c441359694d12',1,'ml7::constants']]],
   ['sqrt3_321',['sqrt3',['../d6/d9f/structml7_1_1constants.html#ae9ef7d4f2515962e96ab9549639e79e5',1,'ml7::constants']]],

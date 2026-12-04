@@ -1,10 +1,5 @@
 var NAVTREEINDEX6 =
 {
-"d1/ddf/structdl7_1_1config_1_1Field.html#a24d3fdff43f5c355808f86f4e8346b77":[7,0,2,1,2,0],
-"d1/de0/ImageConverter_8cpp.html":[8,0,7,1,0,7],
-"d1/de1/classxl7_1_1graphics_1_1textures_1_1Cubemap.html":[5,0,8,2,7,0],
-"d1/de1/classxl7_1_1graphics_1_1textures_1_1Cubemap.html":[7,0,8,1,7,0],
-"d1/de1/classxl7_1_1graphics_1_1textures_1_1Cubemap.html#a15a454c094786eedaadd0920c3a4a9fc":[5,0,8,2,7,0,4],
 "d1/de1/classxl7_1_1graphics_1_1textures_1_1Cubemap.html#a15a454c094786eedaadd0920c3a4a9fc":[7,0,8,1,7,0,4],
 "d1/de1/classxl7_1_1graphics_1_1textures_1_1Cubemap.html#a166bf7e11a31a939274909417cd06f10":[5,0,8,2,7,0,9],
 "d1/de1/classxl7_1_1graphics_1_1textures_1_1Cubemap.html#a166bf7e11a31a939274909417cd06f10":[7,0,8,1,7,0,9],
@@ -127,8 +122,8 @@ var NAVTREEINDEX6 =
 "d2/d00/classxl7_1_1graphics_1_1shaders_1_1IShaderFactory.html#ab00da334952385b2295d3cbfe1603802":[7,0,8,1,4,13,3],
 "d2/d00/classxl7_1_1graphics_1_1shaders_1_1IShaderFactory.html#aefd498ccae8836b94208501cb65f832f":[5,0,8,2,4,13,2],
 "d2/d00/classxl7_1_1graphics_1_1shaders_1_1IShaderFactory.html#aefd498ccae8836b94208501cb65f832f":[7,0,8,1,4,13,2],
-"d2/d01/Compound_8h.html":[8,0,3,1,5],
-"d2/d01/Compound_8h_source.html":[8,0,3,1,5],
+"d2/d01/Compound_8h.html":[8,0,3,1,9],
+"d2/d01/Compound_8h_source.html":[8,0,3,1,9],
 "d2/d03/GlyphMetrics_8h.html":[8,0,3,0,14],
 "d2/d03/GlyphMetrics_8h_source.html":[8,0,3,0,14],
 "d2/d03/classxl7_1_1graphics_1_1shaders_1_1ShaderCode.html":[5,0,8,2,4,17],
@@ -157,10 +152,10 @@ var NAVTREEINDEX6 =
 "d2/d03/classxl7_1_1graphics_1_1shaders_1_1ShaderCode.html#aaae4868eee47747c6eec276c6a2036ab":[7,0,8,1,4,17,1],
 "d2/d03/classxl7_1_1graphics_1_1shaders_1_1ShaderCode.html#ac7aea3db7a7c7bc26193d299be3eb289":[5,0,8,2,4,17,2],
 "d2/d03/classxl7_1_1graphics_1_1shaders_1_1ShaderCode.html#ac7aea3db7a7c7bc26193d299be3eb289":[7,0,8,1,4,17,2],
-"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html":[5,0,2,1,20],
-"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html":[7,0,2,1,20],
-"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html#acfe2ae6761b6a70cb1a1ca1184567c02":[5,0,2,1,20,0],
-"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html#acfe2ae6761b6a70cb1a1ca1184567c02":[7,0,2,1,20,0],
+"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html":[5,0,2,1,22],
+"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html":[7,0,2,1,22],
+"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html#acfe2ae6761b6a70cb1a1ca1184567c02":[5,0,2,1,22,0],
+"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html#acfe2ae6761b6a70cb1a1ca1184567c02":[7,0,2,1,22,0],
 "d2/d06/classxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy.html":[5,0,8,2,1,2,1,1],
 "d2/d06/classxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy.html":[7,0,8,1,1,2,0,1],
 "d2/d06/classxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy.html#a2087a2b3952fd4e72909cc683ca4ea34":[5,0,8,2,1,2,1,1,5],
@@ -249,5 +244,10 @@ var NAVTREEINDEX6 =
 "d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#a802483fef6409dfd5901485fbb04e1d0":[7,0,8,1,1,0,1,3,10],
 "d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#aa9ef06ddf49e2f506e6f1c015d3e968c":[5,0,8,2,1,0,3,3,11],
 "d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#aa9ef06ddf49e2f506e6f1c015d3e968c":[7,0,8,1,1,0,1,3,11],
-"d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#ae5905175f28949ebef5e2aac83af4b45":[5,0,8,2,1,0,3,3,15]
+"d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#ae5905175f28949ebef5e2aac83af4b45":[5,0,8,2,1,0,3,3,15],
+"d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#ae5905175f28949ebef5e2aac83af4b45":[7,0,8,1,1,0,1,3,15],
+"d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html":[5,0,3,0,2,1,0],
+"d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html":[7,0,3,0,2,1,0],
+"d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html#a4b18e77c1a51763b716b4de3c905e589":[5,0,3,0,2,1,0,0],
+"d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html#a4b18e77c1a51763b716b4de3c905e589":[7,0,3,0,2,1,0,0]
 };

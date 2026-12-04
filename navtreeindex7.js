@@ -1,10 +1,5 @@
 var NAVTREEINDEX7 =
 {
-"d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#ae5905175f28949ebef5e2aac83af4b45":[7,0,8,1,1,0,1,3,15],
-"d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html":[5,0,3,0,2,1,0],
-"d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html":[7,0,3,0,2,1,0],
-"d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html#a4b18e77c1a51763b716b4de3c905e589":[5,0,3,0,2,1,0,0],
-"d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html#a4b18e77c1a51763b716b4de3c905e589":[7,0,3,0,2,1,0,0],
 "d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html#ac2bf524b651d0b509af4dd057ca08688":[5,0,3,0,2,1,0,1],
 "d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html#ac2bf524b651d0b509af4dd057ca08688":[7,0,3,0,2,1,0,1],
 "d2/d0c/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout.html":[5,0,8,2,1,2,1,0],
@@ -249,5 +244,10 @@ var NAVTREEINDEX7 =
 "d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#a6c350b5590f3f66a96d4f6be4f32d30c":[5,0,2,4,18,1],
 "d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#a6c350b5590f3f66a96d4f6be4f32d30c":[7,0,2,4,18,1],
 "d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#a9888eda6d092bedbda9ddc6c07677b74":[5,0,2,4,18,4],
-"d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#a9888eda6d092bedbda9ddc6c07677b74":[7,0,2,4,18,4]
+"d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#a9888eda6d092bedbda9ddc6c07677b74":[7,0,2,4,18,4],
+"d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#adaa76f670de050ba6c0cd7d9c29cdace":[5,0,2,4,18,3],
+"d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html#adaa76f670de050ba6c0cd7d9c29cdace":[7,0,2,4,18,3],
+"d2/d54/structfl7_1_1gui_1_1NineSliceChromeConfig.html":[5,0,3,1,19],
+"d2/d54/structfl7_1_1gui_1_1NineSliceChromeConfig.html":[7,0,3,1,19],
+"d2/d54/structfl7_1_1gui_1_1NineSliceChromeConfig.html#a2c3803126c57842f2ff8293e4ef0f021":[5,0,3,1,19,2]
 };

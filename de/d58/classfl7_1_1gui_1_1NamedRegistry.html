@@ -98,19 +98,19 @@ $(function(){initNavTree('de/d58/classfl7_1_1gui_1_1NamedRegistry.html','../../'
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a9c81f9c4130ce7d3e37f6af9d56ed102" id="r_a9c81f9c4130ce7d3e37f6af9d56ed102"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c81f9c4130ce7d3e37f6af9d56ed102">register_entry</a> (<a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a> name, T *ptr)</td></tr>
-<tr class="memitem:a019183d5a1adc5ca7fe880fccec411f2" id="r_a019183d5a1adc5ca7fe880fccec411f2"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a019183d5a1adc5ca7fe880fccec411f2">find</a> (<a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a> name) const</td></tr>
+<tr class="memitem:a8341caa0fa9fb665ae3a18c589d9ae87" id="r_a8341caa0fa9fb665ae3a18c589d9ae87"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8341caa0fa9fb665ae3a18c589d9ae87">register_entry</a> (<a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a> name, T value)</td></tr>
+<tr class="memitem:aa1e1e5c7be04a41ead3f7a31443c6eac" id="r_aa1e1e5c7be04a41ead3f7a31443c6eac"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa1e1e5c7be04a41ead3f7a31443c6eac">find</a> (<a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a> name) const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a7de2a7066b01a1d93e6b3e10a251b0e7" id="r_a7de2a7066b01a1d93e6b3e10a251b0e7"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>, T *, <a class="el" href="../../d0/dbc/structcl7_1_1string__hash.html">cl7::string_hash</a>&lt;&gt;, std::equal_to&lt;&gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7de2a7066b01a1d93e6b3e10a251b0e7">_entries</a></td></tr>
+<tr class="memitem:a034d16f7c65ec62c101212872358dd58" id="r_a034d16f7c65ec62c101212872358dd58"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>, T, <a class="el" href="../../d0/dbc/structcl7_1_1string__hash.html">cl7::string_hash</a>&lt;&gt;, std::equal_to&lt;&gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a034d16f7c65ec62c101212872358dd58">_entries</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
-class fl7::gui::NamedRegistry&lt; T &gt;</div><p>A non-owning name-to-pointer lookup table: whoever registers an entry keeps it alive for as long as it stays registered (and for as long as any lookup result might still be in use). Used to resolve the <span class="tt">chrome_name</span>/<span class="tt">font_name</span> strings a <span class="tt"><a class="el" href="../../d1/db5/structfl7_1_1gui_1_1ThemeOverlayConfig.html">ThemeOverlayConfig</a></span> carries into the actual <span class="tt"><a class="el" href="../../d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html">NineSliceChrome</a></span>/<span class="tt">Font</span> instances a <span class="tt"><a class="el" href="../../db/db9/structfl7_1_1gui_1_1ThemeOverlay.html">ThemeOverlay</a></span> points to (see <span class="tt"><a class="el" href="../../d1/d4e/classfl7_1_1gui_1_1ThemeLoader.html">ThemeLoader</a></span>). Re-registering a name overwrites its prior entry, so re-loading an asset under its existing name (e.g., for hot-reload) just works, without a separate "update" operation. </p>
+class fl7::gui::NamedRegistry&lt; T &gt;</div><p>A name-to-value lookup table, typically instantiated at a non-owning pointer type (e.g., <span class="tt"><a class="el" href="../../d5/d56/namespacefl7_1_1gui.html#adc603ec5a1f473885697178e300664d1">FontRegistry</a></span>/<span class="tt"><a class="el" href="../../d5/d56/namespacefl7_1_1gui.html#a8ea53f3c394f74b271df948c7007ce42">ChromeRegistry</a></span> below): whoever registers an entry keeps it (or whatever it points to) alive for as long as it stays registered (and for as long as any lookup result might still be in use). Used to resolve the <span class="tt">chrome_name</span>/<span class="tt">font_name</span> strings a <span class="tt"><a class="el" href="../../d1/db5/structfl7_1_1gui_1_1ThemeOverlayConfig.html">ThemeOverlayConfig</a></span> carries into the actual <span class="tt"><a class="el" href="../../d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html">NineSliceChrome</a></span>/<span class="tt">Font</span> instances a <span class="tt"><a class="el" href="../../db/db9/structfl7_1_1gui_1_1ThemeOverlay.html">ThemeOverlay</a></span> points to (see <span class="tt"><a class="el" href="../../d1/d4e/classfl7_1_1gui_1_1ThemeLoader.html">ThemeLoader</a></span>), and, at a plain resource-handle type instead of a pointer (see <span class="tt"><a class="el" href="../../d5/d56/namespacefl7_1_1gui.html#ad1c084c9810f6e0eef2042a4cf40e656">TextureRegistry</a></span>), the <span class="tt">texture_name</span> a <span class="tt"><a class="el" href="../../d2/d54/structfl7_1_1gui_1_1NineSliceChromeConfig.html">NineSliceChromeConfig</a></span> carries (see <span class="tt"><a class="el" href="../../d6/d60/classfl7_1_1gui_1_1ChromeLoader.html">ChromeLoader</a></span>). Re-registering a name overwrites its prior entry, so re-loading an asset under its existing name (e.g., for hot-reload) just works, without a separate "update" operation. <span class="tt">T{}</span> (e.g., <span class="tt">nullptr</span> for a pointer, or a resource handle's own default-constructed "invalid" state) doubles as the "not found" result, so <span class="tt">T</span> must be default-constructible. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a019183d5a1adc5ca7fe880fccec411f2" name="a019183d5a1adc5ca7fe880fccec411f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a019183d5a1adc5ca7fe880fccec411f2">&#9670;&#160;</a></span>find()</h2>
+<a id="aa1e1e5c7be04a41ead3f7a31443c6eac" name="aa1e1e5c7be04a41ead3f7a31443c6eac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1e1e5c7be04a41ead3f7a31443c6eac">&#9670;&#160;</a></span>find()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -121,7 +121,7 @@ template&lt;typename T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">T * <a class="el" href="../../de/d58/classfl7_1_1gui_1_1NamedRegistry.html">fl7::gui::NamedRegistry</a>&lt; T &gt;::find </td>
+          <td class="memname">T <a class="el" href="../../de/d58/classfl7_1_1gui_1_1NamedRegistry.html">fl7::gui::NamedRegistry</a>&lt; T &gt;::find </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a></td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
           <td> const</td>
@@ -133,12 +133,12 @@ template&lt;typename T&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Returns the pointer registered under this name, or <span class="tt">nullptr</span> if there is none. </p>
+<p>Returns the value registered under this name, or <span class="tt">T{}</span> if there is none. </p>
 
 </div>
 </div>
-<a id="a9c81f9c4130ce7d3e37f6af9d56ed102" name="a9c81f9c4130ce7d3e37f6af9d56ed102"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9c81f9c4130ce7d3e37f6af9d56ed102">&#9670;&#160;</a></span>register_entry()</h2>
+<a id="a8341caa0fa9fb665ae3a18c589d9ae87" name="a8341caa0fa9fb665ae3a18c589d9ae87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8341caa0fa9fb665ae3a18c589d9ae87">&#9670;&#160;</a></span>register_entry()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -156,7 +156,7 @@ template&lt;typename T&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">T *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>&#160;)</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -165,13 +165,13 @@ template&lt;typename T&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Registers (or re-registers, overwriting any prior entry) the given non-owning pointer under this name. </p>
+<p>Registers (or re-registers, overwriting any prior entry) the given value under this name. </p>
 
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a7de2a7066b01a1d93e6b3e10a251b0e7" name="a7de2a7066b01a1d93e6b3e10a251b0e7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7de2a7066b01a1d93e6b3e10a251b0e7">&#9670;&#160;</a></span>_entries</h2>
+<a id="a034d16f7c65ec62c101212872358dd58" name="a034d16f7c65ec62c101212872358dd58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a034d16f7c65ec62c101212872358dd58">&#9670;&#160;</a></span>_entries</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -182,7 +182,7 @@ template&lt;typename T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::unordered_map&lt;<a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>, T*, <a class="el" href="../../d0/dbc/structcl7_1_1string__hash.html">cl7::string_hash</a>&lt;&gt;, std::equal_to&lt;&gt; &gt; <a class="el" href="../../de/d58/classfl7_1_1gui_1_1NamedRegistry.html">fl7::gui::NamedRegistry</a>&lt; T &gt;::_entries</td>
+          <td class="memname">std::unordered_map&lt;<a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>, T, <a class="el" href="../../d0/dbc/structcl7_1_1string__hash.html">cl7::string_hash</a>&lt;&gt;, std::equal_to&lt;&gt; &gt; <a class="el" href="../../de/d58/classfl7_1_1gui_1_1NamedRegistry.html">fl7::gui::NamedRegistry</a>&lt; T &gt;::_entries</td>
         </tr>
       </table>
   </td>
