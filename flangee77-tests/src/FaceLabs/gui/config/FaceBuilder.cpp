@@ -135,11 +135,11 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() recurses 
         TESTLABS_CHECK( dynamic_cast<fl7::gui::layout::DefaultLayout*>( container->get_layout() ) != nullptr );
     }
 
-    fl7::gui::Face* greeting = builder.get_named_faces().find( u8"greeting" );
+    fl7::gui::Face* greeting = root.find_named_face( u8"greeting" );
     TESTLABS_CHECK( greeting != nullptr );
     TESTLABS_CHECK( dynamic_cast<fl7::gui::faces::Label*>( greeting ) != nullptr );
 
-    fl7::gui::Face* ok_button = builder.get_named_faces().find( u8"ok_button" );
+    fl7::gui::Face* ok_button = root.find_named_face( u8"ok_button" );
     TESTLABS_CHECK( ok_button != nullptr );
     TESTLABS_CHECK( dynamic_cast<fl7::gui::faces::Button*>( ok_button ) != nullptr );
 }

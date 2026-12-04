@@ -274,6 +274,13 @@ public:
      */
     void draw() const;
 
+    /**
+     * Searches every top-level face's own subtree for the specified name
+     * (depth-first, in insertion order; see `Face::find_named_face()`) and returns
+     * the first match, or `nullptr` if no face matches.
+     */
+    Face* find_named_face(cl7::u8string_view name) const;
+
 
 
 private:

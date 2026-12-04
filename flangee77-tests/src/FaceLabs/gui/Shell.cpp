@@ -953,3 +953,27 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  Shell:  a focused but since-disabled Button c
     TESTLABS_CHECK( !shell.can_click_focus() );
     TESTLABS_CHECK( !shell.click_focus() );
 }
+
+
+
+// #############################################################################
+// Naming (find_named_face())
+// #############################################################################
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  Shell:  find_named_face() searches every top-level face's own subtree" )
+{
+    f77_tests::gui::NullRenderer renderer;
+    f77_tests::gui::SimulatedInput input;
+    fl7::gui::Shell shell(&renderer, &input.mouse, &input.keyboard);
+
+    auto& panel_a = shell.add_face<fl7::gui::faces::Panel>();
+    auto& button_a = panel_a.add_child<fl7::gui::faces::Button>(U"A");
+    button_a.set_name( u8"button_a" );
+
+    auto& panel_b = shell.add_face<fl7::gui::faces::Panel>();
+    panel_b.set_name( u8"panel_b" );
+
+    TESTLABS_CHECK( shell.find_named_face( u8"button_a" ) == static_cast<fl7::gui::Face*>(&button_a) );
+    TESTLABS_CHECK( shell.find_named_face( u8"panel_b" ) == static_cast<fl7::gui::Face*>(&panel_b) );
+    TESTLABS_CHECK( shell.find_named_face( u8"unknown" ) == nullptr );
+}

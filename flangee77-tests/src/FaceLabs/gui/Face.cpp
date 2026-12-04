@@ -255,3 +255,33 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  Face:  get_effective_preferred_size()/get_eff
     TESTLABS_CHECK_EQ_FLT( container.get_effective_minimum_size().x, 30.0f );
     TESTLABS_CHECK_EQ_FLT( container.get_effective_minimum_size().y, 15.0f );
 }
+
+
+
+// #############################################################################
+// Naming (get_name()/set_name(), find_named_face())
+// #############################################################################
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  Face:  a face starts out unnamed; set_name()/get_name() round-trip; find_named_face() matches only its own name, not an empty one" )
+{
+    fl7::gui::Container container;
+    TESTLABS_CHECK( container.get_name().empty() );
+    TESTLABS_CHECK( container.find_named_face( u8"" ) == nullptr ); // unnamed never matches, not even an empty search
+
+    container.set_name( u8"panel" );
+    TESTLABS_CHECK( container.get_name() == u8"panel" );
+    TESTLABS_CHECK( container.find_named_face( u8"panel" ) == static_cast<fl7::gui::Face*>(&container) );
+    TESTLABS_CHECK( container.find_named_face( u8"other" ) == nullptr );
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  Face:  find_named_face() recurses depth-first into a collection's children if the collection itself isn't the match" )
+{
+    fl7::gui::Container root;
+    auto& inner = root.add_child<fl7::gui::Container>();
+    auto& button = inner.add_child<fl7::gui::faces::Button>(U"Caption");
+    button.set_name( u8"ok_button" );
+
+    TESTLABS_CHECK( root.find_named_face( u8"ok_button" ) == static_cast<fl7::gui::Face*>(&button) );
+    TESTLABS_CHECK( inner.find_named_face( u8"ok_button" ) == static_cast<fl7::gui::Face*>(&button) );
+    TESTLABS_CHECK( root.find_named_face( u8"unknown" ) == nullptr );
+}

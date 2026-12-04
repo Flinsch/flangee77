@@ -2,7 +2,6 @@
 #define FL7_GUI_CONFIG_FACEBUILDER_H
 
 #include "./FaceConfig.h"
-#include "./NamedRegistry.h"
 
 #include "../Container.h"
 #include "../Face.h"
@@ -26,10 +25,11 @@ namespace fl7::gui::config {
 /**
  * Builds a face tree from a configuration value: a mapping with "type" (the name
  * a face type was registered under, see `register_type()`), optionally "name"
- * (for later lookup via `get_named_faces()`), that type's own fields (bound via
- * `dl7::config::Binder`, same as any other config DTO), and, for a face type
- * derived from `Container`, optionally "layout" and "children" (itself a sequence
- * of further entries, recursively).
+ * (set on the built face itself via `Face::set_name()`, for later lookup via
+ * `Face::find_named_face()`/`Shell::find_named_face()`), that type's own fields
+ * (bound via `dl7::config::Binder`, same as any other config DTO), and, for a face
+ * type derived from `Container`, optionally "layout" and "children" (itself a
+ * sequence of further entries, recursively).
  *
  * There's no pre-existing target to overlay onto: `build_face()` always constructs
  * a brand new face, so a mapping with a missing or unregistered "type" simply
@@ -86,14 +86,10 @@ public:
      * Diagnostics accumulate across calls (building one tree is itself a sequence
      * of recursive `build_face()` calls) rather than being cleared every time. Call
      * `clear_diagnostics()` first if building a fresh, unrelated tree. Every named
-     * entry (see "name") becomes findable afterwards via `get_named_faces()`.
+     * entry (see "name") becomes findable afterwards via `Face::find_named_face()`/
+     * `Shell::find_named_face()`, having had its name set via `Face::set_name()`.
      */
     Face* build_face(const dl7::config::Value& entry, Container& parent);
-
-    /**
-     * Returns every entry's own face, keyed by its "name" (see `build_face()`).
-     */
-    const NamedRegistry<Face*>& get_named_faces() const { return _named_faces; }
 
     /**
      * Returns the diagnostics accumulated across every `build_face()` call since
@@ -140,8 +136,6 @@ private:
     // #############################################################################
 
     std::unordered_map<cl7::u8string, std::function<Face*(const dl7::config::Value&, Container&, FaceBuilder&)>, cl7::string_hash<>, std::equal_to<>> _factories;
-
-    NamedRegistry<Face*> _named_faces;
 
     dl7::syntax::Diagnostics _diagnostics;
 

@@ -77,6 +77,19 @@ public:
 
 
 
+    // #############################################################################
+    // Methods
+    // #############################################################################
+
+    /**
+     * Returns this collection itself if its own name matches (see
+     * `Face::find_named_face()`), else the first of its children (depth-first, in
+     * insertion order) whose own `find_named_face()` finds a match, else `nullptr`.
+     */
+    Face* find_named_face(cl7::u8string_view name) override;
+
+
+
 protected:
 
     // #############################################################################

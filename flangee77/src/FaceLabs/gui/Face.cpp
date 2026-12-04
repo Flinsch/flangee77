@@ -139,6 +139,84 @@ namespace fl7::gui {
 
 
     // #############################################################################
+    // Methods
+    // #############################################################################
+
+    /**
+     * Returns this face itself if its own name matches, else (for a plain face,
+     * which has no children) `nullptr`. A collection overrides this to also recurse
+     * into its children (depth-first, in insertion order) if this face itself isn't
+     * the match, so a face anywhere in a subtree can be found from any of its
+     * ancestors, not just its immediate owner. See `Shell::find_named_face()` for
+     * searching an entire shell's worth of them. An empty name never matches, even
+     * against a face that has no name of its own set yet either.
+     */
+    Face* Face::find_named_face(cl7::u8string_view name)
+    {
+        return !name.empty() && _name == name ? this : nullptr;
+    }
+
+
+
+    // #############################################################################
+    // Prototypes
+    // #############################################################################
+
+    /**
+     * Returns whether the specified point, in this face's own local coordinate
+     * space (i.e., relative to this face's own absolute position), lies within it.
+     * Default: an axis-aligned rect test against the size. Override for a
+     * non-rectangular hit shape.
+     */
+    bool Face::_contains_point(ml7::Vector2f local_point) const
+    {
+        return local_point.x >= 0.0f && local_point.x < _size.x
+            && local_point.y >= 0.0f && local_point.y < _size.y;
+    }
+
+
+
+    // #############################################################################
+    // Backend Interface (Shell / Collection)
+    // #############################################################################
+
+    /**
+     * Finds the topmost face containing the given absolute (screen) point, or
+     * none. Base case (a plain face has no children): tests only itself. A
+     * collection overrides this to check its children first
+     * (topmost/most-recently-added first), falling back to this self-test only
+     * if none of them are hit.
+     */
+    Face* Face::_find_hit_face(ml7::Vector2f screen_point, ml7::Vector2f parent_absolute_position)
+    {
+        if (!_visible || !_enabled)
+            return nullptr;
+
+        const ml7::Vector2f absolute_position = parent_absolute_position + _position;
+        const ml7::Vector2f local_point = screen_point - absolute_position;
+
+        return _contains_point(local_point) ? this : nullptr;
+    }
+
+    /**
+     * Appends this face to `out` if it's currently a reachable Tab stop (see
+     * `_is_focusable()`), in tree order. Base case (a plain face has no
+     * children): tests only itself. A collection overrides this to recurse
+     * into its children afterwards (in insertion order), same as
+     * `_find_hit_face()` does for hit-testing, just not reversed, and without
+     * gating on whether a face is actually visible on screen: an off-screen
+     * (e.g., scrolled-out) but otherwise reachable face is still a valid Tab
+     * stop.
+     */
+    void Face::_collect_tab_stops(std::vector<Face*>& out)
+    {
+        if (_visible && _enabled && _is_focusable())
+            out.push_back(this);
+    }
+
+
+
+    // #############################################################################
     // Helpers
     // #############################################################################
 
@@ -208,64 +286,6 @@ namespace fl7::gui {
             return *inherited;
 
         return {};
-    }
-
-
-
-    // #############################################################################
-    // Prototypes
-    // #############################################################################
-
-    /**
-     * Returns whether the specified point, in this face's own local coordinate
-     * space (i.e., relative to this face's own absolute position), lies within it.
-     * Default: an axis-aligned rect test against the size. Override for a
-     * non-rectangular hit shape.
-     */
-    bool Face::_contains_point(ml7::Vector2f local_point) const
-    {
-        return local_point.x >= 0.0f && local_point.x < _size.x
-            && local_point.y >= 0.0f && local_point.y < _size.y;
-    }
-
-
-
-    // #############################################################################
-    // Backend Interface (Shell / Collection)
-    // #############################################################################
-
-    /**
-     * Finds the topmost face containing the given absolute (screen) point, or
-     * none. Base case (a plain face has no children): tests only itself. A
-     * collection overrides this to check its children first
-     * (topmost/most-recently-added first), falling back to this self-test only
-     * if none of them are hit.
-     */
-    Face* Face::_find_hit_face(ml7::Vector2f screen_point, ml7::Vector2f parent_absolute_position)
-    {
-        if (!_visible || !_enabled)
-            return nullptr;
-
-        const ml7::Vector2f absolute_position = parent_absolute_position + _position;
-        const ml7::Vector2f local_point = screen_point - absolute_position;
-
-        return _contains_point(local_point) ? this : nullptr;
-    }
-
-    /**
-     * Appends this face to `out` if it's currently a reachable Tab stop (see
-     * `_is_focusable()`), in tree order. Base case (a plain face has no
-     * children): tests only itself. A collection overrides this to recurse
-     * into its children afterwards (in insertion order), same as
-     * `_find_hit_face()` does for hit-testing, just not reversed, and without
-     * gating on whether a face is actually visible on screen: an off-screen
-     * (e.g., scrolled-out) but otherwise reachable face is still a valid Tab
-     * stop.
-     */
-    void Face::_collect_tab_stops(std::vector<Face*>& out)
-    {
-        if (_visible && _enabled && _is_focusable())
-            out.push_back(this);
     }
 
 

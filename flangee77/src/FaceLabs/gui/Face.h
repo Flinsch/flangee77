@@ -129,6 +129,22 @@ public:
     Face* get_parent() const { return _parent; }
 
     /**
+     * Returns this face's name: an arbitrary, optional label a caller can use to
+     * find this face (see `find_named_face()`/`Shell::find_named_face()`). Returns
+     * an empty string if this face doesn't have a name.
+     */
+    const cl7::u8string& get_name() const { return _name; }
+
+    /**
+     * Sets this face's name: an arbitrary, optional label a caller can use to find
+     * this face again later (see `find_named_face()`/`Shell::find_named_face()`).
+     * Not required to be unique: if more than one face shares a name,
+     * `find_named_face()`/`Shell::find_named_face()` return whichever one they
+     * encounter first.
+     */
+    void set_name(cl7::u8string name) { _name = std::move(name); }
+
+    /**
      * Returns this face's position, relative to its parent (or, for a top-level
      * face, relative to the shell's origin).
      */
@@ -320,6 +336,23 @@ public:
      * enabled while this face is the current top-level face.
      */
     void set_arrow_navigation_enabled(bool enabled) { _arrow_navigation_enabled = enabled; }
+
+
+
+    // #############################################################################
+    // Methods
+    // #############################################################################
+
+    /**
+     * Returns this face itself if its own name matches, else (for a plain face,
+     * which has no children) `nullptr`. A collection overrides this to also recurse
+     * into its children (depth-first, in insertion order) if this face itself isn't
+     * the match, so a face anywhere in a subtree can be found from any of its
+     * ancestors, not just its immediate owner. See `Shell::find_named_face()` for
+     * searching an entire shell's worth of them. An empty name never matches, even
+     * against a face that has no name of its own set yet either.
+     */
+    virtual Face* find_named_face(cl7::u8string_view name);
 
 
 
@@ -605,6 +638,8 @@ private:
 
     /** Non-owning. */
     Face* _parent = nullptr;
+
+    cl7::u8string _name;
 
     ml7::Vector2f _position;
     ml7::Vector2f _size;

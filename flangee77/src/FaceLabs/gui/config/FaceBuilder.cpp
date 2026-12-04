@@ -19,7 +19,8 @@ namespace fl7::gui::config {
      * Diagnostics accumulate across calls (building one tree is itself a sequence
      * of recursive `build_face()` calls) rather than being cleared every time. Call
      * `clear_diagnostics()` first if building a fresh, unrelated tree. Every named
-     * entry (see "name") becomes findable afterwards via `get_named_faces()`.
+     * entry (see "name") becomes findable afterwards via `Face::find_named_face()`/
+     * `Shell::find_named_face()`, having had its name set via `Face::set_name()`.
      */
     Face* FaceBuilder::build_face(const dl7::config::Value& entry, Container& parent)
     {
@@ -51,7 +52,7 @@ namespace fl7::gui::config {
 
         const auto name_it = mapping.find(u8"name");
         if (name_it != mapping.end() && name_it->second.is_string())
-            _named_faces.register_entry(name_it->second.as_string(), face);
+            face->set_name(name_it->second.as_string());
 
         return face;
     }

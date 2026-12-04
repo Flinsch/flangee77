@@ -16,6 +16,31 @@ namespace fl7::gui {
     // #############################################################################
 
     /**
+     * Returns this collection itself if its own name matches (see
+     * `Face::find_named_face()`), else the first of its children (depth-first, in
+     * insertion order) whose own `find_named_face()` finds a match, else `nullptr`.
+     */
+    Face* Collection::find_named_face(cl7::u8string_view name)
+    {
+        if (Face* self_match = Face::find_named_face(name))
+            return self_match;
+
+        for (const auto& child : _children)
+        {
+            if (Face* match = child->find_named_face(name))
+                return match;
+        }
+
+        return nullptr;
+    }
+
+
+
+    // #############################################################################
+    // Methods
+    // #############################################################################
+
+    /**
      * Removes (and destroys, along with its own descendants, if any) the specified
      * child of this collection, which must actually currently be one. Removal is
      * immediate/synchronous, not deferred to some later, safe point: the caller is
