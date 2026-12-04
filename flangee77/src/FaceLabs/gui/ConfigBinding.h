@@ -2,10 +2,13 @@
 #define FL7_GUI_CONFIGBINDING_H
 
 #include "./Padding.h"
+#include "./ScrollBarVisibility.h"
 #include "./config/ButtonConfig.h"
+#include "./config/CheckBoxConfig.h"
 #include "./config/FaceConfig.h"
 #include "./config/LabelConfig.h"
 #include "./config/NineSliceChromeConfig.h"
+#include "./config/TextFieldConfig.h"
 #include "./config/ThemeConfig.h"
 
 #include <DataLabs/config/Binding.h>
@@ -69,6 +72,17 @@ namespace dl7::config {
 
 
     template <>
+    struct EnumNames<fl7::gui::ScrollBarVisibility>
+    {
+        static constexpr auto names = std::make_tuple(
+            enum_value(u8"always", fl7::gui::ScrollBarVisibility::Always),
+            enum_value(u8"never", fl7::gui::ScrollBarVisibility::Never),
+            enum_value(u8"auto", fl7::gui::ScrollBarVisibility::Auto));
+    };
+
+
+
+    template <>
     struct Binding<fl7::gui::config::FaceConfig>
     {
         static constexpr auto fields = std::make_tuple(
@@ -102,6 +116,35 @@ namespace dl7::config {
             field(u8"enabled", &fl7::gui::config::ButtonConfig::enabled),
             // `ButtonConfig`'s own fields.
             field(u8"text", &fl7::gui::config::ButtonConfig::text));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::CheckBoxConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::CheckBoxConfig::position),
+            field(u8"size", &fl7::gui::config::CheckBoxConfig::size),
+            field(u8"visible", &fl7::gui::config::CheckBoxConfig::visible),
+            field(u8"enabled", &fl7::gui::config::CheckBoxConfig::enabled),
+            // `CheckBoxConfig`'s own fields.
+            field(u8"checked", &fl7::gui::config::CheckBoxConfig::checked),
+            field(u8"text", &fl7::gui::config::CheckBoxConfig::text));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::TextFieldConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::TextFieldConfig::position),
+            field(u8"size", &fl7::gui::config::TextFieldConfig::size),
+            field(u8"visible", &fl7::gui::config::TextFieldConfig::visible),
+            field(u8"enabled", &fl7::gui::config::TextFieldConfig::enabled),
+            // `TextFieldConfig`'s own fields.
+            field(u8"text", &fl7::gui::config::TextFieldConfig::text),
+            field(u8"multiline_enabled", &fl7::gui::config::TextFieldConfig::multiline_enabled),
+            field(u8"scroll_bar_visibility", &fl7::gui::config::TextFieldConfig::scroll_bar_visibility));
     };
 
 
