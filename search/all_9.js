@@ -134,7 +134,7 @@ var searchData=
   ['insert_5fbreaks_131',['insert_breaks',['../de/d56/structdl7_1_1Base64_1_1Options.html#a832596782bae652044468dab9c37f62b',1,'dl7::Base64::Options']]],
   ['insert_5fchild_132',['insert_child',['../de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a11504ccd66b60ffdba4608d74fe20d40',1,'fl7::gui::layout::BoxLayout']]],
   ['insert_5fdoctype_133',['insert_doctype',['../db/df3/structdl7_1_1xml_1_1Format.html#aa0a22c4b8572d187e51135b5c951f1dd',1,'dl7::xml::Format']]],
-  ['inset_134',['inset',['../d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html#a00429e71b68b10dcb34ce48b767f2160',1,'fl7::gui::NineSliceChrome::inset'],['../d2/d54/structfl7_1_1gui_1_1NineSliceChromeConfig.html#a821b66d795a0b4c82a0a58bd66945f32',1,'fl7::gui::NineSliceChromeConfig::inset']]],
+  ['inset_134',['inset',['../db/dcd/structfl7_1_1gui_1_1config_1_1NineSliceChromeConfig.html#a8ba4fd75a0ca1de47199e9ce3f4c2d21',1,'fl7::gui::config::NineSliceChromeConfig::inset'],['../d0/d13/structfl7_1_1gui_1_1NineSliceChrome.html#a00429e71b68b10dcb34ce48b767f2160',1,'fl7::gui::NineSliceChrome::inset']]],
   ['insets_135',['Insets',['../db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html',1,'fl7::gui::layout::DefaultLayout']]],
   ['inspect_2ecpp_136',['inspect.cpp',['../dc/db3/inspect_8cpp.html',1,'']]],
   ['inspect_2eh_137',['inspect.h',['../d2/df8/inspect_8h.html',1,'']]],

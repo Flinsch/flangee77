@@ -1,6 +1,6 @@
 var ThemeConfig_8h =
 [
-    [ "fl7::gui::ThemeOverlayConfig", "d1/db5/structfl7_1_1gui_1_1ThemeOverlayConfig.html", "d1/db5/structfl7_1_1gui_1_1ThemeOverlayConfig" ],
-    [ "fl7::gui::ThemeLevelConfig", "d4/d12/structfl7_1_1gui_1_1ThemeLevelConfig.html", "d4/d12/structfl7_1_1gui_1_1ThemeLevelConfig" ],
-    [ "fl7::gui::ThemeConfig", "d8/d44/structfl7_1_1gui_1_1ThemeConfig.html", "d8/d44/structfl7_1_1gui_1_1ThemeConfig" ]
+    [ "fl7::gui::config::ThemeOverlayConfig", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig" ],
+    [ "fl7::gui::config::ThemeLevelConfig", "d5/d28/structfl7_1_1gui_1_1config_1_1ThemeLevelConfig.html", "d5/d28/structfl7_1_1gui_1_1config_1_1ThemeLevelConfig" ],
+    [ "fl7::gui::config::ThemeConfig", "de/d90/structfl7_1_1gui_1_1config_1_1ThemeConfig.html", "de/d90/structfl7_1_1gui_1_1config_1_1ThemeConfig" ]
 ];

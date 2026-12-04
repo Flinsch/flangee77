@@ -1,7 +1,7 @@
 var NamedRegistry_8h =
 [
-    [ "fl7::gui::NamedRegistry&lt; T &gt;", "de/d58/classfl7_1_1gui_1_1NamedRegistry.html", "de/d58/classfl7_1_1gui_1_1NamedRegistry" ],
-    [ "fl7::gui::ChromeRegistry", "d5/d56/namespacefl7_1_1gui.html#a8ea53f3c394f74b271df948c7007ce42", null ],
-    [ "fl7::gui::FontRegistry", "d5/d56/namespacefl7_1_1gui.html#adc603ec5a1f473885697178e300664d1", null ],
-    [ "fl7::gui::TextureRegistry", "d5/d56/namespacefl7_1_1gui.html#ad1c084c9810f6e0eef2042a4cf40e656", null ]
+    [ "fl7::gui::config::NamedRegistry&lt; T &gt;", "de/d91/classfl7_1_1gui_1_1config_1_1NamedRegistry.html", "de/d91/classfl7_1_1gui_1_1config_1_1NamedRegistry" ],
+    [ "fl7::gui::config::ChromeRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a968e2a7988b3150340cbd535246cb6b2", null ],
+    [ "fl7::gui::config::FontRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a8709b14470126ce0502ea5a222323e16", null ],
+    [ "fl7::gui::config::TextureRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a5e1393a067c141d17814463c2683d704", null ]
 ];

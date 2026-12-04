@@ -6,7 +6,7 @@ var searchData=
   ['table_5ftype_3',['table_type',['../dd/d42/classcl7_1_1ordered__map.html#aabb9991c9d070a21809bacc7f6bc6645',1,'cl7::ordered_map']]],
   ['testcaseptr_4',['TestCasePtr',['../d1/dce/namespacetl7.html#abb43d78656d0531bd62089795e44a0c5',1,'tl7']]],
   ['texturemanagerptr_5',['TextureManagerPtr',['../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#a9d4771ca5ab27421834a08b4cf8f8111',1,'xl7::graphics::RenderingDevice']]],
-  ['textureregistry_6',['TextureRegistry',['../d5/d56/namespacefl7_1_1gui.html#ad1c084c9810f6e0eef2042a4cf40e656',1,'fl7::gui']]],
+  ['textureregistry_6',['TextureRegistry',['../d5/d0d/namespacefl7_1_1gui_1_1config.html#a5e1393a067c141d17814463c2683d704',1,'fl7::gui::config']]],
   ['tptr_7',['Tptr',['../d1/d5d/classcl7_1_1contiguous__iterator.html#adbfdf9c273cbc35556e2a9a9b20dd84b',1,'cl7::contiguous_iterator']]],
   ['tstring_8',['Tstring',['../d0/dbc/structcl7_1_1string__hash.html#a7f965c342868e72721bf9a6f10bd02b6',1,'cl7::string_hash']]],
   ['tstring_5fview_9',['Tstring_view',['../d0/dbc/structcl7_1_1string__hash.html#a5bb6033eeb64195e5c038615850e01e2',1,'cl7::string_hash']]],
