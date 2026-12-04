@@ -17,7 +17,7 @@
 #include <FaceLabs/gui/NineSliceChrome.h>
 #include <FaceLabs/gui/RadioGroup.h>
 #include <FaceLabs/gui/Shell.h>
-#include <FaceLabs/gui/Theme.h>
+#include <FaceLabs/gui/ThemeManager.h>
 #include <FaceLabs/gui/render/DefaultRenderer.h>
 
 #include <XiaoLabs/graphics/meshes/VertexBuffer.h>
@@ -127,7 +127,8 @@ private:
     std::unique_ptr<fl7::gui::render::DefaultRenderer> _gui_renderer;
     std::unique_ptr<fl7::gui::Shell> _gui_shell;
     fl7::gui::RadioGroup _gui_radio_group;
-    fl7::gui::Theme _gui_theme;
+    /** Loaded from assets/gui/theme.yaml (see _post_init_impl()), not built up by hand. */
+    fl7::gui::ThemeManager _gui_theme_manager;
     /** 9-slicing demo chrome atlas (see assets/gfx/chrome.ppm, backed by _gui_chrome_texture_id): frame chrome on the left half, button chrome on the right half. */
     fl7::gui::NineSliceChrome _gui_frame_chrome;
     fl7::gui::NineSliceChrome _gui_button_chrome;

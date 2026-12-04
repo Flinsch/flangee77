@@ -4,6 +4,7 @@
     #include <FaceLabs/fonts/TextLayout.h>
     #include <FaceLabs/fonts/render/Markup.h>
 
+    #include <FaceLabs/gui/ConfigBinding.h>
     #include <FaceLabs/gui/faces/Button.h>
     #include <FaceLabs/gui/faces/CheckBox.h>
     #include <FaceLabs/gui/faces/DropDown.h>
@@ -18,6 +19,10 @@
     #include <FaceLabs/gui/layout/BoxLayout.h>
     #include <FaceLabs/gui/layout/DefaultLayout.h>
     #include <FaceLabs/gui/layout/GridLayout.h>
+
+#include <DataLabs/config/Binder.h>
+#include <DataLabs/config/yaml.h>
+#include <DataLabs/yaml/YamlReader.h>
 
 #include <XiaoLabs/graphics.h>
     #include <XiaoLabs/graphics/images/codecs/targa/Reader.h>
@@ -329,75 +334,36 @@ namespace helloworld {
         _gui_renderer = std::make_unique<fl7::gui::render::DefaultRenderer>(_bitmap_renderer.get());
         _gui_shell = std::make_unique<fl7::gui::Shell>(_gui_renderer.get());
 
-        _gui_theme.get_default_level().font = _font.get();
-        // Demo default: a small, uniform inset for every themed element's own
-        // text content (see Style::padding), just to have something actually
-        // using it visually, rather than every face still reporting {0, 0, 0, 0}.
-        _gui_theme.get_default_level().padding = fl7::gui::Padding(3.0f);
-        _gui_theme.get_level(u8"frame").chrome = &_gui_frame_chrome;
+        // Loads the actual theme from assets/gui/theme.yaml instead of building it
+        // up by hand in C++: chrome_name/font_name in there resolve against these
+        // registries, which only ever hold the few chrome/font assets this demo
+        // actually loaded above (see _gui_frame_chrome/_gui_button_chrome/_font);
+        // loading the underlying texture/font files themselves stays in C++, that
+        // part is outside dl7::config's scope.
+        fl7::gui::FontRegistry gui_font_registry;
+        gui_font_registry.register_entry(u8"default", _font.get());
 
-        auto& gui_button_level = _gui_theme.get_level(u8"button");
-        gui_button_level.chrome = &_gui_button_chrome;
+        fl7::gui::ChromeRegistry gui_chrome_registry;
+        gui_chrome_registry.register_entry(u8"frame_chrome", &_gui_frame_chrome);
+        gui_chrome_registry.register_entry(u8"button_chrome", &_gui_button_chrome);
 
-        // Demo hover/pressed feedback: no dedicated chrome art for these states yet,
-        // so just tint the button's text color instead, proving the state cascade
-        // without needing new assets.
-        gui_button_level.hovered = fl7::gui::ThemeOverlay{};
-        gui_button_level.hovered->text_style = fl7::gui::Style{}.text_style;
-        gui_button_level.hovered->text_style->text_color = {1.0f, 0.85f, 0.3f, 1.0f};
+        cl7::io::File gui_theme_file(cl7::platform::filesystem::get_working_directory() + u8"assets/gui/theme.yaml");
+        cl7::io::Utf8Reader gui_theme_utf8_reader(&gui_theme_file);
+        const cl7::u8string gui_theme_yaml_source = gui_theme_utf8_reader.read_all();
 
-        gui_button_level.pressed = fl7::gui::ThemeOverlay{};
-        gui_button_level.pressed->text_style = fl7::gui::Style{}.text_style;
-        gui_button_level.pressed->text_style->text_color = {1.0f, 0.4f, 0.4f, 1.0f};
+        dl7::yaml::YamlReader gui_theme_yaml_reader;
+        const auto gui_theme_yaml = gui_theme_yaml_reader.parse(gui_theme_yaml_source);
+        gui_theme_yaml_reader.get_diagnostics().try_log_all();
 
-        // Demo "checked" feedback: no dedicated checkbox/radio button chrome art
-        // yet either, so these stay flat-colored boxes, just switching fill color
-        // when checked.
-        auto& gui_checkbox_level = _gui_theme.get_level(u8"checkbox");
-        gui_checkbox_level.checked = fl7::gui::ThemeOverlay{};
-        gui_checkbox_level.checked->background_color = {0.3f, 0.75f, 0.35f, 1.0f};
+        dl7::config::Binder gui_theme_binder;
+        fl7::gui::ThemeConfig gui_theme_config;
+        gui_theme_binder.load(dl7::config::from_yaml(gui_theme_yaml), gui_theme_config);
+        gui_theme_binder.get_diagnostics().try_log_all();
 
-        auto& gui_radio_button_level = _gui_theme.get_level(u8"radio_button");
-        gui_radio_button_level.checked = fl7::gui::ThemeOverlay{};
-        gui_radio_button_level.checked->background_color = {0.85f, 0.55f, 0.2f, 1.0f};
+        fl7::gui::Theme& gui_theme = _gui_theme_manager.load_theme(u8"default", gui_theme_config, gui_font_registry, gui_chrome_registry);
+        _gui_theme_manager.get_diagnostics().try_log_all();
 
-        // Demo focus feedback: no dedicated text field chrome art either, so a
-        // slightly lighter fill is all that marks the focused one out.
-        auto& gui_text_field_level = _gui_theme.get_level(u8"text_field");
-        gui_text_field_level.background_color = {0.15f, 0.15f, 0.15f, 1.0f};
-        gui_text_field_level.focused = fl7::gui::ThemeOverlay{};
-        gui_text_field_level.focused->background_color = {0.25f, 0.25f, 0.3f, 1.0f};
-
-        // Demo hover feedback for the slider's handle: same "no dedicated chrome
-        // art yet" story, so a brighter fill is all that marks a hovered handle.
-        auto& gui_slider_level = _gui_theme.get_level(u8"slider");
-        gui_slider_level.background_color = {0.15f, 0.15f, 0.15f, 1.0f};
-
-        auto& gui_slider_handle_level = _gui_theme.get_level(u8"slider_handle");
-        gui_slider_handle_level.background_color = {0.3f, 0.6f, 0.9f, 1.0f};
-        gui_slider_handle_level.hovered = fl7::gui::ThemeOverlay{};
-        gui_slider_handle_level.hovered->background_color = {0.45f, 0.7f, 1.0f, 1.0f};
-
-        // ScrollBar itself has no visual role of its own: it's a plain Compound
-        // of a Slider (picking up the "slider"/"slider_handle" roles above) and
-        // two ordinary Buttons (picking up the "button" role set up further up),
-        // nothing extra to theme here.
-
-        auto& gui_scroll_panel_level = _gui_theme.get_level(u8"scroll_panel");
-        gui_scroll_panel_level.background_color = {0.4f, 0.4f, 0.5f, 1.0f};
-
-        // ListBox demo: same "flat background, solid color on checked" story as
-        // CheckBox/RadioButton above, just themed separately from a plain
-        // ScrollPanel's chrome (list_box) and with the selected row highlighted
-        // (list_box_row, checked).
-        auto& gui_list_box_level = _gui_theme.get_level(u8"list_box");
-        gui_list_box_level.background_color = {0.3f, 0.35f, 0.4f, 1.0f};
-
-        auto& gui_list_box_row_level = _gui_theme.get_level(u8"list_box_row");
-        gui_list_box_row_level.checked = fl7::gui::ThemeOverlay{};
-        gui_list_box_row_level.checked->background_color = {0.3f, 0.5f, 0.75f, 1.0f};
-
-        _gui_shell->set_theme(&_gui_theme);
+        _gui_shell->set_theme(&gui_theme);
 
         auto& frame = _gui_shell->add_face<fl7::gui::faces::Frame>(U"Demo Frame");
         frame.set_position({600.0f, 210.0f});

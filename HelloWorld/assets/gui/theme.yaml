@@ -1,0 +1,72 @@
+# Demo GUI theme, loaded via fl7::gui::ThemeManager/ThemeLoader (see MyApp.cpp).
+# chrome_name/font_name reference entries registered in the ChromeRegistry/
+# FontRegistry at load time (the chrome/font assets themselves are still set
+# up in C++, since loading texture/font files is outside dl7::config's scope).
+
+default_level:
+  font_name: default
+  # A small, uniform inset for every themed element's own text content (see
+  # Style::padding), just to have something actually using it visually.
+  padding: 3
+
+levels:
+  frame:
+    chrome_name: frame_chrome
+
+  button:
+    chrome_name: button_chrome
+    # Demo hover/pressed feedback: no dedicated chrome art for these states
+    # yet, so just tint the button's text color instead, proving the state
+    # cascade without needing new assets.
+    hovered:
+      text_style:
+        text_color: "#ffd94dff"
+    pressed:
+      text_style:
+        text_color: "#ff6666ff"
+
+  # Demo "checked" feedback: no dedicated checkbox/radio button chrome art yet
+  # either, so these stay flat-colored boxes, just switching fill color when
+  # checked.
+  checkbox:
+    checked:
+      background_color: "#4dbf59ff"
+
+  radio_button:
+    checked:
+      background_color: "#d98c33ff"
+
+  # Demo focus feedback: no dedicated text field chrome art either, so a
+  # slightly lighter fill is all that marks the focused one out.
+  text_field:
+    background_color: "#262626ff"
+    focused:
+      background_color: "#40404dff"
+
+  # Demo hover feedback for the slider's handle: same "no dedicated chrome
+  # art yet" story, so a brighter fill is all that marks a hovered handle.
+  slider:
+    background_color: "#262626ff"
+
+  slider_handle:
+    background_color: "#4d99e6ff"
+    hovered:
+      background_color: "#73b3ffff"
+
+  # ScrollBar itself has no visual role of its own: it's a plain Compound of a
+  # Slider (picking up the slider/slider_handle levels above) and two ordinary
+  # Buttons (picking up the button level above), nothing extra to theme here.
+
+  scroll_panel:
+    background_color: "#666680ff"
+
+  # ListBox demo: same "flat background, solid color on checked" story as
+  # CheckBox/RadioButton above, just themed separately from a plain
+  # ScrollPanel's chrome (list_box) and with the selected row highlighted
+  # (list_box_row, checked).
+  list_box:
+    background_color: "#4d5966ff"
+
+  list_box_row:
+    checked:
+      background_color: "#4d80bfff"
