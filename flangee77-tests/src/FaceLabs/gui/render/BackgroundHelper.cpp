@@ -84,10 +84,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  render:  BackgroundHelper:  a chrome with ins
     chrome.uv_min = {0.0f, 0.0f};
     chrome.uv_max = {1.0f, 1.0f};
     chrome.sprite_size = {20.0f, 20.0f};
-    chrome.inset_left = 4.0f;
-    chrome.inset_top = 4.0f;
-    chrome.inset_right = 6.0f;
-    chrome.inset_bottom = 8.0f;
+    chrome.inset = fl7::gui::Padding(4.0f, 4.0f, 6.0f, 8.0f);
 
     fl7::gui::Style style;
     style.chrome = &chrome;

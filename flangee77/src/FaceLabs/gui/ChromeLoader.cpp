@@ -26,10 +26,7 @@ namespace fl7::gui {
         _overlay_field(target.uv_min, config.uv_min);
         _overlay_field(target.uv_max, config.uv_max);
         _overlay_field(target.sprite_size, config.sprite_size);
-        _overlay_field(target.inset_left, config.inset_left);
-        _overlay_field(target.inset_top, config.inset_top);
-        _overlay_field(target.inset_right, config.inset_right);
-        _overlay_field(target.inset_bottom, config.inset_bottom);
+        _overlay_field(target.inset, config.inset);
     }
 
 

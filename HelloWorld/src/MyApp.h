@@ -13,8 +13,8 @@
 #include <FaceLabs/fonts/render/MsdfRenderer.h>
 #include <FaceLabs/fonts/render/TestRenderer.h>
 
+#include <FaceLabs/gui/ChromeManager.h>
 #include <FaceLabs/gui/Image.h>
-#include <FaceLabs/gui/NineSliceChrome.h>
 #include <FaceLabs/gui/RadioGroup.h>
 #include <FaceLabs/gui/Shell.h>
 #include <FaceLabs/gui/ThemeManager.h>
@@ -129,11 +129,10 @@ private:
     fl7::gui::RadioGroup _gui_radio_group;
     /** Loaded from assets/gui/theme.yaml (see _post_init_impl()), not built up by hand. */
     fl7::gui::ThemeManager _gui_theme_manager;
-    /** 9-slicing demo chrome atlas (see assets/gfx/chrome.ppm, backed by _gui_chrome_texture_id): frame chrome on the left half, button chrome on the right half. */
-    fl7::gui::NineSliceChrome _gui_frame_chrome;
-    fl7::gui::NineSliceChrome _gui_button_chrome;
+    /** Loaded from assets/gui/chrome.yaml (see _post_init_impl()), not built up by hand. */
+    fl7::gui::ChromeManager _gui_chrome_manager;
 
-    /** Backs _gui_frame_chrome/_gui_button_chrome (see NineSliceChrome). */
+    /** 9-slicing demo chrome atlas (see assets/gfx/chrome.ppm): backs every chrome _gui_chrome_manager loads. */
     xl7::graphics::textures::Texture::Id _gui_chrome_texture_id;
 
     /** Demo PictureBox image (reuses the dummy texture already loaded for the spinning quad above, backed by _texture_id). */

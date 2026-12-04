@@ -1,0 +1,21 @@
+# Demo chrome atlas (see assets/gfx/chrome.ppm): two 32x32 raised-bevel
+# sprites side by side, 8px border each, frame chrome on the left half,
+# button chrome on the right half. texture_name references the
+# TextureRegistry entry MyApp.cpp registers for the already-loaded chrome
+# texture (loading the texture file itself stays in C++, outside
+# dl7::config's scope); loaded via fl7::gui::ChromeManager/ChromeLoader.
+
+chromes:
+  frame_chrome:
+    texture_name: chrome_atlas
+    uv_min: 0
+    uv_max: {x: 0.5, y: 1.0}
+    sprite_size: 32
+    inset: 8
+
+  button_chrome:
+    texture_name: chrome_atlas
+    uv_min: {x: 0.5, y: 0.0}
+    uv_max: 1
+    sprite_size: 32
+    inset: 8

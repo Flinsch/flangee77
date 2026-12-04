@@ -53,10 +53,7 @@ namespace dl7::config {
             field(u8"uv_min", &fl7::gui::NineSliceChromeConfig::uv_min),
             field(u8"uv_max", &fl7::gui::NineSliceChromeConfig::uv_max),
             field(u8"sprite_size", &fl7::gui::NineSliceChromeConfig::sprite_size),
-            field(u8"inset_left", &fl7::gui::NineSliceChromeConfig::inset_left),
-            field(u8"inset_top", &fl7::gui::NineSliceChromeConfig::inset_top),
-            field(u8"inset_right", &fl7::gui::NineSliceChromeConfig::inset_right),
-            field(u8"inset_bottom", &fl7::gui::NineSliceChromeConfig::inset_bottom));
+            field(u8"inset", &fl7::gui::NineSliceChromeConfig::inset));
     };
 
     template <>

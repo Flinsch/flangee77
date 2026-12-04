@@ -19,7 +19,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeLoader:  load() resolves texture_name v
     config.uv_min = ml7::Vector2f{0.0f, 0.0f};
     config.uv_max = ml7::Vector2f{0.5f, 0.5f};
     config.sprite_size = ml7::Vector2f{32.0f, 32.0f};
-    config.inset_left = config.inset_top = config.inset_right = config.inset_bottom = 8.0f;
+    config.inset = fl7::gui::Padding(8.0f);
 
     fl7::gui::NineSliceChrome chrome{};
     fl7::gui::ChromeLoader loader;
@@ -29,7 +29,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeLoader:  load() resolves texture_name v
     TESTLABS_CHECK( chrome.texture_id == texture_id );
     TESTLABS_CHECK_EQ( chrome.uv_max.x, 0.5f );
     TESTLABS_CHECK_EQ( chrome.sprite_size.x, 32.0f );
-    TESTLABS_CHECK_EQ( chrome.inset_left, 8.0f );
+    TESTLABS_CHECK_EQ( chrome.inset.left, 8.0f );
 }
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeLoader:  load() leaves a field the configuration doesn't mention untouched, overlaying on top of whatever a chrome already has" )
@@ -37,17 +37,18 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeLoader:  load() leaves a field the conf
     fl7::gui::TextureRegistry texture_registry;
 
     fl7::gui::NineSliceChrome chrome{};
-    chrome.inset_left = 5.0f;
+    chrome.inset = fl7::gui::Padding(5.0f);
+    chrome.sprite_size = ml7::Vector2f{10.0f, 10.0f};
 
     fl7::gui::NineSliceChromeConfig config;
-    config.inset_right = 3.0f;
+    config.inset = fl7::gui::Padding(3.0f);
 
     fl7::gui::ChromeLoader loader;
     loader.load( config, texture_registry, chrome );
 
     TESTLABS_CHECK_EQ( loader.get_diagnostics().get_count(), 0 );
-    TESTLABS_CHECK_EQ( chrome.inset_left, 5.0f ); // kept
-    TESTLABS_CHECK_EQ( chrome.inset_right, 3.0f ); // overlaid
+    TESTLABS_CHECK_EQ( chrome.sprite_size.x, 10.0f ); // kept, not mentioned by config
+    TESTLABS_CHECK_EQ( chrome.inset.left, 3.0f ); // overlaid
 }
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeLoader:  load() reports an unknown texture name as a warning and leaves texture_id untouched" )

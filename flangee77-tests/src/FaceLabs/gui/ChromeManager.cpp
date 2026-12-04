@@ -20,12 +20,12 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  get_chrome() creates an initi
 TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  get_chrome() works just as well for a chrome built up entirely in C++, never going through load_chrome() at all" )
 {
     fl7::gui::ChromeManager manager;
-    manager.get_chrome( u8"custom" ).inset_left = 4.0f;
+    manager.get_chrome( u8"custom" ).inset.left = 4.0f;
 
     fl7::gui::NineSliceChrome* chrome = manager.find_chrome( u8"custom" );
     TESTLABS_CHECK( chrome != nullptr );
     if ( chrome != nullptr )
-        TESTLABS_CHECK_EQ( chrome->inset_left, 4.0f );
+        TESTLABS_CHECK_EQ( chrome->inset.left, 4.0f );
 }
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  find_chrome() returns nullptr for an unknown name, without creating one" )
@@ -51,13 +51,13 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  load_chrome() creates the chr
 
     fl7::gui::NineSliceChromeConfig config;
     config.texture_name = u8"atlas";
-    config.inset_left = 8.0f;
+    config.inset = fl7::gui::Padding(8.0f);
     fl7::gui::NineSliceChrome& chrome = manager.load_chrome( u8"frame", config, texture_registry );
 
     TESTLABS_CHECK_EQ( manager.get_diagnostics().get_count(), 0 );
     TESTLABS_CHECK( manager.find_chrome( u8"frame" ) == &chrome );
     TESTLABS_CHECK( chrome.texture_id == texture_id );
-    TESTLABS_CHECK_EQ( chrome.inset_left, 8.0f );
+    TESTLABS_CHECK_EQ( chrome.inset.left, 8.0f );
 }
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  load_chrome() called again overlays the same (already loaded) chrome in place, leaving a field it doesn't mention untouched" )
@@ -66,18 +66,18 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  load_chrome() called again ov
     fl7::gui::TextureRegistry texture_registry;
 
     fl7::gui::NineSliceChromeConfig first_config;
-    first_config.inset_left = 3.0f;
-    first_config.inset_top = 4.0f;
+    first_config.sprite_size = ml7::Vector2f{16.0f, 16.0f};
+    first_config.inset = fl7::gui::Padding(4.0f);
     fl7::gui::NineSliceChrome& first = manager.load_chrome( u8"frame", first_config, texture_registry );
 
     fl7::gui::NineSliceChromeConfig second_config;
-    second_config.inset_top = 6.0f;
+    second_config.inset = fl7::gui::Padding(6.0f);
     fl7::gui::NineSliceChrome& second = manager.load_chrome( u8"frame", second_config, texture_registry );
 
     TESTLABS_CHECK( &first == &second ); // the same instance, reloaded in place
 
-    TESTLABS_CHECK_EQ( second.inset_left, 3.0f ); // kept
-    TESTLABS_CHECK_EQ( second.inset_top, 6.0f ); // overlaid
+    TESTLABS_CHECK_EQ( second.sprite_size.x, 16.0f ); // kept
+    TESTLABS_CHECK_EQ( second.inset.left, 6.0f ); // overlaid
 }
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  get_diagnostics() reflects the most recent load_chrome() call" )

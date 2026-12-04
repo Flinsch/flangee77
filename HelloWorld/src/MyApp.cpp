@@ -317,19 +317,31 @@ namespace helloworld {
 
         const auto gui_chrome_texture_id = xl7::resources::id_cast<xl7::graphics::textures::Texture2D::Id>(_gui_chrome_texture_id);
 
-        _gui_frame_chrome.texture_id = gui_chrome_texture_id;
-        _gui_frame_chrome.uv_min = {0.0f, 0.0f};
-        _gui_frame_chrome.uv_max = {0.5f, 1.0f};
-        _gui_frame_chrome.sprite_size = {32.0f, 32.0f};
-        _gui_frame_chrome.inset_left = _gui_frame_chrome.inset_right = 8.0f;
-        _gui_frame_chrome.inset_top = _gui_frame_chrome.inset_bottom = 8.0f;
+        // Loads the frame/button chrome sprites from assets/gui/chrome.yaml instead
+        // of building them up by hand in C++: texture_name in there resolves against
+        // this registry, which only ever holds the one chrome texture this demo
+        // actually loaded above.
+        fl7::gui::TextureRegistry gui_texture_registry;
+        gui_texture_registry.register_entry(u8"chrome_atlas", gui_chrome_texture_id);
 
-        _gui_button_chrome.texture_id = gui_chrome_texture_id;
-        _gui_button_chrome.uv_min = {0.5f, 0.0f};
-        _gui_button_chrome.uv_max = {1.0f, 1.0f};
-        _gui_button_chrome.sprite_size = {32.0f, 32.0f};
-        _gui_button_chrome.inset_left = _gui_button_chrome.inset_right = 8.0f;
-        _gui_button_chrome.inset_top = _gui_button_chrome.inset_bottom = 8.0f;
+        cl7::io::File gui_chrome_file(cl7::platform::filesystem::get_working_directory() + u8"assets/gui/chrome.yaml");
+        cl7::io::Utf8Reader gui_chrome_utf8_reader(&gui_chrome_file);
+        const cl7::u8string gui_chrome_yaml_source = gui_chrome_utf8_reader.read_all();
+
+        dl7::yaml::YamlReader gui_chrome_yaml_reader;
+        const auto gui_chrome_yaml = gui_chrome_yaml_reader.parse(gui_chrome_yaml_source);
+        gui_chrome_yaml_reader.get_diagnostics().try_log_all();
+
+        dl7::config::Binder gui_chrome_binder;
+        fl7::gui::ChromeSetConfig gui_chrome_set_config;
+        gui_chrome_binder.load(dl7::config::from_yaml(gui_chrome_yaml), gui_chrome_set_config);
+        gui_chrome_binder.get_diagnostics().try_log_all();
+
+        for (const auto& [name, chrome_config] : gui_chrome_set_config.chromes)
+        {
+            _gui_chrome_manager.load_chrome(name, chrome_config, gui_texture_registry);
+            _gui_chrome_manager.get_diagnostics().try_log_all();
+        }
 
         _gui_renderer = std::make_unique<fl7::gui::render::DefaultRenderer>(_bitmap_renderer.get());
         _gui_shell = std::make_unique<fl7::gui::Shell>(_gui_renderer.get());
@@ -337,15 +349,13 @@ namespace helloworld {
         // Loads the actual theme from assets/gui/theme.yaml instead of building it
         // up by hand in C++: chrome_name/font_name in there resolve against these
         // registries, which only ever hold the few chrome/font assets this demo
-        // actually loaded above (see _gui_frame_chrome/_gui_button_chrome/_font);
-        // loading the underlying texture/font files themselves stays in C++, that
-        // part is outside dl7::config's scope.
+        // actually loaded above (see _gui_chrome_manager/_font).
         fl7::gui::FontRegistry gui_font_registry;
         gui_font_registry.register_entry(u8"default", _font.get());
 
         fl7::gui::ChromeRegistry gui_chrome_registry;
-        gui_chrome_registry.register_entry(u8"frame_chrome", &_gui_frame_chrome);
-        gui_chrome_registry.register_entry(u8"button_chrome", &_gui_button_chrome);
+        gui_chrome_registry.register_entry(u8"frame_chrome", _gui_chrome_manager.find_chrome(u8"frame_chrome"));
+        gui_chrome_registry.register_entry(u8"button_chrome", _gui_chrome_manager.find_chrome(u8"button_chrome"));
 
         cl7::io::File gui_theme_file(cl7::platform::filesystem::get_working_directory() + u8"assets/gui/theme.yaml");
         cl7::io::Utf8Reader gui_theme_utf8_reader(&gui_theme_file);

@@ -1,5 +1,8 @@
 #ifndef FL7_GUI_NINESLICECHROME_H
 #define FL7_GUI_NINESLICECHROME_H
+
+#include "./Padding.h"
+
 #include <XiaoLabs/graphics/textures/Texture2D.h>
 
 #include <MathLabs/Vector2.h>
@@ -36,14 +39,8 @@ struct NineSliceChrome
      */
     ml7::Vector2f sprite_size{0.0f, 0.0f};
 
-    /** The left inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. */
-    float inset_left = 0.0f;
-    /** The top inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. */
-    float inset_top = 0.0f;
-    /** The right inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. */
-    float inset_right = 0.0f;
-    /** The bottom inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. */
-    float inset_bottom = 0.0f;
+    /** The inset (in the sprite's own pixel space) that carves the sprite into a 3x3 grid. */
+    Padding inset;
 
 }; // struct NineSliceChrome
 

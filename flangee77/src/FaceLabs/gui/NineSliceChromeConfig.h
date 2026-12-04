@@ -1,6 +1,8 @@
 #ifndef FL7_GUI_NINESLICECHROMECONFIG_H
 #define FL7_GUI_NINESLICECHROMECONFIG_H
 
+#include "./Padding.h"
+
 #include <MathLabs/Vector2.h>
 
 #include <CoreLabs/string.h>
@@ -29,10 +31,7 @@ struct NineSliceChromeConfig
     std::optional<ml7::Vector2f> uv_max;
     std::optional<ml7::Vector2f> sprite_size;
 
-    std::optional<float> inset_left;
-    std::optional<float> inset_top;
-    std::optional<float> inset_right;
-    std::optional<float> inset_bottom;
+    std::optional<Padding> inset;
 
 }; // struct NineSliceChromeConfig
 
