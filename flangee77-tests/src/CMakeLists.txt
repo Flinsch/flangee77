@@ -57,6 +57,8 @@ target_sources(flangee77-tests
     FaceLabs/fonts/raster/scratch_inspect.cpp
     FaceLabs/fonts/render/Markup.cpp
 
+    FaceLabs/gui/ChromeLoader.cpp
+    FaceLabs/gui/ChromeManager.cpp
     FaceLabs/gui/ConfigBinding.cpp
     FaceLabs/gui/Container.cpp
     FaceLabs/gui/Face.cpp

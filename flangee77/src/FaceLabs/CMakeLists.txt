@@ -31,6 +31,8 @@ target_sources(flangee77
     fonts/render/SdfRenderer.cpp
     fonts/render/TestRenderer.cpp
 
+    gui/ChromeLoader.cpp
+    gui/ChromeManager.cpp
     gui/Collection.cpp
     gui/Container.cpp
     gui/Face.cpp
