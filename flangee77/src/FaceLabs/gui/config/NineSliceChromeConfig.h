@@ -1,7 +1,7 @@
-#ifndef FL7_GUI_NINESLICECHROMECONFIG_H
-#define FL7_GUI_NINESLICECHROMECONFIG_H
+#ifndef FL7_GUI_CONFIG_NINESLICECHROMECONFIG_H
+#define FL7_GUI_CONFIG_NINESLICECHROMECONFIG_H
 
-#include "./Padding.h"
+#include "../Padding.h"
 
 #include <MathLabs/Vector2.h>
 
@@ -12,7 +12,7 @@
 
 
 
-namespace fl7::gui {
+namespace fl7::gui::config {
 
 
 
@@ -51,6 +51,6 @@ struct ChromeSetConfig
 
 
 
-} // namespace fl7::gui
+} // namespace fl7::gui::config
 
-#endif // FL7_GUI_NINESLICECHROMECONFIG_H
+#endif // FL7_GUI_CONFIG_NINESLICECHROMECONFIG_H

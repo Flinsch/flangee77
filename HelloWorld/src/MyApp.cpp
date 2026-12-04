@@ -321,7 +321,7 @@ namespace helloworld {
         // of building them up by hand in C++: texture_name in there resolves against
         // this registry, which only ever holds the one chrome texture this demo
         // actually loaded above.
-        fl7::gui::TextureRegistry gui_texture_registry;
+        fl7::gui::config::TextureRegistry gui_texture_registry;
         gui_texture_registry.register_entry(u8"chrome_atlas", gui_chrome_texture_id);
 
         cl7::io::File gui_chrome_file(cl7::platform::filesystem::get_working_directory() + u8"assets/gui/chrome.yaml");
@@ -333,7 +333,7 @@ namespace helloworld {
         gui_chrome_yaml_reader.get_diagnostics().try_log_all();
 
         dl7::config::Binder gui_chrome_binder;
-        fl7::gui::ChromeSetConfig gui_chrome_set_config;
+        fl7::gui::config::ChromeSetConfig gui_chrome_set_config;
         gui_chrome_binder.load(dl7::config::from_yaml(gui_chrome_yaml), gui_chrome_set_config);
         gui_chrome_binder.get_diagnostics().try_log_all();
 
@@ -350,10 +350,10 @@ namespace helloworld {
         // up by hand in C++: chrome_name/font_name in there resolve against these
         // registries, which only ever hold the few chrome/font assets this demo
         // actually loaded above (see _gui_chrome_manager/_font).
-        fl7::gui::FontRegistry gui_font_registry;
+        fl7::gui::config::FontRegistry gui_font_registry;
         gui_font_registry.register_entry(u8"default", _font.get());
 
-        fl7::gui::ChromeRegistry gui_chrome_registry;
+        fl7::gui::config::ChromeRegistry gui_chrome_registry;
         gui_chrome_registry.register_entry(u8"frame_chrome", _gui_chrome_manager.find_chrome(u8"frame_chrome"));
         gui_chrome_registry.register_entry(u8"button_chrome", _gui_chrome_manager.find_chrome(u8"button_chrome"));
 
@@ -366,7 +366,7 @@ namespace helloworld {
         gui_theme_yaml_reader.get_diagnostics().try_log_all();
 
         dl7::config::Binder gui_theme_binder;
-        fl7::gui::ThemeConfig gui_theme_config;
+        fl7::gui::config::ThemeConfig gui_theme_config;
         gui_theme_binder.load(dl7::config::from_yaml(gui_theme_yaml), gui_theme_config);
         gui_theme_binder.get_diagnostics().try_log_all();
 

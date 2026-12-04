@@ -44,12 +44,12 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  load_chrome() creates the chr
     const xl7::graphics::textures::Texture2D::Id texture_id( 7, 1 );
 
     fl7::gui::ChromeManager manager;
-    fl7::gui::TextureRegistry texture_registry;
+    fl7::gui::config::TextureRegistry texture_registry;
     texture_registry.register_entry( u8"atlas", texture_id );
 
     TESTLABS_CHECK( manager.find_chrome( u8"frame" ) == nullptr );
 
-    fl7::gui::NineSliceChromeConfig config;
+    fl7::gui::config::NineSliceChromeConfig config;
     config.texture_name = u8"atlas";
     config.inset = fl7::gui::Padding(8.0f);
     fl7::gui::NineSliceChrome& chrome = manager.load_chrome( u8"frame", config, texture_registry );
@@ -63,14 +63,14 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  load_chrome() creates the chr
 TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  load_chrome() called again overlays the same (already loaded) chrome in place, leaving a field it doesn't mention untouched" )
 {
     fl7::gui::ChromeManager manager;
-    fl7::gui::TextureRegistry texture_registry;
+    fl7::gui::config::TextureRegistry texture_registry;
 
-    fl7::gui::NineSliceChromeConfig first_config;
+    fl7::gui::config::NineSliceChromeConfig first_config;
     first_config.sprite_size = ml7::Vector2f{16.0f, 16.0f};
     first_config.inset = fl7::gui::Padding(4.0f);
     fl7::gui::NineSliceChrome& first = manager.load_chrome( u8"frame", first_config, texture_registry );
 
-    fl7::gui::NineSliceChromeConfig second_config;
+    fl7::gui::config::NineSliceChromeConfig second_config;
     second_config.inset = fl7::gui::Padding(6.0f);
     fl7::gui::NineSliceChrome& second = manager.load_chrome( u8"frame", second_config, texture_registry );
 
@@ -83,9 +83,9 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  load_chrome() called again ov
 TESTLABS_CASE( u8"FaceLabs:  gui:  ChromeManager:  get_diagnostics() reflects the most recent load_chrome() call" )
 {
     fl7::gui::ChromeManager manager;
-    fl7::gui::TextureRegistry texture_registry;
+    fl7::gui::config::TextureRegistry texture_registry;
 
-    fl7::gui::NineSliceChromeConfig config;
+    fl7::gui::config::NineSliceChromeConfig config;
     config.texture_name = u8"unknown_texture";
     manager.load_chrome( u8"frame", config, texture_registry );
 

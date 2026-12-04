@@ -55,12 +55,12 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ThemeManager:  load_theme() creates the theme
     const xl7::graphics::Color background_color{1.0f, 0.0f, 0.0f, 1.0f};
 
     fl7::gui::ThemeManager manager;
-    fl7::gui::FontRegistry font_registry;
-    fl7::gui::ChromeRegistry chrome_registry;
+    fl7::gui::config::FontRegistry font_registry;
+    fl7::gui::config::ChromeRegistry chrome_registry;
 
     TESTLABS_CHECK( manager.find_theme( u8"dark" ) == nullptr );
 
-    fl7::gui::ThemeConfig config;
+    fl7::gui::config::ThemeConfig config;
     config.default_level.background_color = background_color;
     fl7::gui::Theme& theme = manager.load_theme( u8"dark", config, font_registry, chrome_registry );
 
@@ -77,15 +77,15 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ThemeManager:  load_theme() called again over
     const xl7::graphics::Color background_color{0.0f, 1.0f, 0.0f, 1.0f};
 
     fl7::gui::ThemeManager manager;
-    fl7::gui::FontRegistry font_registry;
-    fl7::gui::ChromeRegistry chrome_registry;
+    fl7::gui::config::FontRegistry font_registry;
+    fl7::gui::config::ChromeRegistry chrome_registry;
 
-    fl7::gui::ThemeConfig first_config;
+    fl7::gui::config::ThemeConfig first_config;
     first_config.default_level.background_color = background_color;
     first_config.default_level.border_width = 3.0f;
     fl7::gui::Theme& first = manager.load_theme( u8"dark", first_config, font_registry, chrome_registry );
 
-    fl7::gui::ThemeConfig second_config;
+    fl7::gui::config::ThemeConfig second_config;
     second_config.default_level.border_width = 5.0f;
     fl7::gui::Theme& second = manager.load_theme( u8"dark", second_config, font_registry, chrome_registry );
 
@@ -103,10 +103,10 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ThemeManager:  load_theme() called again over
 TESTLABS_CASE( u8"FaceLabs:  gui:  ThemeManager:  get_diagnostics() reflects the most recent load_theme() call" )
 {
     fl7::gui::ThemeManager manager;
-    fl7::gui::FontRegistry font_registry;
-    fl7::gui::ChromeRegistry chrome_registry;
+    fl7::gui::config::FontRegistry font_registry;
+    fl7::gui::config::ChromeRegistry chrome_registry;
 
-    fl7::gui::ThemeConfig config;
+    fl7::gui::config::ThemeConfig config;
     config.default_level.chrome_name = u8"unknown_chrome";
     manager.load_theme( u8"dark", config, font_registry, chrome_registry );
 

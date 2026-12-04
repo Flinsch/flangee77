@@ -1,7 +1,7 @@
-#ifndef FL7_GUI_THEMECONFIG_H
-#define FL7_GUI_THEMECONFIG_H
+#ifndef FL7_GUI_CONFIG_THEMECONFIG_H
+#define FL7_GUI_CONFIG_THEMECONFIG_H
 
-#include "./Padding.h"
+#include "../Padding.h"
 
 #include <FaceLabs/fonts/TextStyle.h>
 
@@ -14,7 +14,7 @@
 
 
 
-namespace fl7::gui {
+namespace fl7::gui::config {
 
 
 
@@ -77,6 +77,6 @@ struct ThemeConfig
 
 
 
-} // namespace fl7::gui
+} // namespace fl7::gui::config
 
-#endif // FL7_GUI_THEMECONFIG_H
+#endif // FL7_GUI_CONFIG_THEMECONFIG_H

@@ -1,9 +1,9 @@
 #ifndef FL7_GUI_CHROMEMANAGER_H
 #define FL7_GUI_CHROMEMANAGER_H
 
-#include "./ChromeLoader.h"
 #include "./NineSliceChrome.h"
-#include "./NineSliceChromeConfig.h"
+#include "./config/ChromeLoader.h"
+#include "./config/NineSliceChromeConfig.h"
 
 #include <CoreLabs/string.h>
 
@@ -17,14 +17,14 @@ namespace fl7::gui {
 
 /**
  * Owns a named collection of `NineSliceChrome` instances, the owning counterpart to
- * `ChromeRegistry`: a `ChromeRegistry` only ever holds non-owning pointers, so
- * something still has to actually own the chromes it points to, at a stable address
- * (a face's `Style`, or a `Theme`'s own level, keeps a raw `const NineSliceChrome*`
- * around for as long as it's in use).
+ * `config::ChromeRegistry`: a `config::ChromeRegistry` only ever holds non-owning
+ * pointers, so something still has to actually own the chromes it points to, at a
+ * stable address (a face's `Style`, or a `Theme`'s own level, keeps a raw
+ * `const NineSliceChrome*` around for as long as it's in use).
  *
- * Deliberately doesn't own a `TextureRegistry` of its own: which registry applies
- * is a per-`load_chrome()`-call decision (e.g., two chromes may want the same
- * `texture_name` to resolve to different textures), left to the caller.
+ * Deliberately doesn't own a `config::TextureRegistry` of its own: which registry
+ * applies is a per-`load_chrome()`-call decision (e.g., two chromes may want the
+ * same `texture_name` to resolve to different textures), left to the caller.
  *
  * `load_chrome()` is only one way to populate a chrome: `get_chrome()` works just
  * as well for one built up entirely in C++ (e.g., `manager.get_chrome(u8"custom")
@@ -65,7 +65,7 @@ public:
      * Whatever there is to complain about ends up in the diagnostics, which are
      * cleared beforehand.
      */
-    NineSliceChrome& load_chrome(cl7::u8string_view name, const NineSliceChromeConfig& config, const TextureRegistry& texture_registry);
+    NineSliceChrome& load_chrome(cl7::u8string_view name, const config::NineSliceChromeConfig& chrome_config, const config::TextureRegistry& texture_registry);
 
     /**
      * Returns the diagnostics of the most recent `load_chrome()` call.
@@ -82,7 +82,7 @@ private:
 
     std::unordered_map<cl7::u8string, NineSliceChrome, cl7::string_hash<>, std::equal_to<>> _chromes;
 
-    ChromeLoader _loader;
+    config::ChromeLoader _loader;
 
 }; // class ChromeManager
 

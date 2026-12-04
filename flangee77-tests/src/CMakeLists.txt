@@ -57,18 +57,20 @@ target_sources(flangee77-tests
     FaceLabs/fonts/raster/scratch_inspect.cpp
     FaceLabs/fonts/render/Markup.cpp
 
-    FaceLabs/gui/ChromeLoader.cpp
     FaceLabs/gui/ChromeManager.cpp
     FaceLabs/gui/ConfigBinding.cpp
     FaceLabs/gui/Container.cpp
     FaceLabs/gui/Face.cpp
-    FaceLabs/gui/NamedRegistry.cpp
     FaceLabs/gui/RadioGroup.cpp
     FaceLabs/gui/Shell.cpp
     FaceLabs/gui/Theme.cpp
     FaceLabs/gui/ThemeIntegration.cpp
-    FaceLabs/gui/ThemeLoader.cpp
     FaceLabs/gui/ThemeManager.cpp
+
+    FaceLabs/gui/config/ChromeLoader.cpp
+    FaceLabs/gui/config/NamedRegistry.cpp
+    FaceLabs/gui/config/ThemeLoader.cpp
+
     FaceLabs/gui/faces/Button.cpp
     FaceLabs/gui/faces/CheckBox.cpp
     FaceLabs/gui/faces/DropDown.cpp

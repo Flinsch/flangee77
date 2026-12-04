@@ -45,10 +45,10 @@ namespace fl7::gui {
      * Whatever there is to complain about ends up in the diagnostics, which are
      * cleared beforehand.
      */
-    NineSliceChrome& ChromeManager::load_chrome(cl7::u8string_view name, const NineSliceChromeConfig& config, const TextureRegistry& texture_registry)
+    NineSliceChrome& ChromeManager::load_chrome(cl7::u8string_view name, const config::NineSliceChromeConfig& chrome_config, const config::TextureRegistry& texture_registry)
     {
         NineSliceChrome& chrome = get_chrome(name);
-        _loader.load(config, texture_registry, chrome);
+        _loader.load(chrome_config, texture_registry, chrome);
         return chrome;
     }
 

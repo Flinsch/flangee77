@@ -2,7 +2,7 @@
 
 
 
-namespace fl7::gui {
+namespace fl7::gui::config {
 
 
 
@@ -98,4 +98,4 @@ namespace fl7::gui {
 
 
 
-} // namespace fl7::gui
+} // namespace fl7::gui::config

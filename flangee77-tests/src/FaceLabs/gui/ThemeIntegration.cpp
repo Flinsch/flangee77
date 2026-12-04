@@ -2,7 +2,7 @@
 #include <TestLabs/TestSuite.h>
 
 #include <FaceLabs/gui/ConfigBinding.h>
-#include <FaceLabs/gui/ThemeLoader.h>
+#include <FaceLabs/gui/config/ThemeLoader.h>
 
 #include <DataLabs/config/Binder.h>
 #include <DataLabs/config/yaml.h>
@@ -15,11 +15,11 @@
 // #############################################################################
 // A full theme, authored as YAML, loaded all the way through to a resolved
 // Style: YAML string -> dl7::yaml::Yaml -> dl7::config::Value (from_yaml()) ->
-// fl7::gui::ThemeConfig (Binder::load()) -> fl7::gui::Theme (ThemeLoader::load(),
-// resolving chrome_name/font_name via the registries) -> fl7::gui::Style
-// (Theme::resolve()). Exercises every layer this far at once, including the
-// `padding: 8` number shorthand, a theme-wide default a level falls through to,
-// and a pressed-state overlay.
+// fl7::gui::config::ThemeConfig (Binder::load()) -> fl7::gui::Theme
+// (config::ThemeLoader::load(), resolving chrome_name/font_name via the
+// registries) -> fl7::gui::Style (Theme::resolve()). Exercises every layer this
+// far at once, including the `padding: 8` number shorthand, a theme-wide default
+// a level falls through to, and a pressed-state overlay.
 // #############################################################################
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ThemeIntegration:  a YAML theme survives the whole pipeline down to a resolved Style" )
@@ -44,18 +44,18 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ThemeIntegration:  a YAML theme survives the 
     const auto value = dl7::config::from_yaml( yaml );
 
     dl7::config::Binder binder;
-    fl7::gui::ThemeConfig config;
+    fl7::gui::config::ThemeConfig config;
     binder.load( value, config );
     TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
 
     const fl7::gui::NineSliceChrome button_chrome{};
-    fl7::gui::FontRegistry font_registry;
-    fl7::gui::ChromeRegistry chrome_registry;
+    fl7::gui::config::FontRegistry font_registry;
+    fl7::gui::config::ChromeRegistry chrome_registry;
     font_registry.register_entry( u8"default_font", &f77_tests::fonts::get_test_font() );
     chrome_registry.register_entry( u8"button_chrome", &button_chrome );
 
     fl7::gui::Theme theme;
-    fl7::gui::ThemeLoader loader;
+    fl7::gui::config::ThemeLoader loader;
     loader.load( config, font_registry, chrome_registry, theme );
     TESTLABS_CHECK_EQ( loader.get_diagnostics().get_count(), 0 );
 

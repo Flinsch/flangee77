@@ -1,7 +1,7 @@
-#ifndef FL7_GUI_NAMEDREGISTRY_H
-#define FL7_GUI_NAMEDREGISTRY_H
+#ifndef FL7_GUI_CONFIG_NAMEDREGISTRY_H
+#define FL7_GUI_CONFIG_NAMEDREGISTRY_H
 
-#include "./NineSliceChrome.h"
+#include "../NineSliceChrome.h"
 
 #include <FaceLabs/fonts/Font.h>
 
@@ -11,7 +11,7 @@
 
 
 
-namespace fl7::gui {
+namespace fl7::gui::config {
 
 
 
@@ -66,6 +66,6 @@ using TextureRegistry = NamedRegistry<xl7::graphics::textures::Texture2D::Id>;
 
 
 
-} // namespace fl7::gui
+} // namespace fl7::gui::config
 
-#endif // FL7_GUI_NAMEDREGISTRY_H
+#endif // FL7_GUI_CONFIG_NAMEDREGISTRY_H

@@ -45,10 +45,10 @@ namespace fl7::gui {
      * Whatever there is to complain about ends up in the diagnostics, which are
      * cleared beforehand.
      */
-    Theme& ThemeManager::load_theme(cl7::u8string_view name, const ThemeConfig& config, const FontRegistry& font_registry, const ChromeRegistry& chrome_registry)
+    Theme& ThemeManager::load_theme(cl7::u8string_view name, const config::ThemeConfig& theme_config, const config::FontRegistry& font_registry, const config::ChromeRegistry& chrome_registry)
     {
         Theme& theme = get_theme(name);
-        _loader.load(config, font_registry, chrome_registry, theme);
+        _loader.load(theme_config, font_registry, chrome_registry, theme);
         return theme;
     }
 

@@ -2,8 +2,8 @@
 #define FL7_GUI_THEMEMANAGER_H
 
 #include "./Theme.h"
-#include "./ThemeConfig.h"
-#include "./ThemeLoader.h"
+#include "./config/ThemeConfig.h"
+#include "./config/ThemeLoader.h"
 
 #include <CoreLabs/string.h>
 
@@ -17,15 +17,15 @@ namespace fl7::gui {
 
 /**
  * Owns a named collection of `Theme` instances, the owning counterpart to
- * `NamedRegistry`: a `Theme` has no other natural owner the way a `Font` or
- * `NineSliceChrome` does (see `FontRegistry`/`ChromeRegistry`), so something has to
- * hold it at a stable address (a `Theme` can't be returned by value, being
- * deliberately non-copyable/movable).
+ * `config::NamedRegistry`: a `Theme` has no other natural owner the way a `Font`
+ * or `NineSliceChrome` does (see `config::FontRegistry`/`config::ChromeRegistry`),
+ * so something has to hold it at a stable address (a `Theme` can't be returned by
+ * value, being deliberately non-copyable/movable).
  *
- * Deliberately doesn't own a `FontRegistry`/`ChromeRegistry` of its own: which
- * registries apply is a per-`load_theme()`-call decision (e.g., two themes may
- * want the same `chrome_name` to resolve to different textures), left to the
- * caller.
+ * Deliberately doesn't own a `config::FontRegistry`/`config::ChromeRegistry` of
+ * its own: which registries apply is a per-`load_theme()`-call decision (e.g.,
+ * two themes may want the same `chrome_name` to resolve to different textures),
+ * left to the caller.
  *
  * `load_theme()` is only one way to populate a theme: `get_theme()` works just
  * as well for one built up entirely in C++ (e.g., `manager.get_theme(u8"custom")
@@ -67,7 +67,7 @@ public:
      * Whatever there is to complain about ends up in the diagnostics, which are
      * cleared beforehand.
      */
-    Theme& load_theme(cl7::u8string_view name, const ThemeConfig& config, const FontRegistry& font_registry, const ChromeRegistry& chrome_registry);
+    Theme& load_theme(cl7::u8string_view name, const config::ThemeConfig& theme_config, const config::FontRegistry& font_registry, const config::ChromeRegistry& chrome_registry);
 
     /**
      * Returns the diagnostics of the most recent `load_theme()` call.
@@ -84,7 +84,7 @@ private:
 
     std::unordered_map<cl7::u8string, Theme, cl7::string_hash<>, std::equal_to<>> _themes;
 
-    ThemeLoader _loader;
+    config::ThemeLoader _loader;
 
 }; // class ThemeManager
 

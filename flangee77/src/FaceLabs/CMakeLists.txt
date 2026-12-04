@@ -31,7 +31,6 @@ target_sources(flangee77
     fonts/render/SdfRenderer.cpp
     fonts/render/TestRenderer.cpp
 
-    gui/ChromeLoader.cpp
     gui/ChromeManager.cpp
     gui/Collection.cpp
     gui/Container.cpp
@@ -39,9 +38,11 @@ target_sources(flangee77
     gui/RadioGroup.cpp
     gui/Shell.cpp
     gui/Theme.cpp
-    gui/ThemeLoader.cpp
     gui/ThemeManager.cpp
     gui/TrackControl.cpp
+
+    gui/config/ChromeLoader.cpp
+    gui/config/ThemeLoader.cpp
 
     gui/faces/Button.cpp
     gui/faces/CheckBox.cpp

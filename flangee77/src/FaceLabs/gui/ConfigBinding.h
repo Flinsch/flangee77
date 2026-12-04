@@ -1,9 +1,9 @@
 #ifndef FL7_GUI_CONFIGBINDING_H
 #define FL7_GUI_CONFIGBINDING_H
 
-#include "./NineSliceChromeConfig.h"
 #include "./Padding.h"
-#include "./ThemeConfig.h"
+#include "./config/NineSliceChromeConfig.h"
+#include "./config/ThemeConfig.h"
 
 #include <DataLabs/config/Binding.h>
 
@@ -46,71 +46,71 @@ namespace dl7::config {
 
 
     template <>
-    struct Binding<fl7::gui::NineSliceChromeConfig>
+    struct Binding<fl7::gui::config::NineSliceChromeConfig>
     {
         static constexpr auto fields = std::make_tuple(
-            field(u8"texture_name", &fl7::gui::NineSliceChromeConfig::texture_name),
-            field(u8"uv_min", &fl7::gui::NineSliceChromeConfig::uv_min),
-            field(u8"uv_max", &fl7::gui::NineSliceChromeConfig::uv_max),
-            field(u8"sprite_size", &fl7::gui::NineSliceChromeConfig::sprite_size),
-            field(u8"inset", &fl7::gui::NineSliceChromeConfig::inset));
+            field(u8"texture_name", &fl7::gui::config::NineSliceChromeConfig::texture_name),
+            field(u8"uv_min", &fl7::gui::config::NineSliceChromeConfig::uv_min),
+            field(u8"uv_max", &fl7::gui::config::NineSliceChromeConfig::uv_max),
+            field(u8"sprite_size", &fl7::gui::config::NineSliceChromeConfig::sprite_size),
+            field(u8"inset", &fl7::gui::config::NineSliceChromeConfig::inset));
     };
 
     template <>
-    struct Binding<fl7::gui::ChromeSetConfig>
+    struct Binding<fl7::gui::config::ChromeSetConfig>
     {
         static constexpr auto fields = std::make_tuple(
-            field(u8"chromes", &fl7::gui::ChromeSetConfig::chromes));
+            field(u8"chromes", &fl7::gui::config::ChromeSetConfig::chromes));
     };
 
 
 
     template <>
-    struct Binding<fl7::gui::ThemeOverlayConfig>
+    struct Binding<fl7::gui::config::ThemeOverlayConfig>
     {
         static constexpr auto fields = std::make_tuple(
-            field(u8"chrome_name", &fl7::gui::ThemeOverlayConfig::chrome_name),
-            field(u8"font_name", &fl7::gui::ThemeOverlayConfig::font_name),
-            field(u8"text_style", &fl7::gui::ThemeOverlayConfig::text_style),
-            field(u8"background_color", &fl7::gui::ThemeOverlayConfig::background_color),
-            field(u8"border_color", &fl7::gui::ThemeOverlayConfig::border_color),
-            field(u8"border_width", &fl7::gui::ThemeOverlayConfig::border_width),
-            field(u8"selection_color", &fl7::gui::ThemeOverlayConfig::selection_color),
-            field(u8"padding", &fl7::gui::ThemeOverlayConfig::padding),
-            field(u8"scroll_bar_thickness", &fl7::gui::ThemeOverlayConfig::scroll_bar_thickness),
-            field(u8"title_bar_height", &fl7::gui::ThemeOverlayConfig::title_bar_height),
-            field(u8"resize_handle_size", &fl7::gui::ThemeOverlayConfig::resize_handle_size));
+            field(u8"chrome_name", &fl7::gui::config::ThemeOverlayConfig::chrome_name),
+            field(u8"font_name", &fl7::gui::config::ThemeOverlayConfig::font_name),
+            field(u8"text_style", &fl7::gui::config::ThemeOverlayConfig::text_style),
+            field(u8"background_color", &fl7::gui::config::ThemeOverlayConfig::background_color),
+            field(u8"border_color", &fl7::gui::config::ThemeOverlayConfig::border_color),
+            field(u8"border_width", &fl7::gui::config::ThemeOverlayConfig::border_width),
+            field(u8"selection_color", &fl7::gui::config::ThemeOverlayConfig::selection_color),
+            field(u8"padding", &fl7::gui::config::ThemeOverlayConfig::padding),
+            field(u8"scroll_bar_thickness", &fl7::gui::config::ThemeOverlayConfig::scroll_bar_thickness),
+            field(u8"title_bar_height", &fl7::gui::config::ThemeOverlayConfig::title_bar_height),
+            field(u8"resize_handle_size", &fl7::gui::config::ThemeOverlayConfig::resize_handle_size));
     };
 
     template <>
-    struct Binding<fl7::gui::ThemeLevelConfig>
+    struct Binding<fl7::gui::config::ThemeLevelConfig>
     {
         static constexpr auto fields = std::make_tuple(
             // Inherited from `ThemeOverlayConfig`.
-            field(u8"chrome_name", &fl7::gui::ThemeLevelConfig::chrome_name),
-            field(u8"font_name", &fl7::gui::ThemeLevelConfig::font_name),
-            field(u8"text_style", &fl7::gui::ThemeLevelConfig::text_style),
-            field(u8"background_color", &fl7::gui::ThemeLevelConfig::background_color),
-            field(u8"border_color", &fl7::gui::ThemeLevelConfig::border_color),
-            field(u8"border_width", &fl7::gui::ThemeLevelConfig::border_width),
-            field(u8"selection_color", &fl7::gui::ThemeLevelConfig::selection_color),
-            field(u8"padding", &fl7::gui::ThemeLevelConfig::padding),
-            field(u8"scroll_bar_thickness", &fl7::gui::ThemeLevelConfig::scroll_bar_thickness),
-            field(u8"title_bar_height", &fl7::gui::ThemeLevelConfig::title_bar_height),
-            field(u8"resize_handle_size", &fl7::gui::ThemeLevelConfig::resize_handle_size),
+            field(u8"chrome_name", &fl7::gui::config::ThemeLevelConfig::chrome_name),
+            field(u8"font_name", &fl7::gui::config::ThemeLevelConfig::font_name),
+            field(u8"text_style", &fl7::gui::config::ThemeLevelConfig::text_style),
+            field(u8"background_color", &fl7::gui::config::ThemeLevelConfig::background_color),
+            field(u8"border_color", &fl7::gui::config::ThemeLevelConfig::border_color),
+            field(u8"border_width", &fl7::gui::config::ThemeLevelConfig::border_width),
+            field(u8"selection_color", &fl7::gui::config::ThemeLevelConfig::selection_color),
+            field(u8"padding", &fl7::gui::config::ThemeLevelConfig::padding),
+            field(u8"scroll_bar_thickness", &fl7::gui::config::ThemeLevelConfig::scroll_bar_thickness),
+            field(u8"title_bar_height", &fl7::gui::config::ThemeLevelConfig::title_bar_height),
+            field(u8"resize_handle_size", &fl7::gui::config::ThemeLevelConfig::resize_handle_size),
             // `ThemeLevelConfig`'s own fields.
-            field(u8"checked", &fl7::gui::ThemeLevelConfig::checked),
-            field(u8"hovered", &fl7::gui::ThemeLevelConfig::hovered),
-            field(u8"pressed", &fl7::gui::ThemeLevelConfig::pressed),
-            field(u8"focused", &fl7::gui::ThemeLevelConfig::focused));
+            field(u8"checked", &fl7::gui::config::ThemeLevelConfig::checked),
+            field(u8"hovered", &fl7::gui::config::ThemeLevelConfig::hovered),
+            field(u8"pressed", &fl7::gui::config::ThemeLevelConfig::pressed),
+            field(u8"focused", &fl7::gui::config::ThemeLevelConfig::focused));
     };
 
     template <>
-    struct Binding<fl7::gui::ThemeConfig>
+    struct Binding<fl7::gui::config::ThemeConfig>
     {
         static constexpr auto fields = std::make_tuple(
-            field(u8"default_level", &fl7::gui::ThemeConfig::default_level),
-            field(u8"levels", &fl7::gui::ThemeConfig::levels));
+            field(u8"default_level", &fl7::gui::config::ThemeConfig::default_level),
+            field(u8"levels", &fl7::gui::config::ThemeConfig::levels));
     };
 
 

@@ -197,7 +197,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeOverlayConfig:  load" )
     using dl7::config::mapping_t;
 
     dl7::config::Binder binder;
-    fl7::gui::ThemeOverlayConfig overlay;
+    fl7::gui::config::ThemeOverlayConfig overlay;
 
     binder.load( Value( mapping_t{
         { u8"chrome_name", Value( u8"button_chrome" ) },
@@ -237,7 +237,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeOverlayConfig:  load" )
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeOverlayConfig:  save / round trip" )
 {
-    fl7::gui::ThemeOverlayConfig source;
+    fl7::gui::config::ThemeOverlayConfig source;
     source.chrome_name = u8"button_chrome";
     source.border_width = 1.0f;
     source.background_color = xl7::graphics::Color( uint8_t(0x11), uint8_t(0x22), uint8_t(0x33) );
@@ -249,7 +249,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeOverlayConfig:  save / r
     TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
     TESTLABS_CHECK_EQ( value.at( u8"chrome_name" ).as_string(), u8"button_chrome" );
 
-    fl7::gui::ThemeOverlayConfig target;
+    fl7::gui::config::ThemeOverlayConfig target;
     binder.load( value, target );
 
     TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
@@ -275,7 +275,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeLevelConfig:  load (own 
     using dl7::config::mapping_t;
 
     dl7::config::Binder binder;
-    fl7::gui::ThemeLevelConfig level;
+    fl7::gui::config::ThemeLevelConfig level;
 
     binder.load( Value( mapping_t{
         { u8"font_name", Value( u8"default_font" ) },
@@ -300,8 +300,8 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeLevelConfig:  load (over
     using dl7::config::mapping_t;
 
     dl7::config::Binder binder;
-    fl7::gui::ThemeLevelConfig level;
-    level.checked = fl7::gui::ThemeOverlayConfig{};
+    fl7::gui::config::ThemeLevelConfig level;
+    level.checked = fl7::gui::config::ThemeOverlayConfig{};
     level.checked->background_color = xl7::graphics::Color( uint8_t(0xff), uint8_t(0x00), uint8_t(0x00) );
 
     binder.load( Value( mapping_t{
@@ -316,9 +316,9 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeLevelConfig:  load (over
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeLevelConfig:  save / round trip" )
 {
-    fl7::gui::ThemeLevelConfig source;
+    fl7::gui::config::ThemeLevelConfig source;
     source.font_name = u8"default_font";
-    source.checked = fl7::gui::ThemeOverlayConfig{};
+    source.checked = fl7::gui::config::ThemeOverlayConfig{};
     source.checked->background_color = xl7::graphics::Color( uint8_t(0xff), uint8_t(0x00), uint8_t(0x00) );
 
     dl7::config::Binder binder;
@@ -327,7 +327,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeLevelConfig:  save / rou
     TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
     TESTLABS_CHECK_EQ( value.at( u8"checked" ).at( u8"background_color" ).as_string(), u8"#ff0000ff" );
 
-    fl7::gui::ThemeLevelConfig target;
+    fl7::gui::config::ThemeLevelConfig target;
     binder.load( value, target );
 
     TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
@@ -348,7 +348,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeConfig:  load (default l
     using dl7::config::mapping_t;
 
     dl7::config::Binder binder;
-    fl7::gui::ThemeConfig config;
+    fl7::gui::config::ThemeConfig config;
     config.levels[u8"frame"].border_width = 1.0f;
 
     binder.load( Value( mapping_t{
@@ -370,7 +370,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeConfig:  load (default l
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeConfig:  save / round trip" )
 {
-    fl7::gui::ThemeConfig source;
+    fl7::gui::config::ThemeConfig source;
     source.default_level.font_name = u8"default_font";
     source.levels[u8"frame"].border_width = 1.0f;
 
@@ -380,7 +380,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeConfig:  save / round tr
     TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );
     TESTLABS_CHECK_EQ( value.at( u8"levels" ).at( u8"frame" ).at( u8"border_width" ).as_float(), 1.0 );
 
-    fl7::gui::ThemeConfig target;
+    fl7::gui::config::ThemeConfig target;
     binder.load( value, target );
 
     TESTLABS_CHECK_EQ( binder.get_diagnostics().get_count(), 0 );

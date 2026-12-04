@@ -1,8 +1,8 @@
-#ifndef FL7_GUI_CHROMELOADER_H
-#define FL7_GUI_CHROMELOADER_H
+#ifndef FL7_GUI_CONFIG_CHROMELOADER_H
+#define FL7_GUI_CONFIG_CHROMELOADER_H
 
+#include "../NineSliceChrome.h"
 #include "./NamedRegistry.h"
-#include "./NineSliceChrome.h"
 #include "./NineSliceChromeConfig.h"
 
 #include <DataLabs/syntax/Diagnostics.h>
@@ -11,7 +11,7 @@
 
 
 
-namespace fl7::gui {
+namespace fl7::gui::config {
 
 
 
@@ -86,6 +86,6 @@ private:
 
 
 
-} // namespace fl7::gui
+} // namespace fl7::gui::config
 
-#endif // FL7_GUI_CHROMELOADER_H
+#endif // FL7_GUI_CONFIG_CHROMELOADER_H

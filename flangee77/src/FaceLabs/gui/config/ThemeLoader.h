@@ -1,8 +1,8 @@
-#ifndef FL7_GUI_THEMELOADER_H
-#define FL7_GUI_THEMELOADER_H
+#ifndef FL7_GUI_CONFIG_THEMELOADER_H
+#define FL7_GUI_CONFIG_THEMELOADER_H
 
+#include "../Theme.h"
 #include "./NamedRegistry.h"
-#include "./Theme.h"
 #include "./ThemeConfig.h"
 
 #include <DataLabs/syntax/Diagnostics.h>
@@ -11,7 +11,7 @@
 
 
 
-namespace fl7::gui {
+namespace fl7::gui::config {
 
 
 
@@ -99,6 +99,6 @@ private:
 
 
 
-} // namespace fl7::gui
+} // namespace fl7::gui::config
 
-#endif // FL7_GUI_THEMELOADER_H
+#endif // FL7_GUI_CONFIG_THEMELOADER_H
