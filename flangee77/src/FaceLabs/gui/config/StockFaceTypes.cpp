@@ -1,0 +1,79 @@
+#include "./StockFaceTypes.h"
+
+#include "./FaceBuilder.h"
+
+#include "../ConfigBinding.h"
+#include "../Container.h"
+#include "../faces/Button.h"
+#include "../faces/CheckBox.h"
+#include "../faces/Label.h"
+#include "../faces/Panel.h"
+#include "../faces/TextField.h"
+
+
+
+namespace fl7::gui::config {
+
+
+
+    /**
+     * Registers the stock face types (`Container`, `faces::Panel`, `faces::Label`,
+     * `faces::Button`, `faces::CheckBox`, `faces::TextField`) on the given builder,
+     * under their own conventional, lowercase/snake_case names ("container",
+     * "panel", "label", "button", "check_box", "text_field"); see
+     * `FaceBuilder::register_type()`. Covers the common case of a type needing
+     * nothing beyond its own config DTO's fields applied as-is, sparing a caller
+     * the trouble of registering every one of these by hand. Calling
+     * `register_type()` again afterwards for any of these names (same type or a
+     * different one) overrides this, same as any other re-registration, so a caller
+     * remains free to deviate from the stock set for just a few of them, on top of
+     * this, rather than having to register everything from scratch.
+     */
+    void register_stock_face_types(FaceBuilder& builder)
+    {
+        builder.register_type<Container, FaceConfig>(
+            u8"container",
+            [](Container&, const FaceConfig&) {});
+
+        builder.register_type<faces::Panel, FaceConfig>(
+            u8"panel",
+            [](faces::Panel&, const FaceConfig&) {});
+
+        builder.register_type<faces::Label, LabelConfig>(
+            u8"label",
+            [](faces::Label& label, const LabelConfig& config) {
+                if (config.text)
+                    label.set_text(*config.text);
+            });
+
+        builder.register_type<faces::Button, ButtonConfig>(
+            u8"button",
+            [](faces::Button& button, const ButtonConfig& config) {
+                if (config.text)
+                    button.set_text(*config.text);
+            });
+
+        builder.register_type<faces::CheckBox, CheckBoxConfig>(
+            u8"check_box",
+            [](faces::CheckBox& check_box, const CheckBoxConfig& config) {
+                if (config.checked)
+                    check_box.set_checked(*config.checked);
+                if (config.text)
+                    check_box.set_text(*config.text);
+            });
+
+        builder.register_type<faces::TextField, TextFieldConfig>(
+            u8"text_field",
+            [](faces::TextField& text_field, const TextFieldConfig& config) {
+                if (config.text)
+                    text_field.set_text(*config.text);
+                if (config.multiline_enabled)
+                    text_field.set_multiline_enabled(*config.multiline_enabled);
+                if (config.scroll_bar_visibility)
+                    text_field.set_scroll_bar_visibility(*config.scroll_bar_visibility);
+            });
+    }
+
+
+
+} // namespace fl7::gui::config

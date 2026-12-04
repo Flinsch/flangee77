@@ -3,13 +3,10 @@
 
 #include <FaceLabs/gui/config/FaceBuilder.h>
 
-#include <FaceLabs/gui/config/ButtonConfig.h>
-#include <FaceLabs/gui/config/CheckBoxConfig.h>
-#include <FaceLabs/gui/config/LabelConfig.h>
-#include <FaceLabs/gui/config/TextFieldConfig.h>
+#include <FaceLabs/gui/config/StockFaceTypes.h>
 
-#include <FaceLabs/gui/ConfigBinding.h>
 #include <FaceLabs/gui/Container.h>
+#include <FaceLabs/gui/ScrollBarVisibility.h>
 #include <FaceLabs/gui/faces/Button.h>
 #include <FaceLabs/gui/faces/CheckBox.h>
 #include <FaceLabs/gui/faces/Label.h>
@@ -21,55 +18,6 @@
 
 
 
-namespace {
-
-    void register_test_types( fl7::gui::config::FaceBuilder& builder )
-    {
-        builder.register_type<fl7::gui::Container, fl7::gui::config::FaceConfig>( u8"container",
-            []( fl7::gui::Container&, const fl7::gui::config::FaceConfig& ) {} );
-
-        builder.register_type<fl7::gui::faces::Label, fl7::gui::config::LabelConfig>( u8"label",
-            []( fl7::gui::faces::Label& label, const fl7::gui::config::LabelConfig& config )
-            {
-                if ( config.text )
-                    label.set_text( *config.text );
-            } );
-
-        builder.register_type<fl7::gui::faces::Button, fl7::gui::config::ButtonConfig>( u8"button",
-            []( fl7::gui::faces::Button& button, const fl7::gui::config::ButtonConfig& config )
-            {
-                if ( config.text )
-                    button.set_text( *config.text );
-            } );
-
-        builder.register_type<fl7::gui::faces::Panel, fl7::gui::config::FaceConfig>( u8"panel",
-            []( fl7::gui::faces::Panel&, const fl7::gui::config::FaceConfig& ) {} );
-
-        builder.register_type<fl7::gui::faces::CheckBox, fl7::gui::config::CheckBoxConfig>( u8"check_box",
-            []( fl7::gui::faces::CheckBox& check_box, const fl7::gui::config::CheckBoxConfig& config )
-            {
-                if ( config.checked )
-                    check_box.set_checked( *config.checked );
-                if ( config.text )
-                    check_box.set_text( *config.text );
-            } );
-
-        builder.register_type<fl7::gui::faces::TextField, fl7::gui::config::TextFieldConfig>( u8"text_field",
-            []( fl7::gui::faces::TextField& text_field, const fl7::gui::config::TextFieldConfig& config )
-            {
-                if ( config.text )
-                    text_field.set_text( *config.text );
-                if ( config.multiline_enabled )
-                    text_field.set_multiline_enabled( *config.multiline_enabled );
-                if ( config.scroll_bar_visibility )
-                    text_field.set_scroll_bar_visibility( *config.scroll_bar_visibility );
-            } );
-    }
-
-} // namespace
-
-
-
 TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() constructs the registered type and applies both common and type-specific fields" )
 {
     using dl7::config::Value;
@@ -77,7 +25,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() construct
 
     fl7::gui::Container root;
     fl7::gui::config::FaceBuilder builder;
-    register_test_types( builder );
+    fl7::gui::config::register_stock_face_types( builder );
 
     const Value entry( mapping_t{
         { u8"type", Value( u8"label" ) },
@@ -110,7 +58,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() returns n
 
     fl7::gui::Container root;
     fl7::gui::config::FaceBuilder builder;
-    register_test_types( builder );
+    fl7::gui::config::register_stock_face_types( builder );
 
     TESTLABS_CHECK( builder.build_face( Value( mapping_t{} ), root ) == nullptr );
     TESTLABS_CHECK_EQ( builder.get_diagnostics().get_error_count(), size_t(1) );
@@ -131,7 +79,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() recurses 
 
     fl7::gui::Container root;
     fl7::gui::config::FaceBuilder builder;
-    register_test_types( builder );
+    fl7::gui::config::register_stock_face_types( builder );
 
     const Value entry( mapping_t{
         { u8"type", Value( u8"container" ) },
@@ -179,7 +127,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies t
 
     fl7::gui::Container root;
     fl7::gui::config::FaceBuilder builder;
-    register_test_types( builder );
+    fl7::gui::config::register_stock_face_types( builder );
 
     fl7::gui::Face* panel_face = builder.build_face( Value( mapping_t{ { u8"type", Value( u8"panel" ) } } ), root );
     TESTLABS_CHECK( dynamic_cast<fl7::gui::faces::Panel*>( panel_face ) != nullptr );
