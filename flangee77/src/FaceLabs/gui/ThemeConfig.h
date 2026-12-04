@@ -21,7 +21,7 @@ namespace fl7::gui {
 /**
  * The configuration-file shape of a `ThemeOverlay`: the same fields, except
  * `chrome`/`font`, which a configuration can only ever name, not point to
- * directly; resolving those names into the actual `NineSliceChrome`/`Font`
+ * directly: resolving those names into the actual `NineSliceChrome`/`Font`
  * instances a `ThemeOverlay` holds is a separate step (see the font/chrome
  * registries), kept out of this plain, non-owning DTO on purpose.
  */
