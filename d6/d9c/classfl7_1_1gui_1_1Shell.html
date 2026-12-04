@@ -170,6 +170,7 @@ requires (std::derived_from&lt;TFace, <a class="el" href="../../d9/d1a/classfl7_
 <tr class="memitem:a04554511e82293846d8b25c346fe02e5" id="r_a04554511e82293846d8b25c346fe02e5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a04554511e82293846d8b25c346fe02e5">open_modal</a> (<a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a> *modal)</td></tr>
 <tr class="memitem:a8625831a5a07a7f8be0ffa94f17f2bb8" id="r_a8625831a5a07a7f8be0ffa94f17f2bb8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8625831a5a07a7f8be0ffa94f17f2bb8">close_modal</a> (<a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a> *modal)</td></tr>
 <tr class="memitem:a33f7fc4b42f3cc79b53bd7f69de58246" id="r_a33f7fc4b42f3cc79b53bd7f69de58246"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a33f7fc4b42f3cc79b53bd7f69de58246">draw</a> () const</td></tr>
+<tr class="memitem:a3e4995fdf7995184d7ae47f4bd2958fe" id="r_a3e4995fdf7995184d7ae47f4bd2958fe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e4995fdf7995184d7ae47f4bd2958fe">find_named_face</a> (<a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a> name) const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -714,6 +715,24 @@ requires (std::derived_from&lt;TFace, <a class="el" href="../../d9/d1a/classfl7_
       </table>
 </div><div class="memdoc">
 <p>Renders all top-level faces (and their children) via the bound renderer. Purely a delegation: this shell knows nothing about how drawing actually happens (or in what order, or whatever), that's entirely up to the renderer. </p>
+
+</div>
+</div>
+<a id="a3e4995fdf7995184d7ae47f4bd2958fe" name="a3e4995fdf7995184d7ae47f4bd2958fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e4995fdf7995184d7ae47f4bd2958fe">&#9670;&#160;</a></span>find_named_face()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a> * fl7::gui::Shell::find_named_face </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a></td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Searches every top-level face's own subtree for the specified name (depth-first, in insertion order; see <span class="tt"><a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html#af4ef2228204eb5a58ac337272119c192">Face::find_named_face()</a></span>) and returns the first match, or <span class="tt">nullptr</span> if no face matches. </p>
 
 </div>
 </div>

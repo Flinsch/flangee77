@@ -23,6 +23,7 @@ var classfl7_1_1gui_1_1Shell =
     [ "close_modal", "d6/d9c/classfl7_1_1gui_1_1Shell.html#a8625831a5a07a7f8be0ffa94f17f2bb8", null ],
     [ "close_popup", "d6/d9c/classfl7_1_1gui_1_1Shell.html#a0fc392db730042c49722a71811730c4f", null ],
     [ "draw", "d6/d9c/classfl7_1_1gui_1_1Shell.html#a33f7fc4b42f3cc79b53bd7f69de58246", null ],
+    [ "find_named_face", "d6/d9c/classfl7_1_1gui_1_1Shell.html#a3e4995fdf7995184d7ae47f4bd2958fe", null ],
     [ "focus_toward", "d6/d9c/classfl7_1_1gui_1_1Shell.html#a6547b2a1c9badb7869e1e110d4c79568", null ],
     [ "get_focused_face", "d6/d9c/classfl7_1_1gui_1_1Shell.html#aad33ec4cf6767bd7c8447290c1cb6176", null ],
     [ "get_hovered_face", "d6/d9c/classfl7_1_1gui_1_1Shell.html#a1cf2194c44121f7f9d15baa0a50570c0", null ],

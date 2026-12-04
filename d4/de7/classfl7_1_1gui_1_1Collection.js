@@ -9,6 +9,7 @@ var classfl7_1_1gui_1_1Collection =
     [ "_find_hit_face", "d4/de7/classfl7_1_1gui_1_1Collection.html#adf17cd579a3224a017a4416d98b462d4", null ],
     [ "add_child", "d4/de7/classfl7_1_1gui_1_1Collection.html#a9b6bb179d97f1379ce9dcd028d76db00", null ],
     [ "clips_children", "d4/de7/classfl7_1_1gui_1_1Collection.html#a2b6cc62bc581086ef0f5d374edfbb854", null ],
+    [ "find_named_face", "d4/de7/classfl7_1_1gui_1_1Collection.html#a203a27c411a825ed113200df389576a9", null ],
     [ "get_children", "d4/de7/classfl7_1_1gui_1_1Collection.html#a2bde1cccd159f1e868473c4b03d905a0", null ],
     [ "get_scroll_offset", "d4/de7/classfl7_1_1gui_1_1Collection.html#a7aa34214082c3bfce3fd0b4a2ccfd827", null ],
     [ "operator=", "d4/de7/classfl7_1_1gui_1_1Collection.html#ad0ca3f6916c7ed00403a52b93fd37429", null ],

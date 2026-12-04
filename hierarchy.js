@@ -134,8 +134,13 @@ var hierarchy =
     [ "dl7::config::Binder", "dc/dfa/classdl7_1_1config_1_1Binder.html", null ],
     [ "dl7::config::Binding&lt; Tstruct &gt;", "d1/dd5/structdl7_1_1config_1_1Binding.html", null ],
     [ "dl7::config::Binding&lt; fl7::fonts::TextStyle &gt;", "d1/d5c/structdl7_1_1config_1_1Binding_3_01fl7_1_1fonts_1_1TextStyle_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::config::ButtonConfig &gt;", "d3/d3a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ButtonConfig_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::config::CheckBoxConfig &gt;", "d7/deb/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1CheckBoxConfig_01_4.html", null ],
     [ "dl7::config::Binding&lt; fl7::gui::config::ChromeSetConfig &gt;", "de/d01/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ChromeSetConfig_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::config::FaceConfig &gt;", "da/d05/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1FaceConfig_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::config::LabelConfig &gt;", "d1/d2d/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1LabelConfig_01_4.html", null ],
     [ "dl7::config::Binding&lt; fl7::gui::config::NineSliceChromeConfig &gt;", "d7/dab/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1NineSliceChromeConfig_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::config::TextFieldConfig &gt;", "d2/d57/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1TextFieldConfig_01_4.html", null ],
     [ "dl7::config::Binding&lt; fl7::gui::config::ThemeConfig &gt;", "d4/d41/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeConfig_01_4.html", null ],
     [ "dl7::config::Binding&lt; fl7::gui::config::ThemeLevelConfig &gt;", "dc/d6a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeLevelConfig_01_4.html", null ],
     [ "dl7::config::Binding&lt; fl7::gui::config::ThemeOverlayConfig &gt;", "d1/ddf/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeOverlayConfig_01_4.html", null ],
@@ -259,6 +264,7 @@ var hierarchy =
     [ "dl7::config::EnumNames&lt; fl7::fonts::TextStyle::HorizontalAlign &gt;", "da/d0a/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1HorizontalAlign_01_4.html", null ],
     [ "dl7::config::EnumNames&lt; fl7::fonts::TextStyle::VerticalAlign &gt;", "d2/d86/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1VerticalAlign_01_4.html", null ],
     [ "dl7::config::EnumNames&lt; fl7::fonts::TextStyle::WrapMode &gt;", "d9/d3e/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1WrapMode_01_4.html", null ],
+    [ "dl7::config::EnumNames&lt; fl7::gui::ScrollBarVisibility &gt;", "d2/d56/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ScrollBarVisibility_01_4.html", null ],
     [ "dl7::config::EnumNames&lt; xl7::Config::Video::PresentationMode &gt;", "d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html", null ],
     [ "dl7::config::EnumValue&lt; Tenum &gt;", "db/d77/structdl7_1_1config_1_1EnumValue.html", null ],
     [ "tl7::Signature::equal_to", "da/dc1/structtl7_1_1Signature_1_1equal__to.html", null ],
@@ -315,6 +321,13 @@ var hierarchy =
       [ "fl7::gui::faces::Slider::Handle", "dd/dd6/classfl7_1_1gui_1_1faces_1_1Slider_1_1Handle.html", null ]
     ] ],
     [ "fl7::gui::Shell::FaceAttorney", "d1/d69/classfl7_1_1gui_1_1Shell_1_1FaceAttorney.html", null ],
+    [ "fl7::gui::config::FaceBuilder", "dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html", null ],
+    [ "fl7::gui::config::FaceConfig", "dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html", [
+      [ "fl7::gui::config::ButtonConfig", "d9/d2c/structfl7_1_1gui_1_1config_1_1ButtonConfig.html", null ],
+      [ "fl7::gui::config::CheckBoxConfig", "df/dbd/structfl7_1_1gui_1_1config_1_1CheckBoxConfig.html", null ],
+      [ "fl7::gui::config::LabelConfig", "d6/dfa/structfl7_1_1gui_1_1config_1_1LabelConfig.html", null ],
+      [ "fl7::gui::config::TextFieldConfig", "d2/d4f/structfl7_1_1gui_1_1config_1_1TextFieldConfig.html", null ]
+    ] ],
     [ "std::false_type", null, [
       [ "cl7::detail::_is_any_string< std::remove_cvref_t< Tstring > >", "d8/d05/structcl7_1_1detail_1_1__is__any__string.html", [
         [ "cl7::is_any_string< Tstring >", "db/daf/structcl7_1_1is__any__string.html", null ]
@@ -885,6 +898,7 @@ var hierarchy =
     [ "cl7::profiling::Stopwatch", "d6/dac/classcl7_1_1profiling_1_1Stopwatch.html", null ],
     [ "cl7::string_hash&lt; Tchar &gt;", "d0/dbc/structcl7_1_1string__hash.html", null ],
     [ "dl7::config::StringBinding&lt; T &gt;", "db/d25/structdl7_1_1config_1_1StringBinding.html", null ],
+    [ "dl7::config::StringBinding&lt; cl7::u32string &gt;", "da/db9/structdl7_1_1config_1_1StringBinding_3_01cl7_1_1u32string_01_4.html", null ],
     [ "dl7::config::StringBinding&lt; xl7::graphics::Color &gt;", "d6/dea/structdl7_1_1config_1_1StringBinding_3_01xl7_1_1graphics_1_1Color_01_4.html", null ],
     [ "fl7::gui::Style", "dd/d02/structfl7_1_1gui_1_1Style.html", null ],
     [ "fl7::fonts::render::StyleRun", "de/ddd/structfl7_1_1fonts_1_1render_1_1StyleRun.html", null ],

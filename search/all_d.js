@@ -246,10 +246,11 @@ var searchData=
   ['msdfrenderer_2eh_243',['MsdfRenderer.h',['../da/d65/MsdfRenderer_8h.html',1,'']]],
   ['multi_5fline_5foptions_244',['multi_line_options',['../df/d52/structdl7_1_1json_1_1Format.html#a7f251dde405cff77efb2fd272e4b0da0',1,'dl7::json::Format']]],
   ['multiline_245',['MultiLine',['../df/d52/structdl7_1_1json_1_1Format.html#a6a8a994bee9e67bd29d6ff5bd5eb6b64ad16a748b5543974384bc43d392f1e566',1,'dl7::json::Format']]],
-  ['multiline_5fstring_5fliteral_246',['MULTILINE_STRING_LITERAL',['../d9/d58/namespacedl7_1_1toml_1_1detail.html#a48f6ae72c9dac29ef592e9169e1f8678a6616bdc66d08fa0789c4bb72093dc412',1,'dl7::toml::detail']]],
-  ['multilineoptions_247',['MultiLineOptions',['../d5/dde/structdl7_1_1json_1_1Format_1_1MultiLineOptions.html',1,'dl7::json::Format']]],
-  ['multilinestringmatcher_248',['MultilineStringMatcher',['../df/d3f/structdl7_1_1toml_1_1detail_1_1MultilineStringMatcher.html',1,'dl7::toml::detail']]],
-  ['multilinestringmatcher_2ecpp_249',['MultilineStringMatcher.cpp',['../d5/da9/MultilineStringMatcher_8cpp.html',1,'']]],
-  ['multilinestringmatcher_2eh_250',['MultilineStringMatcher.h',['../da/d25/MultilineStringMatcher_8h.html',1,'']]],
-  ['my_20framework_251',['The Journey of (Re)building My Framework',['../d1/d55/md_personal-intention.html#autotoc_md26',1,'']]]
+  ['multiline_5fenabled_246',['multiline_enabled',['../d2/d4f/structfl7_1_1gui_1_1config_1_1TextFieldConfig.html#ab94fe4dbdcc940eeea4ffd08e48d3f78',1,'fl7::gui::config::TextFieldConfig']]],
+  ['multiline_5fstring_5fliteral_247',['MULTILINE_STRING_LITERAL',['../d9/d58/namespacedl7_1_1toml_1_1detail.html#a48f6ae72c9dac29ef592e9169e1f8678a6616bdc66d08fa0789c4bb72093dc412',1,'dl7::toml::detail']]],
+  ['multilineoptions_248',['MultiLineOptions',['../d5/dde/structdl7_1_1json_1_1Format_1_1MultiLineOptions.html',1,'dl7::json::Format']]],
+  ['multilinestringmatcher_249',['MultilineStringMatcher',['../df/d3f/structdl7_1_1toml_1_1detail_1_1MultilineStringMatcher.html',1,'dl7::toml::detail']]],
+  ['multilinestringmatcher_2ecpp_250',['MultilineStringMatcher.cpp',['../d5/da9/MultilineStringMatcher_8cpp.html',1,'']]],
+  ['multilinestringmatcher_2eh_251',['MultilineStringMatcher.h',['../da/d25/MultilineStringMatcher_8h.html',1,'']]],
+  ['my_20framework_252',['The Journey of (Re)building My Framework',['../d1/d55/md_personal-intention.html#autotoc_md26',1,'']]]
 ];
