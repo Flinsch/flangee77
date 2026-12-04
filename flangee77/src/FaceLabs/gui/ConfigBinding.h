@@ -2,6 +2,9 @@
 #define FL7_GUI_CONFIGBINDING_H
 
 #include "./Padding.h"
+#include "./config/ButtonConfig.h"
+#include "./config/FaceConfig.h"
+#include "./config/LabelConfig.h"
 #include "./config/NineSliceChromeConfig.h"
 #include "./config/ThemeConfig.h"
 
@@ -9,6 +12,8 @@
 
 #include <FaceLabs/fonts/ConfigBinding.h>
 #include <XiaoLabs/graphics/ConfigBinding.h>
+
+#include <CoreLabs/text/codec.h>
 
 #include <tuple>
 
@@ -41,6 +46,62 @@ namespace dl7::config {
             target = fl7::gui::Padding(static_cast<float>(number));
             return true;
         }
+    };
+
+
+
+    /**
+     * Lets a `cl7::u32string` field (every face's own display text, e.g.,
+     * `LabelConfig::text`) read from and write as a plain UTF-8 string, same as
+     * `cl7::u8string` itself, just transcoded.
+     */
+    template <>
+    struct StringBinding<cl7::u32string>
+    {
+        static cl7::u8string to_string(const cl7::u32string& value) { return cl7::text::codec::to_utf8(value); }
+        static bool from_string(cl7::u8string_view string, cl7::u32string& target)
+        {
+            target = cl7::text::codec::to_utf32(string);
+            return true;
+        }
+    };
+
+
+
+    template <>
+    struct Binding<fl7::gui::config::FaceConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            field(u8"position", &fl7::gui::config::FaceConfig::position),
+            field(u8"size", &fl7::gui::config::FaceConfig::size),
+            field(u8"visible", &fl7::gui::config::FaceConfig::visible),
+            field(u8"enabled", &fl7::gui::config::FaceConfig::enabled));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::LabelConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::LabelConfig::position),
+            field(u8"size", &fl7::gui::config::LabelConfig::size),
+            field(u8"visible", &fl7::gui::config::LabelConfig::visible),
+            field(u8"enabled", &fl7::gui::config::LabelConfig::enabled),
+            // `LabelConfig`'s own fields.
+            field(u8"text", &fl7::gui::config::LabelConfig::text));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::ButtonConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::ButtonConfig::position),
+            field(u8"size", &fl7::gui::config::ButtonConfig::size),
+            field(u8"visible", &fl7::gui::config::ButtonConfig::visible),
+            field(u8"enabled", &fl7::gui::config::ButtonConfig::enabled),
+            // `ButtonConfig`'s own fields.
+            field(u8"text", &fl7::gui::config::ButtonConfig::text));
     };
 
 

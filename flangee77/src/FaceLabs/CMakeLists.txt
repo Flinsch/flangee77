@@ -42,6 +42,7 @@ target_sources(flangee77
     gui/TrackControl.cpp
 
     gui/config/ChromeLoader.cpp
+    gui/config/FaceBuilder.cpp
     gui/config/ThemeLoader.cpp
 
     gui/faces/Button.cpp

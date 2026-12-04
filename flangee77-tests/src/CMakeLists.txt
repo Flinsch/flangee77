@@ -68,6 +68,7 @@ target_sources(flangee77-tests
     FaceLabs/gui/ThemeManager.cpp
 
     FaceLabs/gui/config/ChromeLoader.cpp
+    FaceLabs/gui/config/FaceBuilder.cpp
     FaceLabs/gui/config/NamedRegistry.cpp
     FaceLabs/gui/config/ThemeLoader.cpp
 

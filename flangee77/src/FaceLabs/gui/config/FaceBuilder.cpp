@@ -1,0 +1,142 @@
+#include "./FaceBuilder.h"
+
+#include "../layout/DefaultLayout.h"
+
+
+
+namespace fl7::gui::config {
+
+
+
+    // #############################################################################
+    // Methods
+    // #############################################################################
+
+    /**
+     * Builds the face described by the given configuration value as a new child of
+     * the given container, and returns a pointer to it, or `nullptr` if "type" is
+     * missing or wasn't registered (reported as a diagnostic either way).
+     * Diagnostics accumulate across calls (building one tree is itself a sequence
+     * of recursive `build_face()` calls) rather than being cleared every time. Call
+     * `clear_diagnostics()` first if building a fresh, unrelated tree. Every named
+     * entry (see "name") becomes findable afterwards via `get_named_faces()`.
+     */
+    Face* FaceBuilder::build_face(const dl7::config::Value& entry, Container& parent)
+    {
+        if (!entry.is_mapping())
+        {
+            _diagnostics.add(dl7::syntax::Diagnostic::Severity::Error, u8"A mapping is expected here.");
+            return nullptr;
+        }
+
+        const auto& mapping = entry.as_mapping();
+
+        const auto type_it = mapping.find(u8"type");
+        if (type_it == mapping.end() || !type_it->second.is_string())
+        {
+            _diagnostics.add(dl7::syntax::Diagnostic::Severity::Error, u8"Missing or invalid \"type\".");
+            return nullptr;
+        }
+
+        const auto factory_it = _factories.find(type_it->second.as_string());
+        if (factory_it == _factories.end())
+        {
+            _diagnostics.add(dl7::syntax::Diagnostic::Severity::Error, u8"Unknown face type '" + type_it->second.as_string() + u8"'.");
+            return nullptr;
+        }
+
+        Face* face = factory_it->second(entry, parent, *this);
+        if (!face)
+            return nullptr;
+
+        const auto name_it = mapping.find(u8"name");
+        if (name_it != mapping.end() && name_it->second.is_string())
+            _named_faces.register_entry(name_it->second.as_string(), face);
+
+        return face;
+    }
+
+
+
+    // #############################################################################
+    // Helpers
+    // #############################################################################
+
+    /**
+     * Looks for "layout"/"children" in the given (already known to be a mapping)
+     * configuration value and applies them to the given, just-built container.
+     */
+    void FaceBuilder::_build_children(const dl7::config::Value& entry, Container& container)
+    {
+        const auto& mapping = entry.as_mapping();
+
+        if (const auto it = mapping.find(u8"layout"); it != mapping.end())
+        {
+            // Only "default" is supported for now (see this class's own doc
+            // comment): a proper layout-type registry, mirroring the face-type
+            // one, is left for when BoxLayout/GridLayout actually join in (their
+            // own add_child() keeps a separate internal child order, unlike
+            // DefaultLayout's, which just forwards to Container::add_child()).
+            bool is_default_layout = false;
+            if (it->second.is_mapping())
+            {
+                const auto& layout_mapping = it->second.as_mapping();
+                const auto layout_type_it = layout_mapping.find(u8"type");
+                is_default_layout = layout_type_it != layout_mapping.end() && layout_type_it->second.is_string() && layout_type_it->second.as_string() == u8"default";
+            }
+
+            if (is_default_layout)
+                container.set_layout<layout::DefaultLayout>();
+            else
+                _diagnostics.add(dl7::syntax::Diagnostic::Severity::Warning, u8"layout: Unknown or missing layout type.");
+        }
+
+        if (const auto it = mapping.find(u8"children"); it != mapping.end())
+        {
+            if (it->second.is_sequence())
+            {
+                for (const auto& child_entry : it->second.as_sequence())
+                    build_face(child_entry, container);
+            }
+            else
+            {
+                _diagnostics.add(dl7::syntax::Diagnostic::Severity::Warning, u8"children: A sequence is expected here.");
+            }
+        }
+    }
+
+    /**
+     * Overlays the given configuration's common fields onto the given face.
+     */
+    void FaceBuilder::_apply_common(Face& face, const FaceConfig& config)
+    {
+        if (config.position)
+            face.set_position(*config.position);
+        if (config.size)
+            face.set_size(*config.size);
+        if (config.visible)
+            face.set_visible(*config.visible);
+        if (config.enabled)
+            face.set_enabled(*config.enabled);
+    }
+
+    /**
+     * Returns a copy of the given (already known to be a mapping) configuration
+     * value with "type"/"name"/"layout"/"children" removed: `build_face()`'s own
+     * reserved keys, meaningless to `dl7::config::Binder`, which would otherwise
+     * report every one of them actually present as an unknown key.
+     */
+    dl7::config::Value FaceBuilder::_without_reserved_keys(const dl7::config::Value& entry)
+    {
+        dl7::config::Value fields = entry;
+        auto& mapping = fields.as_mapping();
+        mapping.erase(u8"type");
+        mapping.erase(u8"name");
+        mapping.erase(u8"layout");
+        mapping.erase(u8"children");
+        return fields;
+    }
+
+
+
+} // namespace fl7::gui::config
