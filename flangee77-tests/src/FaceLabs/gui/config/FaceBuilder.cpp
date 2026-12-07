@@ -13,6 +13,7 @@
 #include <FaceLabs/gui/faces/Label.h>
 #include <FaceLabs/gui/faces/Panel.h>
 #include <FaceLabs/gui/faces/PictureBox.h>
+#include <FaceLabs/gui/faces/RadioButton.h>
 #include <FaceLabs/gui/faces/TextField.h>
 #include <FaceLabs/gui/layout/DefaultLayout.h>
 
@@ -135,7 +136,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies t
     fl7::gui::config::FaceBuilder builder;
     fl7::gui::config::TextureRegistry texture_registry;
     texture_registry.register_entry( u8"atlas", texture_id );
-    fl7::gui::config::register_stock_face_types( builder, &texture_registry );
+    fl7::gui::config::register_stock_face_types( builder, nullptr, &texture_registry );
 
     fl7::gui::Face* panel_face = builder.build_face( Value( mapping_t{ { u8"type", Value( u8"panel" ) } } ), root );
     TESTLABS_CHECK( dynamic_cast<fl7::gui::faces::Panel*>( panel_face ) != nullptr );
@@ -192,4 +193,52 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies t
     }
 
     TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() resolves \"group\" into a shared RadioGroup for RadioButton, failing without one" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::RadioGroupRegistry radio_group_registry;
+    fl7::gui::config::register_stock_face_types( builder, &radio_group_registry );
+
+    fl7::gui::Face* first_face = builder.build_face( Value( mapping_t{
+        { u8"type", Value( u8"radio_button" ) },
+        { u8"group", Value( u8"flavor" ) },
+        { u8"checked", Value( true ) },
+        { u8"text", Value( u8"Vanilla" ) },
+    } ), root );
+    auto* first = dynamic_cast<fl7::gui::faces::RadioButton*>( first_face );
+    TESTLABS_CHECK( first != nullptr );
+    if ( first != nullptr )
+    {
+        TESTLABS_CHECK( first->is_checked() );
+        TESTLABS_CHECK( first->get_text() == U"Vanilla" );
+    }
+
+    fl7::gui::Face* second_face = builder.build_face( Value( mapping_t{
+        { u8"type", Value( u8"radio_button" ) },
+        { u8"group", Value( u8"flavor" ) },
+        { u8"checked", Value( true ) },
+        { u8"text", Value( u8"Chocolate" ) },
+    } ), root );
+    auto* second = dynamic_cast<fl7::gui::faces::RadioButton*>( second_face );
+    TESTLABS_CHECK( second != nullptr );
+    if ( second != nullptr && first != nullptr )
+    {
+        TESTLABS_CHECK( second->is_checked() );
+        TESTLABS_CHECK( !first->is_checked() ); // same group: checking the second unchecked the first
+    }
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    builder.clear_diagnostics();
+
+    // No "group": fails to construct, rather than building an ungrouped one.
+    fl7::gui::Face* groupless_face = builder.build_face( Value( mapping_t{ { u8"type", Value( u8"radio_button" ) } } ), root );
+    TESTLABS_CHECK( groupless_face == nullptr );
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_error_count(), size_t(1) );
 }

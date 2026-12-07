@@ -55,27 +55,42 @@ public:
      * already applied to the face by the time `apply` runs, see `_apply_common()`),
      * and applies this type's own specific fields on top. Re-registering a name
      * overwrites its prior entry.
+     *
+     * `construct` lets a type whose constructor needs more than that (e.g.,
+     * `faces::RadioButton`'s `RadioGroup*`) build itself from the already-bound
+     * configuration. It defaults to plain `parent.add_child<TFace>()`, covering
+     * every type that doesn't. Returning `nullptr` from it (e.g., because some
+     * config field it relies on turned out missing or invalid) fails this entry's
+     * construction, reported as a diagnostic, the same as a missing/unknown "type".
      */
     template <class TFace, class TConfig>
         requires(std::derived_from<TFace, Face> && std::derived_from<TConfig, FaceConfig>)
-    void register_type(cl7::u8string_view type_name, std::function<void(TFace&, const TConfig&)> apply)
+    void register_type(
+        cl7::u8string_view type_name,
+        std::function<void(TFace&, const TConfig&)> apply,
+        std::function<TFace*(Container&, const TConfig&)> construct = [](Container& parent, const TConfig&) -> TFace* { return &parent.add_child<TFace>(); })
     {
-        _factories[cl7::u8string(type_name)] = [apply](const dl7::config::Value& entry, Container& parent, FaceBuilder& builder) -> Face*
+        _factories[cl7::u8string(type_name)] = [apply, construct](const dl7::config::Value& entry, Container& parent, FaceBuilder& builder) -> Face*
         {
-            TFace& face = parent.add_child<TFace>();
-
             TConfig config;
             dl7::config::Binder binder;
             binder.load(builder._without_reserved_keys(entry), config);
             builder._diagnostics.add_all(binder.get_diagnostics());
 
-            builder._apply_common(face, config);
-            apply(face, config);
+            TFace* face = construct(parent, config);
+            if (!face)
+            {
+                builder._diagnostics.add(dl7::syntax::Diagnostic::Severity::Error, u8"Could not construct this face.");
+                return nullptr;
+            }
+
+            builder._apply_common(*face, config);
+            apply(*face, config);
 
             if constexpr (std::derived_from<TFace, Container>)
-                builder._build_children(entry, face);
+                builder._build_children(entry, *face);
 
-            return &face;
+            return face;
         };
     }
 

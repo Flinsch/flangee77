@@ -11,6 +11,7 @@
 #include "./config/LabelConfig.h"
 #include "./config/NineSliceChromeConfig.h"
 #include "./config/PictureBoxConfig.h"
+#include "./config/RadioButtonConfig.h"
 #include "./config/TextFieldConfig.h"
 #include "./config/ThemeConfig.h"
 
@@ -142,6 +143,21 @@ namespace dl7::config {
             // `CheckBoxConfig`'s own fields.
             field(u8"checked", &fl7::gui::config::CheckBoxConfig::checked),
             field(u8"text", &fl7::gui::config::CheckBoxConfig::text));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::RadioButtonConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::RadioButtonConfig::position),
+            field(u8"size", &fl7::gui::config::RadioButtonConfig::size),
+            field(u8"visible", &fl7::gui::config::RadioButtonConfig::visible),
+            field(u8"enabled", &fl7::gui::config::RadioButtonConfig::enabled),
+            // `RadioButtonConfig`'s own fields.
+            field(u8"group", &fl7::gui::config::RadioButtonConfig::group),
+            field(u8"checked", &fl7::gui::config::RadioButtonConfig::checked),
+            field(u8"text", &fl7::gui::config::RadioButtonConfig::text));
     };
 
     template <>

@@ -43,6 +43,7 @@ target_sources(flangee77
 
     gui/config/ChromeLoader.cpp
     gui/config/FaceBuilder.cpp
+    gui/config/RadioGroupRegistry.cpp
     gui/config/StockFaceTypes.cpp
     gui/config/ThemeLoader.cpp
 
