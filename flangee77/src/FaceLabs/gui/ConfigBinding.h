@@ -1,13 +1,16 @@
 #ifndef FL7_GUI_CONFIGBINDING_H
 #define FL7_GUI_CONFIGBINDING_H
 
+#include "./HasImage.h"
 #include "./Padding.h"
 #include "./ScrollBarVisibility.h"
 #include "./config/ButtonConfig.h"
 #include "./config/CheckBoxConfig.h"
 #include "./config/FaceConfig.h"
+#include "./config/ImageConfig.h"
 #include "./config/LabelConfig.h"
 #include "./config/NineSliceChromeConfig.h"
+#include "./config/PictureBoxConfig.h"
 #include "./config/TextFieldConfig.h"
 #include "./config/ThemeConfig.h"
 
@@ -80,6 +83,15 @@ namespace dl7::config {
             enum_value(u8"auto", fl7::gui::ScrollBarVisibility::Auto));
     };
 
+    template <>
+    struct EnumNames<fl7::gui::ImageScaleMode>
+    {
+        static constexpr auto names = std::make_tuple(
+            enum_value(u8"stretch", fl7::gui::ImageScaleMode::Stretch),
+            enum_value(u8"zoom", fl7::gui::ImageScaleMode::Zoom),
+            enum_value(u8"center", fl7::gui::ImageScaleMode::Center));
+    };
+
 
 
     template <>
@@ -145,6 +157,32 @@ namespace dl7::config {
             field(u8"text", &fl7::gui::config::TextFieldConfig::text),
             field(u8"multiline_enabled", &fl7::gui::config::TextFieldConfig::multiline_enabled),
             field(u8"scroll_bar_visibility", &fl7::gui::config::TextFieldConfig::scroll_bar_visibility));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::PictureBoxConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::PictureBoxConfig::position),
+            field(u8"size", &fl7::gui::config::PictureBoxConfig::size),
+            field(u8"visible", &fl7::gui::config::PictureBoxConfig::visible),
+            field(u8"enabled", &fl7::gui::config::PictureBoxConfig::enabled),
+            // `PictureBoxConfig`'s own fields.
+            field(u8"image", &fl7::gui::config::PictureBoxConfig::image),
+            field(u8"image_scale_mode", &fl7::gui::config::PictureBoxConfig::image_scale_mode));
+    };
+
+
+
+    template <>
+    struct Binding<fl7::gui::config::ImageConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            field(u8"texture_name", &fl7::gui::config::ImageConfig::texture_name),
+            field(u8"uv_min", &fl7::gui::config::ImageConfig::uv_min),
+            field(u8"uv_max", &fl7::gui::config::ImageConfig::uv_max),
+            field(u8"native_size", &fl7::gui::config::ImageConfig::native_size));
     };
 
 

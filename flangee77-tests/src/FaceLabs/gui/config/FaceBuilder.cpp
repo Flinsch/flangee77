@@ -6,15 +6,19 @@
 #include <FaceLabs/gui/config/StockFaceTypes.h>
 
 #include <FaceLabs/gui/Container.h>
+#include <FaceLabs/gui/HasImage.h>
 #include <FaceLabs/gui/ScrollBarVisibility.h>
 #include <FaceLabs/gui/faces/Button.h>
 #include <FaceLabs/gui/faces/CheckBox.h>
 #include <FaceLabs/gui/faces/Label.h>
 #include <FaceLabs/gui/faces/Panel.h>
+#include <FaceLabs/gui/faces/PictureBox.h>
 #include <FaceLabs/gui/faces/TextField.h>
 #include <FaceLabs/gui/layout/DefaultLayout.h>
 
 #include <DataLabs/config/Value.h>
+
+#include <XiaoLabs/graphics/textures/Texture2D.h>
 
 
 
@@ -120,14 +124,18 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() recurses 
     TESTLABS_CHECK( dynamic_cast<fl7::gui::faces::Button*>( ok_button ) != nullptr );
 }
 
-TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies type-specific fields for Panel, CheckBox, and TextField" )
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies type-specific fields for Panel, CheckBox, TextField, and PictureBox" )
 {
     using dl7::config::Value;
     using dl7::config::mapping_t;
 
+    const xl7::graphics::textures::Texture2D::Id texture_id( 7, 1 );
+
     fl7::gui::Container root;
     fl7::gui::config::FaceBuilder builder;
-    fl7::gui::config::register_stock_face_types( builder );
+    fl7::gui::config::TextureRegistry texture_registry;
+    texture_registry.register_entry( u8"atlas", texture_id );
+    fl7::gui::config::register_stock_face_types( builder, &texture_registry );
 
     fl7::gui::Face* panel_face = builder.build_face( Value( mapping_t{ { u8"type", Value( u8"panel" ) } } ), root );
     TESTLABS_CHECK( dynamic_cast<fl7::gui::faces::Panel*>( panel_face ) != nullptr );
@@ -158,6 +166,29 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies t
         TESTLABS_CHECK( text_field->get_text() == U"Hello" );
         TESTLABS_CHECK( text_field->get_multiline_enabled() );
         TESTLABS_CHECK( text_field->get_scroll_bar_visibility() == fl7::gui::ScrollBarVisibility::Always );
+    }
+
+    fl7::gui::Face* picture_box_face = builder.build_face( Value( mapping_t{
+        { u8"type", Value( u8"picture_box" ) },
+        { u8"image", Value( mapping_t{
+            { u8"texture_name", Value( u8"atlas" ) },
+            { u8"uv_min", Value( mapping_t{ { u8"x", Value( 0.0 ) }, { u8"y", Value( 0.0 ) } } ) },
+            { u8"uv_max", Value( mapping_t{ { u8"x", Value( 0.5 ) }, { u8"y", Value( 0.5 ) } } ) },
+        } ) },
+        { u8"image_scale_mode", Value( u8"zoom" ) },
+    } ), root );
+    auto* picture_box = dynamic_cast<fl7::gui::faces::PictureBox*>( picture_box_face );
+    TESTLABS_CHECK( picture_box != nullptr );
+    if ( picture_box != nullptr )
+    {
+        const fl7::gui::Image* image = picture_box->get_image();
+        TESTLABS_CHECK( image != nullptr );
+        if ( image != nullptr )
+        {
+            TESTLABS_CHECK( image->texture_id == texture_id );
+            TESTLABS_CHECK_EQ_FLT( image->uv_max.x, 0.5f );
+        }
+        TESTLABS_CHECK( picture_box->get_image_scale_mode() == fl7::gui::ImageScaleMode::Zoom );
     }
 
     TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );

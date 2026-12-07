@@ -8,6 +8,7 @@
 #include "../faces/CheckBox.h"
 #include "../faces/Label.h"
 #include "../faces/Panel.h"
+#include "../faces/PictureBox.h"
 #include "../faces/TextField.h"
 
 
@@ -18,18 +19,24 @@ namespace fl7::gui::config {
 
     /**
      * Registers the stock face types (`Container`, `faces::Panel`, `faces::Label`,
-     * `faces::Button`, `faces::CheckBox`, `faces::TextField`) on the given builder,
-     * under their own conventional, lowercase/snake_case names ("container",
-     * "panel", "label", "button", "check_box", "text_field"); see
-     * `FaceBuilder::register_type()`. Covers the common case of a type needing
-     * nothing beyond its own config DTO's fields applied as-is, sparing a caller
-     * the trouble of registering every one of these by hand. Calling
-     * `register_type()` again afterwards for any of these names (same type or a
-     * different one) overrides this, same as any other re-registration, so a caller
-     * remains free to deviate from the stock set for just a few of them, on top of
-     * this, rather than having to register everything from scratch.
+     * `faces::Button`, `faces::CheckBox`, `faces::TextField`, `faces::PictureBox`)
+     * on the given builder, under their own conventional, lowercase/snake_case
+     * names ("container", "panel", "label", "button", "check_box", "text_field",
+     * "picture_box"); see `FaceBuilder::register_type()`. Covers the common case
+     * of a type needing nothing beyond its own config DTO's fields applied as-is,
+     * sparing a caller the trouble of registering every one of these by hand.
+     * Calling `register_type()` again afterwards for any of these names (same
+     * type or a different one) overrides this, same as any other re-registration,
+     * so a caller remains free to deviate from the stock set for just a few of
+     * them, on top of this, rather than having to register everything from
+     * scratch.
+     *
+     * `texture_registry` may be left `nullptr` if `faces::PictureBox` (or any other
+     * image-based face type) won't be built; its own `texture_id` is then simply
+     * left unresolved. Captured by reference/pointer, so whatever it points to must
+     * outlive `builder`'s use for building one.
      */
-    void register_stock_face_types(FaceBuilder& builder)
+    void register_stock_face_types(FaceBuilder& builder, const TextureRegistry* texture_registry)
     {
         builder.register_type<Container, FaceConfig>(
             u8"container",
@@ -71,6 +78,26 @@ namespace fl7::gui::config {
                     text_field.set_multiline_enabled(*config.multiline_enabled);
                 if (config.scroll_bar_visibility)
                     text_field.set_scroll_bar_visibility(*config.scroll_bar_visibility);
+            });
+
+        builder.register_type<faces::PictureBox, PictureBoxConfig>(
+            u8"picture_box",
+            [texture_registry](faces::PictureBox& picture_box, const PictureBoxConfig& config) {
+                if (config.image)
+                {
+                    Image image;
+                    if (config.image->texture_name && texture_registry)
+                        image.texture_id = texture_registry->find(*config.image->texture_name);
+                    if (config.image->uv_min)
+                        image.uv_min = *config.image->uv_min;
+                    if (config.image->uv_max)
+                        image.uv_max = *config.image->uv_max;
+                    if (config.image->native_size)
+                        image.native_size = *config.image->native_size;
+                    picture_box.set_image(image);
+                }
+                if (config.image_scale_mode)
+                    picture_box.set_image_scale_mode(*config.image_scale_mode);
             });
     }
 
