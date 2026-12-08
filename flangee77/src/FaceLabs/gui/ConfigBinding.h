@@ -14,6 +14,7 @@
 #include "./config/GridLayoutSlotConfig.h"
 #include "./config/ImageConfig.h"
 #include "./config/LabelConfig.h"
+#include "./config/ListBoxConfig.h"
 #include "./config/NineSliceChromeConfig.h"
 #include "./config/PictureBoxConfig.h"
 #include "./config/RadioButtonConfig.h"
@@ -215,6 +216,21 @@ namespace dl7::config {
             // `DropDownConfig`'s own fields.
             field(u8"items", &fl7::gui::config::DropDownConfig::items),
             field(u8"selected_index", &fl7::gui::config::DropDownConfig::selected_index));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::ListBoxConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::ListBoxConfig::position),
+            field(u8"size", &fl7::gui::config::ListBoxConfig::size),
+            field(u8"visible", &fl7::gui::config::ListBoxConfig::visible),
+            field(u8"enabled", &fl7::gui::config::ListBoxConfig::enabled),
+            // `ListBoxConfig`'s own fields.
+            field(u8"items", &fl7::gui::config::ListBoxConfig::items),
+            field(u8"selected_index", &fl7::gui::config::ListBoxConfig::selected_index),
+            field(u8"row_height", &fl7::gui::config::ListBoxConfig::row_height));
     };
 
 
