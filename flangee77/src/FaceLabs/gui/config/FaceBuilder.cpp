@@ -1,5 +1,7 @@
 #include "./FaceBuilder.h"
 
+#include "../ConfigBinding.h"
+#include "../layout/BoxLayout.h"
 #include "../layout/DefaultLayout.h"
 
 
@@ -50,6 +52,9 @@ namespace fl7::gui::config {
         if (!face)
             return nullptr;
 
+        if (layout::Layout* layout = parent.get_layout())
+            layout->adopt_child(*face);
+
         const auto name_it = mapping.find(u8"name");
         if (name_it != mapping.end() && name_it->second.is_string())
             face->set_name(name_it->second.as_string());
@@ -73,23 +78,38 @@ namespace fl7::gui::config {
 
         if (const auto it = mapping.find(u8"layout"); it != mapping.end())
         {
-            // Only "default" is supported for now (see this class's own doc
-            // comment): a proper layout-type registry, mirroring the face-type
-            // one, is left for when BoxLayout/GridLayout actually join in (their
-            // own add_child() keeps a separate internal child order, unlike
-            // DefaultLayout's, which just forwards to Container::add_child()).
-            bool is_default_layout = false;
+            // Only "default"/"box" are supported for now (see this class's own
+            // doc comment): a proper layout-type registry, mirroring the
+            // face-type one, is left for when GridLayout actually joins in too
+            // (its own add_child() keeps a separate internal child order, same
+            // as BoxLayout's, unlike DefaultLayout's, which just forwards to
+            // Container::add_child()).
+            cl7::u8string_view layout_type;
             if (it->second.is_mapping())
             {
                 const auto& layout_mapping = it->second.as_mapping();
                 const auto layout_type_it = layout_mapping.find(u8"type");
-                is_default_layout = layout_type_it != layout_mapping.end() && layout_type_it->second.is_string() && layout_type_it->second.as_string() == u8"default";
+                if (layout_type_it != layout_mapping.end() && layout_type_it->second.is_string())
+                    layout_type = layout_type_it->second.as_string();
             }
 
-            if (is_default_layout)
+            if (layout_type == u8"default")
+            {
                 container.set_layout<layout::DefaultLayout>();
+            }
+            else if (layout_type == u8"box")
+            {
+                config::BoxLayoutConfig layout_config;
+                dl7::config::Binder binder;
+                binder.load(_without_reserved_keys(it->second), layout_config);
+                _diagnostics.add_all(binder.get_diagnostics());
+
+                container.set_layout<layout::BoxLayout>(layout_config.orientation, layout_config.gap.value_or(0.0f), layout_config.padding.value_or(Padding{}));
+            }
             else
+            {
                 _diagnostics.add(dl7::syntax::Diagnostic::Severity::Warning, u8"layout: Unknown or missing layout type.");
+            }
         }
 
         if (const auto it = mapping.find(u8"children"); it != mapping.end())

@@ -150,6 +150,19 @@ namespace fl7::gui::layout {
     }
 
     /**
+     * Appends the given child to this layout's own sequence (see this class's own
+     * doc comment) and re-performs, as if the face had just come in through
+     * `add_child()` itself. Used by `FaceBuilder` to adopt a face it already
+     * constructed via `Container::add_child()` directly instead of through this
+     * layout's own (templated, hence non-overridable) `add_child()`.
+     */
+    void BoxLayout::adopt_child(Face& child)
+    {
+        _order.push_back(&child);
+        perform(*_get_container());
+    }
+
+    /**
      * Returns the sum of every child's own effective preferred size along this
      * layout's own main axis (plus the fixed gaps between them, plus this layout's
      * own padding on that axis), and the largest of their own effective preferred

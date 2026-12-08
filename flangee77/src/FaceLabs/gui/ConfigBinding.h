@@ -4,6 +4,7 @@
 #include "./HasImage.h"
 #include "./Padding.h"
 #include "./ScrollBarVisibility.h"
+#include "./config/BoxLayoutConfig.h"
 #include "./config/ButtonConfig.h"
 #include "./config/CheckBoxConfig.h"
 #include "./config/FaceConfig.h"
@@ -91,6 +92,14 @@ namespace dl7::config {
             enum_value(u8"stretch", fl7::gui::ImageScaleMode::Stretch),
             enum_value(u8"zoom", fl7::gui::ImageScaleMode::Zoom),
             enum_value(u8"center", fl7::gui::ImageScaleMode::Center));
+    };
+
+    template <>
+    struct EnumNames<fl7::gui::layout::BoxLayout::Orientation>
+    {
+        static constexpr auto names = std::make_tuple(
+            enum_value(u8"horizontal", fl7::gui::layout::BoxLayout::Orientation::Horizontal),
+            enum_value(u8"vertical", fl7::gui::layout::BoxLayout::Orientation::Vertical));
     };
 
 
@@ -269,6 +278,17 @@ namespace dl7::config {
         static constexpr auto fields = std::make_tuple(
             field(u8"default_level", &fl7::gui::config::ThemeConfig::default_level),
             field(u8"levels", &fl7::gui::config::ThemeConfig::levels));
+    };
+
+
+
+    template <>
+    struct Binding<fl7::gui::config::BoxLayoutConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            field(u8"orientation", &fl7::gui::config::BoxLayoutConfig::orientation),
+            field(u8"gap", &fl7::gui::config::BoxLayoutConfig::gap),
+            field(u8"padding", &fl7::gui::config::BoxLayoutConfig::padding));
     };
 
 

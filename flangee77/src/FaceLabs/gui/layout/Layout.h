@@ -52,6 +52,19 @@ public:
     virtual void perform(Container& container) = 0;
 
     /**
+     * Adopts the given face, already one of this layout's own container's children
+     * (e.g., just added directly via `Container::add_child()`, bypassing this
+     * layout's own `add_child()`/`insert_child()`, such as by `FaceBuilder`), into
+     * whatever internal order/role this layout's own strategy keeps, as if it had
+     * come in through `add_child()`/`insert_child()` instead. Appended at the end,
+     * for a layout with an explicit sequence of its own (e.g., `BoxLayout`).
+     * Default: does nothing, right for a layout with no such sequence to begin with
+     * (e.g., `DefaultLayout`, which reads straight off the container's own children
+     * on every `perform()` call regardless).
+     */
+    virtual void adopt_child(Face& child) {}
+
+    /**
      * Returns how large this layout's own strategy would ideally like container to
      * be, given its current children's own effective preferred sizes, while this
      * layout is attached, instead of the plain (no-layout) bounding-box

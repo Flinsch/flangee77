@@ -15,6 +15,7 @@
 #include <FaceLabs/gui/faces/PictureBox.h>
 #include <FaceLabs/gui/faces/RadioButton.h>
 #include <FaceLabs/gui/faces/TextField.h>
+#include <FaceLabs/gui/layout/BoxLayout.h>
 #include <FaceLabs/gui/layout/DefaultLayout.h>
 
 #include <DataLabs/config/Value.h>
@@ -241,4 +242,59 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() resolves 
     fl7::gui::Face* groupless_face = builder.build_face( Value( mapping_t{ { u8"type", Value( u8"radio_button" ) } } ), root );
     TESTLABS_CHECK( groupless_face == nullptr );
     TESTLABS_CHECK_EQ( builder.get_diagnostics().get_error_count(), size_t(1) );
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() attaches a BoxLayout and adopts its children into it" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    const Value entry( mapping_t{
+        { u8"type", Value( u8"container" ) },
+        { u8"size", Value( mapping_t{ { u8"x", Value( 100.0 ) }, { u8"y", Value( 100.0 ) } } ) },
+        { u8"layout", Value( mapping_t{
+            { u8"type", Value( u8"box" ) },
+            { u8"orientation", Value( u8"vertical" ) },
+            { u8"gap", Value( 4.0 ) },
+        } ) },
+        { u8"children", Value( sequence_t{
+            Value( mapping_t{ { u8"type", Value( u8"panel" ) }, { u8"name", Value( u8"first" ) } } ),
+            Value( mapping_t{ { u8"type", Value( u8"panel" ) }, { u8"name", Value( u8"second" ) } } ),
+        } ) },
+    } );
+
+    fl7::gui::Face* face = builder.build_face( entry, root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    auto* container = dynamic_cast<fl7::gui::Container*>( face );
+    TESTLABS_CHECK( container != nullptr );
+    if ( container != nullptr )
+    {
+        auto* box_layout = dynamic_cast<fl7::gui::layout::BoxLayout*>( container->get_layout() );
+        TESTLABS_CHECK( box_layout != nullptr );
+        if ( box_layout != nullptr )
+        {
+            TESTLABS_CHECK( box_layout->get_orientation() == fl7::gui::layout::BoxLayout::Orientation::Vertical );
+            TESTLABS_CHECK_EQ_FLT( box_layout->get_gap(), 4.0f );
+        }
+    }
+
+    fl7::gui::Face* first = root.find_named_face( u8"first" );
+    fl7::gui::Face* second = root.find_named_face( u8"second" );
+    TESTLABS_CHECK( first != nullptr );
+    TESTLABS_CHECK( second != nullptr );
+    if ( first != nullptr && second != nullptr )
+    {
+        // Adopted into the BoxLayout's own sequence (and actually arranged by
+        // it, stacked top to bottom with at least the fixed gap in between),
+        // rather than left wherever Container::add_child() put them (both at
+        // the same, default position).
+        TESTLABS_CHECK( second->get_position().y - first->get_position().y >= 4.0f - 0.001f );
+    }
 }
