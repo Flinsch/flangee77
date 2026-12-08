@@ -13,11 +13,14 @@ var searchData=
   ['enumnames_3c_20fl7_3a_3afonts_3a_3atextstyle_3a_3ahorizontalalign_20_3e_10',['EnumNames&lt; fl7::fonts::TextStyle::HorizontalAlign &gt;',['../da/d0a/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1HorizontalAlign_01_4.html',1,'dl7::config']]],
   ['enumnames_3c_20fl7_3a_3afonts_3a_3atextstyle_3a_3averticalalign_20_3e_11',['EnumNames&lt; fl7::fonts::TextStyle::VerticalAlign &gt;',['../d2/d86/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1VerticalAlign_01_4.html',1,'dl7::config']]],
   ['enumnames_3c_20fl7_3a_3afonts_3a_3atextstyle_3a_3awrapmode_20_3e_12',['EnumNames&lt; fl7::fonts::TextStyle::WrapMode &gt;',['../d9/d3e/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1WrapMode_01_4.html',1,'dl7::config']]],
-  ['enumnames_3c_20fl7_3a_3agui_3a_3ascrollbarvisibility_20_3e_13',['EnumNames&lt; fl7::gui::ScrollBarVisibility &gt;',['../d2/d56/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ScrollBarVisibility_01_4.html',1,'dl7::config']]],
-  ['enumnames_3c_20xl7_3a_3aconfig_3a_3avideo_3a_3apresentationmode_20_3e_14',['EnumNames&lt; xl7::Config::Video::PresentationMode &gt;',['../d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html',1,'dl7::config']]],
-  ['enumvalue_15',['EnumValue',['../db/d77/structdl7_1_1config_1_1EnumValue.html',1,'dl7::config']]],
-  ['equal_5fto_16',['equal_to',['../da/dc1/structtl7_1_1Signature_1_1equal__to.html',1,'tl7::Signature']]],
-  ['errorhandler_17',['ErrorHandler',['../d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html',1,'cl7::text::codec::ErrorHandler'],['../d0/d2a/structdl7_1_1json_1_1util_1_1Unescaper_1_1ErrorHandler.html',1,'dl7::json::util::Unescaper::ErrorHandler'],['../d9/dfd/structdl7_1_1xml_1_1util_1_1Unescaper_1_1ErrorHandler.html',1,'dl7::xml::util::Unescaper::ErrorHandler']]],
-  ['errorstatus_18',['ErrorStatus',['../d3/dea/structcl7_1_1text_1_1codec_1_1ErrorStatus.html',1,'cl7::text::codec']]],
-  ['escaper_19',['Escaper',['../d9/dd0/classdl7_1_1json_1_1util_1_1Escaper.html',1,'dl7::json::util::Escaper'],['../dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html',1,'dl7::xml::util::Escaper']]]
+  ['enumnames_3c_20fl7_3a_3agui_3a_3aimagescalemode_20_3e_13',['EnumNames&lt; fl7::gui::ImageScaleMode &gt;',['../de/d53/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ImageScaleMode_01_4.html',1,'dl7::config']]],
+  ['enumnames_3c_20fl7_3a_3agui_3a_3alayout_3a_3aboxlayout_3a_3aorientation_20_3e_14',['EnumNames&lt; fl7::gui::layout::BoxLayout::Orientation &gt;',['../d7/dbb/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1layout_1_1BoxLayout_1_1Orientation_01_4.html',1,'dl7::config']]],
+  ['enumnames_3c_20fl7_3a_3agui_3a_3ascrollbarvisibility_20_3e_15',['EnumNames&lt; fl7::gui::ScrollBarVisibility &gt;',['../d2/d56/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ScrollBarVisibility_01_4.html',1,'dl7::config']]],
+  ['enumnames_3c_20fl7_3a_3agui_3a_3atrackcontrol_3a_3aorientation_20_3e_16',['EnumNames&lt; fl7::gui::TrackControl::Orientation &gt;',['../d8/d7f/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1TrackControl_1_1Orientation_01_4.html',1,'dl7::config']]],
+  ['enumnames_3c_20xl7_3a_3aconfig_3a_3avideo_3a_3apresentationmode_20_3e_17',['EnumNames&lt; xl7::Config::Video::PresentationMode &gt;',['../d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html',1,'dl7::config']]],
+  ['enumvalue_18',['EnumValue',['../db/d77/structdl7_1_1config_1_1EnumValue.html',1,'dl7::config']]],
+  ['equal_5fto_19',['equal_to',['../da/dc1/structtl7_1_1Signature_1_1equal__to.html',1,'tl7::Signature']]],
+  ['errorhandler_20',['ErrorHandler',['../d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html',1,'cl7::text::codec::ErrorHandler'],['../d0/d2a/structdl7_1_1json_1_1util_1_1Unescaper_1_1ErrorHandler.html',1,'dl7::json::util::Unescaper::ErrorHandler'],['../d9/dfd/structdl7_1_1xml_1_1util_1_1Unescaper_1_1ErrorHandler.html',1,'dl7::xml::util::Unescaper::ErrorHandler']]],
+  ['errorstatus_21',['ErrorStatus',['../d3/dea/structcl7_1_1text_1_1codec_1_1ErrorStatus.html',1,'cl7::text::codec']]],
+  ['escaper_22',['Escaper',['../d9/dd0/classdl7_1_1json_1_1util_1_1Escaper.html',1,'dl7::json::util::Escaper'],['../dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html',1,'dl7::xml::util::Escaper']]]
 ];

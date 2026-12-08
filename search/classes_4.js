@@ -40,5 +40,6 @@ var searchData=
   ['driverbasedcomponent_3c_20keyboardmousesystem_20_3e_37',['DriverBasedComponent&lt; KeyboardMouseSystem &gt;',['../d8/d3d/classxl7_1_1DriverBasedComponent.html',1,'xl7']]],
   ['driverentry_38',['DriverEntry',['../df/d7d/structxl7_1_1DriverResolver_1_1DriverEntry.html',1,'xl7::DriverResolver']]],
   ['driverresolver_39',['DriverResolver',['../de/d70/structxl7_1_1DriverResolver.html',1,'xl7']]],
-  ['dropdown_40',['DropDown',['../d6/d2a/classfl7_1_1gui_1_1faces_1_1DropDown.html',1,'fl7::gui::faces']]]
+  ['dropdown_40',['DropDown',['../d6/d2a/classfl7_1_1gui_1_1faces_1_1DropDown.html',1,'fl7::gui::faces']]],
+  ['dropdownconfig_41',['DropDownConfig',['../d4/d16/structfl7_1_1gui_1_1config_1_1DropDownConfig.html',1,'fl7::gui::config']]]
 ];

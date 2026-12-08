@@ -187,6 +187,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0bc4a9b360853a80ef79283e38651c5e" id="r_a0bc4a9b360853a80ef79283e38651c5e"><td class="memTemplParams" colspan="2">template&lt;class TFace, class... Args&gt; <br />
 requires (std::derived_from&lt;TFace, <a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a>&gt;)</td></tr>
 <tr class="memitem:a0bc4a9b360853a80ef79283e38651c5e template"><td class="memItemLeft" align="right" valign="top">TFace &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0bc4a9b360853a80ef79283e38651c5e">add_child</a> (size_t row, size_t column, Args &amp;&amp;... args)</td></tr>
+<tr class="memitem:aef09665d5cda450a8df4d843b70229c4" id="r_aef09665d5cda450a8df4d843b70229c4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef09665d5cda450a8df4d843b70229c4">place_child</a> (<a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a> &amp;child, size_t row, size_t column)</td></tr>
 <tr class="memitem:aec8fe647cac4a0d01d73d332ec7848f6" id="r_aec8fe647cac4a0d01d73d332ec7848f6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec8fe647cac4a0d01d73d332ec7848f6">perform</a> (<a class="el" href="../../d5/d1e/classfl7_1_1gui_1_1layout_1_1Layout.html#a4b59c95768c7207947604d2678161d38">Container</a> &amp;container) override</td></tr>
 <tr class="memitem:a23a0a3927d83a4332acababc294edead" id="r_a23a0a3927d83a4332acababc294edead"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23a0a3927d83a4332acababc294edead">calculate_preferred_size</a> (const <a class="el" href="../../d5/d1e/classfl7_1_1gui_1_1layout_1_1Layout.html#a4b59c95768c7207947604d2678161d38">Container</a> &amp;container) const override</td></tr>
 <tr class="memitem:a356a8fac0aaf496a5158763e615d95ec" id="r_a356a8fac0aaf496a5158763e615d95ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a356a8fac0aaf496a5158763e615d95ec">calculate_minimum_size</a> (const <a class="el" href="../../d5/d1e/classfl7_1_1gui_1_1layout_1_1Layout.html#a4b59c95768c7207947604d2678161d38">Container</a> &amp;container) const override</td></tr>
@@ -195,6 +196,7 @@ requires (std::derived_from&lt;TFace, <a class="el" href="../../d9/d1a/classfl7_
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
+<tr class="memitem:ad4815e079ca6da238d8617eacadc8797" id="r_ad4815e079ca6da238d8617eacadc8797"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad4815e079ca6da238d8617eacadc8797">_place</a> (<a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a> &amp;child, size_t row, size_t column)</td></tr>
 <tr class="memitem:aa09daa11c8984694350bc34644cdfed6" id="r_aa09daa11c8984694350bc34644cdfed6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../db/dc3/structfl7_1_1gui_1_1layout_1_1GridLayout_1_1TrackExtents.html">TrackExtents</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa09daa11c8984694350bc34644cdfed6">_measure_tracks</a> () const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
@@ -407,6 +409,41 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Every row's own tallest effective preferred/minimum height, and every column's own widest effective preferred/minimum width: first gathered from whichever cells don't themselves span that axis, same as if there were no spans at all; then, for every cell that does span an axis (shortest span first, so shorter ones settle before longer ones build on top of them), grown evenly across its own spanned rows/columns (plus the gaps between them) if its own preferred/minimum extent there doesn't already fit what they add up to. Shared by <span class="tt"><a class="el" href="#aec8fe647cac4a0d01d73d332ec7848f6">perform()</a></span>, <span class="tt"><a class="el" href="#a23a0a3927d83a4332acababc294edead">calculate_preferred_size()</a></span>, and <span class="tt"><a class="el" href="#a356a8fac0aaf496a5158763e615d95ec">calculate_minimum_size()</a></span>, which otherwise all gather the same thing. </p>
+
+</div>
+</div>
+<a id="ad4815e079ca6da238d8617eacadc8797" name="ad4815e079ca6da238d8617eacadc8797"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4815e079ca6da238d8617eacadc8797">&#9670;&#160;</a></span>_place()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fl7::gui::layout::GridLayout::_place </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>child</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>row</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>column</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Grows this grid first if <span class="tt">row</span>/<span class="tt">column</span> is beyond its current extent, asserts that cell is still empty (see this class's own doc comment), places <span class="tt">child</span> there, and re-performs. Shared by <span class="tt"><a class="el" href="#a0bc4a9b360853a80ef79283e38651c5e">add_child()</a></span> and <span class="tt"><a class="el" href="#aef09665d5cda450a8df4d843b70229c4">place_child()</a></span>. </p>
 
 </div>
 </div>
@@ -763,6 +800,41 @@ requires (std::derived_from&lt;TFace, <a class="el" href="../../d9/d1a/classfl7_
 <p>(Re-)arranges container's current children within it, per the rows-and-columns/stretching/anchor-fitting rules described on this class. </p>
 
 <p>Implements <a class="el" href="../../d5/d1e/classfl7_1_1gui_1_1layout_1_1Layout.html#a3af6722d70c7000c74af3101b7ab360c">fl7::gui::layout::Layout</a>.</p>
+
+</div>
+</div>
+<a id="aef09665d5cda450a8df4d843b70229c4" name="aef09665d5cda450a8df4d843b70229c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef09665d5cda450a8df4d843b70229c4">&#9670;&#160;</a></span>place_child()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fl7::gui::layout::GridLayout::place_child </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">Face</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>child</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>row</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>column</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Places the given child, already one of this layout's own container's children (e.g., just added directly via <span class="tt"><a class="el" href="../../dd/d69/classfl7_1_1gui_1_1Container.html#a07a865e38cfd6bf3654f7bab50fc45a1">Container::add_child()</a></span>, bypassing <span class="tt"><a class="el" href="#a0bc4a9b360853a80ef79283e38651c5e">add_child()</a></span> above, such as by <span class="tt">FaceBuilder</span>), at the given row/column of this layout's own grid (growing it first if either is beyond its current extent). That cell must still be empty, same as <span class="tt"><a class="el" href="#a0bc4a9b360853a80ef79283e38651c5e">add_child()</a></span> itself requires. </p>
 
 </div>
 </div>

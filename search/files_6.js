@@ -30,8 +30,10 @@ var searchData=
   ['graphicssystemimpl_2eh_27',['GraphicsSystemImpl.h',['../d6/d53/direct3d11_2GraphicsSystemImpl_8h.html',1,'(Global Namespace)'],['../d6/da0/direct3d9_2GraphicsSystemImpl_8h.html',1,'(Global Namespace)']]],
   ['gridlayout_2ecpp_28',['GridLayout.cpp',['../d1/dd0/GridLayout_8cpp.html',1,'']]],
   ['gridlayout_2eh_29',['GridLayout.h',['../d0/dde/GridLayout_8h.html',1,'']]],
-  ['guid_2ecpp_30',['Guid.cpp',['../dd/dc0/Guid_8cpp.html',1,'']]],
-  ['guid_2eh_31',['Guid.h',['../d6/d2a/Guid_8h.html',1,'']]],
-  ['guillotinepacker_2ecpp_32',['GuillotinePacker.cpp',['../d4/dac/GuillotinePacker_8cpp.html',1,'']]],
-  ['guillotinepacker_2eh_33',['GuillotinePacker.h',['../dc/d79/GuillotinePacker_8h.html',1,'']]]
+  ['gridlayoutconfig_2eh_30',['GridLayoutConfig.h',['../db/d25/GridLayoutConfig_8h.html',1,'']]],
+  ['gridlayoutslotconfig_2eh_31',['GridLayoutSlotConfig.h',['../d9/dc0/GridLayoutSlotConfig_8h.html',1,'']]],
+  ['guid_2ecpp_32',['Guid.cpp',['../dd/dc0/Guid_8cpp.html',1,'']]],
+  ['guid_2eh_33',['Guid.h',['../d6/d2a/Guid_8h.html',1,'']]],
+  ['guillotinepacker_2ecpp_34',['GuillotinePacker.cpp',['../d4/dac/GuillotinePacker_8cpp.html',1,'']]],
+  ['guillotinepacker_2eh_35',['GuillotinePacker.h',['../dc/d79/GuillotinePacker_8h.html',1,'']]]
 ];

@@ -1,14 +1,27 @@
 var namespacefl7_1_1gui_1_1config =
 [
+    [ "BoxLayoutConfig", "df/dd0/structfl7_1_1gui_1_1config_1_1BoxLayoutConfig.html", "df/dd0/structfl7_1_1gui_1_1config_1_1BoxLayoutConfig" ],
+    [ "BoxLayoutSlotConfig", "da/d68/structfl7_1_1gui_1_1config_1_1BoxLayoutSlotConfig.html", "da/d68/structfl7_1_1gui_1_1config_1_1BoxLayoutSlotConfig" ],
     [ "ButtonConfig", "d9/d2c/structfl7_1_1gui_1_1config_1_1ButtonConfig.html", "d9/d2c/structfl7_1_1gui_1_1config_1_1ButtonConfig" ],
     [ "CheckBoxConfig", "df/dbd/structfl7_1_1gui_1_1config_1_1CheckBoxConfig.html", "df/dbd/structfl7_1_1gui_1_1config_1_1CheckBoxConfig" ],
     [ "ChromeLoader", "d0/d89/classfl7_1_1gui_1_1config_1_1ChromeLoader.html", "d0/d89/classfl7_1_1gui_1_1config_1_1ChromeLoader" ],
+    [ "DropDownConfig", "d4/d16/structfl7_1_1gui_1_1config_1_1DropDownConfig.html", "d4/d16/structfl7_1_1gui_1_1config_1_1DropDownConfig" ],
     [ "FaceBuilder", "dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html", "dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder" ],
     [ "FaceConfig", "dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html", "dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig" ],
+    [ "GridLayoutConfig", "d6/d4e/structfl7_1_1gui_1_1config_1_1GridLayoutConfig.html", "d6/d4e/structfl7_1_1gui_1_1config_1_1GridLayoutConfig" ],
+    [ "GridLayoutSlotConfig", "da/dbe/structfl7_1_1gui_1_1config_1_1GridLayoutSlotConfig.html", "da/dbe/structfl7_1_1gui_1_1config_1_1GridLayoutSlotConfig" ],
+    [ "ImageConfig", "d0/d48/structfl7_1_1gui_1_1config_1_1ImageConfig.html", "d0/d48/structfl7_1_1gui_1_1config_1_1ImageConfig" ],
     [ "LabelConfig", "d6/dfa/structfl7_1_1gui_1_1config_1_1LabelConfig.html", "d6/dfa/structfl7_1_1gui_1_1config_1_1LabelConfig" ],
+    [ "ListBoxConfig", "d0/d58/structfl7_1_1gui_1_1config_1_1ListBoxConfig.html", "d0/d58/structfl7_1_1gui_1_1config_1_1ListBoxConfig" ],
     [ "NamedRegistry", "de/d91/classfl7_1_1gui_1_1config_1_1NamedRegistry.html", "de/d91/classfl7_1_1gui_1_1config_1_1NamedRegistry" ],
     [ "NineSliceChromeConfig", "db/dcd/structfl7_1_1gui_1_1config_1_1NineSliceChromeConfig.html", "db/dcd/structfl7_1_1gui_1_1config_1_1NineSliceChromeConfig" ],
     [ "ChromeSetConfig", "d1/d8b/structfl7_1_1gui_1_1config_1_1ChromeSetConfig.html", "d1/d8b/structfl7_1_1gui_1_1config_1_1ChromeSetConfig" ],
+    [ "PictureBoxConfig", "dd/da5/structfl7_1_1gui_1_1config_1_1PictureBoxConfig.html", "dd/da5/structfl7_1_1gui_1_1config_1_1PictureBoxConfig" ],
+    [ "RadioButtonConfig", "d5/df3/structfl7_1_1gui_1_1config_1_1RadioButtonConfig.html", "d5/df3/structfl7_1_1gui_1_1config_1_1RadioButtonConfig" ],
+    [ "RadioGroupRegistry", "d0/dc1/classfl7_1_1gui_1_1config_1_1RadioGroupRegistry.html", "d0/dc1/classfl7_1_1gui_1_1config_1_1RadioGroupRegistry" ],
+    [ "ScrollBarConfig", "da/d46/structfl7_1_1gui_1_1config_1_1ScrollBarConfig.html", "da/d46/structfl7_1_1gui_1_1config_1_1ScrollBarConfig" ],
+    [ "ScrollPanelConfig", "d4/d02/structfl7_1_1gui_1_1config_1_1ScrollPanelConfig.html", "d4/d02/structfl7_1_1gui_1_1config_1_1ScrollPanelConfig" ],
+    [ "SliderConfig", "d5/d54/structfl7_1_1gui_1_1config_1_1SliderConfig.html", "d5/d54/structfl7_1_1gui_1_1config_1_1SliderConfig" ],
     [ "TextFieldConfig", "d2/d4f/structfl7_1_1gui_1_1config_1_1TextFieldConfig.html", "d2/d4f/structfl7_1_1gui_1_1config_1_1TextFieldConfig" ],
     [ "ThemeOverlayConfig", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig" ],
     [ "ThemeLevelConfig", "d5/d28/structfl7_1_1gui_1_1config_1_1ThemeLevelConfig.html", "d5/d28/structfl7_1_1gui_1_1config_1_1ThemeLevelConfig" ],
@@ -17,5 +30,5 @@ var namespacefl7_1_1gui_1_1config =
     [ "ChromeRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a968e2a7988b3150340cbd535246cb6b2", null ],
     [ "FontRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a8709b14470126ce0502ea5a222323e16", null ],
     [ "TextureRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a5e1393a067c141d17814463c2683d704", null ],
-    [ "register_stock_face_types", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a86237b3b0dc8230c80e546fdfc1ae92d", null ]
+    [ "register_stock_face_types", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a33388d6557f1da2170653c79e65b0cb3", null ]
 ];

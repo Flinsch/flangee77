@@ -19,6 +19,7 @@ var classfl7_1_1gui_1_1layout_1_1BoxLayout =
     [ "operator=", "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a5ef253b6dbd1862d599334a9d20b6df4", null ],
     [ "operator=", "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#ac5996c90f23eb7ec2e65faea8c9b59a8", null ],
     [ "perform", "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a3b66c706d84843cba89cc780b00984f1", null ],
+    [ "place_child", "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a449638b06d48be7e38155ade7b3e2921", null ],
     [ "set_gap", "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a10d056480dfade25fdd123c97b2d87b9", null ],
     [ "set_padding", "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#ac4824d9c20b5a88530f5d892dfe5f244", null ],
     [ "set_padding", "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#a095ef2bba85f22cc7a269fe266c5b4b7", null ],

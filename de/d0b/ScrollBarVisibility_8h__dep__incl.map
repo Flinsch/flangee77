@@ -1,25 +1,32 @@
 <map id="FaceLabs/gui/ScrollBarVisibility.h" name="FaceLabs/gui/ScrollBarVisibility.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="160,5,394,33"/>
-<area shape="rect" id="Node000002" href="$d0/dce/FaceLabs_2gui_2ConfigBinding_8h.html" title=" " alt="" coords="5,182,216,210"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,41,135,58,110,82,100,107,98,134,108,182,103,181,93,134,95,106,106,80,132,54,168,37"/>
-<area shape="rect" id="Node000004" href="$d0/dc1/TextFieldConfig_8h.html" title=" " alt="" coords="120,81,267,126"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="251,46,217,82,214,78,255,42"/>
-<area shape="rect" id="Node000005" href="$d8/d6a/ScrollPanel_8h.html" title=" " alt="" coords="459,81,602,126"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="332,36,466,79,461,81,332,41"/>
-<area shape="rect" id="Node000010" href="$db/de6/TextField_8h.html" title=" " alt="" coords="291,81,434,126"/>
-<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="302,41,342,80,337,80,302,47"/>
-<area shape="rect" id="Node000003" href="$df/d70/StockFaceTypes_8cpp.html" title=" " alt="" coords="124,266,278,311"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="135,218,182,265,177,266,133,223"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="162,139,124,183,121,180,165,135"/>
-<area shape="rect" id="Node000006" href="$d3/d7a/ListBox_8h.html" title=" " alt="" coords="459,174,602,218"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="532,139,533,175,528,172,529,143"/>
-<area shape="rect" id="Node000009" href="$d9/d10/ScrollPanel_8cpp.html" title=" " alt="" coords="627,174,770,218"/>
-<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="585,131,661,173,656,173,584,136"/>
-<area shape="rect" id="Node000007" href="$d8/d54/DropDown_8cpp.html" title=" " alt="" coords="342,266,485,311"/>
-<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="493,227,442,268,440,263,488,229"/>
-<area shape="rect" id="Node000008" href="$dd/dc1/ListBox_8cpp.html" title=" " alt="" coords="510,266,653,311"/>
-<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="551,230,572,267,567,265,549,234"/>
-<area shape="poly" id="edge11_Node000010_Node000003" title=" " alt="" coords="323,134,280,175,243,223,215,268,211,264,239,220,277,172,318,137"/>
-<area shape="rect" id="Node000011" href="$d5/d8d/TextField_8cpp.html" title=" " alt="" coords="291,174,434,218"/>
-<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="364,139,365,175,360,172,361,143"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="185,5,418,33"/>
+<area shape="rect" id="Node000002" href="$d0/dce/FaceLabs_2gui_2ConfigBinding_8h.html" title=" " alt="" coords="99,182,310,210"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="256,43,236,60,217,82,207,108,203,135,205,183,200,181,198,135,202,106,213,80,232,56,260,39"/>
+<area shape="rect" id="Node000005" href="$d5/d1e/ScrollPanelConfig_8h.html" title=" " alt="" coords="227,81,376,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="303,47,304,81,299,79,300,51"/>
+<area shape="rect" id="Node000006" href="$d0/dc1/TextFieldConfig_8h.html" title=" " alt="" coords="5,81,153,126"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="250,41,139,83,137,78,253,37"/>
+<area shape="rect" id="Node000007" href="$d8/d6a/ScrollPanel_8h.html" title=" " alt="" coords="590,81,733,126"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="374,34,592,85,587,87,374,40"/>
+<area shape="rect" id="Node000012" href="$db/de6/TextField_8h.html" title=" " alt="" coords="401,81,544,126"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="343,37,430,80,424,81,343,43"/>
+<area shape="rect" id="Node000003" href="$dd/d8f/FaceBuilder_8cpp.html" title=" " alt="" coords="131,266,278,311"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="206,223,207,267,202,264,202,227"/>
+<area shape="rect" id="Node000004" href="$df/d70/StockFaceTypes_8cpp.html" title=" " alt="" coords="434,266,588,311"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="264,212,440,265,435,267,263,217"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="270,135,220,184,217,179,265,138"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="122,132,189,181,184,183,121,138"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="633,136,601,175,528,268,525,264,597,172,629,139"/>
+<area shape="rect" id="Node000008" href="$d3/d7a/ListBox_8h.html" title=" " alt="" coords="779,174,923,218"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="721,130,809,173,803,173,720,135"/>
+<area shape="rect" id="Node000011" href="$d9/d10/ScrollPanel_8cpp.html" title=" " alt="" coords="611,174,755,218"/>
+<area shape="poly" id="edge14_Node000007_Node000011" title=" " alt="" coords="672,139,680,175,676,172,669,143"/>
+<area shape="poly" id="edge11_Node000008_Node000004" title=" " alt="" coords="767,220,589,269,588,264,762,221"/>
+<area shape="rect" id="Node000009" href="$d8/d54/DropDown_8cpp.html" title=" " alt="" coords="674,266,817,311"/>
+<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="817,228,772,268,770,263,812,229"/>
+<area shape="rect" id="Node000010" href="$dd/dc1/ListBox_8cpp.html" title=" " alt="" coords="842,266,985,311"/>
+<area shape="poly" id="edge13_Node000008_Node000010" title=" " alt="" coords="876,229,901,267,896,265,873,234"/>
+<area shape="poly" id="edge16_Node000012_Node000004" title=" " alt="" coords="418,133,397,154,383,175,376,196,383,217,407,244,441,266,436,265,404,248,378,220,370,196,378,172,394,150,413,136"/>
+<area shape="rect" id="Node000013" href="$d5/d8d/TextField_8cpp.html" title=" " alt="" coords="393,174,536,218"/>
+<area shape="poly" id="edge17_Node000012_Node000013" title=" " alt="" coords="471,139,468,175,464,172,467,143"/>
 </map>
