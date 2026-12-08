@@ -8,6 +8,7 @@
 #include "./config/BoxLayoutSlotConfig.h"
 #include "./config/ButtonConfig.h"
 #include "./config/CheckBoxConfig.h"
+#include "./config/DropDownConfig.h"
 #include "./config/FaceConfig.h"
 #include "./config/GridLayoutConfig.h"
 #include "./config/GridLayoutSlotConfig.h"
@@ -199,6 +200,20 @@ namespace dl7::config {
             // `PictureBoxConfig`'s own fields.
             field(u8"image", &fl7::gui::config::PictureBoxConfig::image),
             field(u8"image_scale_mode", &fl7::gui::config::PictureBoxConfig::image_scale_mode));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::DropDownConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::DropDownConfig::position),
+            field(u8"size", &fl7::gui::config::DropDownConfig::size),
+            field(u8"visible", &fl7::gui::config::DropDownConfig::visible),
+            field(u8"enabled", &fl7::gui::config::DropDownConfig::enabled),
+            // `DropDownConfig`'s own fields.
+            field(u8"items", &fl7::gui::config::DropDownConfig::items),
+            field(u8"selected_index", &fl7::gui::config::DropDownConfig::selected_index));
     };
 
 

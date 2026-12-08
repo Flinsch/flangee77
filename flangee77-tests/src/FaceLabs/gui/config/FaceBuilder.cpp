@@ -10,6 +10,7 @@
 #include <FaceLabs/gui/ScrollBarVisibility.h>
 #include <FaceLabs/gui/faces/Button.h>
 #include <FaceLabs/gui/faces/CheckBox.h>
+#include <FaceLabs/gui/faces/DropDown.h>
 #include <FaceLabs/gui/faces/Label.h>
 #include <FaceLabs/gui/faces/Panel.h>
 #include <FaceLabs/gui/faces/PictureBox.h>
@@ -243,6 +244,38 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() resolves 
     fl7::gui::Face* groupless_face = builder.build_face( Value( mapping_t{ { u8"type", Value( u8"radio_button" ) } } ), root );
     TESTLABS_CHECK( groupless_face == nullptr );
     TESTLABS_CHECK_EQ( builder.get_diagnostics().get_error_count(), size_t(1) );
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies type-specific fields for DropDown" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    fl7::gui::Face* face = builder.build_face( Value( mapping_t{
+        { u8"type", Value( u8"drop_down" ) },
+        { u8"items", Value( sequence_t{
+            Value( u8"First" ),
+            Value( u8"Second" ),
+            Value( u8"Third" ),
+        } ) },
+        { u8"selected_index", Value( 1 ) },
+    } ), root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    auto* drop_down = dynamic_cast<fl7::gui::faces::DropDown*>( face );
+    TESTLABS_CHECK( drop_down != nullptr );
+    if ( drop_down != nullptr )
+    {
+        TESTLABS_CHECK_EQ( drop_down->get_item_count(), 3 );
+        TESTLABS_CHECK_EQ( drop_down->get_selected_index(), 1 );
+        TESTLABS_CHECK( drop_down->get_display_text() == U"Second" );
+    }
 }
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() attaches a BoxLayout and adopts its children into it" )

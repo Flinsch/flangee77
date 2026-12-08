@@ -6,6 +6,7 @@
 #include "../Container.h"
 #include "../faces/Button.h"
 #include "../faces/CheckBox.h"
+#include "../faces/DropDown.h"
 #include "../faces/Label.h"
 #include "../faces/Panel.h"
 #include "../faces/PictureBox.h"
@@ -21,16 +22,17 @@ namespace fl7::gui::config {
     /**
      * Registers the stock face types (`Container`, `faces::Panel`, `faces::Label`,
      * `faces::Button`, `faces::CheckBox`, `faces::TextField`, `faces::PictureBox`,
-     * `faces::RadioButton`) on the given builder, under their own conventional,
-     * lowercase/snake_case names ("container", "panel", "label", "button",
-     * "check_box", "text_field", "picture_box", "radio_button"); see
-     * `FaceBuilder::register_type()`. Covers the common case of a type needing
-     * nothing beyond its own config DTO's fields applied as-is, sparing a caller
-     * the trouble of registering every one of these by hand. Calling
-     * `register_type()` again afterwards for any of these names (same type or a
-     * different one) overrides this, same as any other re-registration, so a
-     * caller remains free to deviate from the stock set for just a few of them,
-     * on top of this, rather than having to register everything from scratch.
+     * `faces::RadioButton`, `faces::DropDown`) on the given builder, under their
+     * own conventional, lowercase/snake_case names ("container", "panel", "label",
+     * "button", "check_box", "text_field", "picture_box", "radio_button",
+     * "drop_down"); see `FaceBuilder::register_type()`. Covers the common case
+     * of a type needing nothing beyond its own config DTO's fields applied
+     * as-is, sparing a caller the trouble of registering every one of these by
+     * hand. Calling `register_type()` again afterwards for any of these names
+     * (same type or a different one) overrides this, same as any other
+     * re-registration, so a caller remains free to deviate from the stock set
+     * for just a few of them, on top of this, rather than having to register
+     * everything from scratch.
      *
      * `radio_group_registry` resolves `RadioButtonConfig::group` into the actual
      * `RadioGroup` a `faces::RadioButton` joins; leaving it `nullptr`, or "group"
@@ -118,6 +120,16 @@ namespace fl7::gui::config {
                 }
                 if (config.image_scale_mode)
                     picture_box.set_image_scale_mode(*config.image_scale_mode);
+            });
+
+        builder.register_type<faces::DropDown, DropDownConfig>(
+            u8"drop_down",
+            [](faces::DropDown& drop_down, const DropDownConfig& config) {
+                if (config.items)
+                    for (const auto& item : *config.items)
+                        drop_down.add_item(item);
+                if (config.selected_index)
+                    drop_down.set_selected_index(*config.selected_index);
             });
     }
 
