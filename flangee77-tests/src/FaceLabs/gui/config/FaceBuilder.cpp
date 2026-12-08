@@ -15,6 +15,7 @@
 #include <FaceLabs/gui/faces/Panel.h>
 #include <FaceLabs/gui/faces/PictureBox.h>
 #include <FaceLabs/gui/faces/RadioButton.h>
+#include <FaceLabs/gui/faces/ScrollPanel.h>
 #include <FaceLabs/gui/faces/TextField.h>
 #include <FaceLabs/gui/layout/BoxLayout.h>
 #include <FaceLabs/gui/layout/DefaultLayout.h>
@@ -276,6 +277,75 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies t
         TESTLABS_CHECK_EQ( drop_down->get_selected_index(), 1 );
         TESTLABS_CHECK( drop_down->get_display_text() == U"Second" );
     }
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies type-specific fields for ScrollPanel" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    fl7::gui::Face* face = builder.build_face( Value( mapping_t{
+        { u8"type", Value( u8"scroll_panel" ) },
+        { u8"content_size", Value( mapping_t{ { u8"x", Value( 200.0 ) }, { u8"y", Value( 400.0 ) } } ) },
+        { u8"wheel_step", Value( 20.0 ) },
+        { u8"vertical_scroll_enabled", Value( false ) },
+        { u8"horizontal_scroll_bar_visibility", Value( u8"always" ) },
+    } ), root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    auto* scroll_panel = dynamic_cast<fl7::gui::faces::ScrollPanel*>( face );
+    TESTLABS_CHECK( scroll_panel != nullptr );
+    if ( scroll_panel != nullptr )
+    {
+        TESTLABS_CHECK_EQ_FLT( scroll_panel->get_content_size().x, 200.0f );
+        TESTLABS_CHECK_EQ_FLT( scroll_panel->get_content_size().y, 400.0f );
+        TESTLABS_CHECK_EQ_FLT( scroll_panel->get_wheel_step(), 20.0f );
+        TESTLABS_CHECK( !scroll_panel->get_vertical_scroll_enabled() );
+        TESTLABS_CHECK( scroll_panel->get_horizontal_scroll_bar_visibility() == fl7::gui::ScrollBarVisibility::Always );
+    }
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() targets a ScrollPanel's content area, not the panel itself, with \"layout\"/\"children\"" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    const Value entry( mapping_t{
+        { u8"type", Value( u8"scroll_panel" ) },
+        { u8"layout", Value( mapping_t{ { u8"type", Value( u8"box" ) } } ) },
+        { u8"children", Value( sequence_t{
+            Value( mapping_t{ { u8"type", Value( u8"panel" ) }, { u8"name", Value( u8"first" ) } } ),
+        } ) },
+    } );
+
+    fl7::gui::Face* face = builder.build_face( entry, root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    auto* scroll_panel = dynamic_cast<fl7::gui::faces::ScrollPanel*>( face );
+    TESTLABS_CHECK( scroll_panel != nullptr );
+    if ( scroll_panel != nullptr )
+    {
+        // The content area got the layout, not the panel itself (which isn't
+        // even a `Container`, so has no `get_layout()` to begin with).
+        auto* box_layout = dynamic_cast<fl7::gui::layout::BoxLayout*>( scroll_panel->get_content_area().get_layout() );
+        TESTLABS_CHECK( box_layout != nullptr );
+    }
+
+    fl7::gui::Face* first = root.find_named_face( u8"first" );
+    TESTLABS_CHECK( first != nullptr );
+    if ( first != nullptr && scroll_panel != nullptr )
+        TESTLABS_CHECK( first->get_parent() == &scroll_panel->get_content_area() );
 }
 
 TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() attaches a BoxLayout and adopts its children into it" )

@@ -66,15 +66,25 @@ public:
      * every type that doesn't. Returning `nullptr` from it (e.g., because some
      * config field it relies on turned out missing or invalid) fails this entry's
      * construction, reported as a diagnostic, the same as a missing/unknown "type".
+     *
+     * `build_children` lets a type whose "layout"/"children" (see `build_face()`'s
+     * own doc comment) apply somewhere other than the face itself (e.g.,
+     * `faces::ScrollPanel`'s own content area, not the panel) redirect
+     * `build_children()` accordingly, given the freshly constructed face, the raw
+     * (still unbound) configuration value, and this builder itself (needed since
+     * `build_children()` is a member). Defaults to the unconditional behavior:
+     * `build_children(entry, face)` for a `TFace` derived from `Container`, nothing
+     * otherwise.
      */
     template <class TFace, class TConfig>
         requires(std::derived_from<TFace, Face> && std::derived_from<TConfig, FaceConfig>)
     void register_type(
         cl7::u8string_view type_name,
         std::function<void(TFace&, const TConfig&)> apply,
-        std::function<TFace*(Container&, const TConfig&)> construct = [](Container& parent, const TConfig&) -> TFace* { return &parent.add_child<TFace>(); })
+        std::function<TFace*(Container&, const TConfig&)> construct = [](Container& parent, const TConfig&) -> TFace* { return &parent.add_child<TFace>(); },
+        std::function<void(TFace&, const dl7::config::Value&, FaceBuilder&)> build_children = &_default_build_children<TFace>)
     {
-        _factories[cl7::u8string(type_name)] = [apply, construct](const dl7::config::Value& entry, Container& parent, FaceBuilder& builder) -> Face*
+        _factories[cl7::u8string(type_name)] = [apply, construct, build_children](const dl7::config::Value& entry, Container& parent, FaceBuilder& builder) -> Face*
         {
             TConfig config;
             dl7::config::Binder binder;
@@ -91,8 +101,7 @@ public:
             builder._apply_common(config, *face);
             apply(*face, config);
 
-            if constexpr (std::derived_from<TFace, Container>)
-                builder._build_children(entry, *face);
+            build_children(*face, entry, builder);
 
             return face;
         };
@@ -109,6 +118,15 @@ public:
      * `Shell::find_named_face()`, having had its name set via `Face::set_name()`.
      */
     Face* build_face(const dl7::config::Value& entry, Container& parent);
+
+    /**
+     * Looks for "layout"/"children" in the given (already known to be a mapping)
+     * configuration value and applies them to the given container: not necessarily
+     * a just-built face's own self, see `register_type()`'s own `build_children`
+     * parameter for a type whose "layout"/"children" apply somewhere else instead
+     * (e.g., `faces::ScrollPanel`'s own content area).
+     */
+    void build_children(const dl7::config::Value& entry, Container& container);
 
     /**
      * Returns the diagnostics accumulated across every `build_face()` call since
@@ -144,10 +162,16 @@ private:
     static void _apply_common(const FaceConfig& config, Face& face);
 
     /**
-     * Looks for "layout"/"children" in the given (already known to be a mapping)
-     * configuration value and applies them to the given, just-built container.
+     * `register_type()`'s own default for its `build_children` parameter:
+     * `build_children(entry, face)` for a `TFace` derived from `Container`,
+     * nothing otherwise; see both their own doc comments.
      */
-    void _build_children(const dl7::config::Value& entry, Container& container);
+    template <class TFace>
+    static void _default_build_children(TFace& face, const dl7::config::Value& entry, FaceBuilder& builder)
+    {
+        if constexpr (std::derived_from<TFace, Container>)
+            builder.build_children(entry, face);
+    }
 
     /**
      * Gives the given, just-built face its place within the given, already attached

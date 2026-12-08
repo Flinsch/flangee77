@@ -63,51 +63,14 @@ namespace fl7::gui::config {
         return face;
     }
 
-
-
-    // #############################################################################
-    // Helpers
-    // #############################################################################
-
-    /**
-     * Returns a copy of the given (already known to be a mapping) configuration
-     * value with "type"/"name"/"layout"/"children"/"layout_slot" removed:
-     * `build_face()`'s own reserved keys, meaningless to `dl7::config::Binder`,
-     * which would otherwise report every one of them actually present as an
-     * unknown key.
-     */
-    dl7::config::Value FaceBuilder::_without_reserved_keys(const dl7::config::Value& entry)
-    {
-        dl7::config::Value fields = entry;
-        auto& mapping = fields.as_mapping();
-        mapping.erase(u8"type");
-        mapping.erase(u8"name");
-        mapping.erase(u8"layout");
-        mapping.erase(u8"children");
-        mapping.erase(u8"layout_slot");
-        return fields;
-    }
-
-    /**
-     * Overlays the given configuration's common fields onto the given face.
-     */
-    void FaceBuilder::_apply_common(const FaceConfig& config, Face& face)
-    {
-        if (config.position)
-            face.set_position(*config.position);
-        if (config.size)
-            face.set_size(*config.size);
-        if (config.visible)
-            face.set_visible(*config.visible);
-        if (config.enabled)
-            face.set_enabled(*config.enabled);
-    }
-
     /**
      * Looks for "layout"/"children" in the given (already known to be a mapping)
-     * configuration value and applies them to the given, just-built container.
+     * configuration value and applies them to the given container: not necessarily
+     * a just-built face's own self, see `register_type()`'s own `build_children`
+     * parameter for a type whose "layout"/"children" apply somewhere else instead
+     * (e.g., `faces::ScrollPanel`'s own content area).
      */
-    void FaceBuilder::_build_children(const dl7::config::Value& entry, Container& container)
+    void FaceBuilder::build_children(const dl7::config::Value& entry, Container& container)
     {
         const auto& mapping = entry.as_mapping();
 
@@ -166,6 +129,46 @@ namespace fl7::gui::config {
                 _diagnostics.add(dl7::syntax::Diagnostic::Severity::Warning, u8"children: A sequence is expected here.");
             }
         }
+    }
+
+
+
+    // #############################################################################
+    // Helpers
+    // #############################################################################
+
+    /**
+     * Returns a copy of the given (already known to be a mapping) configuration
+     * value with "type"/"name"/"layout"/"children"/"layout_slot" removed:
+     * `build_face()`'s own reserved keys, meaningless to `dl7::config::Binder`,
+     * which would otherwise report every one of them actually present as an
+     * unknown key.
+     */
+    dl7::config::Value FaceBuilder::_without_reserved_keys(const dl7::config::Value& entry)
+    {
+        dl7::config::Value fields = entry;
+        auto& mapping = fields.as_mapping();
+        mapping.erase(u8"type");
+        mapping.erase(u8"name");
+        mapping.erase(u8"layout");
+        mapping.erase(u8"children");
+        mapping.erase(u8"layout_slot");
+        return fields;
+    }
+
+    /**
+     * Overlays the given configuration's common fields onto the given face.
+     */
+    void FaceBuilder::_apply_common(const FaceConfig& config, Face& face)
+    {
+        if (config.position)
+            face.set_position(*config.position);
+        if (config.size)
+            face.set_size(*config.size);
+        if (config.visible)
+            face.set_visible(*config.visible);
+        if (config.enabled)
+            face.set_enabled(*config.enabled);
     }
 
     /**

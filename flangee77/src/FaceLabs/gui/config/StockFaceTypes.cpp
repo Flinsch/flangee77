@@ -11,6 +11,7 @@
 #include "../faces/Panel.h"
 #include "../faces/PictureBox.h"
 #include "../faces/RadioButton.h"
+#include "../faces/ScrollPanel.h"
 #include "../faces/TextField.h"
 
 
@@ -22,17 +23,21 @@ namespace fl7::gui::config {
     /**
      * Registers the stock face types (`Container`, `faces::Panel`, `faces::Label`,
      * `faces::Button`, `faces::CheckBox`, `faces::TextField`, `faces::PictureBox`,
-     * `faces::RadioButton`, `faces::DropDown`) on the given builder, under their
-     * own conventional, lowercase/snake_case names ("container", "panel", "label",
-     * "button", "check_box", "text_field", "picture_box", "radio_button",
-     * "drop_down"); see `FaceBuilder::register_type()`. Covers the common case
-     * of a type needing nothing beyond its own config DTO's fields applied
-     * as-is, sparing a caller the trouble of registering every one of these by
-     * hand. Calling `register_type()` again afterwards for any of these names
-     * (same type or a different one) overrides this, same as any other
-     * re-registration, so a caller remains free to deviate from the stock set
-     * for just a few of them, on top of this, rather than having to register
-     * everything from scratch.
+     * `faces::RadioButton`, `faces::DropDown`, `faces::ScrollPanel`) on the given
+     * builder, under their own conventional, lowercase/snake_case names
+     * ("container", "panel", "label", "button", "check_box", "text_field",
+     * "picture_box", "radio_button", "drop_down", "scroll_panel"); see
+     * `FaceBuilder::register_type()`. Covers the common case of a type needing
+     * nothing beyond its own config DTO's fields applied as-is, sparing a caller
+     * the trouble of registering every one of these by hand. Calling
+     * `register_type()` again afterwards for any of these names (same type or a
+     * different one) overrides this, same as any other re-registration, so a
+     * caller remains free to deviate from the stock set for just a few of them,
+     * on top of this, rather than having to register everything from scratch.
+     *
+     * `faces::ScrollPanel`'s own "layout"/"children" apply to its content area
+     * (see `FaceBuilder::register_type()`'s own `build_children` parameter),
+     * not the panel itself.
      *
      * `radio_group_registry` resolves `RadioButtonConfig::group` into the actual
      * `RadioGroup` a `faces::RadioButton` joins; leaving it `nullptr`, or "group"
@@ -130,6 +135,27 @@ namespace fl7::gui::config {
                         drop_down.add_item(item);
                 if (config.selected_index)
                     drop_down.set_selected_index(*config.selected_index);
+            });
+
+        builder.register_type<faces::ScrollPanel, ScrollPanelConfig>(
+            u8"scroll_panel",
+            [](faces::ScrollPanel& scroll_panel, const ScrollPanelConfig& config) {
+                if (config.content_size)
+                    scroll_panel.set_content_size(*config.content_size);
+                if (config.wheel_step)
+                    scroll_panel.set_wheel_step(*config.wheel_step);
+                if (config.vertical_scroll_enabled)
+                    scroll_panel.set_vertical_scroll_enabled(*config.vertical_scroll_enabled);
+                if (config.horizontal_scroll_enabled)
+                    scroll_panel.set_horizontal_scroll_enabled(*config.horizontal_scroll_enabled);
+                if (config.vertical_scroll_bar_visibility)
+                    scroll_panel.set_vertical_scroll_bar_visibility(*config.vertical_scroll_bar_visibility);
+                if (config.horizontal_scroll_bar_visibility)
+                    scroll_panel.set_horizontal_scroll_bar_visibility(*config.horizontal_scroll_bar_visibility);
+            },
+            [](Container& parent, const ScrollPanelConfig&) -> faces::ScrollPanel* { return &parent.add_child<faces::ScrollPanel>(); },
+            [](faces::ScrollPanel& scroll_panel, const dl7::config::Value& entry, FaceBuilder& builder) {
+                builder.build_children(entry, scroll_panel.get_content_area());
             });
     }
 

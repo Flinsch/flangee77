@@ -17,6 +17,7 @@
 #include "./config/NineSliceChromeConfig.h"
 #include "./config/PictureBoxConfig.h"
 #include "./config/RadioButtonConfig.h"
+#include "./config/ScrollPanelConfig.h"
 #include "./config/TextFieldConfig.h"
 #include "./config/ThemeConfig.h"
 
@@ -214,6 +215,26 @@ namespace dl7::config {
             // `DropDownConfig`'s own fields.
             field(u8"items", &fl7::gui::config::DropDownConfig::items),
             field(u8"selected_index", &fl7::gui::config::DropDownConfig::selected_index));
+    };
+
+
+
+    template <>
+    struct Binding<fl7::gui::config::ScrollPanelConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::ScrollPanelConfig::position),
+            field(u8"size", &fl7::gui::config::ScrollPanelConfig::size),
+            field(u8"visible", &fl7::gui::config::ScrollPanelConfig::visible),
+            field(u8"enabled", &fl7::gui::config::ScrollPanelConfig::enabled),
+            // `ScrollPanelConfig`'s own fields.
+            field(u8"content_size", &fl7::gui::config::ScrollPanelConfig::content_size),
+            field(u8"wheel_step", &fl7::gui::config::ScrollPanelConfig::wheel_step),
+            field(u8"vertical_scroll_enabled", &fl7::gui::config::ScrollPanelConfig::vertical_scroll_enabled),
+            field(u8"horizontal_scroll_enabled", &fl7::gui::config::ScrollPanelConfig::horizontal_scroll_enabled),
+            field(u8"vertical_scroll_bar_visibility", &fl7::gui::config::ScrollPanelConfig::vertical_scroll_bar_visibility),
+            field(u8"horizontal_scroll_bar_visibility", &fl7::gui::config::ScrollPanelConfig::horizontal_scroll_bar_visibility));
     };
 
 
