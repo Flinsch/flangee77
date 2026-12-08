@@ -12,6 +12,7 @@
 #include "../faces/Panel.h"
 #include "../faces/PictureBox.h"
 #include "../faces/RadioButton.h"
+#include "../faces/ScrollBar.h"
 #include "../faces/ScrollPanel.h"
 #include "../faces/Slider.h"
 #include "../faces/TextField.h"
@@ -26,17 +27,18 @@ namespace fl7::gui::config {
      * Registers the stock face types (`Container`, `faces::Panel`, `faces::Label`,
      * `faces::Button`, `faces::CheckBox`, `faces::TextField`, `faces::PictureBox`,
      * `faces::RadioButton`, `faces::DropDown`, `faces::ScrollPanel`,
-     * `faces::ListBox`, `faces::Slider`) on the given builder, under their own
-     * conventional, lowercase/snake_case names ("container", "panel", "label",
-     * "button", "check_box", "text_field", "picture_box", "radio_button",
-     * "drop_down", "scroll_panel", "list_box", "slider"); see
-     * `FaceBuilder::register_type()`. Covers the common case of a type needing
-     * nothing beyond its own config DTO's fields applied as-is, sparing a caller
-     * the trouble of registering every one of these by hand. Calling
-     * `register_type()` again afterwards for any of these names (same type or a
-     * different one) overrides this, same as any other re-registration, so a
-     * caller remains free to deviate from the stock set for just a few of them,
-     * on top of this, rather than having to register everything from scratch.
+     * `faces::ListBox`, `faces::Slider`, `faces::ScrollBar`) on the given
+     * builder, under their own conventional, lowercase/snake_case names
+     * ("container", "panel", "label", "button", "check_box", "text_field",
+     * "picture_box", "radio_button", "drop_down", "scroll_panel", "list_box",
+     * "slider", "scroll_bar"); see `FaceBuilder::register_type()`. Covers the
+     * common case of a type needing nothing beyond its own config DTO's fields
+     * applied as-is, sparing a caller the trouble of registering every one of
+     * these by hand. Calling `register_type()` again afterwards for any of these
+     * names (same type or a different one) overrides this, same as any other
+     * re-registration, so a caller remains free to deviate from the stock set for
+     * just a few of them, on top of this, rather than having to register
+     * everything from scratch.
      *
      * `faces::ScrollPanel`'s own "layout"/"children" apply to its content area
      * (see `FaceBuilder::register_type()`'s own `build_children` parameter),
@@ -48,7 +50,9 @@ namespace fl7::gui::config {
      * `ListBoxConfig`.
      *
      * `faces::Slider`'s own "orientation"/"value"/"min"/"max" are constructor
-     * arguments (see `SliderConfig`), applied via its own custom `construct`.
+     * arguments (see `SliderConfig`), applied via its own custom `construct`;
+     * same for `faces::ScrollBar`'s own "orientation"/"visible_fraction"/
+     * "value"/"min"/"max"/"show_buttons" (see `ScrollBarConfig`).
      *
      * `radio_group_registry` resolves `RadioButtonConfig::group` into the actual
      * `RadioGroup` a `faces::RadioButton` joins; leaving it `nullptr`, or "group"
@@ -170,6 +174,16 @@ namespace fl7::gui::config {
             },
             [](Container& parent, const SliderConfig& config) -> faces::Slider* {
                 return &parent.add_child<faces::Slider>(config.orientation, config.value, config.min, config.max);
+            });
+
+        builder.register_type<faces::ScrollBar, ScrollBarConfig>(
+            u8"scroll_bar",
+            [](faces::ScrollBar& scroll_bar, const ScrollBarConfig& config) {
+                if (config.step)
+                    scroll_bar.set_step(*config.step);
+            },
+            [](Container& parent, const ScrollBarConfig& config) -> faces::ScrollBar* {
+                return &parent.add_child<faces::ScrollBar>(config.orientation, config.visible_fraction, config.value, config.min, config.max, config.show_buttons);
             });
 
         builder.register_type<faces::ScrollPanel, ScrollPanelConfig>(

@@ -16,6 +16,7 @@
 #include <FaceLabs/gui/faces/Panel.h>
 #include <FaceLabs/gui/faces/PictureBox.h>
 #include <FaceLabs/gui/faces/RadioButton.h>
+#include <FaceLabs/gui/faces/ScrollBar.h>
 #include <FaceLabs/gui/faces/ScrollPanel.h>
 #include <FaceLabs/gui/faces/Slider.h>
 #include <FaceLabs/gui/faces/TextField.h>
@@ -347,6 +348,42 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() construct
         TESTLABS_CHECK( slider->get_handle_fraction().has_value() );
         if ( slider->get_handle_fraction().has_value() )
             TESTLABS_CHECK_EQ_FLT( *slider->get_handle_fraction(), 0.25f );
+    }
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() constructs a ScrollBar from \"orientation\"/\"visible_fraction\"/\"value\"/\"min\"/\"max\"/\"show_buttons\" and applies its own type-specific fields" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    fl7::gui::Face* face = builder.build_face( Value( mapping_t{
+        { u8"type", Value( u8"scroll_bar" ) },
+        { u8"orientation", Value( u8"horizontal" ) },
+        { u8"visible_fraction", Value( 0.5 ) },
+        { u8"value", Value( 10.0 ) },
+        { u8"min", Value( 0.0 ) },
+        { u8"max", Value( 20.0 ) },
+        { u8"show_buttons", Value( false ) },
+        { u8"step", Value( 2.0 ) },
+    } ), root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    auto* scroll_bar = dynamic_cast<fl7::gui::faces::ScrollBar*>( face );
+    TESTLABS_CHECK( scroll_bar != nullptr );
+    if ( scroll_bar != nullptr )
+    {
+        TESTLABS_CHECK( scroll_bar->get_orientation() == fl7::gui::faces::ScrollBar::Orientation::Horizontal );
+        TESTLABS_CHECK_EQ_FLT( scroll_bar->get_visible_fraction(), 0.5f );
+        TESTLABS_CHECK_EQ_FLT( scroll_bar->get_value(), 10.0f );
+        TESTLABS_CHECK_EQ_FLT( scroll_bar->get_min(), 0.0f );
+        TESTLABS_CHECK_EQ_FLT( scroll_bar->get_max(), 20.0f );
+        TESTLABS_CHECK( !scroll_bar->get_show_buttons() );
+        TESTLABS_CHECK_EQ_FLT( scroll_bar->get_step(), 2.0f );
     }
 }
 

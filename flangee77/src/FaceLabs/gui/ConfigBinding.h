@@ -261,6 +261,25 @@ namespace dl7::config {
             field(u8"handle_fraction", &fl7::gui::config::SliderConfig::handle_fraction));
     };
 
+    template <>
+    struct Binding<fl7::gui::config::ScrollBarConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::ScrollBarConfig::position),
+            field(u8"size", &fl7::gui::config::ScrollBarConfig::size),
+            field(u8"visible", &fl7::gui::config::ScrollBarConfig::visible),
+            field(u8"enabled", &fl7::gui::config::ScrollBarConfig::enabled),
+            // `ScrollBarConfig`'s own fields.
+            field(u8"orientation", &fl7::gui::config::ScrollBarConfig::orientation),
+            field(u8"visible_fraction", &fl7::gui::config::ScrollBarConfig::visible_fraction),
+            field(u8"value", &fl7::gui::config::ScrollBarConfig::value),
+            field(u8"min", &fl7::gui::config::ScrollBarConfig::min),
+            field(u8"max", &fl7::gui::config::ScrollBarConfig::max),
+            field(u8"show_buttons", &fl7::gui::config::ScrollBarConfig::show_buttons),
+            field(u8"step", &fl7::gui::config::ScrollBarConfig::step));
+    };
+
 
 
     template <>
