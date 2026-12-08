@@ -53,7 +53,10 @@ namespace fl7::gui::config {
             return nullptr;
 
         if (layout::Layout* layout = parent.get_layout())
+        {
             layout->adopt_child(*face);
+            _apply_layout_slot(mapping, *layout, *face);
+        }
 
         const auto name_it = mapping.find(u8"name");
         if (name_it != mapping.end() && name_it->second.is_string())
@@ -67,6 +70,40 @@ namespace fl7::gui::config {
     // #############################################################################
     // Helpers
     // #############################################################################
+
+    /**
+     * Returns a copy of the given (already known to be a mapping) configuration
+     * value with "type"/"name"/"layout"/"children"/"layout_slot" removed:
+     * `build_face()`'s own reserved keys, meaningless to `dl7::config::Binder`,
+     * which would otherwise report every one of them actually present as an
+     * unknown key.
+     */
+    dl7::config::Value FaceBuilder::_without_reserved_keys(const dl7::config::Value& entry)
+    {
+        dl7::config::Value fields = entry;
+        auto& mapping = fields.as_mapping();
+        mapping.erase(u8"type");
+        mapping.erase(u8"name");
+        mapping.erase(u8"layout");
+        mapping.erase(u8"children");
+        mapping.erase(u8"layout_slot");
+        return fields;
+    }
+
+    /**
+     * Overlays the given configuration's common fields onto the given face.
+     */
+    void FaceBuilder::_apply_common(const FaceConfig& config, Face& face)
+    {
+        if (config.position)
+            face.set_position(*config.position);
+        if (config.size)
+            face.set_size(*config.size);
+        if (config.visible)
+            face.set_visible(*config.visible);
+        if (config.enabled)
+            face.set_enabled(*config.enabled);
+    }
 
     /**
      * Looks for "layout"/"children" in the given (already known to be a mapping)
@@ -127,35 +164,36 @@ namespace fl7::gui::config {
     }
 
     /**
-     * Overlays the given configuration's common fields onto the given face.
+     * Looks for "layout_slot" in the given face configuration mapping and, if
+     * present, applies it to the given, already-adopted child within the given
+     * layout. Its meaning depends on that layout's own concrete type (e.g.,
+     * `layout::BoxLayout`'s own "stretch", see `BoxLayoutSlotConfig`). A layout
+     * type with no such per-child configuration to begin with (e.g.,
+     * `layout::DefaultLayout`) gets a diagnostic warning instead.
      */
-    void FaceBuilder::_apply_common(Face& face, const FaceConfig& config)
+    void FaceBuilder::_apply_layout_slot(const dl7::config::mapping_t& mapping, layout::Layout& layout, Face& face)
     {
-        if (config.position)
-            face.set_position(*config.position);
-        if (config.size)
-            face.set_size(*config.size);
-        if (config.visible)
-            face.set_visible(*config.visible);
-        if (config.enabled)
-            face.set_enabled(*config.enabled);
-    }
+        const auto it = mapping.find(u8"layout_slot");
+        if (it == mapping.end())
+            return;
 
-    /**
-     * Returns a copy of the given (already known to be a mapping) configuration
-     * value with "type"/"name"/"layout"/"children" removed: `build_face()`'s own
-     * reserved keys, meaningless to `dl7::config::Binder`, which would otherwise
-     * report every one of them actually present as an unknown key.
-     */
-    dl7::config::Value FaceBuilder::_without_reserved_keys(const dl7::config::Value& entry)
-    {
-        dl7::config::Value fields = entry;
-        auto& mapping = fields.as_mapping();
-        mapping.erase(u8"type");
-        mapping.erase(u8"name");
-        mapping.erase(u8"layout");
-        mapping.erase(u8"children");
-        return fields;
+        // Only `layout::BoxLayout` has per-child configuration of its own so far
+        // (see this method's own doc comment): same "no registry yet" situation
+        // as `_build_children()`'s own "box"/"default" dispatch above.
+        if (auto* box_layout = dynamic_cast<layout::BoxLayout*>(&layout))
+        {
+            config::BoxLayoutSlotConfig slot_config;
+            dl7::config::Binder binder;
+            binder.load(it->second, slot_config);
+            _diagnostics.add_all(binder.get_diagnostics());
+
+            if (slot_config.stretch)
+                box_layout->set_stretch(face, *slot_config.stretch);
+        }
+        else
+        {
+            _diagnostics.add(dl7::syntax::Diagnostic::Severity::Warning, u8"layout_slot: Not meaningful for this layout type, ignored.");
+        }
     }
 
 

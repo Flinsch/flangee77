@@ -298,3 +298,57 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() attaches 
         TESTLABS_CHECK( second->get_position().y - first->get_position().y >= 4.0f - 0.001f );
     }
 }
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies \"layout_slot\" to a BoxLayout child's stretch, warning when the layout type doesn't support it" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    const Value box_entry( mapping_t{
+        { u8"type", Value( u8"container" ) },
+        { u8"layout", Value( mapping_t{ { u8"type", Value( u8"box" ) } } ) },
+        { u8"children", Value( sequence_t{
+            Value( mapping_t{ { u8"type", Value( u8"panel" ) }, { u8"name", Value( u8"stretched" ) },
+                { u8"layout_slot", Value( mapping_t{ { u8"stretch", Value( 2.0 ) } } ) } } ),
+        } ) },
+    } );
+
+    fl7::gui::Face* box_face = builder.build_face( box_entry, root );
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    auto* box_container = dynamic_cast<fl7::gui::Container*>( box_face );
+    TESTLABS_CHECK( box_container != nullptr );
+    if ( box_container != nullptr )
+    {
+        auto* box_layout = dynamic_cast<fl7::gui::layout::BoxLayout*>( box_container->get_layout() );
+        TESTLABS_CHECK( box_layout != nullptr );
+
+        fl7::gui::Face* stretched = root.find_named_face( u8"stretched" );
+        TESTLABS_CHECK( stretched != nullptr );
+        if ( box_layout != nullptr && stretched != nullptr )
+        {
+            TESTLABS_CHECK_EQ_FLT( box_layout->get_stretch( *stretched ), 2.0f );
+        }
+    }
+
+    builder.clear_diagnostics();
+
+    // A "layout_slot" is meaningless for a `DefaultLayout`: ignored, but with
+    // a diagnostic warning rather than silently.
+    const Value default_entry( mapping_t{
+        { u8"type", Value( u8"container" ) },
+        { u8"layout", Value( mapping_t{ { u8"type", Value( u8"default" ) } } ) },
+        { u8"children", Value( sequence_t{
+            Value( mapping_t{ { u8"type", Value( u8"panel" ) },
+                { u8"layout_slot", Value( mapping_t{ { u8"stretch", Value( 2.0 ) } } ) } } ),
+        } ) },
+    } );
+
+    builder.build_face( default_entry, root );
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 1 );
+}

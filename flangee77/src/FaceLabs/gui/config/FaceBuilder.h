@@ -29,7 +29,10 @@ namespace fl7::gui::config {
  * `Face::find_named_face()`/`Shell::find_named_face()`), that type's own fields
  * (bound via `dl7::config::Binder`, same as any other config DTO), and, for a face
  * type derived from `Container`, optionally "layout" and "children" (itself a
- * sequence of further entries, recursively).
+ * sequence of further entries, recursively). Any entry whose parent container has
+ * a layout attached may also carry "layout_slot", meaningful only to that
+ * layout's own concrete type (e.g., `layout::BoxLayout`'s own "stretch"), ignored
+ * with a diagnostic warning otherwise.
  *
  * There's no pre-existing target to overlay onto: `build_face()` always constructs
  * a brand new face, so a mapping with a missing or unregistered "type" simply
@@ -84,7 +87,7 @@ public:
                 return nullptr;
             }
 
-            builder._apply_common(*face, config);
+            builder._apply_common(config, *face);
             apply(*face, config);
 
             if constexpr (std::derived_from<TFace, Container>)
@@ -126,23 +129,34 @@ private:
     // #############################################################################
 
     /**
+     * Returns a copy of the given (already known to be a mapping) configuration
+     * value with "type"/"name"/"layout"/"children"/"layout_slot" removed:
+     * `build_face()`'s own reserved keys, meaningless to `dl7::config::Binder`,
+     * which would otherwise report every one of them actually present as an
+     * unknown key.
+     */
+    static dl7::config::Value _without_reserved_keys(const dl7::config::Value& entry);
+
+    /**
+     * Overlays the given configuration's common fields onto the given face.
+     */
+    static void _apply_common(const FaceConfig& config, Face& face);
+
+    /**
      * Looks for "layout"/"children" in the given (already known to be a mapping)
      * configuration value and applies them to the given, just-built container.
      */
     void _build_children(const dl7::config::Value& entry, Container& container);
 
     /**
-     * Overlays the given configuration's common fields onto the given face.
+     * Looks for "layout_slot" in the given face configuration mapping and, if
+     * present, applies it to the given, already-adopted child within the given
+     * layout. Its meaning depends on that layout's own concrete type (e.g.,
+     * `layout::BoxLayout`'s own "stretch", see `BoxLayoutSlotConfig`). A layout
+     * type with no such per-child configuration to begin with (e.g.,
+     * `layout::DefaultLayout`) gets a diagnostic warning instead.
      */
-    static void _apply_common(Face& face, const FaceConfig& config);
-
-    /**
-     * Returns a copy of the given (already known to be a mapping) configuration
-     * value with "type"/"name"/"layout"/"children" removed: `build_face()`'s own
-     * reserved keys, meaningless to `dl7::config::Binder`, which would otherwise
-     * report every one of them actually present as an unknown key.
-     */
-    static dl7::config::Value _without_reserved_keys(const dl7::config::Value& entry);
+    void _apply_layout_slot(const dl7::config::mapping_t& mapping, layout::Layout& layout, Face& face);
 
 
 

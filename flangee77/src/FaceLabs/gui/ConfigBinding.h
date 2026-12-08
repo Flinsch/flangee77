@@ -5,6 +5,7 @@
 #include "./Padding.h"
 #include "./ScrollBarVisibility.h"
 #include "./config/BoxLayoutConfig.h"
+#include "./config/BoxLayoutSlotConfig.h"
 #include "./config/ButtonConfig.h"
 #include "./config/CheckBoxConfig.h"
 #include "./config/FaceConfig.h"
@@ -289,6 +290,13 @@ namespace dl7::config {
             field(u8"orientation", &fl7::gui::config::BoxLayoutConfig::orientation),
             field(u8"gap", &fl7::gui::config::BoxLayoutConfig::gap),
             field(u8"padding", &fl7::gui::config::BoxLayoutConfig::padding));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::BoxLayoutSlotConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            field(u8"stretch", &fl7::gui::config::BoxLayoutSlotConfig::stretch));
     };
 
 
