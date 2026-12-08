@@ -18,7 +18,9 @@
 #include "./config/NineSliceChromeConfig.h"
 #include "./config/PictureBoxConfig.h"
 #include "./config/RadioButtonConfig.h"
+#include "./config/ScrollBarConfig.h"
 #include "./config/ScrollPanelConfig.h"
+#include "./config/SliderConfig.h"
 #include "./config/TextFieldConfig.h"
 #include "./config/ThemeConfig.h"
 
@@ -98,6 +100,14 @@ namespace dl7::config {
             enum_value(u8"stretch", fl7::gui::ImageScaleMode::Stretch),
             enum_value(u8"zoom", fl7::gui::ImageScaleMode::Zoom),
             enum_value(u8"center", fl7::gui::ImageScaleMode::Center));
+    };
+
+    template <>
+    struct EnumNames<fl7::gui::TrackControl::Orientation>
+    {
+        static constexpr auto names = std::make_tuple(
+            enum_value(u8"horizontal", fl7::gui::TrackControl::Orientation::Horizontal),
+            enum_value(u8"vertical", fl7::gui::TrackControl::Orientation::Vertical));
     };
 
     template <>
@@ -231,6 +241,24 @@ namespace dl7::config {
             field(u8"items", &fl7::gui::config::ListBoxConfig::items),
             field(u8"selected_index", &fl7::gui::config::ListBoxConfig::selected_index),
             field(u8"row_height", &fl7::gui::config::ListBoxConfig::row_height));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::SliderConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::SliderConfig::position),
+            field(u8"size", &fl7::gui::config::SliderConfig::size),
+            field(u8"visible", &fl7::gui::config::SliderConfig::visible),
+            field(u8"enabled", &fl7::gui::config::SliderConfig::enabled),
+            // `SliderConfig`'s own fields.
+            field(u8"orientation", &fl7::gui::config::SliderConfig::orientation),
+            field(u8"value", &fl7::gui::config::SliderConfig::value),
+            field(u8"min", &fl7::gui::config::SliderConfig::min),
+            field(u8"max", &fl7::gui::config::SliderConfig::max),
+            field(u8"step", &fl7::gui::config::SliderConfig::step),
+            field(u8"handle_fraction", &fl7::gui::config::SliderConfig::handle_fraction));
     };
 
 

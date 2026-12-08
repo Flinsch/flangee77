@@ -17,6 +17,7 @@
 #include <FaceLabs/gui/faces/PictureBox.h>
 #include <FaceLabs/gui/faces/RadioButton.h>
 #include <FaceLabs/gui/faces/ScrollPanel.h>
+#include <FaceLabs/gui/faces/Slider.h>
 #include <FaceLabs/gui/faces/TextField.h>
 #include <FaceLabs/gui/layout/BoxLayout.h>
 #include <FaceLabs/gui/layout/DefaultLayout.h>
@@ -310,6 +311,42 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies t
         TESTLABS_CHECK_EQ( list_box->get_item_count(), 3 );
         TESTLABS_CHECK_EQ_FLT( list_box->get_row_height(), 32.0f );
         TESTLABS_CHECK_EQ( list_box->get_selected_index(), 1 );
+    }
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() constructs a Slider from \"orientation\"/\"value\"/\"min\"/\"max\" and applies its own type-specific fields" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    fl7::gui::Face* face = builder.build_face( Value( mapping_t{
+        { u8"type", Value( u8"slider" ) },
+        { u8"orientation", Value( u8"vertical" ) },
+        { u8"value", Value( 25.0 ) },
+        { u8"min", Value( 0.0 ) },
+        { u8"max", Value( 50.0 ) },
+        { u8"step", Value( 5.0 ) },
+        { u8"handle_fraction", Value( 0.25 ) },
+    } ), root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    auto* slider = dynamic_cast<fl7::gui::faces::Slider*>( face );
+    TESTLABS_CHECK( slider != nullptr );
+    if ( slider != nullptr )
+    {
+        TESTLABS_CHECK( slider->get_orientation() == fl7::gui::faces::Slider::Orientation::Vertical );
+        TESTLABS_CHECK_EQ_FLT( slider->get_value(), 25.0f );
+        TESTLABS_CHECK_EQ_FLT( slider->get_min(), 0.0f );
+        TESTLABS_CHECK_EQ_FLT( slider->get_max(), 50.0f );
+        TESTLABS_CHECK_EQ_FLT( slider->get_step(), 5.0f );
+        TESTLABS_CHECK( slider->get_handle_fraction().has_value() );
+        if ( slider->get_handle_fraction().has_value() )
+            TESTLABS_CHECK_EQ_FLT( *slider->get_handle_fraction(), 0.25f );
     }
 }
 
