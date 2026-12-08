@@ -3,6 +3,7 @@
 #include "../ConfigBinding.h"
 #include "../layout/BoxLayout.h"
 #include "../layout/DefaultLayout.h"
+#include "../layout/GridLayout.h"
 
 
 
@@ -53,10 +54,7 @@ namespace fl7::gui::config {
             return nullptr;
 
         if (layout::Layout* layout = parent.get_layout())
-        {
-            layout->adopt_child(*face);
-            _apply_layout_slot(mapping, *layout, *face);
-        }
+            _place_child(mapping, *layout, *face);
 
         const auto name_it = mapping.find(u8"name");
         if (name_it != mapping.end() && name_it->second.is_string())
@@ -115,12 +113,10 @@ namespace fl7::gui::config {
 
         if (const auto it = mapping.find(u8"layout"); it != mapping.end())
         {
-            // Only "default"/"box" are supported for now (see this class's own
-            // doc comment): a proper layout-type registry, mirroring the
-            // face-type one, is left for when GridLayout actually joins in too
-            // (its own add_child() keeps a separate internal child order, same
-            // as BoxLayout's, unlike DefaultLayout's, which just forwards to
-            // Container::add_child()).
+            // Only "default"/"box"/"grid" are supported for now (see this
+            // class's own doc comment): a proper layout-type registry,
+            // mirroring the face-type one, is left for whenever a further
+            // layout type actually joins in too.
             cl7::u8string_view layout_type;
             if (it->second.is_mapping())
             {
@@ -143,6 +139,15 @@ namespace fl7::gui::config {
 
                 container.set_layout<layout::BoxLayout>(layout_config.orientation, layout_config.gap.value_or(0.0f), layout_config.padding.value_or(Padding{}));
             }
+            else if (layout_type == u8"grid")
+            {
+                config::GridLayoutConfig layout_config;
+                dl7::config::Binder binder;
+                binder.load(_without_reserved_keys(it->second), layout_config);
+                _diagnostics.add_all(binder.get_diagnostics());
+
+                container.set_layout<layout::GridLayout>(layout_config.row_gap.value_or(0.0f), layout_config.column_gap.value_or(0.0f), layout_config.padding.value_or(Padding{}));
+            }
             else
             {
                 _diagnostics.add(dl7::syntax::Diagnostic::Severity::Warning, u8"layout: Unknown or missing layout type.");
@@ -164,24 +169,28 @@ namespace fl7::gui::config {
     }
 
     /**
-     * Looks for "layout_slot" in the given face configuration mapping and, if
-     * present, applies it to the given, already-adopted child within the given
-     * layout. Its meaning depends on that layout's own concrete type (e.g.,
-     * `layout::BoxLayout`'s own "stretch", see `BoxLayoutSlotConfig`). A layout
-     * type with no such per-child configuration to begin with (e.g.,
-     * `layout::DefaultLayout`) gets a diagnostic warning instead.
+     * Gives the given, just-built face its place within the given, already attached
+     * layout (if any): e.g., `layout::BoxLayout`'s own "append to the end", or
+     * `layout::GridLayout`'s own "at this row/column" (mandatory, read from
+     * "layout_slot", see `GridLayoutSlotConfig`). Also applies "layout_slot"'s
+     * further, optional per-child configuration on top, where that layout's own
+     * concrete type additionally supports it (e.g., `BoxLayout`'s own "stretch",
+     * see `BoxLayoutSlotConfig`). A layout type with no such placement concept to
+     * begin with (e.g., `layout::DefaultLayout`) is simply left alone, with a
+     * diagnostic warning if "layout_slot" was present regardless; same if it was
+     * required (e.g., `GridLayout`'s own "row"/"column") but missing or invalid.
      */
-    void FaceBuilder::_apply_layout_slot(const dl7::config::mapping_t& mapping, layout::Layout& layout, Face& face)
+    void FaceBuilder::_place_child(const dl7::config::mapping_t& mapping, layout::Layout& layout, Face& face)
     {
         const auto it = mapping.find(u8"layout_slot");
-        if (it == mapping.end())
-            return;
 
-        // Only `layout::BoxLayout` has per-child configuration of its own so far
-        // (see this method's own doc comment): same "no registry yet" situation
-        // as `_build_children()`'s own "box"/"default" dispatch above.
         if (auto* box_layout = dynamic_cast<layout::BoxLayout*>(&layout))
         {
+            box_layout->place_child(face);
+
+            if (it == mapping.end())
+                return;
+
             config::BoxLayoutSlotConfig slot_config;
             dl7::config::Binder binder;
             binder.load(it->second, slot_config);
@@ -190,7 +199,22 @@ namespace fl7::gui::config {
             if (slot_config.stretch)
                 box_layout->set_stretch(face, *slot_config.stretch);
         }
-        else
+        else if (auto* grid_layout = dynamic_cast<layout::GridLayout*>(&layout))
+        {
+            config::GridLayoutSlotConfig slot_config;
+            if (it != mapping.end())
+            {
+                dl7::config::Binder binder;
+                binder.load(it->second, slot_config);
+                _diagnostics.add_all(binder.get_diagnostics());
+            }
+
+            if (slot_config.row && slot_config.column)
+                grid_layout->place_child(face, *slot_config.row, *slot_config.column);
+            else
+                _diagnostics.add(dl7::syntax::Diagnostic::Severity::Warning, u8"layout_slot: \"row\"/\"column\" required for a grid layout.");
+        }
+        else if (it != mapping.end())
         {
             _diagnostics.add(dl7::syntax::Diagnostic::Severity::Warning, u8"layout_slot: Not meaningful for this layout type, ignored.");
         }

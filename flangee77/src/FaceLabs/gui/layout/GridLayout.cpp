@@ -387,6 +387,26 @@ namespace fl7::gui::layout {
     // #############################################################################
 
     /**
+     * Grows this grid first if `row`/`column` is beyond its current extent, asserts
+     * that cell is still empty (see this class's own doc comment), places `child`
+     * there, and re-performs. Shared by `add_child()` and `place_child()`.
+     */
+    void GridLayout::_place(Face& child, size_t row, size_t column)
+    {
+        if (row >= _grid.size())
+            _grid.resize(row + 1);
+        if (column >= _column_count)
+            _column_count = column + 1;
+        for (auto& existing_row : _grid)
+            existing_row.resize(_column_count, nullptr);
+
+        assert(_grid[row][column] == nullptr); // Cell already occupied; see this class's own doc comment.
+
+        _grid[row][column] = &child;
+        perform(*_get_container());
+    }
+
+    /**
      * Every row's own tallest effective preferred/minimum height, and every
      * column's own widest effective preferred/minimum width: first gathered from
      * whichever cells don't themselves span that axis, same as if there were no

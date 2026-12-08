@@ -29,10 +29,11 @@ namespace fl7::gui::config {
  * `Face::find_named_face()`/`Shell::find_named_face()`), that type's own fields
  * (bound via `dl7::config::Binder`, same as any other config DTO), and, for a face
  * type derived from `Container`, optionally "layout" and "children" (itself a
- * sequence of further entries, recursively). Any entry whose parent container has
- * a layout attached may also carry "layout_slot", meaningful only to that
- * layout's own concrete type (e.g., `layout::BoxLayout`'s own "stretch"), ignored
- * with a diagnostic warning otherwise.
+ * sequence of further entries, recursively). Any entry whose parent container has a
+ * layout attached may (or, depending on that layout's own concrete type, must) also
+ * carry "layout_slot" (e.g., `layout::BoxLayout`'s own, optional "stretch", or
+ * `layout::GridLayout`'s own, mandatory "row"/"column"). Meaningless for any other
+ * layout type, with a diagnostic warning, or if required but missing.
  *
  * There's no pre-existing target to overlay onto: `build_face()` always constructs
  * a brand new face, so a mapping with a missing or unregistered "type" simply
@@ -149,14 +150,18 @@ private:
     void _build_children(const dl7::config::Value& entry, Container& container);
 
     /**
-     * Looks for "layout_slot" in the given face configuration mapping and, if
-     * present, applies it to the given, already-adopted child within the given
-     * layout. Its meaning depends on that layout's own concrete type (e.g.,
-     * `layout::BoxLayout`'s own "stretch", see `BoxLayoutSlotConfig`). A layout
-     * type with no such per-child configuration to begin with (e.g.,
-     * `layout::DefaultLayout`) gets a diagnostic warning instead.
+     * Gives the given, just-built face its place within the given, already attached
+     * layout (if any): e.g., `layout::BoxLayout`'s own "append to the end", or
+     * `layout::GridLayout`'s own "at this row/column" (mandatory, read from
+     * "layout_slot", see `GridLayoutSlotConfig`). Also applies "layout_slot"'s
+     * further, optional per-child configuration on top, where that layout's own
+     * concrete type additionally supports it (e.g., `BoxLayout`'s own "stretch",
+     * see `BoxLayoutSlotConfig`). A layout type with no such placement concept to
+     * begin with (e.g., `layout::DefaultLayout`) is simply left alone, with a
+     * diagnostic warning if "layout_slot" was present regardless; same if it was
+     * required (e.g., `GridLayout`'s own "row"/"column") but missing or invalid.
      */
-    void _apply_layout_slot(const dl7::config::mapping_t& mapping, layout::Layout& layout, Face& face);
+    void _place_child(const dl7::config::mapping_t& mapping, layout::Layout& layout, Face& face);
 
 
 

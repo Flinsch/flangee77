@@ -182,6 +182,15 @@ public:
         return ref;
     }
 
+    /**
+     * Appends the given child, already one of this layout's own container's
+     * children (e.g., just added directly via `Container::add_child()`, bypassing
+     * `add_child()`/`insert_child()` above, such as by `FaceBuilder`), to this
+     * layout's own sequence and re-performs, as if it had come in through
+     * `add_child()` instead.
+     */
+    void place_child(Face& child);
+
 
 
     // #############################################################################
@@ -193,15 +202,6 @@ public:
      * sequencing/stretching/cross-axis-alignment rules described on this class.
      */
     void perform(Container& container) override;
-
-    /**
-     * Appends the given child to this layout's own sequence (see this class's own
-     * doc comment) and re-performs, as if the face had just come in through
-     * `add_child()` itself. Used by `FaceBuilder` to adopt a face it already
-     * constructed via `Container::add_child()` directly instead of through this
-     * layout's own (templated, hence non-overridable) `add_child()`.
-     */
-    void adopt_child(Face& child) override;
 
     /**
      * Returns the sum of every child's own effective preferred size along this

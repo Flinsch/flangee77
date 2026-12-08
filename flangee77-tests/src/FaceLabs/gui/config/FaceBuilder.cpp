@@ -17,6 +17,7 @@
 #include <FaceLabs/gui/faces/TextField.h>
 #include <FaceLabs/gui/layout/BoxLayout.h>
 #include <FaceLabs/gui/layout/DefaultLayout.h>
+#include <FaceLabs/gui/layout/GridLayout.h>
 
 #include <DataLabs/config/Value.h>
 
@@ -351,4 +352,97 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies \
 
     builder.build_face( default_entry, root );
     TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 1 );
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() attaches a GridLayout and places its children via \"layout_slot\"" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    const Value entry( mapping_t{
+        { u8"type", Value( u8"container" ) },
+        { u8"size", Value( mapping_t{ { u8"x", Value( 200.0 ) }, { u8"y", Value( 200.0 ) } } ) },
+        { u8"layout", Value( mapping_t{
+            { u8"type", Value( u8"grid" ) },
+            { u8"row_gap", Value( 4.0 ) },
+            { u8"column_gap", Value( 6.0 ) },
+        } ) },
+        { u8"children", Value( sequence_t{
+            Value( mapping_t{ { u8"type", Value( u8"panel" ) }, { u8"name", Value( u8"first" ) },
+                { u8"layout_slot", Value( mapping_t{ { u8"row", Value( 0 ) }, { u8"column", Value( 0 ) } } ) } } ),
+            Value( mapping_t{ { u8"type", Value( u8"panel" ) }, { u8"name", Value( u8"second" ) },
+                { u8"layout_slot", Value( mapping_t{ { u8"row", Value( 1 ) }, { u8"column", Value( 1 ) } } ) } } ),
+        } ) },
+    } );
+
+    fl7::gui::Face* face = builder.build_face( entry, root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+
+    auto* container = dynamic_cast<fl7::gui::Container*>( face );
+    TESTLABS_CHECK( container != nullptr );
+    if ( container != nullptr )
+    {
+        auto* grid_layout = dynamic_cast<fl7::gui::layout::GridLayout*>( container->get_layout() );
+        TESTLABS_CHECK( grid_layout != nullptr );
+        if ( grid_layout != nullptr )
+        {
+            TESTLABS_CHECK_EQ_FLT( grid_layout->get_row_gap(), 4.0f );
+            TESTLABS_CHECK_EQ_FLT( grid_layout->get_column_gap(), 6.0f );
+            TESTLABS_CHECK_EQ( grid_layout->get_row_count(), size_t( 2 ) );
+            TESTLABS_CHECK_EQ( grid_layout->get_column_count(), size_t( 2 ) );
+        }
+    }
+
+    fl7::gui::Face* first = root.find_named_face( u8"first" );
+    fl7::gui::Face* second = root.find_named_face( u8"second" );
+    TESTLABS_CHECK( first != nullptr );
+    TESTLABS_CHECK( second != nullptr );
+    if ( first != nullptr && second != nullptr )
+    {
+        // Placed at (0, 0) and (1, 1): arranged into the second row/column,
+        // offset by at least that row's/column's own fixed gap.
+        TESTLABS_CHECK( second->get_position().x - first->get_position().x >= 6.0f - 0.001f );
+        TESTLABS_CHECK( second->get_position().y - first->get_position().y >= 4.0f - 0.001f );
+    }
+}
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() warns and leaves a GridLayout child unplaced without \"row\"/\"column\"" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    const Value entry( mapping_t{
+        { u8"type", Value( u8"container" ) },
+        { u8"layout", Value( mapping_t{ { u8"type", Value( u8"grid" ) } } ) },
+        { u8"children", Value( sequence_t{
+            Value( mapping_t{ { u8"type", Value( u8"panel" ) }, { u8"name", Value( u8"orphan" ) } } ),
+        } ) },
+    } );
+
+    fl7::gui::Face* face = builder.build_face( entry, root );
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 1 );
+
+    auto* container = dynamic_cast<fl7::gui::Container*>( face );
+    TESTLABS_CHECK( container != nullptr );
+    if ( container != nullptr )
+    {
+        auto* grid_layout = dynamic_cast<fl7::gui::layout::GridLayout*>( container->get_layout() );
+        TESTLABS_CHECK( grid_layout != nullptr );
+        if ( grid_layout != nullptr )
+        {
+            // Left unplaced: the grid never grew to accommodate it.
+            TESTLABS_CHECK_EQ( grid_layout->get_row_count(), size_t( 0 ) );
+        }
+    }
 }

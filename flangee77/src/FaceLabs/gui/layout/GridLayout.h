@@ -8,7 +8,6 @@
 
 #include <MathLabs/Vector2.h>
 
-#include <cassert>
 #include <unordered_map>
 #include <vector>
 
@@ -195,19 +194,21 @@ public:
         requires(std::derived_from<TFace, Face>)
     TFace& add_child(size_t row, size_t column, Args&&... args)
     {
-        if (row >= _grid.size())
-            _grid.resize(row + 1);
-        if (column >= _column_count)
-            _column_count = column + 1;
-        for (auto& existing_row : _grid)
-            existing_row.resize(_column_count, nullptr);
-
-        assert(_grid[row][column] == nullptr); // Cell already occupied; see this class's own doc comment.
-
         TFace& ref = _get_container()->add_child<TFace>(std::forward<Args>(args)...);
-        _grid[row][column] = &ref;
-        perform(*_get_container());
+        _place(ref, row, column);
         return ref;
+    }
+
+    /**
+     * Places the given child, already one of this layout's own container's children
+     * (e.g., just added directly via `Container::add_child()`, bypassing
+     * `add_child()` above, such as by `FaceBuilder`), at the given row/column of
+     * this layout's own grid (growing it first if either is beyond its current
+     * extent). That cell must still be empty, same as `add_child()` itself requires.
+     */
+    void place_child(Face& child, size_t row, size_t column)
+    {
+        _place(child, row, column);
     }
 
 
@@ -262,6 +263,13 @@ private:
         std::vector<float> column_preferred;
         std::vector<float> column_minimum;
     }; // struct TrackExtents
+
+    /**
+     * Grows this grid first if `row`/`column` is beyond its current extent, asserts
+     * that cell is still empty (see this class's own doc comment), places `child`
+     * there, and re-performs. Shared by `add_child()` and `place_child()`.
+     */
+    void _place(Face& child, size_t row, size_t column);
 
     /**
      * Every row's own tallest effective preferred/minimum height, and every

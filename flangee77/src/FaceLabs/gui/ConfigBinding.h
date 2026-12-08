@@ -9,6 +9,8 @@
 #include "./config/ButtonConfig.h"
 #include "./config/CheckBoxConfig.h"
 #include "./config/FaceConfig.h"
+#include "./config/GridLayoutConfig.h"
+#include "./config/GridLayoutSlotConfig.h"
 #include "./config/ImageConfig.h"
 #include "./config/LabelConfig.h"
 #include "./config/NineSliceChromeConfig.h"
@@ -297,6 +299,23 @@ namespace dl7::config {
     {
         static constexpr auto fields = std::make_tuple(
             field(u8"stretch", &fl7::gui::config::BoxLayoutSlotConfig::stretch));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::GridLayoutConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            field(u8"row_gap", &fl7::gui::config::GridLayoutConfig::row_gap),
+            field(u8"column_gap", &fl7::gui::config::GridLayoutConfig::column_gap),
+            field(u8"padding", &fl7::gui::config::GridLayoutConfig::padding));
+    };
+
+    template <>
+    struct Binding<fl7::gui::config::GridLayoutSlotConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            field(u8"row", &fl7::gui::config::GridLayoutSlotConfig::row),
+            field(u8"column", &fl7::gui::config::GridLayoutSlotConfig::column));
     };
 
 

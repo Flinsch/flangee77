@@ -48,6 +48,25 @@ namespace fl7::gui::layout {
 
 
     // #############################################################################
+    // Methods
+    // #############################################################################
+
+    /**
+     * Appends the given child, already one of this layout's own container's
+     * children (e.g., just added directly via `Container::add_child()`, bypassing
+     * `add_child()`/`insert_child()` above, such as by `FaceBuilder`), to this
+     * layout's own sequence and re-performs, as if it had come in through
+     * `add_child()` instead.
+     */
+    void BoxLayout::place_child(Face& child)
+    {
+        _order.push_back(&child);
+        perform(*_get_container());
+    }
+
+
+
+    // #############################################################################
     // Layout Implementation
     // #############################################################################
 
@@ -147,19 +166,6 @@ namespace fl7::gui::layout {
             // occupies that whole cell as far as its siblings' own offsets go.
             offset += cell_main_size + _gap;
         }
-    }
-
-    /**
-     * Appends the given child to this layout's own sequence (see this class's own
-     * doc comment) and re-performs, as if the face had just come in through
-     * `add_child()` itself. Used by `FaceBuilder` to adopt a face it already
-     * constructed via `Container::add_child()` directly instead of through this
-     * layout's own (templated, hence non-overridable) `add_child()`.
-     */
-    void BoxLayout::adopt_child(Face& child)
-    {
-        _order.push_back(&child);
-        perform(*_get_container());
     }
 
     /**
