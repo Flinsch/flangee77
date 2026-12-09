@@ -674,13 +674,24 @@ namespace helloworld {
 
         auto& list_frame = _gui_shell->add_face<fl7::gui::faces::Frame>(U"Demo ListBox");
         list_frame.set_position({840.0f, 210.0f});
-        list_frame.set_size({220.0f, 260.0f});
+        list_frame.set_size({220.0f, 238.0f});
+        // Both children below are fixed-width (no anchor fills that axis):
+        // disables horizontal resizing, leaving vertical resizing meaningful
+        // instead (see the list box's own stretch/anchor further down).
+        list_frame.set_horizontal_resize_enabled(false);
 
-        auto& list_box = list_frame.get_content_area().add_child<fl7::gui::faces::ListBox>();
-        list_box.set_position({20.0f, 20.0f});
+        auto& list_layout = list_frame.get_content_area().set_layout<fl7::gui::layout::BoxLayout>(fl7::gui::layout::BoxLayout::Orientation::Vertical, 10.0f, 20.0f);
+
+        auto& list_box = list_layout.add_child<fl7::gui::faces::ListBox>();
         // Shorter than its 8 items' total height (8 * 24px row height), to demo
         // the built-in vertical scroll bar alongside the selection itself.
+        // Left at the default stretch (1) and given every anchor (Anchor::All):
+        // the one element here that actually grows/shrinks with this frame,
+        // so resizing it vertically means seeing more of the list, not just
+        // more dead space below the button.
         list_box.set_size({180.0f, 140.0f});
+        list_box.set_preferred_size({180.0f, 140.0f});
+        list_box.set_anchor(fl7::gui::Anchor::All);
 
         for (int i = 1; i <= 8; ++i)
             list_box.add_item<fl7::gui::faces::Label>(U"Item " + cl7::text::codec::to_utf32(cl7::to_string(i)));
@@ -693,9 +704,10 @@ namespace helloworld {
         // ListBox::remove_item() demo: removes whichever item is currently
         // selected (if any), so clicking this repeatedly eats through the whole
         // list, re-numbering/re-stacking the remaining items each time.
-        auto& remove_item_button = list_frame.get_content_area().add_child<fl7::gui::faces::Button>(U"Remove selected item");
-        remove_item_button.set_position({20.0f, 170.0f});
+        auto& remove_item_button = list_layout.add_child<fl7::gui::faces::Button>(U"Remove selected item");
         remove_item_button.set_size({180.0f, 24.0f});
+        remove_item_button.set_preferred_size({180.0f, 24.0f});
+        remove_item_button.set_anchor(fl7::gui::Anchor::Left | fl7::gui::Anchor::Top | fl7::gui::Anchor::Right);
         remove_item_button.get_clicked().connect([&list_box]() {
             const int index = list_box.get_selected_index();
             if (index < 0)
@@ -707,10 +719,19 @@ namespace helloworld {
             list_box.remove_item(index);
         });
 
+        // Pinned to its own fixed height (stretch 0): see list_box's own
+        // Anchor::All above for the one element that actually grows.
+        list_layout.set_stretch(remove_item_button, 0.0f);
+        list_layout.perform(list_frame.get_content_area());
+
 
         auto& drop_down_frame = _gui_shell->add_face<fl7::gui::faces::Frame>(U"Demo DropDown");
-        drop_down_frame.set_position({840.0f, 480.0f});
-        drop_down_frame.set_size({220.0f, 110.0f});
+        drop_down_frame.set_position({840.0f, 458.0f});
+        drop_down_frame.set_size({220.0f, 88.0f});
+        // Its one child is fixed-height, no anchor fills that axis: disables
+        // vertical resizing, leaving horizontal resizing meaningful instead
+        // (see the drop-down's own Right anchor below).
+        drop_down_frame.set_vertical_resize_enabled(false);
 
         auto& drop_down = drop_down_frame.get_content_area().add_child<fl7::gui::faces::DropDown>();
         drop_down.set_position({20.0f, 20.0f});
@@ -723,6 +744,13 @@ namespace helloworld {
         drop_down.get_selection_changed().connect([](int index) {
             LOG_INFO(u8"DropDown selection changed: " + cl7::to_string(index));
         });
+
+        // Dogfooding gui::layout::DefaultLayout (same idiom as the Multi-Line
+        // TextField demo below): Right anchor (without Bottom) stretches the
+        // drop-down's width along with this frame, while its height stays
+        // pinned to its own fixed, preferred size.
+        drop_down.set_anchor(fl7::gui::Anchor::Left | fl7::gui::Anchor::Top | fl7::gui::Anchor::Right);
+        drop_down_frame.get_content_area().set_layout<fl7::gui::layout::DefaultLayout>();
 
 
         auto& multiline_text_field_frame = _gui_shell->add_face<fl7::gui::faces::Frame>(U"Demo Multi-Line TextField");
@@ -753,33 +781,48 @@ namespace helloworld {
 
 
         // Demo PictureBox: the same dummy texture (see _gui_picture_box_image),
-        // shown three times side by side, one per ImageScaleMode, to make the
-        // difference visible: Stretch distorts it to exactly fill its box,
-        // Zoom scales it uniformly to fit (letterboxed), Center draws it at its
-        // own native size (cropped/letterboxed by its box, whichever applies).
+        // shown three times stacked vertically, one per ImageScaleMode, to
+        // make the difference visible: Stretch distorts it to exactly fill
+        // its box, Zoom scales it uniformly to fit (letterboxed), Center
+        // draws it at its own native size (cropped/letterboxed by its box,
+        // whichever applies). Each one anchored on every edge (Anchor::All),
+        // so all three actually grow/shrink evenly as this frame is resized,
+        // instead of just leaving dead space below them.
         auto& picture_box_frame = _gui_shell->add_face<fl7::gui::faces::Frame>(U"Demo PictureBox");
         picture_box_frame.set_position({1080.0f, 480.0f});
-        // Pre-existing (unrelated to Style::padding) off-by-a-bit: the three picture
-        // boxes below need 20 (top margin) + 60*3 + 10*2 (gaps) + 20 (bottom margin,
-        // matching the top one) = 240 content height, i.e., 264 overall once Frame's
-        // own 24px title bar is added back on top; 240 (216 content) used to clip
-        // the third box's own bottom 4px off.
+        // 20 (top margin) + 60*3 + 10*2 (gaps) + 20 (bottom margin, matching
+        // the top one) = 240 content height, i.e., 264 overall once Frame's
+        // own 24px title bar is added back on top; see the BoxLayout's own
+        // gap/padding below, which now actually enforces this instead of it
+        // just being hand-matched arithmetic.
         picture_box_frame.set_size({220.0f, 264.0f});
 
-        auto& stretch_picture_box = picture_box_frame.get_content_area().add_child<fl7::gui::faces::PictureBox>(_gui_picture_box_image);
-        stretch_picture_box.set_position({20.0f, 20.0f});
+        auto& picture_box_layout = picture_box_frame.get_content_area().set_layout<fl7::gui::layout::BoxLayout>(fl7::gui::layout::BoxLayout::Orientation::Vertical, 10.0f, 20.0f);
+
+        auto& stretch_picture_box = picture_box_layout.add_child<fl7::gui::faces::PictureBox>(_gui_picture_box_image);
         stretch_picture_box.set_size({180.0f, 60.0f});
+        stretch_picture_box.set_preferred_size({180.0f, 60.0f});
+        stretch_picture_box.set_anchor(fl7::gui::Anchor::All);
         stretch_picture_box.set_image_scale_mode(fl7::gui::ImageScaleMode::Stretch);
 
-        auto& zoom_picture_box = picture_box_frame.get_content_area().add_child<fl7::gui::faces::PictureBox>(_gui_picture_box_image);
-        zoom_picture_box.set_position({20.0f, 90.0f});
+        auto& zoom_picture_box = picture_box_layout.add_child<fl7::gui::faces::PictureBox>(_gui_picture_box_image);
         zoom_picture_box.set_size({180.0f, 60.0f});
+        zoom_picture_box.set_preferred_size({180.0f, 60.0f});
+        zoom_picture_box.set_anchor(fl7::gui::Anchor::All);
         zoom_picture_box.set_image_scale_mode(fl7::gui::ImageScaleMode::Zoom);
 
-        auto& center_picture_box = picture_box_frame.get_content_area().add_child<fl7::gui::faces::PictureBox>(_gui_picture_box_image);
-        center_picture_box.set_position({20.0f, 160.0f});
+        auto& center_picture_box = picture_box_layout.add_child<fl7::gui::faces::PictureBox>(_gui_picture_box_image);
         center_picture_box.set_size({180.0f, 60.0f});
+        center_picture_box.set_preferred_size({180.0f, 60.0f});
+        center_picture_box.set_anchor(fl7::gui::Anchor::All);
         center_picture_box.set_image_scale_mode(fl7::gui::ImageScaleMode::Center);
+
+        // Re-performs now that every child's final anchor is actually in
+        // place: each add_child() above already re-performs immediately
+        // (see layout::BoxLayout's own doc comment), but against whatever
+        // anchor that particular child had at that moment, not any sibling's
+        // later change.
+        picture_box_layout.perform(picture_box_frame.get_content_area());
 
 
         // Demo FaceBuilder: unlike every frame above, this one's own content
