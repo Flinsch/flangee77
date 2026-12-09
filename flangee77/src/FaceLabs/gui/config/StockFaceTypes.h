@@ -64,7 +64,8 @@ class FaceBuilder;
     void register_stock_face_types(FaceBuilder& builder, RadioGroupRegistry* radio_group_registry = nullptr, const TextureRegistry* texture_registry = nullptr);
 
     /**
-     * Overlays the given configuration value's fields ("title", plus `FaceConfig`'s
+     * Overlays the given configuration value's fields ("title"/
+     * "horizontal_resize_enabled"/"vertical_resize_enabled", plus `FaceConfig`'s
      * common fields: see `FaceBuilder::apply_common()`) onto the given,
      * already-constructed frame, and builds its own "layout"/"children" into its
      * content area (see `FaceBuilder::build_children()`), the same way

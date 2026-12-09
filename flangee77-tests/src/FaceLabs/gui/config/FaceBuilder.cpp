@@ -693,7 +693,7 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() warns and
     }
 }
 
-TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  apply_frame_config() applies \"title\" and FaceConfig's common fields onto an already-constructed Frame, and builds \"children\" into its content area" )
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  apply_frame_config() applies \"title\"/\"horizontal_resize_enabled\"/\"vertical_resize_enabled\" and FaceConfig's common fields onto an already-constructed Frame, and builds \"children\" into its content area" )
 {
     using dl7::config::Value;
     using dl7::config::mapping_t;
@@ -708,6 +708,8 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  apply_frame_config() a
     const Value entry( mapping_t{
         { u8"title", Value( u8"Hello" ) },
         { u8"position", Value( mapping_t{ { u8"x", Value( 10.0 ) }, { u8"y", Value( 20.0 ) } } ) },
+        { u8"horizontal_resize_enabled", Value( false ) },
+        { u8"vertical_resize_enabled", Value( false ) },
         { u8"children", Value( sequence_t{
             Value( mapping_t{ { u8"type", Value( u8"panel" ) }, { u8"name", Value( u8"first" ) } } ),
         } ) },
@@ -719,6 +721,8 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  apply_frame_config() a
     TESTLABS_CHECK( frame.get_title() == U"Hello" );
     TESTLABS_CHECK_EQ_FLT( frame.get_position().x, 10.0f );
     TESTLABS_CHECK_EQ_FLT( frame.get_position().y, 20.0f );
+    TESTLABS_CHECK( !frame.get_horizontal_resize_enabled() );
+    TESTLABS_CHECK( !frame.get_vertical_resize_enabled() );
 
     // "children" built into the content area, not the frame itself (which
     // isn't even a `Container`, so has no `add_child()` of its own to begin with).

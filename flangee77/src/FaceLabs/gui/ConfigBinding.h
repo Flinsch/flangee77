@@ -159,7 +159,9 @@ namespace dl7::config {
             field(u8"enabled", &fl7::gui::config::FrameConfig::enabled),
             field(u8"anchor", &fl7::gui::config::FrameConfig::anchor),
             // `FrameConfig`'s own fields.
-            field(u8"title", &fl7::gui::config::FrameConfig::title));
+            field(u8"title", &fl7::gui::config::FrameConfig::title),
+            field(u8"horizontal_resize_enabled", &fl7::gui::config::FrameConfig::horizontal_resize_enabled),
+            field(u8"vertical_resize_enabled", &fl7::gui::config::FrameConfig::vertical_resize_enabled));
     };
 
 

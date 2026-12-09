@@ -62,14 +62,21 @@ namespace fl7::gui::faces {
          * minimum size (see `Frame::_calculate_minimum_size()`, which already
          * aggregates the content area's own minimum size, recursively, on top
          * of `Frame::MIN_WIDTH`/`_min_height()`), while dragging is armed; see
-         * `_drag_size`.
+         * `_drag_size`. A component whose own axis is currently disabled (see
+         * `Frame::set_horizontal_resize_enabled()`/`set_vertical_resize_enabled()`)
+         * never accumulates its own share of delta, so that axis's own final
+         * size stays exactly what it already was.
          */
         void _on_mouse_drag(ml7::Vector2f delta, ml7::Vector2f local_position) override
         {
             if (!_dragging)
                 return;
 
-            _drag_size += delta;
+            if (_frame.get_horizontal_resize_enabled())
+                _drag_size.x += delta.x;
+            if (_frame.get_vertical_resize_enabled())
+                _drag_size.y += delta.y;
+
             const ml7::Vector2f minimum_size = _frame.get_effective_minimum_size();
             _frame.set_size({
                 std::max(minimum_size.x, _drag_size.x),

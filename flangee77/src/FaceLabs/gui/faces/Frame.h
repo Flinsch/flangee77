@@ -25,8 +25,9 @@ namespace fl7::gui::faces {
  * button) on top of it, draggable (by that title bar) to move it and, by a small
  * grip in its bottom-right corner, to resize it (never below this frame's own
  * effective minimum size, which already aggregates the content area's own children's
- * minimum sizes recursively). The content area fills whatever is left below the
- * title bar and is kept in sync as the frame is resized.
+ * minimum sizes recursively; either axis lockable on top of that). The content
+ * area fills whatever is left below the title bar and is kept in sync as the
+ * frame is resized.
  */
 class Frame
     : public Compound
@@ -59,6 +60,30 @@ public:
 
     /** Sets this frame's title text. */
     void set_title(cl7::u32string title) { _title_label.set_text(std::move(title)); }
+
+    /** Returns whether this frame can currently be resized horizontally at all. */
+    bool get_horizontal_resize_enabled() const { return _horizontal_resize_enabled; }
+
+    /**
+     * Sets whether this frame can be resized horizontally at all, e.g., because
+     * its content area's own layout makes a width change meaningless (every
+     * child already fixed-width, with nothing to stretch into the extra
+     * space). While disabled, dragging the resize handle leaves this frame's
+     * own width untouched.
+     */
+    void set_horizontal_resize_enabled(bool enabled) { _horizontal_resize_enabled = enabled; }
+
+    /** Returns whether this frame can currently be resized vertically at all. */
+    bool get_vertical_resize_enabled() const { return _vertical_resize_enabled; }
+
+    /**
+     * Sets whether this frame can be resized vertically at all, e.g., because
+     * its content area's own layout makes a height change meaningless (every
+     * child already fixed-height, with nothing to stretch into the extra
+     * space). While disabled, dragging the resize handle  leaves this frame's
+     * own height untouched.
+     */
+    void set_vertical_resize_enabled(bool enabled) { _vertical_resize_enabled = enabled; }
 
     /** Returns the signal emitted whenever this frame is opened (see `open()`). */
     cl7::behavioral::Signal<>& get_opened() { return _opened; }
@@ -189,6 +214,11 @@ private:
     Button& _close_button;
     /** Non-owning: actually owned (as a child) by the inherited `Collection`. */
     ResizeHandle& _resize_handle;
+
+    /** See `set_horizontal_resize_enabled()`. */
+    bool _horizontal_resize_enabled = true;
+    /** See `set_vertical_resize_enabled()`. */
+    bool _vertical_resize_enabled = true;
 
     cl7::behavioral::Signal<> _opened;
     cl7::behavioral::Signal<> _closed;

@@ -211,7 +211,8 @@ namespace fl7::gui::config {
     }
 
     /**
-     * Overlays the given configuration value's fields ("title", plus `FaceConfig`'s
+     * Overlays the given configuration value's fields ("title"/
+     * "horizontal_resize_enabled"/"vertical_resize_enabled", plus `FaceConfig`'s
      * common fields: see `FaceBuilder::apply_common()`) onto the given,
      * already-constructed frame, and builds its own "layout"/"children" into its
      * content area (see `FaceBuilder::build_children()`), the same way
@@ -236,6 +237,10 @@ namespace fl7::gui::config {
         builder.apply_common(config, frame);
         if (config.title)
             frame.set_title(*config.title);
+        if (config.horizontal_resize_enabled)
+            frame.set_horizontal_resize_enabled(*config.horizontal_resize_enabled);
+        if (config.vertical_resize_enabled)
+            frame.set_vertical_resize_enabled(*config.vertical_resize_enabled);
 
         builder.build_children(entry, frame.get_content_area());
     }

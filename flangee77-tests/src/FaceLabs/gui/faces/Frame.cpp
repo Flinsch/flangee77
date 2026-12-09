@@ -207,6 +207,31 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  faces:  Frame:  dragging the resize handle re
     shell.update();
 }
 
+TESTLABS_CASE( u8"FaceLabs:  gui:  faces:  Frame:  dragging the resize handle leaves a disabled axis untouched" )
+{
+    f77_tests::gui::NullRenderer renderer;
+    f77_tests::gui::SimulatedInput input;
+    fl7::gui::Shell shell(&renderer, &input.mouse, &input.keyboard);
+
+    auto& frame = shell.add_face<fl7::gui::faces::Frame>(U"Title");
+    frame.set_position({10.0f, 10.0f});
+    frame.set_size({200.0f, 150.0f});
+    frame.set_vertical_resize_enabled(false);
+
+    input.move_mouse_to({200.0f, 150.0f});
+    shell.update();
+    input.set_button_down(xl7::input::MouseButton::Left, true);
+    shell.update();
+
+    input.move_mouse_to({230.0f, 180.0f}); // delta (30, 30)
+    shell.update();
+    TESTLABS_CHECK_EQ_ROUND( 3, frame.get_size().x, 230.0f ); // horizontal still enabled
+    TESTLABS_CHECK_EQ_ROUND( 3, frame.get_size().y, 150.0f ); // vertical disabled: untouched
+
+    input.set_button_down(xl7::input::MouseButton::Left, false);
+    shell.update();
+}
+
 TESTLABS_CASE( u8"FaceLabs:  gui:  faces:  Frame:  dragging the resize handle never shrinks the frame below its minimum size" )
 {
     f77_tests::gui::NullRenderer renderer;
