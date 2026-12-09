@@ -56,7 +56,7 @@ public:
      * Registers the given face type under the given name, so a "type: <name>" entry
      * resolves to it. `apply` receives the freshly constructed face and its freshly
      * bound configuration (including whatever `FaceConfig` fields it inherited;
-     * already applied to the face by the time `apply` runs, see `_apply_common()`),
+     * already applied to the face by the time `apply` runs, see `apply_common()`),
      * and applies this type's own specific fields on top. Re-registering a name
      * overwrites its prior entry.
      *
@@ -88,7 +88,7 @@ public:
         {
             TConfig config;
             dl7::config::Binder binder;
-            binder.load(builder._without_reserved_keys(entry), config);
+            binder.load(builder.without_reserved_keys(entry), config);
             builder._diagnostics.add_all(binder.get_diagnostics());
 
             TFace* face = construct(parent, config);
@@ -98,7 +98,7 @@ public:
                 return nullptr;
             }
 
-            builder._apply_common(config, *face);
+            builder.apply_common(config, *face);
             apply(*face, config);
 
             build_children(*face, entry, builder);
@@ -139,6 +139,33 @@ public:
      */
     void clear_diagnostics() { _diagnostics.clear(); }
 
+    /**
+     * Merges the given diagnostics into this builder's own accumulated ones (see
+     * `get_diagnostics()`). Lets code outside this class report into the same,
+     * single accumulator every other build already does (`apply_frame_config()`,
+     * for example, applying a `FrameConfig` onto a face that, unlike every stock
+     * type, is never actually built via `build_face()` itself).
+     */
+    void merge_diagnostics(const dl7::syntax::Diagnostics& diagnostics) { _diagnostics.add_all(diagnostics); }
+
+    /**
+     * Returns a copy of the given (already known to be a mapping) configuration
+     * value with "type"/"name"/"layout"/"children"/"layout_slot" removed:
+     * `build_face()`'s own reserved keys, meaningless to `dl7::config::Binder`,
+     * which would otherwise report every one of them actually present as an
+     * unknown key. Also usable standalone, e.g., by `apply_frame_config()`,
+     * for the same reason.
+     */
+    static dl7::config::Value without_reserved_keys(const dl7::config::Value& entry);
+
+    /**
+     * Overlays the given configuration's common fields onto the given face.
+     * Also usable standalone, e.g., by `apply_frame_config()`, to apply a
+     * `FaceConfig`-derived DTO's common fields onto a face that, unlike
+     * every stock type, is never actually built via `build_face()` itself.
+     */
+    static void apply_common(const FaceConfig& config, Face& face);
+
 
 
 private:
@@ -146,20 +173,6 @@ private:
     // #############################################################################
     // Helpers
     // #############################################################################
-
-    /**
-     * Returns a copy of the given (already known to be a mapping) configuration
-     * value with "type"/"name"/"layout"/"children"/"layout_slot" removed:
-     * `build_face()`'s own reserved keys, meaningless to `dl7::config::Binder`,
-     * which would otherwise report every one of them actually present as an
-     * unknown key.
-     */
-    static dl7::config::Value _without_reserved_keys(const dl7::config::Value& entry);
-
-    /**
-     * Overlays the given configuration's common fields onto the given face.
-     */
-    static void _apply_common(const FaceConfig& config, Face& face);
 
     /**
      * `register_type()`'s own default for its `build_children` parameter:

@@ -789,8 +789,9 @@ namespace helloworld {
         // "layout_slot"/"anchor" for both a "box" and a nested "grid" layout,
         // plus "drop_down"/"check_box" (their own custom construct/apply).
         // The grid container is the one item anchored/stretched to actually
-        // grow with this frame, so resizing it behaves sensibly.
-        auto& facebuilder_frame = _gui_shell->add_face<fl7::gui::faces::Frame>(U"Demo FaceBuilder");
+        // grow with this frame, so resizing it behaves sensibly. Its own
+        // "title" comes from that same YAML too, via apply_frame_config().
+        auto& facebuilder_frame = _gui_shell->add_face<fl7::gui::faces::Frame>();
         // Same column as "Demo Frame" above, directly below it (same idea as
         // "Demo GridLayout Spans"' own position relative to "Demo GridLayout"):
         // its actual height depends on content built by hand further up, so
@@ -808,7 +809,7 @@ namespace helloworld {
 
         fl7::gui::config::FaceBuilder facebuilder_demo_builder;
         fl7::gui::config::register_stock_face_types(facebuilder_demo_builder);
-        facebuilder_demo_builder.build_children(dl7::config::from_yaml(facebuilder_demo_yaml), facebuilder_frame.get_content_area());
+        fl7::gui::config::apply_frame_config(facebuilder_demo_builder, dl7::config::from_yaml(facebuilder_demo_yaml), facebuilder_frame);
         facebuilder_demo_builder.get_diagnostics().try_log_all();
 
         // Dogfooding Frame's own _calculate_preferred_size(), same idea as

@@ -11,6 +11,11 @@
 #
 # "drop_down" and "check_box" need their own custom construct/apply; see
 # `register_stock_face_types()`.
+#
+# "title" applies to the frame itself, not its content area; see
+# `apply_frame_config()`.
+
+title: "Demo FaceBuilder"
 
 layout:
   type: box

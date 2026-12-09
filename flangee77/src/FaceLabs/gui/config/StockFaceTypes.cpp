@@ -1,12 +1,14 @@
 #include "./StockFaceTypes.h"
 
 #include "./FaceBuilder.h"
+#include "./FrameConfig.h"
 
 #include "../ConfigBinding.h"
 #include "../Container.h"
 #include "../faces/Button.h"
 #include "../faces/CheckBox.h"
 #include "../faces/DropDown.h"
+#include "../faces/Frame.h"
 #include "../faces/Label.h"
 #include "../faces/ListBox.h"
 #include "../faces/Panel.h"
@@ -206,6 +208,36 @@ namespace fl7::gui::config {
             [](faces::ScrollPanel& scroll_panel, const dl7::config::Value& entry, FaceBuilder& builder) {
                 builder.build_children(entry, scroll_panel.get_content_area());
             });
+    }
+
+    /**
+     * Overlays the given configuration value's fields ("title", plus `FaceConfig`'s
+     * common fields: see `FaceBuilder::apply_common()`) onto the given,
+     * already-constructed frame, and builds its own "layout"/"children" into its
+     * content area (see `FaceBuilder::build_children()`), the same way
+     * `faces::ScrollPanel`'s own registration above redirects them to its content
+     * area instead of the panel itself.
+     *
+     * Unlike every stock type registered above, there's no
+     * `register_type<Frame, FrameConfig>()` for `faces::Frame`: a top-level window
+     * needs deliberate placement/wiring in its own app code, not a spot in some
+     * other face's "children" list. This is the explicit, opt-in equivalent for the
+     * properties still worth driving from config regardless. `entry` is assumed to
+     * already be a mapping, same precondition `build_children()` itself already has.
+     * Diagnostics accumulate into `builder`'s own, same as any other build.
+     */
+    void apply_frame_config(FaceBuilder& builder, const dl7::config::Value& entry, faces::Frame& frame)
+    {
+        FrameConfig config;
+        dl7::config::Binder binder;
+        binder.load(builder.without_reserved_keys(entry), config);
+        builder.merge_diagnostics(binder.get_diagnostics());
+
+        builder.apply_common(config, frame);
+        if (config.title)
+            frame.set_title(*config.title);
+
+        builder.build_children(entry, frame.get_content_area());
     }
 
 

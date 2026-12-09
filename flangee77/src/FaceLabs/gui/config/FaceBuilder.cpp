@@ -97,7 +97,7 @@ namespace fl7::gui::config {
             {
                 config::BoxLayoutConfig layout_config;
                 dl7::config::Binder binder;
-                binder.load(_without_reserved_keys(it->second), layout_config);
+                binder.load(without_reserved_keys(it->second), layout_config);
                 _diagnostics.add_all(binder.get_diagnostics());
 
                 container.set_layout<layout::BoxLayout>(layout_config.orientation, layout_config.gap.value_or(0.0f), layout_config.padding.value_or(Padding{}));
@@ -106,7 +106,7 @@ namespace fl7::gui::config {
             {
                 config::GridLayoutConfig layout_config;
                 dl7::config::Binder binder;
-                binder.load(_without_reserved_keys(it->second), layout_config);
+                binder.load(without_reserved_keys(it->second), layout_config);
                 _diagnostics.add_all(binder.get_diagnostics());
 
                 container.set_layout<layout::GridLayout>(layout_config.row_gap.value_or(0.0f), layout_config.column_gap.value_or(0.0f), layout_config.padding.value_or(Padding{}));
@@ -131,20 +131,15 @@ namespace fl7::gui::config {
         }
     }
 
-
-
-    // #############################################################################
-    // Helpers
-    // #############################################################################
-
     /**
      * Returns a copy of the given (already known to be a mapping) configuration
      * value with "type"/"name"/"layout"/"children"/"layout_slot" removed:
      * `build_face()`'s own reserved keys, meaningless to `dl7::config::Binder`,
      * which would otherwise report every one of them actually present as an
-     * unknown key.
+     * unknown key. Also usable standalone, e.g., by `apply_frame_config()`,
+     * for the same reason.
      */
-    dl7::config::Value FaceBuilder::_without_reserved_keys(const dl7::config::Value& entry)
+    dl7::config::Value FaceBuilder::without_reserved_keys(const dl7::config::Value& entry)
     {
         dl7::config::Value fields = entry;
         auto& mapping = fields.as_mapping();
@@ -158,8 +153,11 @@ namespace fl7::gui::config {
 
     /**
      * Overlays the given configuration's common fields onto the given face.
+     * Also usable standalone, e.g., by `apply_frame_config()`, to apply a
+     * `FaceConfig`-derived DTO's common fields onto a face that, unlike
+     * every stock type, is never actually built via `build_face()` itself.
      */
-    void FaceBuilder::_apply_common(const FaceConfig& config, Face& face)
+    void FaceBuilder::apply_common(const FaceConfig& config, Face& face)
     {
         if (config.position)
             face.set_position(*config.position);
@@ -179,6 +177,12 @@ namespace fl7::gui::config {
         if (config.enabled)
             face.set_enabled(*config.enabled);
     }
+
+
+
+    // #############################################################################
+    // Helpers
+    // #############################################################################
 
     /**
      * Gives the given, just-built face its place within the given, already attached

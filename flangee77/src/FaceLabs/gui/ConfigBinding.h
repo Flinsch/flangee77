@@ -10,6 +10,7 @@
 #include "./config/CheckBoxConfig.h"
 #include "./config/DropDownConfig.h"
 #include "./config/FaceConfig.h"
+#include "./config/FrameConfig.h"
 #include "./config/GridLayoutConfig.h"
 #include "./config/GridLayoutSlotConfig.h"
 #include "./config/ImageConfig.h"
@@ -143,6 +144,22 @@ namespace dl7::config {
             field(u8"visible", &fl7::gui::config::FaceConfig::visible),
             field(u8"enabled", &fl7::gui::config::FaceConfig::enabled),
             field(u8"anchor", &fl7::gui::config::FaceConfig::anchor));
+    };
+
+
+
+    template <>
+    struct Binding<fl7::gui::config::FrameConfig>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Inherited from `FaceConfig`.
+            field(u8"position", &fl7::gui::config::FrameConfig::position),
+            field(u8"size", &fl7::gui::config::FrameConfig::size),
+            field(u8"visible", &fl7::gui::config::FrameConfig::visible),
+            field(u8"enabled", &fl7::gui::config::FrameConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::FrameConfig::anchor),
+            // `FrameConfig`'s own fields.
+            field(u8"title", &fl7::gui::config::FrameConfig::title));
     };
 
 
