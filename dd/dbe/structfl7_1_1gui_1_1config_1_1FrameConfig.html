@@ -119,6 +119,8 @@ Collaboration diagram for fl7::gui::config::FrameConfig:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a269bd7b409ee2fa34460f96bea3b29a8" id="r_a269bd7b409ee2fa34460f96bea3b29a8"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="../../d1/d2e/namespacecl7.html#acdaa45946567058735bc614c9ed1333c">cl7::u32string</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a269bd7b409ee2fa34460f96bea3b29a8">title</a></td></tr>
+<tr class="memitem:a1df21144d71b4e8719cad31363e11937" id="r_a1df21144d71b4e8719cad31363e11937"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1df21144d71b4e8719cad31363e11937">horizontal_resize_enabled</a></td></tr>
+<tr class="memitem:ada91a65c5295098ef1d9d8ee9d416379" id="r_ada91a65c5295098ef1d9d8ee9d416379"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada91a65c5295098ef1d9d8ee9d416379">vertical_resize_enabled</a></td></tr>
 <tr class="inherit_header pub_attribs_structfl7_1_1gui_1_1config_1_1FaceConfig"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_attribs_structfl7_1_1gui_1_1config_1_1FaceConfig')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Attributes inherited from <a class="el" href="../../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html">fl7::gui::config::FaceConfig</a></td></tr>
 <tr class="memitem:a6c851c5357ddebfaf70c87d5edb0bebc inherit pub_attribs_structfl7_1_1gui_1_1config_1_1FaceConfig" id="r_a6c851c5357ddebfaf70c87d5edb0bebc"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html#a6c851c5357ddebfaf70c87d5edb0bebc">position</a></td></tr>
 <tr class="memitem:a2b7dba7a9c1858416ff0e829d87f36d6 inherit pub_attribs_structfl7_1_1gui_1_1config_1_1FaceConfig" id="r_a2b7dba7a9c1858416ff0e829d87f36d6"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html#a2b7dba7a9c1858416ff0e829d87f36d6">size</a></td></tr>
@@ -127,8 +129,22 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:afe251253f383291bbfa83294fc223e5c inherit pub_attribs_structfl7_1_1gui_1_1config_1_1FaceConfig" id="r_afe251253f383291bbfa83294fc223e5c"><td class="memItemLeft" align="right" valign="top">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html#afe251253f383291bbfa83294fc223e5c">enabled</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The configuration-file shape of a <span class="tt"><a class="el" href="../../dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html">faces::Frame</a></span>'s own instance properties (its "title", plus <span class="tt"><a class="el" href="../../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html">FaceConfig</a></span>'s common fields), applied onto an already-constructed frame via <span class="tt"><a class="el" href="../../d5/d0d/namespacefl7_1_1gui_1_1config.html#ac07ce7b82482c5c70837f7bb287329fe">apply_frame_config()</a></span>, not through <span class="tt"><a class="el" href="../../dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html#a288fe72994bca2b2d8dd4618c72e1f78">FaceBuilder::register_type()</a></span>/ <span class="tt">build_face()</span> like every other stock face type: a top-level window needs deliberate placement/wiring in its own app code, not a spot in some other face's "children" list. See <span class="tt"><a class="el" href="../../d5/d0d/namespacefl7_1_1gui_1_1config.html#ac07ce7b82482c5c70837f7bb287329fe">apply_frame_config()</a></span>'s own doc comment. </p>
+<div class="textblock"><p>The configuration-file shape of a <span class="tt"><a class="el" href="../../dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html">faces::Frame</a></span>'s own instance properties (its "title"/"horizontal_resize_enabled"/"vertical_resize_enabled", plus <span class="tt"><a class="el" href="../../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html">FaceConfig</a></span>'s common fields), applied onto an already-constructed frame via <span class="tt"><a class="el" href="../../d5/d0d/namespacefl7_1_1gui_1_1config.html#ac07ce7b82482c5c70837f7bb287329fe">apply_frame_config()</a></span>, not through <span class="tt"><a class="el" href="../../dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html#a288fe72994bca2b2d8dd4618c72e1f78">FaceBuilder::register_type()</a></span>/<span class="tt">build_face()</span> like every other stock face type: a top-level window needs deliberate placement/wiring in its own app code, not a spot in some other face's "children" list. See <span class="tt"><a class="el" href="../../d5/d0d/namespacefl7_1_1gui_1_1config.html#ac07ce7b82482c5c70837f7bb287329fe">apply_frame_config()</a></span>'s own doc comment. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a1df21144d71b4e8719cad31363e11937" name="a1df21144d71b4e8719cad31363e11937"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1df21144d71b4e8719cad31363e11937">&#9670;&#160;</a></span>horizontal_resize_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;bool&gt; fl7::gui::config::FrameConfig::horizontal_resize_enabled</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a269bd7b409ee2fa34460f96bea3b29a8" name="a269bd7b409ee2fa34460f96bea3b29a8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a269bd7b409ee2fa34460f96bea3b29a8">&#9670;&#160;</a></span>title</h2>
 
@@ -137,6 +153,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">std::optional&lt;<a class="el" href="../../d1/d2e/namespacecl7.html#acdaa45946567058735bc614c9ed1333c">cl7::u32string</a>&gt; fl7::gui::config::FrameConfig::title</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ada91a65c5295098ef1d9d8ee9d416379" name="ada91a65c5295098ef1d9d8ee9d416379"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada91a65c5295098ef1d9d8ee9d416379">&#9670;&#160;</a></span>vertical_resize_enabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;bool&gt; fl7::gui::config::FrameConfig::vertical_resize_enabled</td>
         </tr>
       </table>
 </div><div class="memdoc">

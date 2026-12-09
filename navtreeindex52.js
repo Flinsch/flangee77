@@ -1,5 +1,9 @@
 var NAVTREEINDEX52 =
 {
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a477342d39dd2a42817f22030eac72c7c":[7,0,8,1,1,1,4,4],
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a4978414f8db6201387b8dcdd9957902e":[5,0,8,2,1,1,6,13],
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a4978414f8db6201387b8dcdd9957902e":[7,0,8,1,1,1,4,13],
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a506705387eac1507d41641acfeec36dd":[5,0,8,2,1,1,6,12],
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a506705387eac1507d41641acfeec36dd":[7,0,8,1,1,1,4,12],
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a5ce127debdb16230a3664a6e73885c5f":[5,0,8,2,1,1,6,11],
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a5ce127debdb16230a3664a6e73885c5f":[7,0,8,1,1,1,4,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX52 =
 "da/df2/classxl7_1_1MainWindow.html#a33e30390c5d83f75b59306ff0ead421a":[5,0,8,12,21],
 "da/df2/classxl7_1_1MainWindow.html#a33e30390c5d83f75b59306ff0ead421a":[7,0,8,11,21],
 "da/df2/classxl7_1_1MainWindow.html#a469724c1d5fdb7405b28a9781029deeb":[5,0,8,12,15],
-"da/df2/classxl7_1_1MainWindow.html#a469724c1d5fdb7405b28a9781029deeb":[7,0,8,11,15],
-"da/df2/classxl7_1_1MainWindow.html#a46cc630d8870bcf5bf8510d4ac92683f":[5,0,8,12,23],
-"da/df2/classxl7_1_1MainWindow.html#a46cc630d8870bcf5bf8510d4ac92683f":[7,0,8,11,23],
-"da/df2/classxl7_1_1MainWindow.html#a5a0ad73db87758a81dc164fa22065da1":[5,0,8,12,13],
-"da/df2/classxl7_1_1MainWindow.html#a5a0ad73db87758a81dc164fa22065da1":[7,0,8,11,13]
+"da/df2/classxl7_1_1MainWindow.html#a469724c1d5fdb7405b28a9781029deeb":[7,0,8,11,15]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX39 =
 {
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458baa4a32c4764653e50488bff6ce2eb815b":[7,0,3,0,17,1,3],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458baa4ffdcf0dc1f31b9acaf295d75b51d00":[5,0,3,0,18,1,0],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458baa4ffdcf0dc1f31b9acaf295d75b51d00":[7,0,3,0,17,1,0],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458bab1ca34f82e83c52b010f86955f264e05":[5,0,3,0,18,1,1],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458bab1ca34f82e83c52b010f86955f264e05":[7,0,3,0,17,1,1],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ad3ede83741e79efafa054e0c098e45bf":[5,0,3,0,18,8],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ad3ede83741e79efafa054e0c098e45bf":[7,0,3,0,17,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX39 =
 "d8/dac/classfl7_1_1gui_1_1TrackControl.html#a1f794f9f475caca5b93723700a553e72":[5,0,3,1,27,12],
 "d8/dac/classfl7_1_1gui_1_1TrackControl.html#a1f794f9f475caca5b93723700a553e72":[7,0,3,1,27,12],
 "d8/dac/classfl7_1_1gui_1_1TrackControl.html#a284f028ce414a0acbc2faf285720ec74":[5,0,3,1,27,38],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a284f028ce414a0acbc2faf285720ec74":[7,0,3,1,27,38],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a3176eb6538bbc629595be111e59dfa66":[5,0,3,1,27,36],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a3176eb6538bbc629595be111e59dfa66":[7,0,3,1,27,36],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a4ff8f80f00144895ac2bbdb9ceda0c76":[5,0,3,1,27,27],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a4ff8f80f00144895ac2bbdb9ceda0c76":[7,0,3,1,27,27]
+"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a284f028ce414a0acbc2faf285720ec74":[7,0,3,1,27,38]
 };

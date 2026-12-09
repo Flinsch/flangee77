@@ -1,5 +1,9 @@
 var NAVTREEINDEX43 =
 {
+"d9/d1a/classfl7_1_1gui_1_1Face.html#aa93b03c249e632ffe19d3e6fbc43ec27":[5,0,3,1,9,75],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#aa93b03c249e632ffe19d3e6fbc43ec27":[7,0,3,1,9,75],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#aaacb7d53560c066f7feaf96ed934637a":[5,0,3,1,9,63],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#aaacb7d53560c066f7feaf96ed934637a":[7,0,3,1,9,63],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#aabe8c9d50dd8a0529daad824add0226f":[5,0,3,1,9,77],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#aabe8c9d50dd8a0529daad824add0226f":[7,0,3,1,9,77],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#ab17bdea6f901f75106b7f0f43bf405ea":[5,0,3,1,9,12],
@@ -245,9 +249,5 @@ var NAVTREEINDEX43 =
 "d9/d45/toml_2types_8h_source.html":[8,0,2,5,8],
 "d9/d4c/structcl7_1_1logging_1_1LogContext.html":[5,0,1,6,4],
 "d9/d4c/structcl7_1_1logging_1_1LogContext.html":[7,0,1,5,4],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a41f9377e52ff096c9db717a399dd7bb8":[5,0,1,6,4,1],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a41f9377e52ff096c9db717a399dd7bb8":[7,0,1,5,4,1],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a76e529536f3bfc42aade1232a223109b":[5,0,1,6,4,3],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a76e529536f3bfc42aade1232a223109b":[7,0,1,5,4,3],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a7f8bb9e9cf3071b88972022362521bcd":[5,0,1,6,4,2]
+"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a41f9377e52ff096c9db717a399dd7bb8":[5,0,1,6,4,1]
 };

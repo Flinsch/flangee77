@@ -7,6 +7,8 @@ var classfl7_1_1gui_1_1faces_1_1ListBox =
     [ "ListBox", "d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#ab621724f9d33ca66eadf988c8ab396ba", null ],
     [ "ListBox", "d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#a834136ed878346fbcff8979dbaa00f37", null ],
     [ "~ListBox", "d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#aee7512af4388b563452b7f508664d7cd", null ],
+    [ "_calculate_minimum_size", "d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#a5e7966953ff8d6649a226e5a729f7384", null ],
+    [ "_calculate_preferred_size", "d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#a6835567bea2d89bbc1f9f619936d56f7", null ],
     [ "_on_size_changed", "d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#a95bd1071ee77c4dd5ccf5f5336bc98a5", null ],
     [ "_relayout_rows", "d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#a53d8b9ce0da397afb6e5f97cbc7e9a61", null ],
     [ "add_item", "d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#a1a2f266e2571acd72cccd7d754147c26", null ],
