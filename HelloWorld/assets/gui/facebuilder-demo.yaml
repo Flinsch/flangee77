@@ -20,7 +20,7 @@ layout:
 
 children:
   - type: label
-    text: "Built entirely from facebuilder_demo.yaml"
+    text: "Built entirely from facebuilder-demo.yaml"
     size: {x: 180, y: 32}
     anchor: [horizontal, top]
     layout_slot: {stretch: 0}

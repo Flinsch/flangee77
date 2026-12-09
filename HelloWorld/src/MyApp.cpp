@@ -784,7 +784,7 @@ namespace helloworld {
 
         // Demo FaceBuilder: unlike every frame above, this one's own content
         // area isn't hand-built in C++ at all, it's built entirely from
-        // assets/gui/facebuilder_demo.yaml, via fl7::gui::config::FaceBuilder/
+        // assets/gui/facebuilder-demo.yaml, via fl7::gui::config::FaceBuilder/
         // register_stock_face_types(), exercising "layout"/"children"/
         // "layout_slot"/"anchor" for both a "box" and a nested "grid" layout,
         // plus "drop_down"/"check_box" (their own custom construct/apply).
@@ -798,7 +798,7 @@ namespace helloworld {
         // overlap it.
         facebuilder_frame.set_position({600.0f, frame.get_position().y + frame.get_size().y + 20.0f});
 
-        cl7::io::File facebuilder_demo_file(cl7::platform::filesystem::get_working_directory() + u8"assets/gui/facebuilder_demo.yaml");
+        cl7::io::File facebuilder_demo_file(cl7::platform::filesystem::get_working_directory() + u8"assets/gui/facebuilder-demo.yaml");
         cl7::io::Utf8Reader facebuilder_demo_utf8_reader(&facebuilder_demo_file);
         const cl7::u8string facebuilder_demo_yaml_source = facebuilder_demo_utf8_reader.read_all();
 
@@ -815,7 +815,7 @@ namespace helloworld {
         // "Demo Frame" above: gives it its own initial size (every child's
         // preferred size, regardless of stretch); from here on, dragging
         // this frame's own resize handle is what actually exercises "anchor"/
-        // "stretch" (see facebuilder_demo.yaml), not this call.
+        // "stretch" (see facebuilder-demo.yaml), not this call.
         facebuilder_frame.set_size(facebuilder_frame.get_effective_preferred_size());
 
 
