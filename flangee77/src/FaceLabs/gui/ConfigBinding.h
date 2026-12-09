@@ -85,12 +85,17 @@ namespace dl7::config {
 
 
     template <>
-    struct EnumNames<fl7::gui::ScrollBarVisibility>
+    struct EnumNames<fl7::gui::Anchor>
     {
         static constexpr auto names = std::make_tuple(
-            enum_value(u8"always", fl7::gui::ScrollBarVisibility::Always),
-            enum_value(u8"never", fl7::gui::ScrollBarVisibility::Never),
-            enum_value(u8"auto", fl7::gui::ScrollBarVisibility::Auto));
+            enum_value(u8"none", fl7::gui::Anchor::None),
+            enum_value(u8"left", fl7::gui::Anchor::Left),
+            enum_value(u8"right", fl7::gui::Anchor::Right),
+            enum_value(u8"horizontal", fl7::gui::Anchor::Horizontal),
+            enum_value(u8"top", fl7::gui::Anchor::Top),
+            enum_value(u8"bottom", fl7::gui::Anchor::Bottom),
+            enum_value(u8"vertical", fl7::gui::Anchor::Vertical),
+            enum_value(u8"all", fl7::gui::Anchor::All));
     };
 
     template <>
@@ -100,6 +105,15 @@ namespace dl7::config {
             enum_value(u8"stretch", fl7::gui::ImageScaleMode::Stretch),
             enum_value(u8"zoom", fl7::gui::ImageScaleMode::Zoom),
             enum_value(u8"center", fl7::gui::ImageScaleMode::Center));
+    };
+
+    template <>
+    struct EnumNames<fl7::gui::ScrollBarVisibility>
+    {
+        static constexpr auto names = std::make_tuple(
+            enum_value(u8"always", fl7::gui::ScrollBarVisibility::Always),
+            enum_value(u8"never", fl7::gui::ScrollBarVisibility::Never),
+            enum_value(u8"auto", fl7::gui::ScrollBarVisibility::Auto));
     };
 
     template <>
@@ -127,8 +141,11 @@ namespace dl7::config {
             field(u8"position", &fl7::gui::config::FaceConfig::position),
             field(u8"size", &fl7::gui::config::FaceConfig::size),
             field(u8"visible", &fl7::gui::config::FaceConfig::visible),
-            field(u8"enabled", &fl7::gui::config::FaceConfig::enabled));
+            field(u8"enabled", &fl7::gui::config::FaceConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::FaceConfig::anchor));
     };
+
+
 
     template <>
     struct Binding<fl7::gui::config::LabelConfig>
@@ -139,6 +156,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::LabelConfig::size),
             field(u8"visible", &fl7::gui::config::LabelConfig::visible),
             field(u8"enabled", &fl7::gui::config::LabelConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::LabelConfig::anchor),
             // `LabelConfig`'s own fields.
             field(u8"text", &fl7::gui::config::LabelConfig::text));
     };
@@ -152,6 +170,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::ButtonConfig::size),
             field(u8"visible", &fl7::gui::config::ButtonConfig::visible),
             field(u8"enabled", &fl7::gui::config::ButtonConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::ButtonConfig::anchor),
             // `ButtonConfig`'s own fields.
             field(u8"text", &fl7::gui::config::ButtonConfig::text));
     };
@@ -165,6 +184,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::CheckBoxConfig::size),
             field(u8"visible", &fl7::gui::config::CheckBoxConfig::visible),
             field(u8"enabled", &fl7::gui::config::CheckBoxConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::CheckBoxConfig::anchor),
             // `CheckBoxConfig`'s own fields.
             field(u8"checked", &fl7::gui::config::CheckBoxConfig::checked),
             field(u8"text", &fl7::gui::config::CheckBoxConfig::text));
@@ -179,6 +199,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::RadioButtonConfig::size),
             field(u8"visible", &fl7::gui::config::RadioButtonConfig::visible),
             field(u8"enabled", &fl7::gui::config::RadioButtonConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::RadioButtonConfig::anchor),
             // `RadioButtonConfig`'s own fields.
             field(u8"group", &fl7::gui::config::RadioButtonConfig::group),
             field(u8"checked", &fl7::gui::config::RadioButtonConfig::checked),
@@ -194,6 +215,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::TextFieldConfig::size),
             field(u8"visible", &fl7::gui::config::TextFieldConfig::visible),
             field(u8"enabled", &fl7::gui::config::TextFieldConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::TextFieldConfig::anchor),
             // `TextFieldConfig`'s own fields.
             field(u8"text", &fl7::gui::config::TextFieldConfig::text),
             field(u8"multiline_enabled", &fl7::gui::config::TextFieldConfig::multiline_enabled),
@@ -209,6 +231,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::PictureBoxConfig::size),
             field(u8"visible", &fl7::gui::config::PictureBoxConfig::visible),
             field(u8"enabled", &fl7::gui::config::PictureBoxConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::PictureBoxConfig::anchor),
             // `PictureBoxConfig`'s own fields.
             field(u8"image", &fl7::gui::config::PictureBoxConfig::image),
             field(u8"image_scale_mode", &fl7::gui::config::PictureBoxConfig::image_scale_mode));
@@ -223,6 +246,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::DropDownConfig::size),
             field(u8"visible", &fl7::gui::config::DropDownConfig::visible),
             field(u8"enabled", &fl7::gui::config::DropDownConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::DropDownConfig::anchor),
             // `DropDownConfig`'s own fields.
             field(u8"items", &fl7::gui::config::DropDownConfig::items),
             field(u8"selected_index", &fl7::gui::config::DropDownConfig::selected_index));
@@ -237,6 +261,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::ListBoxConfig::size),
             field(u8"visible", &fl7::gui::config::ListBoxConfig::visible),
             field(u8"enabled", &fl7::gui::config::ListBoxConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::ListBoxConfig::anchor),
             // `ListBoxConfig`'s own fields.
             field(u8"items", &fl7::gui::config::ListBoxConfig::items),
             field(u8"selected_index", &fl7::gui::config::ListBoxConfig::selected_index),
@@ -252,6 +277,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::SliderConfig::size),
             field(u8"visible", &fl7::gui::config::SliderConfig::visible),
             field(u8"enabled", &fl7::gui::config::SliderConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::SliderConfig::anchor),
             // `SliderConfig`'s own fields.
             field(u8"orientation", &fl7::gui::config::SliderConfig::orientation),
             field(u8"value", &fl7::gui::config::SliderConfig::value),
@@ -270,6 +296,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::ScrollBarConfig::size),
             field(u8"visible", &fl7::gui::config::ScrollBarConfig::visible),
             field(u8"enabled", &fl7::gui::config::ScrollBarConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::ScrollBarConfig::anchor),
             // `ScrollBarConfig`'s own fields.
             field(u8"orientation", &fl7::gui::config::ScrollBarConfig::orientation),
             field(u8"visible_fraction", &fl7::gui::config::ScrollBarConfig::visible_fraction),
@@ -291,6 +318,7 @@ namespace dl7::config {
             field(u8"size", &fl7::gui::config::ScrollPanelConfig::size),
             field(u8"visible", &fl7::gui::config::ScrollPanelConfig::visible),
             field(u8"enabled", &fl7::gui::config::ScrollPanelConfig::enabled),
+            field(u8"anchor", &fl7::gui::config::ScrollPanelConfig::anchor),
             // `ScrollPanelConfig`'s own fields.
             field(u8"content_size", &fl7::gui::config::ScrollPanelConfig::content_size),
             field(u8"wheel_step", &fl7::gui::config::ScrollPanelConfig::wheel_step),

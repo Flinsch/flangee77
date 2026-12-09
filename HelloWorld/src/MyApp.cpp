@@ -5,6 +5,8 @@
     #include <FaceLabs/fonts/render/Markup.h>
 
     #include <FaceLabs/gui/ConfigBinding.h>
+    #include <FaceLabs/gui/config/FaceBuilder.h>
+    #include <FaceLabs/gui/config/StockFaceTypes.h>
     #include <FaceLabs/gui/faces/Button.h>
     #include <FaceLabs/gui/faces/CheckBox.h>
     #include <FaceLabs/gui/faces/DropDown.h>
@@ -778,6 +780,43 @@ namespace helloworld {
         center_picture_box.set_position({20.0f, 160.0f});
         center_picture_box.set_size({180.0f, 60.0f});
         center_picture_box.set_image_scale_mode(fl7::gui::ImageScaleMode::Center);
+
+
+        // Demo FaceBuilder: unlike every frame above, this one's own content
+        // area isn't hand-built in C++ at all, it's built entirely from
+        // assets/gui/facebuilder_demo.yaml, via fl7::gui::config::FaceBuilder/
+        // register_stock_face_types(), exercising "layout"/"children"/
+        // "layout_slot"/"anchor" for both a "box" and a nested "grid" layout,
+        // plus "drop_down"/"check_box" (their own custom construct/apply).
+        // The grid container is the one item anchored/stretched to actually
+        // grow with this frame, so resizing it behaves sensibly.
+        auto& facebuilder_frame = _gui_shell->add_face<fl7::gui::faces::Frame>(U"Demo FaceBuilder");
+        // Same column as "Demo Frame" above, directly below it (same idea as
+        // "Demo GridLayout Spans"' own position relative to "Demo GridLayout"):
+        // its actual height depends on content built by hand further up, so
+        // this avoids hand-guessing (and getting wrong) a fixed y that might
+        // overlap it.
+        facebuilder_frame.set_position({600.0f, frame.get_position().y + frame.get_size().y + 20.0f});
+
+        cl7::io::File facebuilder_demo_file(cl7::platform::filesystem::get_working_directory() + u8"assets/gui/facebuilder_demo.yaml");
+        cl7::io::Utf8Reader facebuilder_demo_utf8_reader(&facebuilder_demo_file);
+        const cl7::u8string facebuilder_demo_yaml_source = facebuilder_demo_utf8_reader.read_all();
+
+        dl7::yaml::YamlReader facebuilder_demo_yaml_reader;
+        const auto facebuilder_demo_yaml = facebuilder_demo_yaml_reader.parse(facebuilder_demo_yaml_source);
+        facebuilder_demo_yaml_reader.get_diagnostics().try_log_all();
+
+        fl7::gui::config::FaceBuilder facebuilder_demo_builder;
+        fl7::gui::config::register_stock_face_types(facebuilder_demo_builder);
+        facebuilder_demo_builder.build_children(dl7::config::from_yaml(facebuilder_demo_yaml), facebuilder_frame.get_content_area());
+        facebuilder_demo_builder.get_diagnostics().try_log_all();
+
+        // Dogfooding Frame's own _calculate_preferred_size(), same idea as
+        // "Demo Frame" above: gives it its own initial size (every child's
+        // preferred size, regardless of stretch); from here on, dragging
+        // this frame's own resize handle is what actually exercises "anchor"/
+        // "stretch" (see facebuilder_demo.yaml), not this call.
+        facebuilder_frame.set_size(facebuilder_frame.get_effective_preferred_size());
 
 
 

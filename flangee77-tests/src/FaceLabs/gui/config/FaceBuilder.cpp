@@ -63,6 +63,40 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() construct
     }
 }
 
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() applies \"anchor\", combining every recognized flag name and reporting a diagnostic for one that isn't" )
+{
+    using dl7::config::Value;
+    using dl7::config::mapping_t;
+    using dl7::config::sequence_t;
+
+    fl7::gui::Container root;
+    fl7::gui::config::FaceBuilder builder;
+    fl7::gui::config::register_stock_face_types( builder );
+
+    const Value entry( mapping_t{
+        { u8"type", Value( u8"label" ) },
+        { u8"anchor", Value( sequence_t{ Value( u8"horizontal" ), Value( u8"top" ) } ) },
+    } );
+
+    fl7::gui::Face* face = builder.build_face( entry, root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_count(), 0 );
+    TESTLABS_CHECK( face != nullptr );
+    if ( face != nullptr )
+        TESTLABS_CHECK( face->get_anchor() == ( fl7::gui::Anchor::Horizontal | fl7::gui::Anchor::Top ) );
+
+    builder.clear_diagnostics();
+
+    const Value bad_entry( mapping_t{
+        { u8"type", Value( u8"label" ) },
+        { u8"anchor", Value( sequence_t{ Value( u8"sideways" ) } ) },
+    } );
+
+    builder.build_face( bad_entry, root );
+
+    TESTLABS_CHECK_EQ( builder.get_diagnostics().get_error_count(), size_t(1) );
+}
+
 TESTLABS_CASE( u8"FaceLabs:  gui:  config:  FaceBuilder:  build_face() returns nullptr and reports an error for a missing or unknown type" )
 {
     using dl7::config::Value;

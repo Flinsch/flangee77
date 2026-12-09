@@ -165,6 +165,15 @@ namespace fl7::gui::config {
             face.set_position(*config.position);
         if (config.size)
             face.set_size(*config.size);
+
+        if (config.anchor)
+        {
+            Anchor combined = Anchor::None;
+            for (const auto flag : *config.anchor)
+                combined = combined | flag;
+            face.set_anchor(combined);
+        }
+
         if (config.visible)
             face.set_visible(*config.visible);
         if (config.enabled)

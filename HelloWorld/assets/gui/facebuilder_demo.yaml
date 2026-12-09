@@ -1,0 +1,65 @@
+# Minimal end-to-end demo of fl7::gui::config::FaceBuilder (see MyApp.cpp's
+# own "Demo FaceBuilder" section): this whole subtree (the frame's own
+# content area) is built entirely from this file, via FaceBuilder/
+# register_stock_face_types(), not hand-built in C++ like every other demo
+# frame. Exercises "layout"/"children"/"layout_slot" for both a "box" and a
+# nested "grid" layout, plus "anchor" (see `FaceConfig::anchor`) and
+# `layout::BoxLayout`'s own "stretch", together making this frame's content
+# actually react to a resize instead of just sitting there: every fixed-height
+# item fills the width ("horizontal"), while the grid container is the one
+# item that also grows/shrinks vertically with the frame ("all", stretch: 1).
+#
+# "drop_down" and "check_box" need their own custom construct/apply; see
+# `register_stock_face_types()`.
+
+layout:
+  type: box
+  orientation: vertical
+  gap: 10
+  padding: 10
+
+children:
+  - type: label
+    text: "Built entirely from facebuilder_demo.yaml"
+    size: {x: 180, y: 32}
+    anchor: [horizontal, top]
+    layout_slot: {stretch: 0}
+
+  - type: container
+    anchor: [all]
+    layout_slot: {stretch: 1}
+    layout:
+      type: grid
+      row_gap: 4
+      column_gap: 4
+    children:
+      - type: label
+        text: "r0c0"
+        size: {x: 86, y: 24}
+        layout_slot: {row: 0, column: 0}
+      - type: label
+        text: "r0c1"
+        size: {x: 86, y: 24}
+        layout_slot: {row: 0, column: 1}
+      - type: label
+        text: "r1c0"
+        size: {x: 86, y: 24}
+        layout_slot: {row: 1, column: 0}
+      - type: label
+        text: "r1c1"
+        size: {x: 86, y: 24}
+        layout_slot: {row: 1, column: 1}
+
+  - type: drop_down
+    size: {x: 180, y: 24}
+    items: ["First", "Second", "Third"]
+    selected_index: 0
+    anchor: [horizontal, top]
+    layout_slot: {stretch: 0}
+
+  - type: check_box
+    text: "Resizable grid above"
+    checked: true
+    size: {x: 180, y: 26}
+    anchor: [horizontal, top]
+    layout_slot: {stretch: 0}

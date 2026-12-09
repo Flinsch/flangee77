@@ -1,9 +1,12 @@
 #ifndef FL7_GUI_CONFIG_FACECONFIG_H
 #define FL7_GUI_CONFIG_FACECONFIG_H
 
+#include "../Anchor.h"
+
 #include <MathLabs/Vector2.h>
 
 #include <optional>
+#include <vector>
 
 
 
@@ -22,6 +25,7 @@ struct FaceConfig
 {
     std::optional<ml7::Vector2f> position;
     std::optional<ml7::Vector2f> size;
+    std::optional<std::vector<Anchor>> anchor;
     std::optional<bool> visible;
     std::optional<bool> enabled;
 
