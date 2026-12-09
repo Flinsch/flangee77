@@ -114,6 +114,19 @@ protected:
      */
     void _on_size_changed(ml7::Vector2f old_size, ml7::Vector2f new_size) override;
 
+    /**
+     * Returns this list's own minimum representable size; see `_calculate_minimum_size()`.
+     */
+    ml7::Vector2f _calculate_preferred_size() const override;
+
+    /**
+     * Returns the internal panel's own effective minimum size (room for its scroll
+     * bar chrome, see `ScrollPanel::_calculate_minimum_size()`), with its height
+     * floored at one row: even at its smallest, a list should still be able to show
+     * its scroll bar and/or a single item, not collapse to nothing.
+     */
+    ml7::Vector2f _calculate_minimum_size() const override;
+
 
 
 private:

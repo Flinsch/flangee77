@@ -130,6 +130,26 @@ namespace fl7::gui::faces {
         _relayout_rows();
     }
 
+    /**
+     * Returns this list's own minimum representable size; see `_calculate_minimum_size()`.
+     */
+    ml7::Vector2f ListBox::_calculate_preferred_size() const
+    {
+        return _calculate_minimum_size();
+    }
+
+    /**
+     * Returns the internal panel's own effective minimum size (room for its scroll
+     * bar chrome, see `ScrollPanel::_calculate_minimum_size()`), with its height
+     * floored at one row: even at its smallest, a list should still be able to show
+     * its scroll bar and/or a single item, not collapse to nothing.
+     */
+    ml7::Vector2f ListBox::_calculate_minimum_size() const
+    {
+        const ml7::Vector2f panel_minimum = _panel.get_effective_minimum_size();
+        return {panel_minimum.x, std::max(panel_minimum.y, _row_height)};
+    }
+
 
 
     // #############################################################################
