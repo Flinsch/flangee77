@@ -104,6 +104,7 @@ Classes</h2></td></tr>
 <tr class="memitem:DropDownConfig" id="r_DropDownConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d16/structfl7_1_1gui_1_1config_1_1DropDownConfig.html">DropDownConfig</a></td></tr>
 <tr class="memitem:FaceBuilder" id="r_FaceBuilder"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html">FaceBuilder</a></td></tr>
 <tr class="memitem:FaceConfig" id="r_FaceConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html">FaceConfig</a></td></tr>
+<tr class="memitem:FrameConfig" id="r_FrameConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/dbe/structfl7_1_1gui_1_1config_1_1FrameConfig.html">FrameConfig</a></td></tr>
 <tr class="memitem:GridLayoutConfig" id="r_GridLayoutConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d4e/structfl7_1_1gui_1_1config_1_1GridLayoutConfig.html">GridLayoutConfig</a></td></tr>
 <tr class="memitem:GridLayoutSlotConfig" id="r_GridLayoutSlotConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/dbe/structfl7_1_1gui_1_1config_1_1GridLayoutSlotConfig.html">GridLayoutSlotConfig</a></td></tr>
 <tr class="memitem:ImageConfig" id="r_ImageConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d48/structfl7_1_1gui_1_1config_1_1ImageConfig.html">ImageConfig</a></td></tr>
@@ -133,6 +134,7 @@ Typedefs</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a33388d6557f1da2170653c79e65b0cb3" id="r_a33388d6557f1da2170653c79e65b0cb3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a33388d6557f1da2170653c79e65b0cb3">register_stock_face_types</a> (<a class="el" href="../../dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html">FaceBuilder</a> &amp;builder, <a class="el" href="../../d0/dc1/classfl7_1_1gui_1_1config_1_1RadioGroupRegistry.html">RadioGroupRegistry</a> *radio_group_registry, const <a class="el" href="#a5e1393a067c141d17814463c2683d704">TextureRegistry</a> *texture_registry)</td></tr>
+<tr class="memitem:ac07ce7b82482c5c70837f7bb287329fe" id="r_ac07ce7b82482c5c70837f7bb287329fe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac07ce7b82482c5c70837f7bb287329fe">apply_frame_config</a> (<a class="el" href="../../dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html">FaceBuilder</a> &amp;builder, const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">dl7::config::Value</a> &amp;entry, <a class="el" href="../../dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html">faces::Frame</a> &amp;frame)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a968e2a7988b3150340cbd535246cb6b2" name="a968e2a7988b3150340cbd535246cb6b2"></a>
@@ -178,6 +180,34 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="ac07ce7b82482c5c70837f7bb287329fe" name="ac07ce7b82482c5c70837f7bb287329fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac07ce7b82482c5c70837f7bb287329fe">&#9670;&#160;</a></span>apply_frame_config()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fl7::gui::config::apply_frame_config </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html">FaceBuilder</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>builder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d7/de1/classdl7_1_1config_1_1Value.html">dl7::config::Value</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>entry</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html">faces::Frame</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Overlays the given configuration value's fields ("title", plus <span class="tt"><a class="el" href="../../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html">FaceConfig</a></span>'s common fields: see <span class="tt"><a class="el" href="../../dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html#a0af3a6ff85390fac86df449d0e1cff0d">FaceBuilder::apply_common()</a></span>) onto the given, already-constructed frame, and builds its own "layout"/"children" into its content area (see <span class="tt"><a class="el" href="../../dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html#ab18ebdea136a32550aca3ba05c333996">FaceBuilder::build_children()</a></span>), the same way <span class="tt"><a class="el" href="../../d8/d18/classfl7_1_1gui_1_1faces_1_1ScrollPanel.html">faces::ScrollPanel</a></span>'s own registration above redirects them to its content area instead of the panel itself.</p>
+<p>Unlike every stock type registered above, there's no <span class="tt">register_type&lt;Frame, <a class="el" href="../../dd/dbe/structfl7_1_1gui_1_1config_1_1FrameConfig.html">FrameConfig</a>&gt;()</span> for <span class="tt"><a class="el" href="../../dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html">faces::Frame</a></span>: a top-level window needs deliberate placement/wiring in its own app code, not a spot in some other face's "children" list. This is the explicit, opt-in equivalent for the properties still worth driving from config regardless. <span class="tt">entry</span> is assumed to already be a mapping, same precondition <span class="tt">build_children()</span> itself already has. Diagnostics accumulate into <span class="tt">builder</span>'s own, same as any other build. </p>
+
+</div>
+</div>
 <a id="a33388d6557f1da2170653c79e65b0cb3" name="a33388d6557f1da2170653c79e65b0cb3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a33388d6557f1da2170653c79e65b0cb3">&#9670;&#160;</a></span>register_stock_face_types()</h2>
 

@@ -10,6 +10,7 @@ var dir_6cb31bfbf427fd61e98af7b377f43406 =
     [ "FaceBuilder.cpp", "dd/d8f/FaceBuilder_8cpp.html", null ],
     [ "FaceBuilder.h", "d0/dcb/FaceBuilder_8h.html", "d0/dcb/FaceBuilder_8h" ],
     [ "FaceConfig.h", "d2/d5d/FaceConfig_8h.html", "d2/d5d/FaceConfig_8h" ],
+    [ "FrameConfig.h", "d8/d70/FrameConfig_8h.html", "d8/d70/FrameConfig_8h" ],
     [ "GridLayoutConfig.h", "db/d25/GridLayoutConfig_8h.html", "db/d25/GridLayoutConfig_8h" ],
     [ "GridLayoutSlotConfig.h", "d9/dc0/GridLayoutSlotConfig_8h.html", "d9/dc0/GridLayoutSlotConfig_8h" ],
     [ "ImageConfig.h", "da/d36/ImageConfig_8h.html", "da/d36/ImageConfig_8h" ],

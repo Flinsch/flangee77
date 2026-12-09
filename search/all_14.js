@@ -197,7 +197,7 @@ var searchData=
   ['themeoverlay_2eh_194',['ThemeOverlay.h',['../d3/d8b/ThemeOverlay_8h.html',1,'']]],
   ['themeoverlayconfig_195',['ThemeOverlayConfig',['../df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html',1,'fl7::gui::config']]],
   ['tilde_196',['Tilde',['../d1/db1/structdl7_1_1yaml_1_1Format.html#a5394e05ec1f72592e180f47fa1d4c913a77a804418d76dc407383a618b60853ab',1,'dl7::yaml::Format']]],
-  ['title_197',['title',['../dd/d38/structxl7_1_1Config_1_1General.html#af66c27c548682da2c709e3304ba5215a',1,'xl7::Config::General']]],
+  ['title_197',['title',['../dd/dbe/structfl7_1_1gui_1_1config_1_1FrameConfig.html#a269bd7b409ee2fa34460f96bea3b29a8',1,'fl7::gui::config::FrameConfig::title'],['../dd/d38/structxl7_1_1Config_1_1General.html#af66c27c548682da2c709e3304ba5215a',1,'xl7::Config::General::title']]],
   ['title_5fbar_5fheight_198',['title_bar_height',['../df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html#a0e87ccc2f1c69ca1cd52ef9db97c576c',1,'fl7::gui::config::ThemeOverlayConfig::title_bar_height'],['../dd/d02/structfl7_1_1gui_1_1Style.html#a8098a3fb022be664fe789e4a79e3b358',1,'fl7::gui::Style::title_bar_height'],['../db/db9/structfl7_1_1gui_1_1ThemeOverlay.html#a0df01647280b616324c591cd999dc5fc',1,'fl7::gui::ThemeOverlay::title_bar_height']]],
   ['tl7_199',['tl7',['../d1/dce/namespacetl7.html',1,'']]],
   ['tl7_3a_3aexceptions_200',['exceptions',['../da/d05/namespacetl7_1_1exceptions.html',1,'tl7']]],

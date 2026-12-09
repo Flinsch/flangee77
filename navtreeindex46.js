@@ -1,5 +1,12 @@
 var NAVTREEINDEX46 =
 {
+"d9/dc3/classdl7_1_1Buffer2d.html#af08481b9e755a872cb3875a949ee9ab0":[5,0,2,10,22],
+"d9/dc3/classdl7_1_1Buffer2d.html#af08481b9e755a872cb3875a949ee9ab0":[7,0,2,10,22],
+"d9/dc3/classdl7_1_1Buffer2d.html#af2cc0a776a5a3228a3f71cf304c32ba9":[5,0,2,10,4],
+"d9/dc3/classdl7_1_1Buffer2d.html#af2cc0a776a5a3228a3f71cf304c32ba9":[7,0,2,10,4],
+"d9/dc3/classdl7_1_1Buffer2d.html#af5fd855098a3091124c280b3fb8a8ccd":[5,0,2,10,16],
+"d9/dc3/classdl7_1_1Buffer2d.html#af5fd855098a3091124c280b3fb8a8ccd":[7,0,2,10,16],
+"d9/dc4/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager.html":[5,0,8,2,6,6],
 "d9/dc4/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager.html":[7,0,8,1,6,6],
 "d9/dc4/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager.html#a15ff2fc032878c3077745b569298c7ab":[5,0,8,2,6,6,1],
 "d9/dc4/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager.html#a15ff2fc032878c3077745b569298c7ab":[7,0,8,1,6,6,1],
@@ -242,12 +249,5 @@ var NAVTREEINDEX46 =
 "d9/de4/classdl7_1_1yaml_1_1Yaml.html#a89e22a86e44dd9717ccd748fe69d92ba":[7,0,2,7,3,61],
 "d9/de4/classdl7_1_1yaml_1_1Yaml.html#a8fd7f012611ebcd0806bf2ffc561adc0":[5,0,2,7,3,43],
 "d9/de4/classdl7_1_1yaml_1_1Yaml.html#a8fd7f012611ebcd0806bf2ffc561adc0":[7,0,2,7,3,43],
-"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a955ab32c6f140940769bb216bf8c6845":[5,0,2,7,3,42],
-"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a955ab32c6f140940769bb216bf8c6845":[7,0,2,7,3,42],
-"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a9692bc101ce90ef81657f4b884502b97":[5,0,2,7,3,6],
-"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a9692bc101ce90ef81657f4b884502b97":[7,0,2,7,3,6],
-"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a976d1617da9e307677068aa11ff51952":[5,0,2,7,3,30],
-"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a976d1617da9e307677068aa11ff51952":[7,0,2,7,3,30],
-"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a98932198127bbd0e9c595820965220e6":[5,0,2,7,3,14],
-"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a98932198127bbd0e9c595820965220e6":[7,0,2,7,3,14]
+"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a955ab32c6f140940769bb216bf8c6845":[5,0,2,7,3,42]
 };

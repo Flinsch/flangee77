@@ -18,5 +18,6 @@ var searchData=
   ['fontmetrics_15',['FontMetrics',['../df/d82/structfl7_1_1fonts_1_1FontMetrics.html',1,'fl7::fonts']]],
   ['format_16',['Format',['../d9/db3/structdl7_1_1ini_1_1Format.html',1,'dl7::ini::Format'],['../df/d52/structdl7_1_1json_1_1Format.html',1,'dl7::json::Format'],['../dc/d02/structdl7_1_1toml_1_1Format.html',1,'dl7::toml::Format'],['../db/df3/structdl7_1_1xml_1_1Format.html',1,'dl7::xml::Format'],['../d1/db1/structdl7_1_1yaml_1_1Format.html',1,'dl7::yaml::Format']]],
   ['frame_17',['Frame',['../dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html',1,'fl7::gui::faces']]],
-  ['framebuffersurface_18',['FramebufferSurface',['../d0/d60/classxl7_1_1graphics_1_1surfaces_1_1FramebufferSurface.html',1,'xl7::graphics::surfaces']]]
+  ['framebuffersurface_18',['FramebufferSurface',['../d0/d60/classxl7_1_1graphics_1_1surfaces_1_1FramebufferSurface.html',1,'xl7::graphics::surfaces']]],
+  ['frameconfig_19',['FrameConfig',['../dd/dbe/structfl7_1_1gui_1_1config_1_1FrameConfig.html',1,'fl7::gui::config']]]
 ];

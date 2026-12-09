@@ -8,6 +8,7 @@ var namespacefl7_1_1gui_1_1config =
     [ "DropDownConfig", "d4/d16/structfl7_1_1gui_1_1config_1_1DropDownConfig.html", "d4/d16/structfl7_1_1gui_1_1config_1_1DropDownConfig" ],
     [ "FaceBuilder", "dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder.html", "dc/dcb/classfl7_1_1gui_1_1config_1_1FaceBuilder" ],
     [ "FaceConfig", "dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html", "dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig" ],
+    [ "FrameConfig", "dd/dbe/structfl7_1_1gui_1_1config_1_1FrameConfig.html", "dd/dbe/structfl7_1_1gui_1_1config_1_1FrameConfig" ],
     [ "GridLayoutConfig", "d6/d4e/structfl7_1_1gui_1_1config_1_1GridLayoutConfig.html", "d6/d4e/structfl7_1_1gui_1_1config_1_1GridLayoutConfig" ],
     [ "GridLayoutSlotConfig", "da/dbe/structfl7_1_1gui_1_1config_1_1GridLayoutSlotConfig.html", "da/dbe/structfl7_1_1gui_1_1config_1_1GridLayoutSlotConfig" ],
     [ "ImageConfig", "d0/d48/structfl7_1_1gui_1_1config_1_1ImageConfig.html", "d0/d48/structfl7_1_1gui_1_1config_1_1ImageConfig" ],
@@ -30,5 +31,6 @@ var namespacefl7_1_1gui_1_1config =
     [ "ChromeRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a968e2a7988b3150340cbd535246cb6b2", null ],
     [ "FontRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a8709b14470126ce0502ea5a222323e16", null ],
     [ "TextureRegistry", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a5e1393a067c141d17814463c2683d704", null ],
+    [ "apply_frame_config", "d5/d0d/namespacefl7_1_1gui_1_1config.html#ac07ce7b82482c5c70837f7bb287329fe", null ],
     [ "register_stock_face_types", "d5/d0d/namespacefl7_1_1gui_1_1config.html#a33388d6557f1da2170653c79e65b0cb3", null ]
 ];

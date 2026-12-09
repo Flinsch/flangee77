@@ -35,7 +35,8 @@ var searchData=
   ['frame_2eh_32',['Frame.h',['../d7/db3/Frame_8h.html',1,'']]],
   ['framebuffersurface_2ecpp_33',['FramebufferSurface.cpp',['../de/de2/FramebufferSurface_8cpp.html',1,'']]],
   ['framebuffersurface_2eh_34',['FramebufferSurface.h',['../d8/ddb/FramebufferSurface_8h.html',1,'']]],
-  ['functional_2eh_35',['functional.h',['../d8/dea/functional_8h.html',1,'']]],
-  ['functions_2ecpp_36',['functions.cpp',['../d3/d36/functions_8cpp.html',1,'']]],
-  ['functions_2eh_37',['functions.h',['../d8/d5c/functions_8h.html',1,'']]]
+  ['frameconfig_2eh_35',['FrameConfig.h',['../d8/d70/FrameConfig_8h.html',1,'']]],
+  ['functional_2eh_36',['functional.h',['../d8/dea/functional_8h.html',1,'']]],
+  ['functions_2ecpp_37',['functions.cpp',['../d3/d36/functions_8cpp.html',1,'']]],
+  ['functions_2eh_38',['functions.h',['../d8/d5c/functions_8h.html',1,'']]]
 ];
