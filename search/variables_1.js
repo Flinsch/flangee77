@@ -18,13 +18,14 @@ var searchData=
   ['allow_5funquoted_5fkeys_15',['allow_unquoted_keys',['../df/d52/structdl7_1_1json_1_1Format.html#a49160a3419321b34533f45dab42b2101',1,'dl7::json::Format']]],
   ['alpha_5foperation_16',['alpha_operation',['../df/d43/structxl7_1_1graphics_1_1states_1_1BlendStateDesc.html#ae442c84254022fcb77645521b0344c8b',1,'xl7::graphics::states::BlendStateDesc']]],
   ['always_5ffalse_17',['always_false',['../d2/def/namespacedl7_1_1config_1_1detail.html#ab679c362248a51a6ab30f4024336e323',1,'dl7::config::detail']]],
-  ['ascender_18',['ascender',['../d5/d55/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1TrueTypeFontMetric.html#a52eeb8f285719118e975051901a50b54',1,'fl7::fonts::detail::ttf::TrueTypeFontLoader::TrueTypeFontMetric']]],
-  ['ascent_19',['ascent',['../df/d82/structfl7_1_1fonts_1_1FontMetrics.html#adbb1f47f7a3948af3b8b38f56ae71381',1,'fl7::fonts::FontMetrics']]],
-  ['assertions_20',['assertions',['../de/d12/structtl7_1_1Stats.html#a855fa55d101adcdefde55c431ba18ab1',1,'tl7::Stats']]],
-  ['atlas_5fsize_21',['atlas_size',['../d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html#a4b18e77c1a51763b716b4de3c905e589',1,'fl7::fonts::render::AbstractTextureAtlasBasedRenderer::Config']]],
-  ['available_5fphysical_5fmemory_22',['available_physical_memory',['../d2/dea/structcl7_1_1platform_1_1memory_1_1MemoryStatus.html#a4c6307868bd7a74d7bd8926340626109',1,'cl7::platform::memory::MemoryStatus']]],
-  ['average_5fwidth_23',['average_width',['../df/d82/structfl7_1_1fonts_1_1FontMetrics.html#ae7cc37071a6249cc67ee65542f975990',1,'fl7::fonts::FontMetrics']]],
-  ['avg_5fchar_5fwidth_24',['avg_char_width',['../d6/d33/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1OpenTypeFontMetric.html#a646a4dde7deb37b8fb508fa2960b3ce4',1,'fl7::fonts::detail::ttf::TrueTypeFontLoader::OpenTypeFontMetric']]],
-  ['avg_5fpct_25',['avg_pct',['../d6/d1f/structcl7_1_1profiling_1_1Sample.html#a4e78bb0152f00bcbe2f76570167d85b5',1,'cl7::profiling::Sample']]],
-  ['avg_5fusecs_26',['avg_usecs',['../d6/d1f/structcl7_1_1profiling_1_1Sample.html#a198648d094bcd71fc79dea245d00689b',1,'cl7::profiling::Sample']]]
+  ['anchor_18',['anchor',['../dc/d4f/structfl7_1_1gui_1_1config_1_1FaceConfig.html#a1960a0f0d38d67172d2a9b5f34202ede',1,'fl7::gui::config::FaceConfig']]],
+  ['ascender_19',['ascender',['../d5/d55/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1TrueTypeFontMetric.html#a52eeb8f285719118e975051901a50b54',1,'fl7::fonts::detail::ttf::TrueTypeFontLoader::TrueTypeFontMetric']]],
+  ['ascent_20',['ascent',['../df/d82/structfl7_1_1fonts_1_1FontMetrics.html#adbb1f47f7a3948af3b8b38f56ae71381',1,'fl7::fonts::FontMetrics']]],
+  ['assertions_21',['assertions',['../de/d12/structtl7_1_1Stats.html#a855fa55d101adcdefde55c431ba18ab1',1,'tl7::Stats']]],
+  ['atlas_5fsize_22',['atlas_size',['../d2/d0b/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Config.html#a4b18e77c1a51763b716b4de3c905e589',1,'fl7::fonts::render::AbstractTextureAtlasBasedRenderer::Config']]],
+  ['available_5fphysical_5fmemory_23',['available_physical_memory',['../d2/dea/structcl7_1_1platform_1_1memory_1_1MemoryStatus.html#a4c6307868bd7a74d7bd8926340626109',1,'cl7::platform::memory::MemoryStatus']]],
+  ['average_5fwidth_24',['average_width',['../df/d82/structfl7_1_1fonts_1_1FontMetrics.html#ae7cc37071a6249cc67ee65542f975990',1,'fl7::fonts::FontMetrics']]],
+  ['avg_5fchar_5fwidth_25',['avg_char_width',['../d6/d33/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1OpenTypeFontMetric.html#a646a4dde7deb37b8fb508fa2960b3ce4',1,'fl7::fonts::detail::ttf::TrueTypeFontLoader::OpenTypeFontMetric']]],
+  ['avg_5fpct_26',['avg_pct',['../d6/d1f/structcl7_1_1profiling_1_1Sample.html#a4e78bb0152f00bcbe2f76570167d85b5',1,'cl7::profiling::Sample']]],
+  ['avg_5fusecs_27',['avg_usecs',['../d6/d1f/structcl7_1_1profiling_1_1Sample.html#a198648d094bcd71fc79dea245d00689b',1,'cl7::profiling::Sample']]]
 ];

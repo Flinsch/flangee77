@@ -1,5 +1,9 @@
 var NAVTREEINDEX39 =
 {
+"d8/d86/structml7_1_1LineSegment2.html#a0fbcd8a78e7e6b0ae8ba95af5c7670ad":[5,0,4,10,11],
+"d8/d86/structml7_1_1LineSegment2.html#a0fbcd8a78e7e6b0ae8ba95af5c7670ad":[7,0,4,10,11],
+"d8/d86/structml7_1_1LineSegment2.html#a128d7e872168172b34a9e70d71712984":[5,0,4,10,9],
+"d8/d86/structml7_1_1LineSegment2.html#a128d7e872168172b34a9e70d71712984":[7,0,4,10,9],
 "d8/d86/structml7_1_1LineSegment2.html#a229e78640dd787d2488a4f6d6a1fe855":[5,0,4,10,8],
 "d8/d86/structml7_1_1LineSegment2.html#a229e78640dd787d2488a4f6d6a1fe855":[7,0,4,10,8],
 "d8/d86/structml7_1_1LineSegment2.html#a2df121317b1ad8d4ba84835e72dc16bc":[5,0,4,10,0],
@@ -62,7 +66,7 @@ var NAVTREEINDEX39 =
 "d8/d87/classfl7_1_1gui_1_1render_1_1DefaultRenderer.html#aedf3615805f83457a2bc781617af01f1":[7,0,3,1,3,3,6],
 "d8/d87/classfl7_1_1gui_1_1render_1_1DefaultRenderer.html#af98c54b54ff580794f995af055f4d79c":[5,0,3,1,3,3,13],
 "d8/d87/classfl7_1_1gui_1_1render_1_1DefaultRenderer.html#af98c54b54ff580794f995af055f4d79c":[7,0,3,1,3,3,13],
-"d8/d89/conceptdl7_1_1config_1_1number__convertible.html":[5,0,2,1,53],
+"d8/d89/conceptdl7_1_1config_1_1number__convertible.html":[5,0,2,1,54],
 "d8/d89/conceptdl7_1_1config_1_1number__convertible.html":[6,1,0,4],
 "d8/d89/structxl7_1_1resources_1_1ResourceManager_1_1ResourceEntry.html":[5,0,8,4,4,0],
 "d8/d89/structxl7_1_1resources_1_1ResourceManager_1_1ResourceEntry.html":[7,0,8,3,4,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX39 =
 "d8/dac/classfl7_1_1gui_1_1TrackControl.html#a5ee4753d56ed1d5239562c5b086e5e19":[7,0,3,1,27,2],
 "d8/dac/classfl7_1_1gui_1_1TrackControl.html#a66a0534c9dab6c07e948b0a3d0dfae76":[5,0,3,1,27,32],
 "d8/dac/classfl7_1_1gui_1_1TrackControl.html#a66a0534c9dab6c07e948b0a3d0dfae76":[7,0,3,1,27,32],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a67c138648ea4289ae682ac7912d15135":[5,0,3,1,27,28],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a67c138648ea4289ae682ac7912d15135":[7,0,3,1,27,28],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a6927a1ed12bf60931a29a1672438b0b8":[5,0,3,1,27,41],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a6927a1ed12bf60931a29a1672438b0b8":[7,0,3,1,27,41],
-"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a6997a86170354d4e2f8c807a5f64ddf5":[5,0,3,1,27,6]
+"d8/dac/classfl7_1_1gui_1_1TrackControl.html#a67c138648ea4289ae682ac7912d15135":[5,0,3,1,27,28]
 };

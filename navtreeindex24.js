@@ -156,7 +156,7 @@ var NAVTREEINDEX24 =
 "d6/d1f/structcl7_1_1profiling_1_1Sample.html#af67dda080fdc65bf91b6e458d8b8cfd4":[7,0,1,7,2,4],
 "d6/d20/IncludeHandler_8h.html":[8,0,7,1,4,20],
 "d6/d20/IncludeHandler_8h_source.html":[8,0,7,1,4,20],
-"d6/d23/Theme_8cpp.html":[8,0,3,1,31],
+"d6/d23/Theme_8cpp.html":[8,0,3,1,32],
 "d6/d23/netpbm_2Writer_8cpp.html":[8,0,7,1,0,0,0,2],
 "d6/d24/structcl7_1_1platform_1_1CPUID.html":[5,0,1,8,4],
 "d6/d24/structcl7_1_1platform_1_1CPUID.html":[7,0,1,6,1],

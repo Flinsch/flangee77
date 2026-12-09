@@ -1,5 +1,11 @@
 var NAVTREEINDEX52 =
 {
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a9104fc0d1ba75d298155dbf5e0800c8d":[5,0,8,2,1,1,6,3],
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a9104fc0d1ba75d298155dbf5e0800c8d":[7,0,8,1,1,1,4,3],
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#ab29d8e726e3f6ac520bf832b9294ceb1":[5,0,8,2,1,1,6,2],
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#ab29d8e726e3f6ac520bf832b9294ceb1":[7,0,8,1,1,1,4,2],
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#ab996c70c4c935775c71644d97457507e":[5,0,8,2,1,1,6,16],
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#ab996c70c4c935775c71644d97457507e":[7,0,8,1,1,1,4,16],
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#abe1724439c5a6305be0340152af329c0":[5,0,8,2,1,1,6,5],
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#abe1724439c5a6305be0340152af329c0":[7,0,8,1,1,1,4,5],
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#add1be7d065e8bde0510108ed4348f56c":[5,0,8,2,1,1,6,1],
@@ -168,7 +174,7 @@ var NAVTREEINDEX52 =
 "da/de1/MeshBufferDesc_8h_source.html":[8,0,7,1,2,13],
 "da/de2/BitmapRenderer_8h.html":[8,0,3,0,2,5],
 "da/de2/BitmapRenderer_8h_source.html":[8,0,3,0,2,5],
-"da/de7/conceptdl7_1_1config_1_1named__enum.html":[5,0,2,1,51],
+"da/de7/conceptdl7_1_1config_1_1named__enum.html":[5,0,2,1,52],
 "da/de7/conceptdl7_1_1config_1_1named__enum.html":[6,1,0,2],
 "da/de8/find__roots__by__sign__change__and__newton_8h.html":[8,0,0,0,4],
 "da/de8/find__roots__by__sign__change__and__newton_8h_source.html":[8,0,0,0,4],
@@ -178,7 +184,7 @@ var NAVTREEINDEX52 =
 "da/de9/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#a86224caf8efeee374e6b4db5d7431c2b":[7,0,8,1,1,1,2,2,0,0],
 "da/de9/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#aa6d860d65cc0083a5bd02c9493097cd7":[5,0,8,2,1,1,4,2,0,1],
 "da/de9/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl_1_1Attorney.html#aa6d860d65cc0083a5bd02c9493097cd7":[7,0,8,1,1,1,2,2,0,1],
-"da/de9/conceptdl7_1_1config_1_1bound__struct.html":[5,0,2,1,50],
+"da/de9/conceptdl7_1_1config_1_1bound__struct.html":[5,0,2,1,51],
 "da/de9/conceptdl7_1_1config_1_1bound__struct.html":[6,1,0,1],
 "da/dea/ConfigProvider_8cpp.html":[8,0,7,12],
 "da/deb/classal7_1_1packing_1_1AbstractFreeRectPacker.html":[5,0,0,1,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX52 =
 "da/df2/classxl7_1_1MainWindow.html#a786a6003fece3bacdf931ae976d5892e":[7,0,8,11,24],
 "da/df2/classxl7_1_1MainWindow.html#a7b8eaaee10040ea3dc889607577000eb":[5,0,8,12,28],
 "da/df2/classxl7_1_1MainWindow.html#a7b8eaaee10040ea3dc889607577000eb":[7,0,8,11,28],
-"da/df2/classxl7_1_1MainWindow.html#a8b58bbb962735d617ae26f85aafdd433":[5,0,8,12,2],
-"da/df2/classxl7_1_1MainWindow.html#a8b58bbb962735d617ae26f85aafdd433":[7,0,8,11,2],
-"da/df2/classxl7_1_1MainWindow.html#a916da07fa82d457d2c629cff33528019":[5,0,8,12,14],
-"da/df2/classxl7_1_1MainWindow.html#a916da07fa82d457d2c629cff33528019":[7,0,8,11,14],
-"da/df2/classxl7_1_1MainWindow.html#a99bfa0069d9ad0a082e37a8adbd00fc6":[5,0,8,12,18],
-"da/df2/classxl7_1_1MainWindow.html#a99bfa0069d9ad0a082e37a8adbd00fc6":[7,0,8,11,18],
-"da/df2/classxl7_1_1MainWindow.html#a9d37c09d25bf21cbcbce0dad52e4b255":[5,0,8,12,27]
+"da/df2/classxl7_1_1MainWindow.html#a8b58bbb962735d617ae26f85aafdd433":[5,0,8,12,2]
 };

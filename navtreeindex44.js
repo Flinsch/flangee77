@@ -1,5 +1,11 @@
 var NAVTREEINDEX44 =
 {
+"d9/d53/GlyphStyle_8h.html":[8,0,3,0,15],
+"d9/d53/GlyphStyle_8h_source.html":[8,0,3,0,15],
+"d9/d54/direct3d9_2mappings_8h.html":[8,0,7,1,1,1,9],
+"d9/d54/direct3d9_2mappings_8h_source.html":[8,0,7,1,1,1,9],
+"d9/d55/IncludeHandler_8cpp.html":[8,0,7,1,4,19],
+"d9/d55/Result_8cpp.html":[8,0,6,8],
 "d9/d57/yaml_2util_2Unescaper_8cpp.html":[8,0,2,7,1,2],
 "d9/d58/byte__view_8h.html":[8,0,1,14],
 "d9/d58/byte__view_8h_source.html":[8,0,1,14],
@@ -243,11 +249,5 @@ var NAVTREEINDEX44 =
 "d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#aa26ff63c801e0fba4d55812d0ccc1e5b":[7,0,8,1,2,3,4],
 "d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#aacf44fc2d4c63209da263203a17ff619":[5,0,8,2,2,3,5],
 "d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#aacf44fc2d4c63209da263203a17ff619":[7,0,8,1,2,3,5],
-"d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#abc2b85361cd358d94079d28352d7ea8f":[5,0,8,2,2,3,8],
-"d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#abc2b85361cd358d94079d28352d7ea8f":[7,0,8,1,2,3,8],
-"d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#ac3a0af26d52bbc9eccc7d92e3070a9a4":[5,0,8,2,2,3,1],
-"d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#ac3a0af26d52bbc9eccc7d92e3070a9a4":[7,0,8,1,2,3,1],
-"d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#aff8747cc2337b994443c99c204d74ce8":[5,0,8,2,2,3,2],
-"d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#aff8747cc2337b994443c99c204d74ce8":[7,0,8,1,2,3,2],
-"d9/d99/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Vertex.html":[5,0,3,0,2,1,4]
+"d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html#abc2b85361cd358d94079d28352d7ea8f":[5,0,8,2,2,3,8]
 };

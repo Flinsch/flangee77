@@ -1,5 +1,13 @@
 var NAVTREEINDEX67 =
 {
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a71660db6f5fb63a3baa73c6d3fa72e82":[5,0,8,2,1,0,7,22],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a71660db6f5fb63a3baa73c6d3fa72e82":[7,0,8,1,1,0,5,22],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a77b5b1dd60640ee9d2d880d6d46c0e33":[5,0,8,2,1,0,7,7],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a77b5b1dd60640ee9d2d880d6d46c0e33":[7,0,8,1,1,0,5,7],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a7c584f70e545259a92a1e093d4373f64":[5,0,8,2,1,0,7,21],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a7c584f70e545259a92a1e093d4373f64":[7,0,8,1,1,0,5,21],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a82635bdc0e8cf3933a9d98ae17150449":[5,0,8,2,1,0,7,15],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a82635bdc0e8cf3933a9d98ae17150449":[7,0,8,1,1,0,5,15],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a876830eaf8325d8d0d98d132e3cf7170":[5,0,8,2,1,0,7,13],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a876830eaf8325d8d0d98d132e3cf7170":[7,0,8,1,1,0,5,13],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a939eda63ae91cfb30d8b4a068b9b9b1d":[5,0,8,2,1,0,7,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX67 =
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#abd0a40a9e043274dfb1bc3ef6d88c1d5":[7,0,3,0,0,0,1,45],
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ac3df8e2b7a066199b6850234cb5ea4c9":[5,0,3,0,0,0,1,9],
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ac3df8e2b7a066199b6850234cb5ea4c9":[7,0,3,0,0,0,1,9],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ad3e69f17e6b56e73ed35445f2e968f1c":[5,0,3,0,0,0,1,8],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ad3e69f17e6b56e73ed35445f2e968f1c":[7,0,3,0,0,0,1,8],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ae9a2377ab9e1766f3c8bcf9781f59adc":[5,0,3,0,0,0,1,26],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ae9a2377ab9e1766f3c8bcf9781f59adc":[7,0,3,0,0,0,1,26],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#aee4f595bc990c2c340c45650d49486ce":[5,0,3,0,0,0,1,21],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#aee4f595bc990c2c340c45650d49486ce":[7,0,3,0,0,0,1,21],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#afa2dcba7d44703739a0d2b0134c23cac":[5,0,3,0,0,0,1,42],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#afa2dcba7d44703739a0d2b0134c23cac":[7,0,3,0,0,0,1,42],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#afb92842f6d728a2bb34b6f1113915b8a":[5,0,3,0,0,0,1,13]
+"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ad3e69f17e6b56e73ed35445f2e968f1c":[5,0,3,0,0,0,1,8]
 };

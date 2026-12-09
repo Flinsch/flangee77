@@ -201,6 +201,10 @@ var NAVTREEINDEX27 =
 "d6/dba/classcl7_1_1io_1_1Utf8Writer.html#aa79e81121ea8cdf6c2c950cc86616cfd":[7,0,1,4,13,3],
 "d6/dba/classcl7_1_1io_1_1Utf8Writer.html#ac1e8fd58e6a9bd6a2ecf3c338209ca0d":[5,0,1,5,13,1],
 "d6/dba/classcl7_1_1io_1_1Utf8Writer.html#ac1e8fd58e6a9bd6a2ecf3c338209ca0d":[7,0,1,4,13,1],
+"d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html":[5,0,2,1,16],
+"d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html":[7,0,2,1,16],
+"d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html#aa56b788c1446047d7c3e831e76ab953f":[5,0,2,1,16,0],
+"d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html#aa56b788c1446047d7c3e831e76ab953f":[7,0,2,1,16,0],
 "d6/dbd/BoxLayout_8cpp.html":[8,0,3,1,2,0],
 "d6/dbd/D3DConstantBufferWrapper_8cpp.html":[8,0,7,1,1,0,1,2],
 "d6/dbf/classdl7_1_1Buffer3d.html":[5,0,2,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX27 =
 "d6/dbf/classdl7_1_1Buffer3d.html#aaac721dd9681550dc1b4aac7bbe6b6c0":[7,0,2,11,26],
 "d6/dbf/classdl7_1_1Buffer3d.html#ab4149d3d788f6b855093d88a8e718920":[5,0,2,11,0],
 "d6/dbf/classdl7_1_1Buffer3d.html#ab4149d3d788f6b855093d88a8e718920":[7,0,2,11,0],
-"d6/dbf/classdl7_1_1Buffer3d.html#ac7675449125b6a4d0a8849ff81428163":[5,0,2,11,5],
-"d6/dbf/classdl7_1_1Buffer3d.html#ac7675449125b6a4d0a8849ff81428163":[7,0,2,11,5],
-"d6/dbf/classdl7_1_1Buffer3d.html#ad19a3e4cd895b5fa9cedfe268cf721ce":[5,0,2,11,14],
-"d6/dbf/classdl7_1_1Buffer3d.html#ad19a3e4cd895b5fa9cedfe268cf721ce":[7,0,2,11,14],
-"d6/dbf/classdl7_1_1Buffer3d.html#ae37b662bf07733bbefd59831db631bdb":[5,0,2,11,19]
+"d6/dbf/classdl7_1_1Buffer3d.html#ac7675449125b6a4d0a8849ff81428163":[5,0,2,11,5]
 };

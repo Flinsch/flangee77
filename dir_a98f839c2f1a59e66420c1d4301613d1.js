@@ -4,6 +4,7 @@ var dir_a98f839c2f1a59e66420c1d4301613d1 =
     [ "faces", "dir_7870ec38b8d9f29739df39be920ddc0e.html", "dir_7870ec38b8d9f29739df39be920ddc0e" ],
     [ "layout", "dir_3a6dc8d58c8ef7baa4679881b24eda2b.html", "dir_3a6dc8d58c8ef7baa4679881b24eda2b" ],
     [ "render", "dir_45a1fbf8c348394b7e58dc10a765ec31.html", "dir_45a1fbf8c348394b7e58dc10a765ec31" ],
+    [ "Anchor.h", "d8/df5/Anchor_8h.html", "d8/df5/Anchor_8h" ],
     [ "ChromeManager.cpp", "db/dbb/ChromeManager_8cpp.html", null ],
     [ "ChromeManager.h", "de/dc9/ChromeManager_8h.html", "de/dc9/ChromeManager_8h" ],
     [ "Collection.cpp", "d8/d5a/Collection_8cpp.html", null ],

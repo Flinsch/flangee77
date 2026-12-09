@@ -1,5 +1,13 @@
 var NAVTREEINDEX77 =
 {
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html":[5,0,8,2,1,0,9],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html":[7,0,8,1,1,0,7],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a1cdb4269723e624444c5b6c5220dcae2":[5,0,8,2,1,0,9,6],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a1cdb4269723e624444c5b6c5220dcae2":[7,0,8,1,1,0,7,6],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a254ef8b63244c627b2fcd171595d6e18":[5,0,8,2,1,0,9,5],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a254ef8b63244c627b2fcd171595d6e18":[7,0,8,1,1,0,7,5],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a2e50a894b197008055b2e7aa7c9156e2":[5,0,8,2,1,0,9,3],
+"df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a2e50a894b197008055b2e7aa7c9156e2":[7,0,8,1,1,0,7,3],
 "df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a3887b0ec24d71167e44b064bbd46bbc0":[5,0,8,2,1,0,9,4],
 "df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a3887b0ec24d71167e44b064bbd46bbc0":[7,0,8,1,1,0,7,4],
 "df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html#a3a790c3d01e551fe7d96ac0f783f31fb":[5,0,8,2,1,0,9,12],
@@ -241,13 +249,5 @@ var NAVTREEINDEX77 =
 "df/dd2/classdl7_1_1xml_1_1Text.html#a67e26c0be31a86b07f6514ba1a5690e4":[7,0,2,6,7,11],
 "df/dd2/classdl7_1_1xml_1_1Text.html#a86209ed9c23f4065852b40b1fc929e19":[5,0,2,6,7,4],
 "df/dd2/classdl7_1_1xml_1_1Text.html#a86209ed9c23f4065852b40b1fc929e19":[7,0,2,6,7,4],
-"df/dd2/classdl7_1_1xml_1_1Text.html#a8b94262f2825d545537de20bc8478b38":[5,0,2,6,7,8],
-"df/dd2/classdl7_1_1xml_1_1Text.html#a8b94262f2825d545537de20bc8478b38":[7,0,2,6,7,8],
-"df/dd2/classdl7_1_1xml_1_1Text.html#a8c926850b0b26528e6f677b6c5d1bdfd":[5,0,2,6,7,2],
-"df/dd2/classdl7_1_1xml_1_1Text.html#a8c926850b0b26528e6f677b6c5d1bdfd":[7,0,2,6,7,2],
-"df/dd2/classdl7_1_1xml_1_1Text.html#a95439f57a725b9eb87db1445abecda8c":[5,0,2,6,7,0],
-"df/dd2/classdl7_1_1xml_1_1Text.html#a95439f57a725b9eb87db1445abecda8c":[7,0,2,6,7,0],
-"df/dd2/classdl7_1_1xml_1_1Text.html#ab119eb812cb4c13442bb986aee06fcf5":[5,0,2,6,7,6],
-"df/dd2/classdl7_1_1xml_1_1Text.html#ab119eb812cb4c13442bb986aee06fcf5":[7,0,2,6,7,6],
-"df/dd2/classdl7_1_1xml_1_1Text.html#ab224c5c2fa1cc11a0fd98dfadbfcd016":[5,0,2,6,7,5]
+"df/dd2/classdl7_1_1xml_1_1Text.html#a8b94262f2825d545537de20bc8478b38":[5,0,2,6,7,8]
 };

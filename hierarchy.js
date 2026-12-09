@@ -278,6 +278,7 @@ var hierarchy =
     [ "dl7::config::EnumNames&lt; fl7::fonts::TextStyle::HorizontalAlign &gt;", "da/d0a/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1HorizontalAlign_01_4.html", null ],
     [ "dl7::config::EnumNames&lt; fl7::fonts::TextStyle::VerticalAlign &gt;", "d2/d86/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1VerticalAlign_01_4.html", null ],
     [ "dl7::config::EnumNames&lt; fl7::fonts::TextStyle::WrapMode &gt;", "d9/d3e/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1fonts_1_1TextStyle_1_1WrapMode_01_4.html", null ],
+    [ "dl7::config::EnumNames&lt; fl7::gui::Anchor &gt;", "d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html", null ],
     [ "dl7::config::EnumNames&lt; fl7::gui::ImageScaleMode &gt;", "de/d53/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ImageScaleMode_01_4.html", null ],
     [ "dl7::config::EnumNames&lt; fl7::gui::layout::BoxLayout::Orientation &gt;", "d7/dbb/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1layout_1_1BoxLayout_1_1Orientation_01_4.html", null ],
     [ "dl7::config::EnumNames&lt; fl7::gui::ScrollBarVisibility &gt;", "d2/d56/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ScrollBarVisibility_01_4.html", null ],

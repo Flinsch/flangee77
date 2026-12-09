@@ -1,5 +1,13 @@
 var NAVTREEINDEX78 =
 {
+"df/dd2/classdl7_1_1xml_1_1Text.html#a8b94262f2825d545537de20bc8478b38":[7,0,2,6,7,8],
+"df/dd2/classdl7_1_1xml_1_1Text.html#a8c926850b0b26528e6f677b6c5d1bdfd":[5,0,2,6,7,2],
+"df/dd2/classdl7_1_1xml_1_1Text.html#a8c926850b0b26528e6f677b6c5d1bdfd":[7,0,2,6,7,2],
+"df/dd2/classdl7_1_1xml_1_1Text.html#a95439f57a725b9eb87db1445abecda8c":[5,0,2,6,7,0],
+"df/dd2/classdl7_1_1xml_1_1Text.html#a95439f57a725b9eb87db1445abecda8c":[7,0,2,6,7,0],
+"df/dd2/classdl7_1_1xml_1_1Text.html#ab119eb812cb4c13442bb986aee06fcf5":[5,0,2,6,7,6],
+"df/dd2/classdl7_1_1xml_1_1Text.html#ab119eb812cb4c13442bb986aee06fcf5":[7,0,2,6,7,6],
+"df/dd2/classdl7_1_1xml_1_1Text.html#ab224c5c2fa1cc11a0fd98dfadbfcd016":[5,0,2,6,7,5],
 "df/dd2/classdl7_1_1xml_1_1Text.html#ab224c5c2fa1cc11a0fd98dfadbfcd016":[7,0,2,6,7,5],
 "df/dd2/classdl7_1_1xml_1_1Text.html#ac8281c00d395ea73502e6bbc7189d10b":[5,0,2,6,7,7],
 "df/dd2/classdl7_1_1xml_1_1Text.html#ac8281c00d395ea73502e6bbc7189d10b":[7,0,2,6,7,7],
@@ -161,8 +169,8 @@ var NAVTREEINDEX78 =
 "df/dec/classxl7_1_1graphics_1_1textures_1_1TextureManager.html#afa4a3446c432ee5dd325f9a9649815ba":[7,0,8,1,7,27,4],
 "df/def/Document_8h.html":[8,0,2,6,5],
 "df/def/Document_8h_source.html":[8,0,2,6,5],
-"df/def/HasSelection_8h.html":[8,0,3,1,19],
-"df/def/HasSelection_8h_source.html":[8,0,3,1,19],
+"df/def/HasSelection_8h.html":[8,0,3,1,20],
+"df/def/HasSelection_8h_source.html":[8,0,3,1,20],
 "df/df0/FillMode_8h.html":[8,0,7,1,5,11],
 "df/df0/FillMode_8h_source.html":[8,0,7,1,5,11],
 "df/df1/classdl7_1_1json_1_1util_1_1Unescaper.html":[5,0,2,3,1,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX78 =
 "dir_8926ecdbc1fe299d8c43fd62e461da5e.html":[8,0,7,1,1],
 "dir_8991b131671a3ca3a7fa38baa7c7701f.html":[8,0,7,1,1,1],
 "dir_8cfac9e1fef9b7187e17e75ff50b2f0a.html":[8,0,3,0,1],
-"dir_901fe914bacd5883a14a7c80a1969f64.html":[8,0,0,1],
-"dir_95d17ba8bea7fc7bcec747285794f873.html":[8,0,7,1,1,2,1],
-"dir_9a839753cb3a1b3d16a0bbb425557527.html":[8,0,1,5,0,0],
-"dir_9d7c90198bdf17917d94a4a6caa41c9f.html":[8,0,2,6,0],
-"dir_9df963e159f67e74d9c465e8434a958c.html":[8,0,2,7,1],
-"dir_a1aa21798f7363af2250cac9396627d9.html":[8,0,3,0,0,0],
-"dir_a902ab2d6ae07a47bb33e0fc70eccabf.html":[8,0,3,0,0],
-"dir_a98f839c2f1a59e66420c1d4301613d1.html":[8,0,3,1],
-"dir_b300ba226f736c263da2abdf55b7fa16.html":[8,0,1,5,0]
+"dir_901fe914bacd5883a14a7c80a1969f64.html":[8,0,0,1]
 };

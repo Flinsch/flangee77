@@ -1,5 +1,11 @@
 var NAVTREEINDEX53 =
 {
+"da/df2/classxl7_1_1MainWindow.html#a8b58bbb962735d617ae26f85aafdd433":[7,0,8,11,2],
+"da/df2/classxl7_1_1MainWindow.html#a916da07fa82d457d2c629cff33528019":[5,0,8,12,14],
+"da/df2/classxl7_1_1MainWindow.html#a916da07fa82d457d2c629cff33528019":[7,0,8,11,14],
+"da/df2/classxl7_1_1MainWindow.html#a99bfa0069d9ad0a082e37a8adbd00fc6":[5,0,8,12,18],
+"da/df2/classxl7_1_1MainWindow.html#a99bfa0069d9ad0a082e37a8adbd00fc6":[7,0,8,11,18],
+"da/df2/classxl7_1_1MainWindow.html#a9d37c09d25bf21cbcbce0dad52e4b255":[5,0,8,12,27],
 "da/df2/classxl7_1_1MainWindow.html#a9d37c09d25bf21cbcbce0dad52e4b255":[7,0,8,11,27],
 "da/df2/classxl7_1_1MainWindow.html#a9f702575da7cca50267968c784f48d12":[5,0,8,12,25],
 "da/df2/classxl7_1_1MainWindow.html#a9f702575da7cca50267968c784f48d12":[7,0,8,11,25],
@@ -243,11 +249,5 @@ var NAVTREEINDEX53 =
 "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a4dede69cb86fe7bbdff8478fc289b8a6":[7,0,8,1,1,0,6,3],
 "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6a9d0a55ab096efba814c492dd738d1f":[5,0,8,2,1,0,8,1],
 "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6a9d0a55ab096efba814c492dd738d1f":[7,0,8,1,1,0,6,1],
-"db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6a9e005405f33a7e2def865616cce1f5":[5,0,8,2,1,0,8,10],
-"db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6a9e005405f33a7e2def865616cce1f5":[7,0,8,1,1,0,6,10],
-"db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a72f3ae9240f1bb2a7d7c167d3d41a806":[5,0,8,2,1,0,8,33],
-"db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a72f3ae9240f1bb2a7d7c167d3d41a806":[7,0,8,1,1,0,6,33],
-"db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a7d75e71b89a060c420caacd46c2a0404":[5,0,8,2,1,0,8,22],
-"db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a7d75e71b89a060c420caacd46c2a0404":[7,0,8,1,1,0,6,22],
-"db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a7fa1069c90523c24c0ed2ed1e7243b36":[5,0,8,2,1,0,8,15]
+"db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6a9e005405f33a7e2def865616cce1f5":[5,0,8,2,1,0,8,10]
 };

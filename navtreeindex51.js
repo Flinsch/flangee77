@@ -1,5 +1,11 @@
 var NAVTREEINDEX51 =
 {
+"da/d5f/WhitespaceHandling_8h.html":[8,0,2,6,13],
+"da/d5f/WhitespaceHandling_8h_source.html":[8,0,2,6,13],
+"da/d60/namespacexl7_1_1resources.html":[5,0,8,4],
+"da/d60/namespacexl7_1_1resources.html#a2a82b69f0c85cc06fac456015704059f":[5,0,8,4,8],
+"da/d60/namespacexl7_1_1resources.html#a89e3c351433cf920159891a761e0ece0":[5,0,8,4,9],
+"da/d60/namespacexl7_1_1resources.html#ad6a5b0064fd8b4430d4a4b2135f3f432":[5,0,8,4,10],
 "da/d61/TextureExtent_8h.html":[8,0,7,1,7,34],
 "da/d61/TextureExtent_8h_source.html":[8,0,7,1,7,34],
 "da/d65/MsdfRenderer_8h.html":[8,0,3,0,2,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX51 =
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a6459480136b02b71bfc67ed6273096d7":[5,0,8,2,1,1,6,10],
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a6459480136b02b71bfc67ed6273096d7":[7,0,8,1,1,1,4,10],
 "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a7d7a0fd1f31f6fb394dcd1ecc3e18eba":[5,0,8,2,1,1,6,6],
-"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a7d7a0fd1f31f6fb394dcd1ecc3e18eba":[7,0,8,1,1,1,4,6],
-"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a9104fc0d1ba75d298155dbf5e0800c8d":[5,0,8,2,1,1,6,3],
-"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a9104fc0d1ba75d298155dbf5e0800c8d":[7,0,8,1,1,1,4,3],
-"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#ab29d8e726e3f6ac520bf832b9294ceb1":[5,0,8,2,1,1,6,2],
-"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#ab29d8e726e3f6ac520bf832b9294ceb1":[7,0,8,1,1,1,4,2],
-"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#ab996c70c4c935775c71644d97457507e":[5,0,8,2,1,1,6,16],
-"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#ab996c70c4c935775c71644d97457507e":[7,0,8,1,1,1,4,16]
+"da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html#a7d7a0fd1f31f6fb394dcd1ecc3e18eba":[7,0,8,1,1,1,4,6]
 };
