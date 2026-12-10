@@ -310,7 +310,7 @@ u8"# a small config\n"
                     { u8"ports", Value( array_t{ Value( 8000 ), Value( 8001 ) } ) },
                     { u8"crlf", Value( 1 ) },
                 } ) },
-            } )
+            } ),
         },
     };
 
@@ -444,7 +444,7 @@ TESTLABS_CASE( u8"DataLabs:  toml:  round trip (parse after write)" )
                     { u8"enabled", Value( true ) },
                     { u8"ports", Value( array_t{ Value( 8000 ), Value( 8001 ) } ) },
                 } ) },
-            } )
+            } ),
         },
     };
 

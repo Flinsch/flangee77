@@ -492,7 +492,7 @@ u8"# a small config\n"
                     { u8"limits", Yaml( mapping_t{ { u8"memory", Yaml( 512 ) } } ) },
                 } ) },
                 { u8"crlf", Yaml( 1 ) },
-            } )
+            } ),
         },
     };
 
@@ -722,7 +722,7 @@ TESTLABS_CASE( u8"DataLabs:  yaml:  round trip (parse after write)" )
                     { u8"ports", Yaml( sequence_t{ Yaml( 8000 ), Yaml( 8001 ) } ) },
                     { u8"hosts", Yaml( sequence_t{ Yaml( mapping_t{ { u8"host", Yaml( u8"a" ) }, { u8"port", Yaml( 1 ) } } ) } ) },
                 } ) },
-            } )
+            } ),
         },
     };
 

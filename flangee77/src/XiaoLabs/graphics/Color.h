@@ -33,10 +33,10 @@ struct Color
     static_assert(static_cast<unsigned>(ChannelOrder::BGRA) == 3);
 #if defined(__BYTE_ORDER__) && __BYTE_ORDER__ == __ORDER_LITTLE_ENDIAN__
     static constexpr unsigned RGBA_INDICES_BY_CHANNEL_ORDER[4][4] = {
-        { 0, 1, 2, 3, }, // RGBA
-        { 1, 2, 3, 0, }, // ARGB
-        { 3, 2, 1, 0, }, // ABGR
-        { 2, 1, 0, 3, }, // BGRA
+        { 0, 1, 2, 3 }, // RGBA
+        { 1, 2, 3, 0 }, // ARGB
+        { 3, 2, 1, 0 }, // ABGR
+        { 2, 1, 0, 3 }, // BGRA
     };
 #endif
 #if defined(__BYTE_ORDER__) && __BYTE_ORDER__ == __ORDER_BIG_ENDIAN__

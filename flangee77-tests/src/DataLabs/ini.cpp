@@ -208,10 +208,10 @@ u8"\n"
                     { u8"CR", dl7::ini::Value() },
                     { u8"invalid quoted", dl7::ini::Value() },
                     { u8"invalid unquoted", dl7::ini::Value( u8"A\ufffdZ" ) },
-                } } }
+                } } },
             }, dl7::ini::Ini::properties_t{
-                { u8"global", dl7::ini::Value( u8"foobar" ) }
-            } )
+                { u8"global", dl7::ini::Value( u8"foobar" ) },
+            } ),
         },
     };
 

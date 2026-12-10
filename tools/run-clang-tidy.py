@@ -9,6 +9,10 @@ once, however many translation units include them.
 
 Writes the complete, deduplicated diagnostics to a log file and prints a summary.
 Exits with 1 if there are any diagnostics, otherwise 0.
+
+With --fix, the suggested fixes are collected per translation unit and applied
+afterward in one go (via clang-apply-replacements), so that a header included by
+several translation units is not edited concurrently or more than once.
 """
 
 import argparse
@@ -21,6 +25,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 
 REPO_ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
@@ -93,8 +98,11 @@ def parse_output(output):
     return diagnostics
 
 
-def run_one(clang_tidy, build_dir, unit, extra_args):
-    cmd = [clang_tidy, '-p', build_dir, '--quiet', *extra_args, os.path.join(REPO_ROOT, unit)]
+def run_one(clang_tidy, build_dir, unit, extra_args, fixes_path):
+    cmd = [clang_tidy, '-p', build_dir, '--quiet', *extra_args]
+    if fixes_path:
+        cmd.append(f'--export-fixes={fixes_path}')
+    cmd.append(os.path.join(REPO_ROOT, unit))
     proc = subprocess.run(cmd, cwd=REPO_ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace')
     output = proc.stdout + '\n' + proc.stderr
     diagnostics = parse_output(output)
@@ -122,6 +130,35 @@ def find_clang_tidy(explicit):
     return found
 
 
+def normalize_fix_paths(fixes_dir):
+    """
+    Spells every file path in the exported fixes the same way. A header reached
+    via differently spelled include paths (e.g., "a/b.h" and "a/./b.h") would
+    otherwise be taken for different files, and the same fix applied repeatedly.
+    """
+    path_re = re.compile(r"^(\s*-?\s*FilePath:\s*)'((?:[^']|'')*)'", re.M)
+    for name in os.listdir(fixes_dir):
+        full = os.path.join(fixes_dir, name)
+        with open(full, encoding='utf-8') as f:
+            text = f.read()
+        text = path_re.sub(lambda m: m[1] + "'" + os.path.normcase(os.path.normpath(m[2].replace("''", "'"))).replace("'", "''") + "'", text)
+        with open(full, 'w', encoding='utf-8') as f:
+            f.write(text)
+
+
+def apply_fixes(clang_tidy, fixes_dir):
+    normalize_fix_paths(fixes_dir)
+    name ='clang-apply-replacements' + ('.exe' if os.name == 'nt' else '')
+    tool = os.path.join(os.path.dirname(clang_tidy), name)
+    if not os.path.isfile(tool):
+        tool = shutil.which('clang-apply-replacements')
+    if not tool:
+        sys.exit('ERROR: clang-apply-replacements not found (expected next to clang-tidy or in the PATH).')
+    proc = subprocess.run([tool, fixes_dir], capture_output=True, text=True)
+    if proc.returncode != 0:
+        sys.exit(f'ERROR: clang-apply-replacements failed:\n{proc.stdout}{proc.stderr}')
+
+
 def get_version(clang_tidy):
     output = subprocess.run([clang_tidy, '--version'], capture_output=True, text=True).stdout
     m = re.search(r'version (\S+)', output)
@@ -134,6 +171,8 @@ def main():
     parser.add_argument('-j', '--jobs', type=int, default=os.cpu_count(), help='number of parallel clang-tidy processes (default: %(default)s)')
     parser.add_argument('--clang-tidy', help='clang-tidy executable (default: CLANG_TIDY environment variable, then the default LLVM installation, then the PATH)')
     parser.add_argument('--log', help='log file (default: clang-tidy-<timestamp>.log in the repository root)')
+    parser.add_argument('--checks', help='overrides the enabled checks, e.g., "-*,readability-trailing-comma" (passed through to clang-tidy)')
+    parser.add_argument('--fix', action='store_true', help='apply the suggested fixes')
     parser.add_argument('--extra-arg', action='append', default=[], help='additional argument passed through to clang-tidy')
     parser.add_argument('filters', nargs='*', help='only analyze translation units whose repository path matches any of these regular expressions')
     args = parser.parse_args()
@@ -150,12 +189,20 @@ def main():
         print(f'WARNING: The configuration is maintained for LLVM {EXPECTED_VERSION}; results may differ.')
     print(f'Analyzing {len(units)} translation unit(s) with {args.jobs} job(s) ...')
 
+    extra_args = list(args.extra_arg)
+    if args.checks:
+        extra_args.append(f'--checks={args.checks}')
+    fixes_dir = tempfile.mkdtemp(prefix='clang-tidy-fixes-') if args.fix else None
+
     unique = {}
     failed_units = []
     tool_failures = []
     start = time.monotonic()
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        futures = [pool.submit(run_one, clang_tidy, build_dir, u, args.extra_arg) for u in units]
+        futures = [
+            pool.submit(run_one, clang_tidy, build_dir, u, extra_args, fixes_dir and os.path.join(fixes_dir, f'{i}.yaml'))
+            for i, u in enumerate(units)
+        ]
         for done, future in enumerate(concurrent.futures.as_completed(futures), 1):
             unit, failure, diagnostics = future.result()
             if failure:
@@ -167,6 +214,13 @@ def main():
                 failed_units.append(unit)
             print(f'\r[{done}/{len(units)}] {unit:<100.100}', end='', flush=True)
     print(f'\nDone in {time.monotonic() - start:.0f} s.')
+
+    if fixes_dir:
+        try:
+            apply_fixes(clang_tidy, fixes_dir)
+        finally:
+            shutil.rmtree(fixes_dir, ignore_errors=True)
+        print('Fixes applied; the diagnostics below are from before applying them.')
 
     diagnostics = sorted(unique.values(), key=lambda d: (d['path'], d['line'], d['col'], d['check']))
 

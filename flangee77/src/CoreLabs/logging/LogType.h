@@ -24,7 +24,7 @@ enum struct LogType
     Code,
     Meta,
     Comment,
-    Other
+    Other,
 }; // enum struct LogType
 
 
