@@ -1,5 +1,4 @@
-
-if (NOT DEFINED ENV{ZLIB_DIR})
+if(NOT DEFINED ENV{ZLIB_DIR})
     message(FATAL_ERROR "ZLIB_DIR is not defined. Please set it in your environment.")
 endif()
 
@@ -21,21 +20,20 @@ link_libraries(
 add_compile_definitions(
     WIN32_LEAN_AND_MEAN
     NOMINMAX
+    UNICODE
+    _UNICODE
 )
 
-add_compile_definitions(UNICODE _UNICODE)
-
-if (CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
+if(MSVC)
     add_compile_options(/utf-8)
-endif ()
+endif()
 
 function(equip_windows_app target)
     add_dependencies(${target} flangee77)
-    if (CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
-        target_link_options(${target} PRIVATE -mwindows)
+    set_target_properties(${target} PROPERTIES WIN32_EXECUTABLE TRUE)
+    if(MINGW)
+        # Without this, MinGW looks for a narrow entry point instead of wWinMain.
         target_link_options(${target} PRIVATE -municode)
-    elseif (CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
-        set_target_properties(${target} PROPERTIES LINK_FLAGS "/SUBSYSTEM:WINDOWS")
     endif()
 endfunction()
 

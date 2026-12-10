@@ -1,4 +1,3 @@
-
 target_sources(HelloWorld
     PRIVATE
     HelloWorld.cpp

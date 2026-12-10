@@ -1,4 +1,3 @@
-
 include(../cmake/common.cmake)
 
 add_library(flangee77 STATIC)
@@ -7,7 +6,7 @@ add_subdirectory(src)
 
 target_include_directories(flangee77
     PUBLIC
-    ./src
+    src
 )
 
 copy_assets_post_build(flangee77
