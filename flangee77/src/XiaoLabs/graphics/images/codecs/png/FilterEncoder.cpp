@@ -2,7 +2,6 @@
 
 #include "PaethPredictor.h"
 
-#include <cassert>
 #include <cstdlib>
 
 

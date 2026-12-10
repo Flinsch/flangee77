@@ -5,7 +5,6 @@
 
 #include <MathLabs/Vector2.h>
 
-#include <optional>
 #include <vector>
 
 

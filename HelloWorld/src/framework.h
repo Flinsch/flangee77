@@ -3,8 +3,6 @@
 
 #include "./targetver.h"
 
-#include <CoreLabs/root.h>
-
 
 
 #endif // HELLOWORLD_FRAMEWORK_H

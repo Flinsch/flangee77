@@ -1,7 +1,7 @@
 #ifndef XL7_GRAPHICS_IMAGES_CODECS_PNG_PAETHPREDICTOR_H
 #define XL7_GRAPHICS_IMAGES_CODECS_PNG_PAETHPREDICTOR_H
 
-#include <cstdint>
+#include <CoreLabs/root.h>
 
 
 

@@ -6,8 +6,6 @@
 
 #include <MathLabs/Vector2.h>
 
-#include <optional>
-
 
 
 namespace fl7::gui::config {

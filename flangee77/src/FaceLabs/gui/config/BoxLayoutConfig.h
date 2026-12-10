@@ -4,8 +4,6 @@
 #include "../Padding.h"
 #include "../layout/BoxLayout.h"
 
-#include <optional>
-
 
 
 namespace fl7::gui::config {

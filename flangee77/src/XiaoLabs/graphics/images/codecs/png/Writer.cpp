@@ -11,8 +11,6 @@
 
 #include <CoreLabs/bits.h>
 
-#include <cstring>
-
 
 
 namespace xl7::graphics::images::codecs::png {

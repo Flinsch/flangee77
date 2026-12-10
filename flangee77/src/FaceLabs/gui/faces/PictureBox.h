@@ -4,8 +4,6 @@
 #include "../HasBackground.h"
 #include "../HasImage.h"
 
-#include <optional>
-
 
 
 namespace fl7::gui::faces {

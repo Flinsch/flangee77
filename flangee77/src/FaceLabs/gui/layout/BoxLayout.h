@@ -8,7 +8,6 @@
 
 #include <MathLabs/Vector2.h>
 
-#include <cassert>
 #include <unordered_map>
 #include <vector>
 

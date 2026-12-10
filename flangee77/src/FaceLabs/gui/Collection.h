@@ -2,8 +2,6 @@
 #define FL7_GUI_COLLECTION_H
 #include "./Face.h"
 
-#include <concepts>
-#include <memory>
 #include <vector>
 
 

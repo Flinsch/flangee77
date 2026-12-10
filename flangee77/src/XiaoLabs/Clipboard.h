@@ -6,8 +6,6 @@
 
 #include <CoreLabs/string.h>
 
-#include <memory>
-
 
 
 namespace xl7 {

@@ -7,8 +7,6 @@
 
 #include <DataLabs/syntax/Diagnostics.h>
 
-#include <optional>
-
 
 
 namespace fl7::gui::config {

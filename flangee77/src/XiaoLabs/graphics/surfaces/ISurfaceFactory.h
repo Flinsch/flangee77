@@ -1,6 +1,8 @@
 #ifndef XL7_GRAPHICS_SURFACES_ISURFACEFACTORY_H
 #define XL7_GRAPHICS_SURFACES_ISURFACEFACTORY_H
 
+#include <CoreLabs/root.h>
+
 
 
 

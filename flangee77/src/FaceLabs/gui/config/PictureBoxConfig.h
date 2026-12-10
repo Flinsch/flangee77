@@ -6,8 +6,6 @@
 
 #include "../HasImage.h"
 
-#include <optional>
-
 
 
 namespace fl7::gui::config {

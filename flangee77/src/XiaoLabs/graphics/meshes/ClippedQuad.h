@@ -3,8 +3,6 @@
 
 #include <MathLabs/Vector2.h>
 
-#include <optional>
-
 
 
 namespace xl7::graphics::meshes {

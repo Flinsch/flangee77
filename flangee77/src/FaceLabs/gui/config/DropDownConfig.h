@@ -4,7 +4,6 @@
 
 #include <CoreLabs/string.h>
 
-#include <optional>
 #include <vector>
 
 

@@ -6,8 +6,6 @@
 
 #include <DataLabs/syntax/Diagnostics.h>
 
-#include <concepts>
-#include <optional>
 #include <tuple>
 #include <type_traits>
 #include <unordered_map>

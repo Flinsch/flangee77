@@ -4,8 +4,6 @@
 
 #include "../TrackControl.h"
 
-#include <optional>
-
 
 
 namespace fl7::gui::config {

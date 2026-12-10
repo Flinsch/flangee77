@@ -3,8 +3,6 @@
 #include <CoreLabs/text/format.h>
 #include <CoreLabs/text/inspect.h>
 
-#include <cstdint>
-
 
 
 namespace dl7::yaml::util {

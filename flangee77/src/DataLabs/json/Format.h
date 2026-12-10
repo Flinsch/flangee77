@@ -1,6 +1,8 @@
 #ifndef DL7_JSON_FORMAT_H
 #define DL7_JSON_FORMAT_H
 
+#include <CoreLabs/root.h>
+
 
 
 namespace dl7::json {

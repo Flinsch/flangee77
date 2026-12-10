@@ -9,7 +9,6 @@
 
 #include <CoreLabs/string.h>
 
-#include <optional>
 #include <unordered_map>
 
 

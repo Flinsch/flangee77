@@ -4,7 +4,6 @@
 
 #include <CoreLabs/logging.h>
 
-#include <cstring>
 #include <functional>
 
 

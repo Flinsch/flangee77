@@ -22,7 +22,6 @@
 #include <CoreLabs/string.h>
 
 #include <map>
-#include <memory>
 #include <vector>
 
 

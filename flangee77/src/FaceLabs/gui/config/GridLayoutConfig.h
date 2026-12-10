@@ -3,8 +3,6 @@
 
 #include "../Padding.h"
 
-#include <optional>
-
 
 
 namespace fl7::gui::config {

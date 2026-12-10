@@ -2,8 +2,6 @@
 
 #include "PaethPredictor.h"
 
-#include <cassert>
-
 
 
 namespace xl7::graphics::images::codecs::png {

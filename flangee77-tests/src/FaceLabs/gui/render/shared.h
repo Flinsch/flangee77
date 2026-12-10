@@ -3,8 +3,6 @@
 
 #include <FaceLabs/gui/render/AbstractRenderer.h>
 
-#include <optional>
-
 
 
 namespace f77_tests::gui::render {

@@ -12,7 +12,6 @@
 
 #include <CoreLabs/string.h>
 
-#include <concepts>
 #include <functional>
 #include <unordered_map>
 

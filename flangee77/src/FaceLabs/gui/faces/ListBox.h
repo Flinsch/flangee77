@@ -10,7 +10,6 @@
 #include <CoreLabs/behavioral/Signal.h>
 
 #include <algorithm>
-#include <concepts>
 #include <vector>
 
 

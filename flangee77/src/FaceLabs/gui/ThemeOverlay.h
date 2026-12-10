@@ -9,8 +9,6 @@
 
 #include <XiaoLabs/graphics/Color.h>
 
-#include <optional>
-
 
 
 namespace fl7::gui {

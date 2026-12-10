@@ -3,8 +3,6 @@
 
 #include <CoreLabs/root.h>
 
-#include <optional>
-
 
 
 namespace fl7::gui::config {

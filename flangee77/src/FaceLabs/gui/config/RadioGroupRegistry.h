@@ -5,7 +5,6 @@
 
 #include <CoreLabs/string.h>
 
-#include <memory>
 #include <unordered_map>
 
 

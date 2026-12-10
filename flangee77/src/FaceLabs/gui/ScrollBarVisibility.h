@@ -1,6 +1,9 @@
 #ifndef FL7_GUI_SCROLLBARVISIBILITY_H
 #define FL7_GUI_SCROLLBARVISIBILITY_H
 
+#include <CoreLabs/root.h>
+
+
 
 namespace fl7::gui {
 

@@ -1,7 +1,6 @@
 #include "PaethPredictor.h"
 
 #include <cstdlib>
-#include <cstdint>
 
 
 

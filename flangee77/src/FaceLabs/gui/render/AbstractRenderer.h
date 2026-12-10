@@ -17,7 +17,6 @@
 
 #include <CoreLabs/string.h>
 
-#include <memory>
 #include <vector>
 
 

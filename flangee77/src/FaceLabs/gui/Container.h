@@ -4,9 +4,6 @@
 
 #include "./layout/Layout.h"
 
-#include <concepts>
-#include <memory>
-
 
 
 namespace fl7::gui {

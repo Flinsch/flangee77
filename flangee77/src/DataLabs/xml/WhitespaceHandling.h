@@ -1,6 +1,8 @@
 #ifndef DL7_XML_WHITESPACEHANDLING_H
 #define DL7_XML_WHITESPACEHANDLING_H
 
+#include <CoreLabs/root.h>
+
 
 
 namespace dl7::xml {

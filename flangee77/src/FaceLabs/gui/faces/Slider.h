@@ -2,8 +2,6 @@
 #define FL7_GUI_FACES_SLIDER_H
 #include "../TrackControl.h"
 
-#include <optional>
-
 
 
 namespace fl7::gui::faces {

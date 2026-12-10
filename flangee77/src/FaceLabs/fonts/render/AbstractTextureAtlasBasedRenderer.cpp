@@ -11,7 +11,6 @@
 #include <CoreLabs/io/Utf8Reader.h>
 
 #include <atomic>
-#include <cassert>
 #include <vector>
 
 

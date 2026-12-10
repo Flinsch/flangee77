@@ -5,7 +5,6 @@
 
 #include <DataLabs/config/Binding.h>
 
-#include <concepts>
 #include <tuple>
 
 

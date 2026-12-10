@@ -4,8 +4,6 @@
 #include <CoreLabs/io/IReadable.h>
 #include <CoreLabs/byte_vector.h>
 
-#include <cstdint>
-
 
 
 namespace xl7::graphics::images::codecs::png {

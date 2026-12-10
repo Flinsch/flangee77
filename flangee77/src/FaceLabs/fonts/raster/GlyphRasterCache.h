@@ -6,8 +6,6 @@
 #include <CoreLabs/string.h>
 #include <CoreLabs/text/codec/codepoint.h>
 
-#include <optional>
-
 
 
 namespace fl7::fonts::raster {
