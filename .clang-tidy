@@ -1,6 +1,5 @@
 ---
 Checks: >
-  #*,
   -*,
   bugprone-*,
   clang-analyzer-*,
@@ -17,9 +16,9 @@ Checks: >
   -bugprone-empty-catch,
   -bugprone-inc-dec-in-conditions,
   -bugprone-macro-parentheses,
+  -bugprone-signed-bitwise,
   -bugprone-switch-missing-default-case,
 
-  -clang-analyzer-alpha.*,
   -clang-analyzer-cplusplus.InnerPointer,
   -clang-analyzer-optin.core.EnumCastOutOfRange,
 
@@ -55,6 +54,7 @@ Checks: >
   -readability-enum-initial-value,
   -readability-function-cognitive-complexity,
   -readability-identifier-length,
+  -readability-inconsistent-ifelse-braces,
   -readability-magic-numbers,
   -readability-math-missing-parentheses,
   -readability-redundant-lambda-parameter-list,

@@ -1,8 +1,12 @@
 ---
+InheritParentConfig: true
 Checks: >
-  -cert-flp30-cpp,
+  -bugprone-float-loop-counter,
+  -bugprone-throwing-static-initialization,
+  -bugprone-unchecked-optional-access,
   -cert-msc50-cpp,
-  -*-abstract-final-class,
+  -modernize-avoid-c-style-cast,
+  -modernize-use-integer-sign-comparison,
   -*-loop-convert,
   -*-narrowing-conversions,
   -*-pro-type-cstyle-cast,
