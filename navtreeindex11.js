@@ -1,6 +1,5 @@
 var NAVTREEINDEX11 =
 {
-"d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aaecd9724a1957d45c3d9bc7c569d766f":[5,0,8,4,4,15],
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aaecd9724a1957d45c3d9bc7c569d766f":[7,0,8,3,4,15],
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#ab830e2e6ff8c3ec7c98a3c8cd1767df7":[5,0,8,4,4,28],
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#ab830e2e6ff8c3ec7c98a3c8cd1767df7":[7,0,8,3,4,28],
@@ -249,5 +248,6 @@ var NAVTREEINDEX11 =
 "d3/d53/namespaceml7.html#a5cc28ad9248730a467c93caa928f5514":[5,0,4,140],
 "d3/d53/namespaceml7.html#a5e9ddb8c818cc7cc63b66bcb5134677b":[5,0,4,122],
 "d3/d53/namespaceml7.html#a5f84c0a19f664f0812ebe9fc6fdd3865":[5,0,4,40],
-"d3/d53/namespaceml7.html#a5fefea8eb9620be989df4ef304ccb087":[5,0,4,154]
+"d3/d53/namespaceml7.html#a5fefea8eb9620be989df4ef304ccb087":[5,0,4,154],
+"d3/d53/namespaceml7.html#a6065c5f7f1b1ad6034978caea2d62f89":[5,0,4,59]
 };

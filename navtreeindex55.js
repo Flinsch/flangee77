@@ -1,6 +1,5 @@
 var NAVTREEINDEX55 =
 {
-"db/d5c/structml7_1_1CubicBezier2.html#a297b67bdf352f46cad9d917f55de4c5c":[5,0,4,6,11],
 "db/d5c/structml7_1_1CubicBezier2.html#a297b67bdf352f46cad9d917f55de4c5c":[7,0,4,6,11],
 "db/d5c/structml7_1_1CubicBezier2.html#a3403761c4ba7a2e3ba478bf672351b60":[5,0,4,6,5],
 "db/d5c/structml7_1_1CubicBezier2.html#a3403761c4ba7a2e3ba478bf672351b60":[7,0,4,6,5],
@@ -249,5 +248,6 @@ var NAVTREEINDEX55 =
 "db/d78/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1FilterEncoder.html#a365717b5325fa6b33576bc9b35266d57":[5,0,8,2,0,0,1,2,0],
 "db/d78/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1FilterEncoder.html#a365717b5325fa6b33576bc9b35266d57":[7,0,8,1,0,0,1,2,0],
 "db/d78/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1FilterEncoder.html#a365717b5325fa6b33576bc9b35266d57a06b9281e396db002010bde1de57262eb":[5,0,8,2,0,0,1,2,0,5],
-"db/d78/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1FilterEncoder.html#a365717b5325fa6b33576bc9b35266d57a06b9281e396db002010bde1de57262eb":[7,0,8,1,0,0,1,2,0,5]
+"db/d78/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1FilterEncoder.html#a365717b5325fa6b33576bc9b35266d57a06b9281e396db002010bde1de57262eb":[7,0,8,1,0,0,1,2,0,5],
+"db/d78/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1FilterEncoder.html#a365717b5325fa6b33576bc9b35266d57a258f49887ef8d14ac268c92b02503aaa":[5,0,8,2,0,0,1,2,0,2]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX10 =
 {
-"d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a50881b42fd77997d9f338c4b3521abb9":[5,0,1,9,4,4],
 "d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a50881b42fd77997d9f338c4b3521abb9":[7,0,1,7,4,4],
 "d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a6913d36fb403b5d182ebf04dd31277ab":[5,0,1,9,4,1],
 "d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a6913d36fb403b5d182ebf04dd31277ab":[7,0,1,7,4,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX10 =
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aaa1fd78cd992e5c2cd5b12aec9d10d6a":[5,0,8,4,4,13],
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aaa1fd78cd992e5c2cd5b12aec9d10d6a":[7,0,8,3,4,13],
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aaa58e0d905b8b2a7e7f36bdde1fa1674":[5,0,8,4,4,23],
-"d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aaa58e0d905b8b2a7e7f36bdde1fa1674":[7,0,8,3,4,23]
+"d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aaa58e0d905b8b2a7e7f36bdde1fa1674":[7,0,8,3,4,23],
+"d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aaecd9724a1957d45c3d9bc7c569d766f":[5,0,8,4,4,15]
 };

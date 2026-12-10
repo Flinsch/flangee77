@@ -1,6 +1,5 @@
 var NAVTREEINDEX8 =
 {
-"d2/d4c/platform_2detail_2linux_2memory_8h_source.html":[8,0,1,5,0,0,1],
 "d2/d4f/structfl7_1_1gui_1_1config_1_1TextFieldConfig.html":[5,0,3,1,0,23],
 "d2/d4f/structfl7_1_1gui_1_1config_1_1TextFieldConfig.html":[7,0,3,1,0,23],
 "d2/d4f/structfl7_1_1gui_1_1config_1_1TextFieldConfig.html#a5fcf244ec9ca675070724541246cce34":[5,0,3,1,0,23,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX8 =
 "d2/d78/classcl7_1_1io_1_1AsciiWriter.html#a89d35ac52756af6c6c74aa109e693de1":[5,0,1,5,1,0],
 "d2/d78/classcl7_1_1io_1_1AsciiWriter.html#a89d35ac52756af6c6c74aa109e693de1":[7,0,1,4,1,0],
 "d2/d78/classcl7_1_1io_1_1AsciiWriter.html#aacce5e50ec3eec115890c2eed26f1b47":[5,0,1,5,1,3],
-"d2/d78/classcl7_1_1io_1_1AsciiWriter.html#aacce5e50ec3eec115890c2eed26f1b47":[7,0,1,4,1,3]
+"d2/d78/classcl7_1_1io_1_1AsciiWriter.html#aacce5e50ec3eec115890c2eed26f1b47":[7,0,1,4,1,3],
+"d2/d78/classcl7_1_1io_1_1AsciiWriter.html#ad3255bc3e52e94940a6869deb41628df":[5,0,1,5,1,1]
 };

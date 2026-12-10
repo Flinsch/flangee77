@@ -1,6 +1,5 @@
 var NAVTREEINDEX38 =
 {
-"d8/d30/namespacexl7_1_1graphics.html#ab1b1354afeadb72ca50b26f40c14b67d":[5,0,8,2,22],
 "d8/d30/namespacexl7_1_1graphics.html#acc5053214e2d172d31f881261b734bf9":[5,0,8,2,33],
 "d8/d30/namespacexl7_1_1graphics.html#ad083a629580c1dea6167a807ce683e2f":[5,0,8,2,31],
 "d8/d30/namespacexl7_1_1graphics.html#adbeed5654bc6ac550e96538d3a1b4c61":[5,0,8,2,34],
@@ -249,5 +248,6 @@ var NAVTREEINDEX38 =
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458b":[7,0,3,0,17,1],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458ba2ad9d63b69c4a10a5cc9cad923133bc4":[5,0,3,0,18,1,2],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458ba2ad9d63b69c4a10a5cc9cad923133bc4":[7,0,3,0,17,1,2],
-"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458baa4a32c4764653e50488bff6ce2eb815b":[5,0,3,0,18,1,3]
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458baa4a32c4764653e50488bff6ce2eb815b":[5,0,3,0,18,1,3],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#ac0d1db6498ffc6c449aa4406952e458baa4a32c4764653e50488bff6ce2eb815b":[7,0,3,0,17,1,3]
 };

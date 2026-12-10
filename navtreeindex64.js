@@ -1,6 +1,5 @@
 var NAVTREEINDEX64 =
 {
-"dc/dfa/classdl7_1_1config_1_1Binder.html#a62c498fae439d7fcee2af5f940529a61":[7,0,2,1,1,16],
 "dc/dfa/classdl7_1_1config_1_1Binder.html#a79f03922836c05fcf9c5159e7265eb90":[5,0,2,1,1,32],
 "dc/dfa/classdl7_1_1config_1_1Binder.html#a79f03922836c05fcf9c5159e7265eb90":[7,0,2,1,1,32],
 "dc/dfa/classdl7_1_1config_1_1Binder.html#a7b4f07a39465e2a8a5663b6bebee3041":[5,0,2,1,1,24],
@@ -249,5 +248,6 @@ var NAVTREEINDEX64 =
 "dd/d2c/classfl7_1_1gui_1_1config_1_1ThemeLoader.html#a3b9fc5376f045d4d338de6f022bafb96":[5,0,3,1,0,27,5],
 "dd/d2c/classfl7_1_1gui_1_1config_1_1ThemeLoader.html#a3b9fc5376f045d4d338de6f022bafb96":[7,0,3,1,0,27,5],
 "dd/d2c/classfl7_1_1gui_1_1config_1_1ThemeLoader.html#a3c9c7004d3c309d1562219bb4662101f":[5,0,3,1,0,27,2],
-"dd/d2c/classfl7_1_1gui_1_1config_1_1ThemeLoader.html#a3c9c7004d3c309d1562219bb4662101f":[7,0,3,1,0,27,2]
+"dd/d2c/classfl7_1_1gui_1_1config_1_1ThemeLoader.html#a3c9c7004d3c309d1562219bb4662101f":[7,0,3,1,0,27,2],
+"dd/d2c/classfl7_1_1gui_1_1config_1_1ThemeLoader.html#a41246e23dc706145933b27eaac23f06d":[5,0,3,1,0,27,7]
 };

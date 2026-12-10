@@ -1,6 +1,5 @@
 var NAVTREEINDEX68 =
 {
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#a9895c23a88723481a7c0902f3b6edb34":[5,0,3,0,0,0,1,18],
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#a9895c23a88723481a7c0902f3b6edb34":[7,0,3,0,0,0,1,18],
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#a9ec0e2e68b44aaaa150681ea599d5bc5":[5,0,3,0,0,0,1,28],
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#a9ec0e2e68b44aaaa150681ea599d5bc5":[7,0,3,0,0,0,1,28],
@@ -249,5 +248,6 @@ var NAVTREEINDEX68 =
 "de/d02/classxl7_1_1graphics_1_1shaders_1_1DirtyFlag.html#ad48a3549cb768b63bf42a333648a03b1":[7,0,8,1,4,10,4],
 "de/d03/structxl7_1_1graphics_1_1meshes_1_1IndexBufferWrite.html":[5,0,8,2,2,6],
 "de/d03/structxl7_1_1graphics_1_1meshes_1_1IndexBufferWrite.html":[7,0,8,1,2,6],
-"de/d03/structxl7_1_1graphics_1_1meshes_1_1IndexBufferWrite.html#a5df3dc22c1dcd634e01b924b51b2e535":[5,0,8,2,2,6,2]
+"de/d03/structxl7_1_1graphics_1_1meshes_1_1IndexBufferWrite.html#a5df3dc22c1dcd634e01b924b51b2e535":[5,0,8,2,2,6,2],
+"de/d03/structxl7_1_1graphics_1_1meshes_1_1IndexBufferWrite.html#a5df3dc22c1dcd634e01b924b51b2e535":[7,0,8,1,2,6,2]
 };

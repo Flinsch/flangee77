@@ -1,6 +1,5 @@
 var NAVTREEINDEX50 =
 {
-"da/d48/classdl7_1_1ini_1_1Ini.html#a6d97fc75fe96250caf39578616535ad3":[5,0,2,2,2,3],
 "da/d48/classdl7_1_1ini_1_1Ini.html#a6d97fc75fe96250caf39578616535ad3":[7,0,2,2,2,3],
 "da/d48/classdl7_1_1ini_1_1Ini.html#a7561867b433dec01db0b840f7f5fb4c5":[5,0,2,2,2,2],
 "da/d48/classdl7_1_1ini_1_1Ini.html#a7561867b433dec01db0b840f7f5fb4c5":[7,0,2,2,2,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX50 =
 "da/d4e/classcl7_1_1static__vector.html#aee78b5ae18c3e8761525ec34fe62a059":[5,0,1,19,40],
 "da/d4e/classcl7_1_1static__vector.html#aee78b5ae18c3e8761525ec34fe62a059":[7,0,1,17,40],
 "da/d4e/classcl7_1_1static__vector.html#afad42b10299fe1e9f72512ff204e0f81":[5,0,1,19,10],
-"da/d4e/classcl7_1_1static__vector.html#afad42b10299fe1e9f72512ff204e0f81":[7,0,1,17,10]
+"da/d4e/classcl7_1_1static__vector.html#afad42b10299fe1e9f72512ff204e0f81":[7,0,1,17,10],
+"da/d4e/classcl7_1_1static__vector.html#afd68d5d4a3bc6708e10fc6582f450eca":[5,0,1,19,27]
 };

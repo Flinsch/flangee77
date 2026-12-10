@@ -1,6 +1,5 @@
 var NAVTREEINDEX74 =
 {
-"de/dfd/structxl7_1_1graphics_1_1shaders_1_1CompileOptions.html#a748c1a5ea6d3a2edc20789a1533a4b5a":[7,0,8,1,4,0,4],
 "de/dfd/structxl7_1_1graphics_1_1shaders_1_1CompileOptions.html#abae1f9cb03bec7482265f1b2c3feee5e":[5,0,8,2,4,0,2],
 "de/dfd/structxl7_1_1graphics_1_1shaders_1_1CompileOptions.html#abae1f9cb03bec7482265f1b2c3feee5e":[7,0,8,1,4,0,2],
 "de/dfe/structdl7_1_1xml_1_1Format_1_1PrettyOptions.html":[5,0,2,6,5,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX74 =
 "df/d23/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1SamplerStateImpl.html#acb0ccdae7352c2b4ae5a51e26daa521d":[7,0,8,1,1,0,2,3,5],
 "df/d23/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1SamplerStateImpl.html#accf50ad9fda2abeeb32b0957963df404":[5,0,8,2,1,0,4,3,9],
 "df/d23/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1SamplerStateImpl.html#accf50ad9fda2abeeb32b0957963df404":[7,0,8,1,1,0,2,3,9],
-"df/d23/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1SamplerStateImpl.html#ae8d41c9d497309c51aa54c3fb1b8c8d2":[5,0,8,2,1,0,4,3,2]
+"df/d23/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1SamplerStateImpl.html#ae8d41c9d497309c51aa54c3fb1b8c8d2":[5,0,8,2,1,0,4,3,2],
+"df/d23/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1SamplerStateImpl.html#ae8d41c9d497309c51aa54c3fb1b8c8d2":[7,0,8,1,1,0,2,3,2]
 };

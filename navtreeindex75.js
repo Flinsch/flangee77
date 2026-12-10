@@ -1,6 +1,5 @@
 var NAVTREEINDEX75 =
 {
-"df/d23/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1SamplerStateImpl.html#ae8d41c9d497309c51aa54c3fb1b8c8d2":[7,0,8,1,1,0,2,3,2],
 "df/d29/DefaultErrorHandler_8h.html":[8,0,1,8,0,9],
 "df/d29/DefaultErrorHandler_8h_source.html":[8,0,1,8,0,9],
 "df/d29/structal7_1_1packing_1_1AbstractFreeRectPacker_1_1ScoredRect.html":[5,0,0,1,0,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX75 =
 "df/d6d/namespacexl7_1_1input.html#abe528627c6556cb308cd570df5723c45a1faf42f2823f184eb2c9f0dffe5d73f2":[5,0,8,3,9,42],
 "df/d6d/namespacexl7_1_1input.html#abe528627c6556cb308cd570df5723c45a21660c9364731e16a259fe6668580c4e":[5,0,8,3,9,33],
 "df/d6d/namespacexl7_1_1input.html#abe528627c6556cb308cd570df5723c45a21c2e59531c8710156d34a3c30ac81d5":[5,0,8,3,9,26],
-"df/d6d/namespacexl7_1_1input.html#abe528627c6556cb308cd570df5723c45a258f49887ef8d14ac268c92b02503aaa":[5,0,8,3,9,58]
+"df/d6d/namespacexl7_1_1input.html#abe528627c6556cb308cd570df5723c45a258f49887ef8d14ac268c92b02503aaa":[5,0,8,3,9,58],
+"df/d6d/namespacexl7_1_1input.html#abe528627c6556cb308cd570df5723c45a28e2847bf0377d78cf40d17c2f01a891":[5,0,8,3,9,31]
 };

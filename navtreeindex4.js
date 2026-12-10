@@ -1,6 +1,5 @@
 var NAVTREEINDEX4 =
 {
-"d1/d4d/classxl7_1_1graphics_1_1impl_1_1shared_1_1textures_1_1TextureDiscardPolicy.html#a2cfaae44b0157e06f59bb7af47ea34fc":[5,0,8,2,1,2,3,0,8],
 "d1/d4d/classxl7_1_1graphics_1_1impl_1_1shared_1_1textures_1_1TextureDiscardPolicy.html#a2cfaae44b0157e06f59bb7af47ea34fc":[7,0,8,1,1,2,2,0,8],
 "d1/d4d/classxl7_1_1graphics_1_1impl_1_1shared_1_1textures_1_1TextureDiscardPolicy.html#a3afe792d04fb2535540c3b64f79b4a4f":[5,0,8,2,1,2,3,0,4],
 "d1/d4d/classxl7_1_1graphics_1_1impl_1_1shared_1_1textures_1_1TextureDiscardPolicy.html#a3afe792d04fb2535540c3b64f79b4a4f":[7,0,8,1,1,2,2,0,4],
@@ -249,5 +248,6 @@ var NAVTREEINDEX4 =
 "d1/d95/classxl7_1_1graphics_1_1pipeline_1_1AbstractShaderStage.html#a6595804975fd2a14c9c435fd3022c2bd":[5,0,8,2,3,1,3],
 "d1/d95/classxl7_1_1graphics_1_1pipeline_1_1AbstractShaderStage.html#a6595804975fd2a14c9c435fd3022c2bd":[7,0,8,1,3,1,3],
 "d1/d95/classxl7_1_1graphics_1_1pipeline_1_1AbstractShaderStage.html#a70ef8e5990ce80c6502fe062937060c4":[5,0,8,2,3,1,6],
-"d1/d95/classxl7_1_1graphics_1_1pipeline_1_1AbstractShaderStage.html#a70ef8e5990ce80c6502fe062937060c4":[7,0,8,1,3,1,6]
+"d1/d95/classxl7_1_1graphics_1_1pipeline_1_1AbstractShaderStage.html#a70ef8e5990ce80c6502fe062937060c4":[7,0,8,1,3,1,6],
+"d1/d95/classxl7_1_1graphics_1_1pipeline_1_1AbstractShaderStage.html#a8eb4a4aef4b2dcd8d0692556d3a94c6e":[5,0,8,2,3,1,8]
 };

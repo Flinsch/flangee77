@@ -1,6 +1,5 @@
 var NAVTREEINDEX19 =
 {
-"d4/dc9/structdl7_1_1ini_1_1detail_1_1AnyOtherMatcher.html#aeeb917025803d928bc481c4cbdc6bbc0":[7,0,2,2,0,0,0],
 "d4/dd2/json_2util_2Unescaper_8cpp.html":[8,0,2,3,1,2],
 "d4/dd5/ComposedVertexLayout_8h.html":[8,0,7,1,1,2,0,1],
 "d4/dd5/ComposedVertexLayout_8h_source.html":[8,0,7,1,1,2,0,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX19 =
 "d5/d35/classfl7_1_1gui_1_1faces_1_1Slider.html#a22304c4e71305708e0343a2ba82e7280":[7,0,3,1,1,11,12],
 "d5/d35/classfl7_1_1gui_1_1faces_1_1Slider.html#a4dcdb38ba37b837ee90a5d6e2bdb7fd1":[5,0,3,1,1,11,9],
 "d5/d35/classfl7_1_1gui_1_1faces_1_1Slider.html#a4dcdb38ba37b837ee90a5d6e2bdb7fd1":[7,0,3,1,1,11,9],
-"d5/d35/classfl7_1_1gui_1_1faces_1_1Slider.html#a550c870839c8b228828bbc8269160ae8":[5,0,3,1,1,11,13]
+"d5/d35/classfl7_1_1gui_1_1faces_1_1Slider.html#a550c870839c8b228828bbc8269160ae8":[5,0,3,1,1,11,13],
+"d5/d35/classfl7_1_1gui_1_1faces_1_1Slider.html#a550c870839c8b228828bbc8269160ae8":[7,0,3,1,1,11,13]
 };
