@@ -3,7 +3,9 @@
 
 #include <XiaoLabs/MainWindow.h>
 #include <XiaoLabs/input.h>
+#if XL7_INPUT_IMPL_RAWINPUT_ENABLED
 #include <XiaoLabs/input/impl/rawinput/KeyboardMouseSystemImpl.h>
+#endif
 
 #include <CoreLabs/platform/errors.h>
 #include <CoreLabs/logging.h>
@@ -209,6 +211,7 @@ namespace xl7::detail::windows {
      */
     void WindowImpl::_forward_to_input_system(UINT msg, WPARAM wparam, LPARAM lparam)
     {
+#if XL7_INPUT_IMPL_RAWINPUT_ENABLED
         auto& system = xl7::input::keyboard_mouse_system();
 
         // Only the Raw Input backend understands these messages.
@@ -217,6 +220,12 @@ namespace xl7::detail::windows {
         // being generated without anything registered to receive them.
         assert(dynamic_cast<xl7::input::impl::rawinput::KeyboardMouseSystemImpl*>(&system) == static_cast<xl7::input::impl::rawinput::KeyboardMouseSystemImpl*>(&system));
         static_cast<xl7::input::impl::rawinput::KeyboardMouseSystemImpl&>(system).handle_window_message(msg, wparam, lparam);
+#else
+        // Without the Raw Input backend, nothing registers for these messages.
+        static_cast<void>(msg);
+        static_cast<void>(wparam);
+        static_cast<void>(lparam);
+#endif
     }
 
 

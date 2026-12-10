@@ -11,20 +11,12 @@ link_directories(
     $ENV{ZLIB_DIR}/lib
 )
 
+# Backend-specific libraries (Direct3D, XInput, etc.) are linked by XiaoLabs,
+# depending on which backends are compiled in.
 link_libraries(
     zlibwapi.lib
     Secur32.lib
-    dxgi.lib
-    d3dcompiler.lib
-    d3d9.lib
-    Xinput9_1_0.lib
 )
-if (CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
-    link_libraries(
-        d3d11.lib
-        dxguid.lib
-    )
-endif()
 
 add_compile_definitions(
     WIN32_LEAN_AND_MEAN

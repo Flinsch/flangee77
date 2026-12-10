@@ -1,6 +1,9 @@
 #include "GameControllerSystem.h"
 
+// Including a backend's header is what registers it.
+#if XL7_INPUT_IMPL_XINPUT_ENABLED
 #include "./impl/xinput/GameControllerSystemImpl.h"
+#endif
 
 #include <CoreLabs/logging.h>
 

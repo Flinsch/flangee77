@@ -110,41 +110,124 @@ target_sources(flangee77
     graphics/impl/shared/meshes/ComposedVertexLayout.cpp
     graphics/impl/shared/meshes/MeshBufferDiscardPolicy.cpp
     graphics/impl/shared/meshes/VertexBufferBinding.cpp
-
-    graphics/impl/shared/shaders/D3DShaderCompiler.cpp
-
-    input/impl/rawinput/KeyboardMouseSystemImpl.cpp
-    input/impl/xinput/GameControllerSystemImpl.cpp
 )
 
-target_sources(flangee77
-    PRIVATE
-    graphics/impl/direct3d9/errors.cpp
-    graphics/impl/direct3d9/GraphicsSystemImpl.cpp
-    graphics/impl/direct3d9/mappings.cpp
-    graphics/impl/direct3d9/RenderingContextImpl.cpp
-    graphics/impl/direct3d9/RenderingDeviceImpl.cpp
-    graphics/impl/direct3d9/ResourceFactoryImpl.cpp
 
-    graphics/impl/direct3d9/meshes/IndexBufferImpl.cpp
-    graphics/impl/direct3d9/meshes/VertexBufferImpl.cpp
 
-    graphics/impl/direct3d9/shaders/ConstantBufferImpl.cpp
-    graphics/impl/direct3d9/shaders/D3DShaderReflection.cpp
-    graphics/impl/direct3d9/shaders/PixelShaderImpl.cpp
-    graphics/impl/direct3d9/shaders/VertexShaderImpl.cpp
+# #############################################################################
+# Backends
+# #############################################################################
 
-    graphics/impl/direct3d9/states/BlendStateImpl.cpp
-    graphics/impl/direct3d9/states/DepthStencilStateImpl.cpp
-    graphics/impl/direct3d9/states/RasterizerStateImpl.cpp
-    graphics/impl/direct3d9/states/SamplerStateImpl.cpp
+# Which backends are compiled in is decided here, based on the environment and
+# on optional explicit deactivation (e.g., -DXL7_GRAPHICS_DIRECT3D11=OFF). Which
+# of the compiled-in backends is actually used is still decided at runtime by
+# the configuration (e.g., the video driver name).
+#
+# Each backend gets a cache option (e.g., XL7_GRAPHICS_DIRECT3D11) that defaults
+# to whether the environment supports it, and a public compile definition that
+# is always set to 0 or 1 (e.g., XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED). Any
+# future component (audio, for instance) declares its backends the same way.
 
-    #graphics/impl/direct3d9/surfaces/
+# Declares a backend option and its compile definition. The remaining arguments
+# form the condition under which the environment supports the backend.
+function(xl7_declare_backend option_name component label)
+    if(${ARGN})
+        set(available ON)
+    else()
+        set(available OFF)
+    endif()
 
-    graphics/impl/direct3d9/textures/Texture2DImpl.cpp
-)
+    option(${option_name} "Compile in the ${label} backend (${component})." ${available})
 
-if(CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
+    # Since the default already reflects availability, an enabled but
+    # unavailable backend can only have been requested explicitly.
+    if(${option_name} AND NOT available)
+        message(FATAL_ERROR "${option_name} is ON, but the ${label} backend (${component}) is not available for this platform/compiler.")
+    endif()
+
+    string(REGEX REPLACE "^XL7_([A-Z0-9]+)_(.+)$" "XL7_\\1_IMPL_\\2_ENABLED" macro_name ${option_name})
+    string(MAKE_C_IDENTIFIER "XL7_BACKENDS_${component}" property_name)
+    if(${option_name})
+        target_compile_definitions(flangee77 PUBLIC ${macro_name}=1)
+        set_property(GLOBAL APPEND PROPERTY ${property_name} "${label}")
+    else()
+        target_compile_definitions(flangee77 PUBLIC ${macro_name}=0)
+    endif()
+endfunction()
+
+# Reports the compiled-in backends of a component, warning if there are none.
+function(xl7_report_backends component)
+    string(MAKE_C_IDENTIFIER "XL7_BACKENDS_${component}" property_name)
+    get_property(labels GLOBAL PROPERTY ${property_name})
+    if(labels)
+        list(JOIN labels ", " labels)
+        message(STATUS "XiaoLabs ${component} backends: ${labels}")
+    else()
+        message(WARNING "No XiaoLabs ${component} backend is compiled in: an application will fail to initialize.")
+    endif()
+endfunction()
+
+
+
+xl7_declare_backend(XL7_GRAPHICS_DIRECT3D11 "graphics" "Direct3D 11" WIN32 AND MSVC)
+xl7_declare_backend(XL7_GRAPHICS_DIRECT3D9 "graphics" "Direct3D 9" WIN32)
+xl7_declare_backend(XL7_INPUT_RAWINPUT "keyboard/mouse input" "Raw Input" WIN32)
+xl7_declare_backend(XL7_INPUT_XINPUT "game controller input" "XInput" WIN32)
+
+xl7_report_backends("graphics")
+xl7_report_backends("keyboard/mouse input")
+xl7_report_backends("game controller input")
+
+
+
+if(XL7_GRAPHICS_DIRECT3D11 OR XL7_GRAPHICS_DIRECT3D9)
+    target_sources(flangee77
+        PRIVATE
+        graphics/impl/shared/shaders/D3DShaderCompiler.cpp
+    )
+
+    target_link_libraries(flangee77
+        PUBLIC
+        dxgi
+        d3dcompiler
+    )
+endif()
+
+if(XL7_GRAPHICS_DIRECT3D9)
+    target_sources(flangee77
+        PRIVATE
+        graphics/impl/direct3d9/errors.cpp
+        graphics/impl/direct3d9/GraphicsSystemImpl.cpp
+        graphics/impl/direct3d9/mappings.cpp
+        graphics/impl/direct3d9/RenderingContextImpl.cpp
+        graphics/impl/direct3d9/RenderingDeviceImpl.cpp
+        graphics/impl/direct3d9/ResourceFactoryImpl.cpp
+
+        graphics/impl/direct3d9/meshes/IndexBufferImpl.cpp
+        graphics/impl/direct3d9/meshes/VertexBufferImpl.cpp
+
+        graphics/impl/direct3d9/shaders/ConstantBufferImpl.cpp
+        graphics/impl/direct3d9/shaders/D3DShaderReflection.cpp
+        graphics/impl/direct3d9/shaders/PixelShaderImpl.cpp
+        graphics/impl/direct3d9/shaders/VertexShaderImpl.cpp
+
+        graphics/impl/direct3d9/states/BlendStateImpl.cpp
+        graphics/impl/direct3d9/states/DepthStencilStateImpl.cpp
+        graphics/impl/direct3d9/states/RasterizerStateImpl.cpp
+        graphics/impl/direct3d9/states/SamplerStateImpl.cpp
+
+        #graphics/impl/direct3d9/surfaces/
+
+        graphics/impl/direct3d9/textures/Texture2DImpl.cpp
+    )
+
+    target_link_libraries(flangee77
+        PUBLIC
+        d3d9
+    )
+endif()
+
+if(XL7_GRAPHICS_DIRECT3D11)
     target_sources(flangee77
         PRIVATE
         graphics/impl/direct3d11/errors.cpp
@@ -171,5 +254,30 @@ if(CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
         #graphics/impl/direct3d11/surfaces/
 
         graphics/impl/direct3d11/textures/Texture2DImpl.cpp
+    )
+
+    target_link_libraries(flangee77
+        PUBLIC
+        d3d11
+        dxguid
+    )
+endif()
+
+if(XL7_INPUT_RAWINPUT)
+    target_sources(flangee77
+        PRIVATE
+        input/impl/rawinput/KeyboardMouseSystemImpl.cpp
+    )
+endif()
+
+if(XL7_INPUT_XINPUT)
+    target_sources(flangee77
+        PRIVATE
+        input/impl/xinput/GameControllerSystemImpl.cpp
+    )
+
+    target_link_libraries(flangee77
+        PUBLIC
+        Xinput9_1_0
     )
 endif()

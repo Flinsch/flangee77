@@ -1,14 +1,13 @@
 #include "GraphicsSystem.h"
 
-#if !defined(_MSC_VER) && !defined(XL7_GRAPHICS_IMPL_DIRECT3D11_DISABLED)
-#define XL7_GRAPHICS_IMPL_DIRECT3D11_DISABLED
-#endif
-
-#if !defined(XL7_GRAPHICS_IMPL_DIRECT3D11_DISABLED)
+// Including a backend's header is what registers it (and keeps it from being
+// dropped when linking the static library). Which backends are compiled in is
+// decided by the build configuration.
+#if XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED
 #include "./impl/direct3d11/GraphicsSystemImpl.h"
 #endif
 
-#if !defined(XL7_GRAPHICS_IMPL_DIRECT3D9_DISABLED)
+#if XL7_GRAPHICS_IMPL_DIRECT3D9_ENABLED
 #include "./impl/direct3d9/GraphicsSystemImpl.h"
 #endif
 

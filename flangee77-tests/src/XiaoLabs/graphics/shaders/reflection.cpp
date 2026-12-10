@@ -4,9 +4,13 @@
 
 #include <TestLabs/TestSuite.h>
 
+#if XL7_GRAPHICS_IMPL_DIRECT3D9_ENABLED || XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED
+
 #include <XiaoLabs/graphics/impl/shared/shaders/D3DShaderCompiler.h>
+#if XL7_GRAPHICS_IMPL_DIRECT3D9_ENABLED
 #include <XiaoLabs/graphics/impl/direct3d9/shaders/D3DShaderReflection.h>
-#if defined(_MSC_VER)
+#endif
+#if XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED
 #include <XiaoLabs/graphics/impl/direct3d11/shaders/D3DShaderReflection.h>
 #endif
 
@@ -54,9 +58,11 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  shaders:  reflection" )
     } entry;
 
     const std::vector<Entry> container {
+#if XL7_GRAPHICS_IMPL_DIRECT3D9_ENABLED
         { ImplType::Direct3D9, u8"shader.hlsl", "mainVS", xl7::graphics::shaders::Shader::Type::VertexShader, {3, 0}, { true, { { "", 0, { { { "WorldViewProjection", xl7::graphics::shaders::ConstantType::Float, xl7::graphics::shaders::ConstantClass::MatrixColumns, 4, 4, 1, 0, 64, 64 } } } } }, {} } },
         { ImplType::Direct3D9, u8"shader.hlsl", "mainPS", xl7::graphics::shaders::Shader::Type::PixelShader, {3, 0}, { true, { { "", 0, { { { "BaseColor", xl7::graphics::shaders::ConstantType::Float, xl7::graphics::shaders::ConstantClass::Vector, 1, 4, 1, 0, 16, 16 } } } } }, {} } },
-#if defined(_MSC_VER)
+#endif
+#if XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED
         { ImplType::Direct3D11, u8"shader.hlsl", "mainVS", xl7::graphics::shaders::Shader::Type::VertexShader, {5, 0}, { true, { { "VertexConstants", 0, { { { "WorldViewProjection", xl7::graphics::shaders::ConstantType::Float, xl7::graphics::shaders::ConstantClass::MatrixColumns, 4, 4, 1, 0, 64, 64 } } } } }, {} } },
         { ImplType::Direct3D11, u8"shader.hlsl", "mainPS", xl7::graphics::shaders::Shader::Type::PixelShader, {5, 0}, { true, { { "PixelConstants", 0, { { { "BaseColor", xl7::graphics::shaders::ConstantType::Float, xl7::graphics::shaders::ConstantClass::Vector, 1, 4, 1, 0, 16, 16 } } } } }, {} } },
 #endif
@@ -75,10 +81,12 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  shaders:  reflection" )
         xl7::graphics::shaders::ReflectionResult reflection_result;
         switch ( entry.impl_type )
         {
+#if XL7_GRAPHICS_IMPL_DIRECT3D9_ENABLED
         case ImplType::Direct3D9:
             reflection_result = xl7::graphics::impl::direct3d9::shaders::D3DShaderReflection::reflect( bytecode );
             break;
-#if defined(_MSC_VER)
+#endif
+#if XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED
         case ImplType::Direct3D11:
             reflection_result = xl7::graphics::impl::direct3d11::shaders::D3DShaderReflection::reflect( bytecode );
             break;
@@ -134,3 +142,5 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  shaders:  reflection" )
         } // for each texture/sampler
     }
 }
+
+#endif // XL7_GRAPHICS_IMPL_DIRECT3D9_ENABLED || XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED

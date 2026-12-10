@@ -1,6 +1,9 @@
 #include "KeyboardMouseSystem.h"
 
+// Including a backend's header is what registers it.
+#if XL7_INPUT_IMPL_RAWINPUT_ENABLED
 #include "./impl/rawinput/KeyboardMouseSystemImpl.h"
+#endif
 
 #include <CoreLabs/logging.h>
 
