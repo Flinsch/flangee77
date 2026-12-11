@@ -200,8 +200,8 @@ requires (!std::is_reference_v&lt;Telement&gt; &amp;&amp; std::is_trivially_copy
 <tr class="memitem:a94728c9d284f5a16b3b0f71ed50a5721" id="r_a94728c9d284f5a16b3b0f71ed50a5721"><td class="memTemplParams" colspan="2">template&lt;typename Tobject&gt; <br />
 requires (!std::is_reference_v&lt;Tobject&gt; &amp;&amp; !std::is_pointer_v&lt;Tobject&gt; &amp;&amp; !std::is_array_v&lt;Tobject&gt; &amp;&amp; !std::ranges::contiguous_range&lt;Tobject&gt; &amp;&amp; std::is_trivially_copyable_v&lt;Tobject&gt;)</td></tr>
 <tr class="memitem:a94728c9d284f5a16b3b0f71ed50a5721 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94728c9d284f5a16b3b0f71ed50a5721">make_byte_span</a> (Tobject &amp;object)</td></tr>
-<tr class="memitem:ae16401c485ca640130b71d70aa9d8fe2" id="r_ae16401c485ca640130b71d70aa9d8fe2"><td class="memTemplParams" colspan="2">template&lt;typename... T&gt; </td></tr>
-<tr class="memitem:ae16401c485ca640130b71d70aa9d8fe2 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#af85068e142694295d1901592a6831c31">byte_vector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae16401c485ca640130b71d70aa9d8fe2">make_bytes</a> (T &amp;&amp;... args) noexcept</td></tr>
+<tr class="memitem:a37a20d57a7358872b8fbab8918b917ad" id="r_a37a20d57a7358872b8fbab8918b917ad"><td class="memTemplParams" colspan="2">template&lt;typename... T&gt; </td></tr>
+<tr class="memitem:a37a20d57a7358872b8fbab8918b917ad template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#af85068e142694295d1901592a6831c31">byte_vector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37a20d57a7358872b8fbab8918b917ad">make_bytes</a> (T &amp;&amp;... args)</td></tr>
 <tr class="memitem:a37df45da06b1d84cb21abffcae22676c" id="r_a37df45da06b1d84cb21abffcae22676c"><td class="memTemplParams" colspan="2">template&lt;std::ranges::contiguous_range Tcontainer&gt; <br />
 requires (std::is_trivially_copyable_v&lt;typename Tcontainer::value_type&gt; &amp;&amp; sizeof(typename Tcontainer::value_type) == sizeof(std::byte))</td></tr>
 <tr class="memitem:a37df45da06b1d84cb21abffcae22676c template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#af85068e142694295d1901592a6831c31">byte_vector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37df45da06b1d84cb21abffcae22676c">to_bytes</a> (const Tcontainer &amp;container)</td></tr>
@@ -217,6 +217,7 @@ requires (!std::is_reference_v&lt;Telement&gt; &amp;&amp; std::is_trivially_copy
 <tr class="memitem:ae640c4766ccb5b50f1ac86863496e7de" id="r_ae640c4766ccb5b50f1ac86863496e7de"><td class="memTemplParams" colspan="2">template&lt;typename Tobject&gt; <br />
 requires (!std::is_reference_v&lt;Tobject&gt; &amp;&amp; !std::is_pointer_v&lt;Tobject&gt; &amp;&amp; !std::is_array_v&lt;Tobject&gt; &amp;&amp; !std::ranges::contiguous_range&lt;Tobject&gt; &amp;&amp; std::is_trivially_copyable_v&lt;Tobject&gt;)</td></tr>
 <tr class="memitem:ae640c4766ccb5b50f1ac86863496e7de template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae640c4766ccb5b50f1ac86863496e7de">make_byte_view</a> (const Tobject &amp;object)</td></tr>
+<tr class="memitem:ab5c5660e14a65016f1095c1216e34f12" id="r_ab5c5660e14a65016f1095c1216e34f12"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/d44/classcl7_1_1u8isstream.html">u8isstream</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5c5660e14a65016f1095c1216e34f12">getline</a> (<a class="el" href="../../d9/d44/classcl7_1_1u8isstream.html">u8isstream</a> &amp;input, <a class="el" href="#a885052a8c1c40d7760eeca56ae2a9b8b">u8string</a> &amp;str, <a class="el" href="#ad97f92ecc48465dbcabb171f93d6d428">u8char_t</a> delim)</td></tr>
 <tr class="memitem:a77903d2176b1a6ef2b24bca912ccf1b5" id="r_a77903d2176b1a6ef2b24bca912ccf1b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a885052a8c1c40d7760eeca56ae2a9b8b">u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77903d2176b1a6ef2b24bca912ccf1b5">to_string</a> (bool val)</td></tr>
 <tr class="memitem:a3c641b5801ed965c1374fa6e2e0ca9ac" id="r_a3c641b5801ed965c1374fa6e2e0ca9ac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a885052a8c1c40d7760eeca56ae2a9b8b">u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c641b5801ed965c1374fa6e2e0ca9ac">to_string</a> (signed val)</td></tr>
 <tr class="memitem:a2075cefb6ec2774e52314a8ce6072f64" id="r_a2075cefb6ec2774e52314a8ce6072f64"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a885052a8c1c40d7760eeca56ae2a9b8b">u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2075cefb6ec2774e52314a8ce6072f64">to_string</a> (signed long val)</td></tr>
@@ -875,6 +876,32 @@ requires (std::same_as&lt;std::decay_t&lt;T1&gt;, std::decay_t&lt;T2&gt;&gt;)</d
 
 </div>
 </div>
+<a id="ab5c5660e14a65016f1095c1216e34f12" name="ab5c5660e14a65016f1095c1216e34f12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5c5660e14a65016f1095c1216e34f12">&#9670;&#160;</a></span>getline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d9/d44/classcl7_1_1u8isstream.html">u8isstream</a> &amp; cl7::getline </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d44/classcl7_1_1u8isstream.html">u8isstream</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>input</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a885052a8c1c40d7760eeca56ae2a9b8b">u8string</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ad97f92ecc48465dbcabb171f93d6d428">u8char_t</a></td>          <td class="paramname"><span class="paramname"><em>delim</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a9986e83b86a86e74a523cf1de6456957" name="a9986e83b86a86e74a523cf1de6456957"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9986e83b86a86e74a523cf1de6456957">&#9670;&#160;</a></span>make_byte_span() <span class="overload">[1/4]</span></h2>
 
@@ -1043,16 +1070,13 @@ requires (!std::is_reference_v&lt;Tobject&gt; &amp;&amp; !std::is_pointer_v&lt;T
 
 </div>
 </div>
-<a id="ae16401c485ca640130b71d70aa9d8fe2" name="ae16401c485ca640130b71d70aa9d8fe2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae16401c485ca640130b71d70aa9d8fe2">&#9670;&#160;</a></span>make_bytes()</h2>
+<a id="a37a20d57a7358872b8fbab8918b917ad" name="a37a20d57a7358872b8fbab8918b917ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37a20d57a7358872b8fbab8918b917ad">&#9670;&#160;</a></span>make_bytes()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
 template&lt;typename... T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="#af85068e142694295d1901592a6831c31">byte_vector</a> cl7::make_bytes </td>
@@ -1061,11 +1085,6 @@ template&lt;typename... T&gt; </div>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>

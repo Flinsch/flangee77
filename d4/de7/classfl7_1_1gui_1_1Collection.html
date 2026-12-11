@@ -240,6 +240,7 @@ Protected Member Functions</h2></td></tr>
 requires (std::derived_from&lt;TFace, <a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html#a68379e6145f7bf633a848b627a577e89">Face</a>&gt;)</td></tr>
 <tr class="memitem:a9b6bb179d97f1379ce9dcd028d76db00 template"><td class="memItemLeft" align="right" valign="top">TFace &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b6bb179d97f1379ce9dcd028d76db00">add_child</a> (Args &amp;&amp;... args)</td></tr>
 <tr class="memitem:a03d9dd7945a9461765107b57a21cd0ce" id="r_a03d9dd7945a9461765107b57a21cd0ce"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03d9dd7945a9461765107b57a21cd0ce">remove_child</a> (<a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html#a68379e6145f7bf633a848b627a577e89">Face</a> &amp;child)</td></tr>
+<tr class="memitem:a22a472cf6a69d92d793bdda0c8d116e9" id="r_a22a472cf6a69d92d793bdda0c8d116e9"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22a472cf6a69d92d793bdda0c8d116e9">_on_children_changed</a> ()</td></tr>
 <tr class="memitem:adf17cd579a3224a017a4416d98b462d4" id="r_adf17cd579a3224a017a4416d98b462d4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html#a68379e6145f7bf633a848b627a577e89">Face</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf17cd579a3224a017a4416d98b462d4">_find_hit_face</a> (<a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a> screen_point, <a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a> parent_absolute_position) override</td></tr>
 <tr class="memitem:a75821b5d5c7b83eed1b0731dc418b73c" id="r_a75821b5d5c7b83eed1b0731dc418b73c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75821b5d5c7b83eed1b0731dc418b73c">_collect_tab_stops</a> (std::vector&lt; <a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html#a68379e6145f7bf633a848b627a577e89">Face</a> * &gt; &amp;out) override</td></tr>
 <tr class="inherit_header pro_methods_classfl7_1_1gui_1_1Face"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_classfl7_1_1gui_1_1Face')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html">fl7::gui::Face</a></td></tr>
@@ -463,6 +464,34 @@ Private Attributes</h2></td></tr>
 <p>Finds the topmost face containing the given absolute (screen) point: children first (most-recently-added/topmost first), falling back to this collection itself if none of them are hit. Children are tested at the scroll offset, away from where they would otherwise be, same as they are drawn: scrolling moves where a child effectively is, for every purpose, not just visually. </p>
 
 <p>Reimplemented from <a class="el" href="../../d9/d1a/classfl7_1_1gui_1_1Face.html#ac515960f666a8ad4c9217e25bc98adb7">fl7::gui::Face</a>.</p>
+
+</div>
+</div>
+<a id="a22a472cf6a69d92d793bdda0c8d116e9" name="a22a472cf6a69d92d793bdda0c8d116e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22a472cf6a69d92d793bdda0c8d116e9">&#9670;&#160;</a></span>_on_children_changed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void fl7::gui::Collection::_on_children_changed </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Called right after a child has been added or removed (see <span class="tt"><a class="el" href="#a9b6bb179d97f1379ce9dcd028d76db00">add_child()</a></span>, <span class="tt"><a class="el" href="#a03d9dd7945a9461765107b57a21cd0ce">remove_child()</a></span>). Default: no-op. Override to react to a change of children (e.g., <span class="tt"><a class="el" href="../../dd/d69/classfl7_1_1gui_1_1Container.html">Container</a></span> re-performing its layout). </p>
+
+<p>Reimplemented in <a class="el" href="../../dd/d69/classfl7_1_1gui_1_1Container.html#a685aa266b595ccf4548314fcf61e8526">fl7::gui::Container</a>.</p>
 
 </div>
 </div>

@@ -191,7 +191,7 @@ var searchData=
   ['release_5fresource_5fand_5finvalidate_188',['release_resource_and_invalidate',['../d3/d00/classxl7_1_1resources_1_1ResourceManager.html#a0f640456bad4cd8f6a56452c0aa4c46e',1,'xl7::resources::ResourceManager']]],
   ['releasecandidate_189',['ReleaseCandidate',['../db/ddf/structcl7_1_1Version.html#a890721a856e7cc2fbb0c524521e0b635ad51e7d58a0cd2de144621030dcae1337',1,'cl7::Version']]],
   ['remove_190',['remove',['../d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html#a61aa19a6266da6c92d890c0f32dd5fdc',1,'cl7::behavioral::Signal::Impl']]],
-  ['remove_5fchild_191',['remove_child',['../d4/de7/classfl7_1_1gui_1_1Collection.html#a03d9dd7945a9461765107b57a21cd0ce',1,'fl7::gui::Collection::remove_child()'],['../dd/d69/classfl7_1_1gui_1_1Container.html#ab4c6a034ca4238ec46a912994f29b1fb',1,'fl7::gui::Container::remove_child()']]],
+  ['remove_5fchild_191',['remove_child',['../d4/de7/classfl7_1_1gui_1_1Collection.html#a03d9dd7945a9461765107b57a21cd0ce',1,'fl7::gui::Collection::remove_child()'],['../dd/d69/classfl7_1_1gui_1_1Container.html#a03d9dd7945a9461765107b57a21cd0ce',1,'fl7::gui::Container::remove_child()']]],
   ['remove_5fitem_192',['remove_item',['../d6/d18/classfl7_1_1gui_1_1faces_1_1ListBox.html#a6cd4cc9104d53925402ae3aad96d5917',1,'fl7::gui::faces::ListBox']]],
   ['remove_5flistener_193',['remove_listener',['../d1/de4/classtl7_1_1reporting_1_1Reporter.html#ac7fbc66375b1727bd7afe39591d0156a',1,'tl7::reporting::Reporter']]],
   ['remove_5flog_5fhandler_194',['remove_log_handler',['../df/dc2/classcl7_1_1logging_1_1Logger.html#a0e90da3a8c05f6430773cf646ca2d930',1,'cl7::logging::Logger']]],

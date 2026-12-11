@@ -94,47 +94,51 @@ $(function(){initNavTree('dd/da3/internals_8h.html','../../',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="../../d8/d5c/functions_8h_source.html">MathLabs/functions.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../dc/d64/VersionedId_8h_source.html">CoreLabs/VersionedId.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../da/d66/string_8h_source.html">CoreLabs/string.h</a>&gt;</code><br />
 <code>#include &lt;cfloat&gt;</code><br />
-<code>#include &lt;optional&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for internals.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d0/d95/internals_8h__incl.png" border="0" usemap="#aTestLabs_2internals_8h" loading="lazy" alt=""/></div>
 <map name="aTestLabs_2internals_8h" id="aTestLabs_2internals_8h">
-<area shape="rect" title=" " alt="" coords="282,5,432,33"/>
-<area shape="rect" href="../../d8/d5c/functions_8h.html" title=" " alt="" coords="336,81,496,109"/>
-<area shape="poly" title=" " alt="" coords="368,31,399,69,393,68,367,36"/>
-<area shape="rect" title=" " alt="" coords="163,232,237,260"/>
-<area shape="poly" title=" " alt="" coords="352,32,326,82,304,136,293,159,275,186,255,207,233,225,231,221,252,203,271,183,289,156,299,134,321,80,348,35"/>
-<area shape="rect" href="../../da/d66/string_8h.html" title=" " alt="" coords="127,81,262,109"/>
-<area shape="poly" title=" " alt="" coords="326,35,238,77,236,72,330,32"/>
-<area shape="rect" title=" " alt="" coords="520,81,578,109"/>
-<area shape="poly" title=" " alt="" coords="392,31,509,77,504,78,391,36"/>
-<area shape="rect" href="../../de/d99/root_8h.html" title=" " alt="" coords="336,157,459,184"/>
-<area shape="poly" title=" " alt="" coords="414,107,406,143,402,140,411,111"/>
-<area shape="rect" title=" " alt="" coords="586,157,648,184"/>
-<area shape="poly" title=" " alt="" coords="452,107,574,152,569,153,451,112"/>
-<area shape="rect" title=" " alt="" coords="483,157,562,184"/>
-<area shape="poly" title=" " alt="" coords="436,107,494,148,489,148,434,112"/>
-<area shape="rect" title=" " alt="" coords="554,232,654,260"/>
-<area shape="poly" title=" " alt="" coords="435,182,555,227,550,227,434,188"/>
-<area shape="rect" title=" " alt="" coords="678,232,746,260"/>
-<area shape="poly" title=" " alt="" coords="460,182,665,231,660,232,459,188"/>
-<area shape="rect" title=" " alt="" coords="262,232,341,260"/>
-<area shape="poly" title=" " alt="" coords="383,184,331,225,329,220,377,186"/>
-<area shape="rect" title=" " alt="" coords="364,232,430,260"/>
-<area shape="poly" title=" " alt="" coords="399,183,399,218,395,215,395,187"/>
-<area shape="rect" title=" " alt="" coords="454,232,530,260"/>
-<area shape="poly" title=" " alt="" coords="415,182,466,223,460,222,413,187"/>
-<area shape="poly" title=" " alt="" coords="365,184,250,229,248,224,359,185"/>
-<area shape="poly" title=" " alt="" coords="231,107,349,150,344,152,230,112"/>
-<area shape="rect" title=" " alt="" coords="5,157,64,184"/>
-<area shape="poly" title=" " alt="" coords="165,112,78,152,75,148,167,107"/>
-<area shape="rect" title=" " alt="" coords="88,157,184,184"/>
-<area shape="poly" title=" " alt="" coords="186,107,158,146,154,143,182,111"/>
-<area shape="rect" title=" " alt="" coords="208,157,261,184"/>
-<area shape="poly" title=" " alt="" coords="203,107,223,143,217,143,201,112"/>
+<area shape="rect" title=" " alt="" coords="386,5,536,33"/>
+<area shape="rect" href="../../d8/d5c/functions_8h.html" title=" " alt="" coords="102,81,262,109"/>
+<area shape="poly" title=" " alt="" coords="409,35,247,79,245,74,413,32"/>
+<area shape="rect" href="../../dc/d64/VersionedId_8h.html" title=" " alt="" coords="286,81,460,109"/>
+<area shape="poly" title=" " alt="" coords="447,32,401,73,398,69,443,35"/>
+<area shape="rect" href="../../da/d66/string_8h.html" title=" " alt="" coords="483,81,617,109"/>
+<area shape="poly" title=" " alt="" coords="477,31,525,71,520,71,476,36"/>
+<area shape="rect" title=" " alt="" coords="642,81,699,109"/>
+<area shape="poly" title=" " alt="" coords="498,31,630,78,624,79,498,36"/>
+<area shape="rect" href="../../de/d99/root_8h.html" title=" " alt="" coords="295,157,418,184"/>
+<area shape="poly" title=" " alt="" coords="214,107,315,150,309,151,213,112"/>
+<area shape="rect" title=" " alt="" coords="74,157,136,184"/>
+<area shape="poly" title=" " alt="" coords="170,107,131,148,128,144,166,111"/>
+<area shape="rect" title=" " alt="" coords="160,157,239,184"/>
+<area shape="poly" title=" " alt="" coords="186,107,195,142,190,141,184,112"/>
+<area shape="rect" title=" " alt="" coords="5,232,106,260"/>
+<area shape="poly" title=" " alt="" coords="303,188,122,232,120,226,302,182"/>
+<area shape="rect" title=" " alt="" coords="129,232,198,260"/>
+<area shape="poly" title=" " alt="" coords="325,185,213,229,211,224,320,185"/>
+<area shape="rect" title=" " alt="" coords="221,232,300,260"/>
+<area shape="poly" title=" " alt="" coords="342,184,291,225,289,220,337,186"/>
+<area shape="rect" title=" " alt="" coords="324,232,390,260"/>
+<area shape="poly" title=" " alt="" coords="359,183,359,218,355,215,355,187"/>
+<area shape="rect" title=" " alt="" coords="414,232,479,260"/>
+<area shape="poly" title=" " alt="" coords="374,182,421,223,416,222,372,187"/>
+<area shape="rect" title=" " alt="" coords="503,232,579,260"/>
+<area shape="poly" title=" " alt="" coords="390,182,497,226,491,226,389,188"/>
+<area shape="rect" title=" " alt="" coords="604,232,678,260"/>
+<area shape="poly" title=" " alt="" coords="408,182,591,231,586,232,407,188"/>
+<area shape="poly" title=" " alt="" coords="372,107,365,143,361,140,368,111"/>
+<area shape="poly" title=" " alt="" coords="518,108,406,153,404,148,513,110"/>
+<area shape="rect" title=" " alt="" coords="442,157,501,184"/>
+<area shape="poly" title=" " alt="" coords="538,108,498,148,495,144,534,110"/>
+<area shape="rect" title=" " alt="" coords="525,157,621,184"/>
+<area shape="poly" title=" " alt="" coords="556,107,567,143,562,141,553,111"/>
+<area shape="rect" title=" " alt="" coords="645,157,698,184"/>
+<area shape="poly" title=" " alt="" coords="572,107,640,149,634,148,571,112"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -207,6 +211,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a0a8db4812cb5ded6c10dd651ae2386da" id="r_a0a8db4812cb5ded6c10dd651ae2386da"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d23/namespacetl7_1_1internals.html#a0a8db4812cb5ded6c10dd651ae2386da">tl7::internals::to_string</a> (const char8_t *val)</td></tr>
 <tr class="memitem:a5dba69e18860395d80c8b155f72aea89" id="r_a5dba69e18860395d80c8b155f72aea89"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d23/namespacetl7_1_1internals.html#a5dba69e18860395d80c8b155f72aea89">tl7::internals::to_string</a> (const char16_t *val)</td></tr>
 <tr class="memitem:a32165226ad6154e1f49ab759700e8b49" id="r_a32165226ad6154e1f49ab759700e8b49"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d23/namespacetl7_1_1internals.html#a32165226ad6154e1f49ab759700e8b49">tl7::internals::to_string</a> (const char32_t *val)</td></tr>
+<tr class="memitem:a2781d0440b03b29b8d1d506076578bb5" id="r_a2781d0440b03b29b8d1d506076578bb5"><td class="memTemplParams" colspan="2">template&lt;std::unsigned_integral T, unsigned VersionSizeBits, typename TagT&gt; </td></tr>
+<tr class="memitem:a2781d0440b03b29b8d1d506076578bb5 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d23/namespacetl7_1_1internals.html#a2781d0440b03b29b8d1d506076578bb5">tl7::internals::to_string</a> (const <a class="el" href="../../dc/d7b/classcl7_1_1VersionedId.html">cl7::VersionedId</a>&lt; T, VersionSizeBits, TagT &gt; &amp;id)</td></tr>
 <tr class="memitem:a13ceb746d9c89b93a8eae6d7756c8740" id="r_a13ceb746d9c89b93a8eae6d7756c8740"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:a13ceb746d9c89b93a8eae6d7756c8740 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/d2e/namespacecl7.html#a885052a8c1c40d7760eeca56ae2a9b8b">cl7::u8string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d23/namespacetl7_1_1internals.html#a13ceb746d9c89b93a8eae6d7756c8740">tl7::internals::to_string</a> (const std::optional&lt; T &gt; &amp;val)</td></tr>
 </table>
@@ -230,7 +236,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">int</span> foo = <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#afb2d5db27cea7e1dc47dfddd55a4dab1">tl7::internals::consume</a>(&amp;foo, reg);</div>
-<div class="ttc" id="anamespacetl7_1_1internals_html_afb2d5db27cea7e1dc47dfddd55a4dab1"><div class="ttname"><a href="../../d2/d23/namespacetl7_1_1internals.html#afb2d5db27cea7e1dc47dfddd55a4dab1">tl7::internals::consume</a></div><div class="ttdeci">static constexpr int consume(const int *foo, int reg) noexcept</div><div class="ttdef"><b>Definition</b> internals.h:101</div></div>
+<div class="ttc" id="anamespacetl7_1_1internals_html_afb2d5db27cea7e1dc47dfddd55a4dab1"><div class="ttname"><a href="../../d2/d23/namespacetl7_1_1internals.html#afb2d5db27cea7e1dc47dfddd55a4dab1">tl7::internals::consume</a></div><div class="ttdeci">static constexpr int consume(const int *foo, int reg) noexcept</div><div class="ttdef"><b>Definition</b> internals.h:108</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -423,8 +429,8 @@ Functions</h2></td></tr>
 <b>Value:</b><div class="fragment"><div class="line">    <a class="code hl_define" href="#a4077611dac4d27d21c5d117fbcb5bc00">TL7_INTERNAL_CONSUME_REGISTRATION</a>(<a class="code hl_define" href="../../de/d99/root_8h.html#a458aa886688ee82825409e855d418840">PPCAT</a>(_tl7_foo_, __COUNTER__), <a class="code hl_function" href="../../db/d53/classtl7_1_1TestSuite.html#ac306ec16e5bdc944a682334562347001">tl7::TestSuite::instance</a>().register_test_case(func, name, __FILE__, __LINE__, <a class="code hl_define" href="../../de/d99/root_8h.html#a9301916f6c8ae438b0cf7c6769b34128">STRINGIZE</a>(func)))</div>
 <div class="ttc" id="aclasstl7_1_1TestSuite_html_ac306ec16e5bdc944a682334562347001"><div class="ttname"><a href="../../db/d53/classtl7_1_1TestSuite.html#ac306ec16e5bdc944a682334562347001">tl7::TestSuite::instance</a></div><div class="ttdeci">static TestSuite &amp; instance()</div><div class="ttdef"><b>Definition</b> TestSuite.h:57</div></div>
 <div class="ttc" id="ainternals_8h_html_a4077611dac4d27d21c5d117fbcb5bc00"><div class="ttname"><a href="#a4077611dac4d27d21c5d117fbcb5bc00">TL7_INTERNAL_CONSUME_REGISTRATION</a></div><div class="ttdeci">#define TL7_INTERNAL_CONSUME_REGISTRATION(foo, reg)</div><div class="ttdef"><b>Definition</b> internals.h:28</div></div>
-<div class="ttc" id="aroot_8h_html_a458aa886688ee82825409e855d418840"><div class="ttname"><a href="../../de/d99/root_8h.html#a458aa886688ee82825409e855d418840">PPCAT</a></div><div class="ttdeci">#define PPCAT(A, B)</div><div class="ttdef"><b>Definition</b> root.h:148</div></div>
-<div class="ttc" id="aroot_8h_html_a9301916f6c8ae438b0cf7c6769b34128"><div class="ttname"><a href="../../de/d99/root_8h.html#a9301916f6c8ae438b0cf7c6769b34128">STRINGIZE</a></div><div class="ttdeci">#define STRINGIZE(A)</div><div class="ttdef"><b>Definition</b> root.h:159</div></div>
+<div class="ttc" id="aroot_8h_html_a458aa886688ee82825409e855d418840"><div class="ttname"><a href="../../de/d99/root_8h.html#a458aa886688ee82825409e855d418840">PPCAT</a></div><div class="ttdeci">#define PPCAT(A, B)</div><div class="ttdef"><b>Definition</b> root.h:149</div></div>
+<div class="ttc" id="aroot_8h_html_a9301916f6c8ae438b0cf7c6769b34128"><div class="ttname"><a href="../../de/d99/root_8h.html#a9301916f6c8ae438b0cf7c6769b34128">STRINGIZE</a></div><div class="ttdeci">#define STRINGIZE(A)</div><div class="ttdef"><b>Definition</b> root.h:160</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -470,8 +476,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keywordflow">do</span> { \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval = (expression); \</div>
-<div class="line">        ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expression <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(!!(eval)) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, __FUNCTION__, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(eval))); \</div>
+<div class="line">        <span class="keyword">const</span> <span class="keywordtype">char</span>* <span class="keyword">const</span> tl7_function = __FUNCTION__; \</div>
+<div class="line">        [&amp;](<span class="keyword">auto</span>&amp;&amp; eval) { \</div>
+<div class="line">            ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expression <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(!!(eval)) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, tl7_function, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(eval))); \</div>
+<div class="line">        }((expression)); \</div>
 <div class="line">    } <span class="keywordflow">while</span>(<span class="keyword">false</span>)</div>
 <div class="ttc" id="aclasstl7_1_1ResultBuilder_html"><div class="ttname"><a href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a></div><div class="ttdef"><b>Definition</b> ResultBuilder.h:14</div></div>
 <div class="ttc" id="astructtl7_1_1Result_html_a0c6589ca4ec7ed08a712fe8a583aa56e"><div class="ttname"><a href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a></div><div class="ttdeci">static Outcome make_outcome(bool success)</div><div class="ttdef"><b>Definition</b> Result.h:79</div></div>
@@ -512,9 +520,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keywordflow">do</span> { \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval1 = (expr1); \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval2 = (expr2); \</div>
-<div class="line">        ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, __FUNCTION__, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(eval1 op eval2))); \</div>
+<div class="line">        <span class="keyword">const</span> <span class="keywordtype">char</span>* <span class="keyword">const</span> tl7_function = __FUNCTION__; \</div>
+<div class="line">        [&amp;](<span class="keyword">auto</span>&amp;&amp; eval1, <span class="keyword">auto</span>&amp;&amp; eval2) { \</div>
+<div class="line">            ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, tl7_function, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(eval1 op eval2))); \</div>
+<div class="line">        }((expr1), (expr2)); \</div>
 <div class="line">    } <span class="keywordflow">while</span>(<span class="keyword">false</span>)</div>
 </div><!-- fragment -->
 </div>
@@ -553,9 +562,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keywordflow">do</span> { \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval1 = (expr1); \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval2 = (expr2); \</div>
-<div class="line">        ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, __FUNCTION__, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(std::abs(eval1 - eval2) &lt; 2.0 * DBL_EPSILON))); \</div>
+<div class="line">        <span class="keyword">const</span> <span class="keywordtype">char</span>* <span class="keyword">const</span> tl7_function = __FUNCTION__; \</div>
+<div class="line">        [&amp;](<span class="keyword">auto</span>&amp;&amp; eval1, <span class="keyword">auto</span>&amp;&amp; eval2) { \</div>
+<div class="line">            ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, tl7_function, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(std::abs(eval1 - eval2) &lt; 2.0 * DBL_EPSILON))); \</div>
+<div class="line">        }((expr1), (expr2)); \</div>
 <div class="line">    } <span class="keywordflow">while</span>(<span class="keyword">false</span>)</div>
 </div><!-- fragment -->
 </div>
@@ -594,9 +604,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keywordflow">do</span> { \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval1 = (expr1); \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval2 = (expr2); \</div>
-<div class="line">        ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, __FUNCTION__, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(std::abs(eval1 - eval2) &lt; 2.0f * FLT_EPSILON))); \</div>
+<div class="line">        <span class="keyword">const</span> <span class="keywordtype">char</span>* <span class="keyword">const</span> tl7_function = __FUNCTION__; \</div>
+<div class="line">        [&amp;](<span class="keyword">auto</span>&amp;&amp; eval1, <span class="keyword">auto</span>&amp;&amp; eval2) { \</div>
+<div class="line">            ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, tl7_function, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(std::abs(eval1 - eval2) &lt; 2.0f * FLT_EPSILON))); \</div>
+<div class="line">        }((expr1), (expr2)); \</div>
 <div class="line">    } <span class="keywordflow">while</span>(<span class="keyword">false</span>)</div>
 </div><!-- fragment -->
 </div>
@@ -640,9 +651,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keywordflow">do</span> { \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval1 = (expr1); \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval2 = (expr2); \</div>
-<div class="line">        ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, __FUNCTION__, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(<a class="code hl_function" href="../../d3/d53/namespaceml7.html#adfa5471d024114973a4763819874b5bc">ml7::round</a>(eval1, num_decimals) op <a class="code hl_function" href="../../d3/d53/namespaceml7.html#adfa5471d024114973a4763819874b5bc">ml7::round</a>(eval2, num_decimals)))); \</div>
+<div class="line">        <span class="keyword">const</span> <span class="keywordtype">char</span>* <span class="keyword">const</span> tl7_function = __FUNCTION__; \</div>
+<div class="line">        [&amp;](<span class="keyword">auto</span>&amp;&amp; eval1, <span class="keyword">auto</span>&amp;&amp; eval2) { \</div>
+<div class="line">            ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, tl7_function, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(<a class="code hl_function" href="../../d3/d53/namespaceml7.html#adfa5471d024114973a4763819874b5bc">ml7::round</a>(eval1, num_decimals) op <a class="code hl_function" href="../../d3/d53/namespaceml7.html#adfa5471d024114973a4763819874b5bc">ml7::round</a>(eval2, num_decimals)))); \</div>
+<div class="line">        }((expr1), (expr2)); \</div>
 <div class="line">    } <span class="keywordflow">while</span>(<span class="keyword">false</span>)</div>
 <div class="ttc" id="anamespaceml7_html_adfa5471d024114973a4763819874b5bc"><div class="ttname"><a href="../../d3/d53/namespaceml7.html#adfa5471d024114973a4763819874b5bc">ml7::round</a></div><div class="ttdeci">T round(T x, unsigned num_decimals)</div><div class="ttdef"><b>Definition</b> functions.h:364</div></div>
 </div><!-- fragment -->
@@ -682,9 +694,10 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keywordflow">do</span> { \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval1 = (expr1); \</div>
-<div class="line">        <span class="keyword">auto</span>&amp;&amp; eval2 = (expr2); \</div>
-<div class="line">        ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, __FUNCTION__, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(<a class="code hl_function" href="../../d1/d2e/namespacecl7.html#a77903d2176b1a6ef2b24bca912ccf1b5">cl7::to_string</a>(eval1) op <a class="code hl_function" href="../../d1/d2e/namespacecl7.html#a77903d2176b1a6ef2b24bca912ccf1b5">cl7::to_string</a>(eval2)))); \</div>
+<div class="line">        <span class="keyword">const</span> <span class="keywordtype">char</span>* <span class="keyword">const</span> tl7_function = __FUNCTION__; \</div>
+<div class="line">        [&amp;](<span class="keyword">auto</span>&amp;&amp; eval1, <span class="keyword">auto</span>&amp;&amp; eval2) { \</div>
+<div class="line">            ctx.try_post_result(<a class="code hl_class" href="../../db/d89/classtl7_1_1ResultBuilder.html">tl7::ResultBuilder</a>().make_result(ctx, (u8##macro_base <span class="stringliteral">&quot;( &quot;</span> #expr1 <span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span> #expr2 <span class="stringliteral">&quot; )&quot;</span>), (u8##macro_base <span class="stringliteral">&quot;( &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval1) + (u8<span class="stringliteral">&quot; &quot;</span> #op <span class="stringliteral">&quot; &quot;</span>) + <a class="code hl_function" href="../../d2/d23/namespacetl7_1_1internals.html#ac0044d195479eda0dce5ff1921ea0f38">tl7::internals::to_string</a>(eval2) + u8<span class="stringliteral">&quot; )&quot;</span>, __FILE__, __LINE__, tl7_function, <a class="code hl_function" href="../../da/d3a/structtl7_1_1Result.html#a0c6589ca4ec7ed08a712fe8a583aa56e">tl7::Result::make_outcome</a>(<a class="code hl_function" href="../../d1/d2e/namespacecl7.html#a77903d2176b1a6ef2b24bca912ccf1b5">cl7::to_string</a>(eval1) op <a class="code hl_function" href="../../d1/d2e/namespacecl7.html#a77903d2176b1a6ef2b24bca912ccf1b5">cl7::to_string</a>(eval2)))); \</div>
+<div class="line">        }((expr1), (expr2)); \</div>
 <div class="line">    } <span class="keywordflow">while</span>(<span class="keyword">false</span>)</div>
 <div class="ttc" id="anamespacecl7_html_a77903d2176b1a6ef2b24bca912ccf1b5"><div class="ttname"><a href="../../d1/d2e/namespacecl7.html#a77903d2176b1a6ef2b24bca912ccf1b5">cl7::to_string</a></div><div class="ttdeci">u8string to_string(bool val)</div><div class="ttdef"><b>Definition</b> string.cpp:69</div></div>
 </div><!-- fragment -->

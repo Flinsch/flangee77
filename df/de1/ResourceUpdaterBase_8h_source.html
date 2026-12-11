@@ -155,7 +155,7 @@ $(function(){initNavTree('df/de1/ResourceUpdaterBase_8h_source.html','../../',''
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        , <a class="code hl_variable" href="../../d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#ab0c321ba0ea57fe980385e4fe00be085">_desc</a>(desc)</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        , <a class="code hl_variable" href="../../d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#a467dd8df8891e27b2aa468dd5d2d0a38">_dirty_state</a>(dirty_state ? dirty_state : &amp;<a class="code hl_variable" href="../../d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#a73b6f4b46cdf0bc8b99a8f1a2a5cce1b">_dummy_state</a>)</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    {</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        assert(!resource || std::memcmp(&amp;resource-&gt;get_desc(), &amp;desc, <span class="keyword">sizeof</span>(TResourceDesc)) == 0);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        assert(!resource || resource-&gt;get_desc() == desc);</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    }</div>
 </div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>

@@ -290,7 +290,7 @@ var searchData=
   ['get_5fwrite_5fposition_287',['get_write_position',['../d2/d67/classcl7_1_1io_1_1File.html#aff870bce7338c95c4bab82373baea115',1,'cl7::io::File::get_write_position()'],['../df/db8/classcl7_1_1io_1_1IWritable.html#a9a580071970f0a986700354f5f00338f',1,'cl7::io::IWritable::get_write_position()'],['../d9/d32/classcl7_1_1io_1_1WritableMemory.html#ad7b299ecbdfb333e71d0b091c93efffc',1,'cl7::io::WritableMemory::get_write_position()']]],
   ['get_5fx_288',['get_x',['../d3/dee/classxl7_1_1input_1_1Mouse.html#aeede88c318005ce606c8b878521f5117',1,'xl7::input::Mouse']]],
   ['get_5fy_289',['get_y',['../d3/dee/classxl7_1_1input_1_1Mouse.html#afa030943857bab778d95a2d68694c8eb',1,'xl7::input::Mouse']]],
-  ['getline_290',['getline',['../d9/d44/classcl7_1_1u8isstream.html#a6ad627d6efa7b85df35221081b47f1a2',1,'cl7::u8isstream::getline()'],['../d8/dcc/namespacestd.html#a9a1e9f11987c7329826476c661b0e4c9',1,'std::getline()']]],
+  ['getline_290',['getline',['../d9/d44/classcl7_1_1u8isstream.html#a6ad627d6efa7b85df35221081b47f1a2',1,'cl7::u8isstream::getline()'],['../d1/d2e/namespacecl7.html#ab5c5660e14a65016f1095c1216e34f12',1,'cl7::getline()']]],
   ['glyph_291',['Glyph',['../d2/d26/structfl7_1_1fonts_1_1Glyph.html',1,'fl7::fonts']]],
   ['glyph_2ecpp_292',['Glyph.cpp',['../dc/dcb/Glyph_8cpp.html',1,'']]],
   ['glyph_2eh_293',['Glyph.h',['../d4/daa/Glyph_8h.html',1,'']]],

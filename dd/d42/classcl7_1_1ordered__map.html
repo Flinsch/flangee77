@@ -188,8 +188,8 @@ requires (sizeof...(Args) == 1 || sizeof...(Args) == 2)</td></tr>
 <tr class="memitem:a6d32c2d9745b86882fb7f8d9df4c6b78" id="r_a6d32c2d9745b86882fb7f8d9df4c6b78"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d32c2d9745b86882fb7f8d9df4c6b78">at</a> (const KeyView &amp;key) const</td></tr>
 <tr class="memitem:a966656e6ed149844b42b487cac93f2db" id="r_a966656e6ed149844b42b487cac93f2db"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a966656e6ed149844b42b487cac93f2db">operator[]</a> (const Key &amp;key)</td></tr>
 <tr class="memitem:abe0f40771d9787444919e7f7f7767c77" id="r_abe0f40771d9787444919e7f7f7767c77"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe0f40771d9787444919e7f7f7767c77">operator[]</a> (Key &amp;&amp;key)</td></tr>
-<tr class="memitem:a9fc5a83905e5f69bc53190c2f51aa03c" id="r_a9fc5a83905e5f69bc53190c2f51aa03c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fc5a83905e5f69bc53190c2f51aa03c">operator==</a> (const <a class="el" href="#af32d2baa67e2634ec09dec23a1bee864">ordered_map</a> &amp;other) const noexcept</td></tr>
-<tr class="memitem:a45e8b2c25ff8a133161917de15da0926" id="r_a45e8b2c25ff8a133161917de15da0926"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a45e8b2c25ff8a133161917de15da0926">operator!=</a> (const <a class="el" href="#af32d2baa67e2634ec09dec23a1bee864">ordered_map</a> &amp;other) const noexcept</td></tr>
+<tr class="memitem:a050ef2c0fc57fc27de0f58ce2396cad1" id="r_a050ef2c0fc57fc27de0f58ce2396cad1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a050ef2c0fc57fc27de0f58ce2396cad1">operator==</a> (const <a class="el" href="#af32d2baa67e2634ec09dec23a1bee864">ordered_map</a> &amp;other) const</td></tr>
+<tr class="memitem:a3fb12522c1e22ac607f5b21b953c5dda" id="r_a3fb12522c1e22ac607f5b21b953c5dda"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fb12522c1e22ac607f5b21b953c5dda">operator!=</a> (const <a class="el" href="#af32d2baa67e2634ec09dec23a1bee864">ordered_map</a> &amp;other) const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
 Private Types</h2></td></tr>
@@ -546,7 +546,7 @@ template&lt;typename Key, typename T, typename KeyView = Key, typename Compare =
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1823,8 +1823,8 @@ template&lt;typename Key, typename T, typename KeyView = Key, typename Compare =
 
 </div>
 </div>
-<a id="a45e8b2c25ff8a133161917de15da0926" name="a45e8b2c25ff8a133161917de15da0926"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a45e8b2c25ff8a133161917de15da0926">&#9670;&#160;</a></span>operator!=()</h2>
+<a id="a3fb12522c1e22ac607f5b21b953c5dda" name="a3fb12522c1e22ac607f5b21b953c5dda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fb12522c1e22ac607f5b21b953c5dda">&#9670;&#160;</a></span>operator!=()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1843,7 +1843,7 @@ template&lt;typename Key, typename T, typename KeyView = Key, typename Compare =
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1931,8 +1931,8 @@ template&lt;typename Key, typename T, typename KeyView = Key, typename Compare =
 
 </div>
 </div>
-<a id="a9fc5a83905e5f69bc53190c2f51aa03c" name="a9fc5a83905e5f69bc53190c2f51aa03c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9fc5a83905e5f69bc53190c2f51aa03c">&#9670;&#160;</a></span>operator==()</h2>
+<a id="a050ef2c0fc57fc27de0f58ce2396cad1" name="a050ef2c0fc57fc27de0f58ce2396cad1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a050ef2c0fc57fc27de0f58ce2396cad1">&#9670;&#160;</a></span>operator==()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1951,7 +1951,7 @@ template&lt;typename Key, typename T, typename KeyView = Key, typename Compare =
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">

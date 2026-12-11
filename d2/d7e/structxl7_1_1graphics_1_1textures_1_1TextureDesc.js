@@ -1,5 +1,6 @@
 var structxl7_1_1graphics_1_1textures_1_1TextureDesc =
 [
+    [ "operator==", "d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#ab6ce42029f43557025cc7538689ef552", null ],
     [ "extent", "d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#a40a5838c00378043aa3995de27164164", null ],
     [ "layer_count", "d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#a05b1dd0f191119ed305db707a4825f97", null ],
     [ "mip_levels", "d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#ae30c039d7396e4d4931ec90c3dbe23b0", null ],

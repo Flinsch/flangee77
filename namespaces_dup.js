@@ -6,7 +6,6 @@ var namespaces_dup =
     [ "fl7", "d5/d46/namespacefl7.html", "d5/d46/namespacefl7" ],
     [ "ml7", "d3/d53/namespaceml7.html", "d3/d53/namespaceml7" ],
     [ "pl7", "dd/d1e/namespacepl7.html", "dd/d1e/namespacepl7" ],
-    [ "std", "d8/dcc/namespacestd.html", "d8/dcc/namespacestd" ],
     [ "tl7", "d1/dce/namespacetl7.html", "d1/dce/namespacetl7" ],
     [ "xl7", "dc/d6e/namespacexl7.html", "dc/d6e/namespacexl7" ]
 ];

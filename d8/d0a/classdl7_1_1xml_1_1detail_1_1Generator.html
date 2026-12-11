@@ -155,7 +155,7 @@ Public Member Functions</h2></td></tr>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:ad337ed245bf168aef63be3f34e8aaaee" id="r_ad337ed245bf168aef63be3f34e8aaaee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad337ed245bf168aef63be3f34e8aaaee">_write_element</a> (<a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;oss, const <a class="el" href="../../de/dc8/classdl7_1_1xml_1_1Element.html">Element</a> &amp;element, unsigned indent_level) const</td></tr>
 <tr class="memitem:abc7e0f268825478a1f9595633ae20675" id="r_abc7e0f268825478a1f9595633ae20675"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc7e0f268825478a1f9595633ae20675">_write_element_content</a> (<a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;oss, const <a class="el" href="../../de/dc8/classdl7_1_1xml_1_1Element.html">Element</a> &amp;element, unsigned indent_level) const</td></tr>
-<tr class="memitem:a9995af9600762fb26e1e010e284f8e06" id="r_a9995af9600762fb26e1e010e284f8e06"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9995af9600762fb26e1e010e284f8e06">_write_text</a> (<a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;oss, const <a class="el" href="../../df/dd2/classdl7_1_1xml_1_1Text.html">Text</a> &amp;text, unsigned indent_level) const</td></tr>
+<tr class="memitem:a108b984d75470c7deb82231bf6b970d6" id="r_a108b984d75470c7deb82231bf6b970d6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a108b984d75470c7deb82231bf6b970d6">_write_text</a> (<a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;oss, <a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a> content, unsigned indent_level) const</td></tr>
 <tr class="memitem:a6af0c94b266d62e30c6d38560d8efe08" id="r_a6af0c94b266d62e30c6d38560d8efe08"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6af0c94b266d62e30c6d38560d8efe08">_write_attribute_value</a> (<a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;oss, <a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a> value) const</td></tr>
 <tr class="memitem:ab3645258356ebdfdd598de8a48679a9e" id="r_ab3645258356ebdfdd598de8a48679a9e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3645258356ebdfdd598de8a48679a9e">_try_write_indentation</a> (<a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;oss, unsigned indent_level) const</td></tr>
 <tr class="memitem:a6ee2983e6d19ae64b94f07d0d9c9e4ff" id="r_a6ee2983e6d19ae64b94f07d0d9c9e4ff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ee2983e6d19ae64b94f07d0d9c9e4ff">_try_write_newline</a> (<a class="el" href="../../d3/d63/classcl7_1_1u8osstream.html">cl7::u8osstream</a> &amp;oss) const</td></tr>
@@ -380,8 +380,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a9995af9600762fb26e1e010e284f8e06" name="a9995af9600762fb26e1e010e284f8e06"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9995af9600762fb26e1e010e284f8e06">&#9670;&#160;</a></span>_write_text()</h2>
+<a id="a108b984d75470c7deb82231bf6b970d6" name="a108b984d75470c7deb82231bf6b970d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a108b984d75470c7deb82231bf6b970d6">&#9670;&#160;</a></span>_write_text()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -397,7 +397,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="../../df/dd2/classdl7_1_1xml_1_1Text.html">Text</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+          <td class="paramtype"><a class="el" href="../../d1/d2e/namespacecl7.html#ab692485dcff0d37818bb647e9721bd04">cl7::u8string_view</a></td>          <td class="paramname"><span class="paramname"><em>content</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

@@ -1,4 +1,4 @@
 var sstream_8cpp =
 [
-    [ "std::getline", "d8/dcc/namespacestd.html#a9a1e9f11987c7329826476c661b0e4c9", null ]
+    [ "cl7::getline", "d1/d2e/namespacecl7.html#ab5c5660e14a65016f1095c1216e34f12", null ]
 ];

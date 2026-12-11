@@ -1,6 +1,5 @@
 var hierarchy =
 [
-    [ "fl7::gui::faces::TextField::_Layout", "dd/dab/structfl7_1_1gui_1_1faces_1_1TextField_1_1__Layout.html", null ],
     [ "cl7::logging::AbstractLogHandler", "d3/d2e/classcl7_1_1logging_1_1AbstractLogHandler.html", [
       [ "cl7::logging::CoutLogHandler", "d9/d31/classcl7_1_1logging_1_1CoutLogHandler.html", null ],
       [ "cl7::logging::FileLogHandler", "d3/d69/classcl7_1_1logging_1_1FileLogHandler.html", null ],
@@ -550,6 +549,7 @@ var hierarchy =
     [ "dl7::json::JsonWriter", "df/d83/classdl7_1_1json_1_1JsonWriter.html", null ],
     [ "xl7::input::Keyboard", "d9/dfa/classxl7_1_1input_1_1Keyboard.html", null ],
     [ "xl7::input::KeyboardMouseSystem::KeyboardEntry", "d4/dc4/structxl7_1_1input_1_1KeyboardMouseSystem_1_1KeyboardEntry.html", null ],
+    [ "fl7::gui::faces::TextField::LaidOutText", "d5/deb/structfl7_1_1gui_1_1faces_1_1TextField_1_1LaidOutText.html", null ],
     [ "fl7::gui::layout::Layout", "d5/d1e/classfl7_1_1gui_1_1layout_1_1Layout.html", [
       [ "fl7::gui::layout::BoxLayout", "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html", null ],
       [ "fl7::gui::layout::DefaultLayout", "df/dbb/classfl7_1_1gui_1_1layout_1_1DefaultLayout.html", null ],

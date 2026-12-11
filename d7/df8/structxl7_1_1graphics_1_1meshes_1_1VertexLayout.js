@@ -22,5 +22,6 @@ var structxl7_1_1graphics_1_1meshes_1_1VertexLayout =
       [ "PSIZE", "d7/df8/structxl7_1_1graphics_1_1meshes_1_1VertexLayout.html#a8ba8f7d466c9fa95934c53f04900c01bae6bc2366a454188af30c429aec7ccfe3", null ]
     ] ],
     [ "calculate_size", "d7/df8/structxl7_1_1graphics_1_1meshes_1_1VertexLayout.html#ac1dc794f4a7a6efc0b71423c4d3f4b9e", null ],
+    [ "operator==", "d7/df8/structxl7_1_1graphics_1_1meshes_1_1VertexLayout.html#a79666e00d8157941cf7010f4a1d6b4a3", null ],
     [ "elements", "d7/df8/structxl7_1_1graphics_1_1meshes_1_1VertexLayout.html#a001a6f43c0902f343eca9c201c95ce68", null ]
 ];

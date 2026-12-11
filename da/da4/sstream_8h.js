@@ -10,5 +10,5 @@ var sstream_8h =
     [ "cl7::u32osstream", "d1/d2e/namespacecl7.html#a7d29c3fc16ca7ff9af89d0cf63a89f00", null ],
     [ "cl7::wisstream", "d1/d2e/namespacecl7.html#adc433a2f71cc3947b6bc1226b6bf4fdd", null ],
     [ "cl7::wosstream", "d1/d2e/namespacecl7.html#ab040616c475dce86e6177a19a75d669f", null ],
-    [ "std::getline", "d8/dcc/namespacestd.html#a9a1e9f11987c7329826476c661b0e4c9", null ]
+    [ "cl7::getline", "d1/d2e/namespacecl7.html#ab5c5660e14a65016f1095c1216e34f12", null ]
 ];
