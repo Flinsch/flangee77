@@ -54,8 +54,17 @@ public:
 
         ~ScopedBatch()
         {
-            if (_renderer)
+            if (!_renderer)
+                return;
+
+            try
+            {
                 _renderer->end();
+            }
+            catch (...)
+            {
+                assert(false); // A destructor must not throw. Call end() explicitly to track down problems.
+            }
         }
 
         void draw_rect(ml7::Vector2f position_min, ml7::Vector2f position_max, const Color& color)

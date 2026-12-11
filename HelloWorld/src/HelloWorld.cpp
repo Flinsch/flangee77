@@ -17,7 +17,7 @@ using namespace helloworld;
 #pragma warning(disable: 4074) // Disable "initializers put in compiler reserved initialization area".
 #pragma init_seg(compiler) // Global objects in this file get constructed very early on.
 struct CrtBreakAllocSetter {
-    CrtBreakAllocSetter() { // NOLINT(*-use-equals-default)
+    CrtBreakAllocSetter() noexcept { // NOLINT(*-use-equals-default)
         //_crtBreakAlloc = <request_number>;
     }
 } const g_crtBreakAllocSetter;

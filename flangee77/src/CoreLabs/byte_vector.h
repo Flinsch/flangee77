@@ -16,7 +16,7 @@ namespace cl7 {
 
 
     template <typename... T>
-    byte_vector make_bytes(T&&... args) noexcept
+    byte_vector make_bytes(T&&... args)
     {
         return {static_cast<std::byte>(std::forward<T>(args))...};
     }

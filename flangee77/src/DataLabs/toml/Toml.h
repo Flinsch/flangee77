@@ -28,12 +28,12 @@ public:
 
     Toml(const Toml& other) = default;
     Toml& operator=(const Toml& other) = default;
-    Toml(Toml&& other) noexcept = default;
-    Toml& operator=(Toml&& other) noexcept = default;
+    Toml(Toml&& other) noexcept(false) = default; // NOLINT(*-noexcept-move-*, bugprone-unsafe-to-allow-exceptions): The underlying ordered map has to rebuild its lookup table.
+    Toml& operator=(Toml&& other) noexcept(false) = default; // NOLINT(*-noexcept-move-*, bugprone-unsafe-to-allow-exceptions): The underlying ordered map has to rebuild its lookup table.
 
     ~Toml() noexcept = default;
 
-    void swap(Toml& other) noexcept;
+    void swap(Toml& other) noexcept(false); // NOLINT(*-noexcept-swap, bugprone-unsafe-to-allow-exceptions): The underlying ordered map has to rebuild its lookup table.
 
 
 

@@ -83,7 +83,7 @@ public:
         _rebuild_lookup_table();
     }
 
-    ordered_map(ordered_map&& other) noexcept(false) // NOLINT(*-noexcept-move-*)
+    ordered_map(ordered_map&& other) noexcept(false) // NOLINT(*-noexcept-move-*, bugprone-unsafe-to-allow-exceptions)
         : ordered_map(std::move(other), Allocator())
     {}
 
@@ -116,7 +116,7 @@ public:
         return *this;
     }
 
-    ordered_map& operator=(ordered_map&& other) noexcept(false) // NOLINT(*-noexcept-move-*)
+    ordered_map& operator=(ordered_map&& other) noexcept(false) // NOLINT(*-noexcept-move-*, bugprone-unsafe-to-allow-exceptions)
     {
         _vector = std::move(other._vector);
         _compare.comp = other._compare.comp;
@@ -134,7 +134,7 @@ public:
 
     ~ordered_map() noexcept = default;
 
-    void swap(ordered_map& other) noexcept(false) // NOLINT(*-noexcept-swap)
+    void swap(ordered_map& other) noexcept(false) // NOLINT(*-noexcept-swap, bugprone-unsafe-to-allow-exceptions)
     {
         _vector.swap(other._vector);
         std::swap(_compare.comp, other._compare.comp);
@@ -375,7 +375,7 @@ public:
 
 
 
-    bool operator==(const ordered_map& other) const noexcept
+    bool operator==(const ordered_map& other) const
     {
         if (size() != other.size())
             return false;
@@ -390,7 +390,7 @@ public:
         return true;
     }
 
-    bool operator!=(const ordered_map& other) const noexcept { return !(*this == other); }
+    bool operator!=(const ordered_map& other) const { return !(*this == other); }
 
 
 

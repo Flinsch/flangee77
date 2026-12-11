@@ -6,7 +6,7 @@ namespace dl7::toml {
 
 
 
-    void Toml::swap(Toml& other) noexcept
+    void Toml::swap(Toml& other) noexcept(false) // NOLINT(bugprone-unsafe-to-allow-exceptions): See declaration.
     {
         _root.swap(other._root);
     }

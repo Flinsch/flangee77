@@ -16,7 +16,7 @@ class GameControllerSystemImpl final
     {
         Registrar() { backend_registry().register_backend(DRIVER_NAME, DRIVER_ALIASES, factory_func, 1); }
         static GameControllerSystem* factory_func() { return new GameControllerSystemImpl(); }
-    } static inline const _registrar = {};
+    } static inline const _registrar = {}; // NOLINT(bugprone-throwing-static-initialization): Can only throw if the registry is full, which is a programming error (asserted beforehand).
 
 public:
     static constexpr cl7::u8string_view DRIVER_NAME = u8"XInput";
