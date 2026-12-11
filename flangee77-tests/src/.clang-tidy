@@ -7,6 +7,7 @@ Checks: >
   -cert-msc50-cpp,
   -modernize-avoid-c-style-cast,
   -modernize-use-integer-sign-comparison,
+  -performance-inefficient-string-concatenation,
   -*-loop-convert,
   -*-narrowing-conversions,
   -*-pro-type-cstyle-cast,

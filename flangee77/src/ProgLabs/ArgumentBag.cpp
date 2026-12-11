@@ -145,7 +145,7 @@ namespace pl7 {
 
         for (const auto& argument : _arguments)
         {
-            if (argument.starts_with(u8"-"))
+            if (argument.starts_with(u8'-'))
             {
                 _try_add_flag(last_name);
                 if (argument.starts_with(u8"--"))

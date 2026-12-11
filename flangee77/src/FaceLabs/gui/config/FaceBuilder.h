@@ -83,7 +83,7 @@ public:
         std::function<TFace*(Container&, const TConfig&)> construct = [](Container& parent, const TConfig&) -> TFace* { return &parent.add_child<TFace>(); },
         std::function<void(TFace&, const dl7::config::Value&, FaceBuilder&)> build_children = &_default_build_children<TFace>)
     {
-        _factories[cl7::u8string(type_name)] = [apply, construct, build_children](const dl7::config::Value& entry, Container& parent, FaceBuilder& builder) -> Face*
+        _factories[cl7::u8string(type_name)] = [apply = std::move(apply), construct = std::move(construct), build_children = std::move(build_children)](const dl7::config::Value& entry, Container& parent, FaceBuilder& builder) -> Face*
         {
             TConfig config;
             dl7::config::Binder binder;

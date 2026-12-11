@@ -69,6 +69,8 @@ FormatStyle: file
 CheckOptions:
   cppcoreguidelines-rvalue-reference-param-not-moved.AllowPartialMove: true
   cppcoreguidelines-special-member-functions.AllowSoleDefaultDtor: true
+  performance-move-const-arg.CheckTriviallyCopyableMove: false
+  performance-unnecessary-value-param.AllowedTypes: '[Ii]terator'
   readability-implicit-bool-conversion.AllowIntegerConditions: true
   readability-implicit-bool-conversion.AllowPointerConditions: true
   readability-trailing-comma.MultiLineCommaPolicy: Ignore

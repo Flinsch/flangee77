@@ -57,7 +57,7 @@ namespace {
         std::cout << title << " (" << image.get_width() << "x" << image.get_height() << ", min=" << static_cast<int>(min_v) << " max=" << static_cast<int>(max_v) << "):\n";
         for (const auto& line : lines)
             std::cout << line << '\n';
-        std::cout << std::endl;
+        std::cout << '\n';
     }
 
     void dump_median_ascii(const std::string& title, const xl7::graphics::images::Image& image)
@@ -92,7 +92,7 @@ namespace {
         std::cout << title << " (" << image.get_width() << "x" << image.get_height() << ", min=" << static_cast<int>(min_v) << " max=" << static_cast<int>(max_v) << "):\n";
         for (const auto& line : lines)
             std::cout << line << '\n';
-        std::cout << std::endl;
+        std::cout << '\n';
     }
 
     void dump_numeric(const std::string& title, const xl7::graphics::images::Image& image)
@@ -109,9 +109,9 @@ namespace {
                 const uint8_t* pixel = data + (static_cast<size_t>(y) * image.get_width() + x) * bytes_per_pixel;
                 std::cout << std::setw(4) << static_cast<int>(pixel[0]) << " ";
             }
-            std::cout << "\n";
+            std::cout << '\n';
         }
-        std::cout << std::endl;
+        std::cout << '\n';
     }
 
     void dump_simple_glyph(fl7::fonts::detail::ttf::TrueTypeFontLoader& loader, char ch, float font_size)

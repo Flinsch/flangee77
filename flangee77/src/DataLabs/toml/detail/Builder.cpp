@@ -461,7 +461,7 @@ namespace {
         // A newline immediately following the opening delimiter is trimmed.
         if (inner.starts_with(u8"\r\n"))
             inner = inner.substr(2);
-        else if (inner.starts_with(u8"\n"))
+        else if (inner.starts_with(u8'\n'))
             inner = inner.substr(1);
 
         // Multi-line literal strings (single-quoted) are taken verbatim.

@@ -110,7 +110,7 @@ namespace f77_tests::gui {
         }
 
         /** Feeds this frame's composed text input (e.g. what a focused text field should receive), leaving every key level as it was. */
-        void type_text(cl7::u32string text)
+        void type_text(const cl7::u32string& text)
         {
             InputFeeder::_apply_keyboard(keyboard, _key_levels, text, std::chrono::steady_clock::now());
         }

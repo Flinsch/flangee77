@@ -226,7 +226,7 @@ namespace xl7::graphics {
         if (!_init_impl(capabilities))
             return false;
 
-        _capabilities = capabilities;
+        _capabilities = std::move(capabilities);
 
         auto _check_adjust_max_cap = [](unsigned& cap_value, unsigned max_value, cl7::u8string_view cap_name) {
             if (cap_value > max_value)
