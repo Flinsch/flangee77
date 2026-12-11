@@ -149,8 +149,8 @@ private:
     // #############################################################################
 
     /**
-     * Keeps `_label`'s text in sync with `get_display_text()`, whenever the
-     * selection changes.
+     * Keeps `_label`'s text in sync with the currently selected item's text (or
+     * empty if none is selected), whenever the selection changes.
      */
     void _sync_label();
 

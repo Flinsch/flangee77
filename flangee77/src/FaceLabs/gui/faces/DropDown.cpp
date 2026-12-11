@@ -75,8 +75,7 @@ namespace fl7::gui::faces {
      */
     const cl7::u32string& DropDown::get_display_text() const
     {
-        static const cl7::u32string empty;
-        return (_selected_index >= 0 && _selected_index < static_cast<int>(_items.size())) ? _items[_selected_index] : empty;
+        return _label.get_display_text();
     }
 
 
@@ -181,12 +180,13 @@ namespace fl7::gui::faces {
     // #############################################################################
 
     /**
-     * Keeps `_label`'s text in sync with `get_display_text()`, whenever the
-     * selection changes.
+     * Keeps `_label`'s text in sync with the currently selected item's text (or
+     * empty if none is selected), whenever the selection changes.
      */
     void DropDown::_sync_label()
     {
-        _label.set_text(get_display_text());
+        const bool has_selection = _selected_index >= 0 && _selected_index < static_cast<int>(_items.size());
+        _label.set_text(has_selection ? _items[_selected_index] : cl7::u32string{});
     }
 
     /**
