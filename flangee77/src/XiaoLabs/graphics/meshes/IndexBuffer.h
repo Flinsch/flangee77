@@ -30,10 +30,12 @@ public:
      */
     cl7::u8string_view get_type_string() const override { return u8"index buffer"; }
 
+    // NOLINTBEGIN(bugprone-derived-method-shadowing-base-method): Deliberately refines the base class's getters with the more specific types.
     /**
      * Returns the descriptor of the index buffer.
      */
     const IndexBufferDesc& get_desc() const { return _desc; }
+    // NOLINTEND(bugprone-derived-method-shadowing-base-method)
 
 
 

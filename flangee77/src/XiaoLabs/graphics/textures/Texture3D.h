@@ -30,6 +30,7 @@ public:
      */
     cl7::u8string_view get_type_string() const override { return u8"3D texture"; }
 
+    // NOLINTBEGIN(bugprone-derived-method-shadowing-base-method): Deliberately refines the base class's getters with the more specific types.
     /**
      * Returns the descriptor of the 3D texture.
      */
@@ -39,6 +40,7 @@ public:
      * Returns the extent of the texture, in pixels.
      */
     const TextureExtent3D& get_extent() const { return _desc.extent; }
+    // NOLINTEND(bugprone-derived-method-shadowing-base-method)
 
 
 

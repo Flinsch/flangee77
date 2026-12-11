@@ -30,6 +30,7 @@ public:
      */
     cl7::u8string_view get_type_string() const override { return u8"cubemap"; }
 
+    // NOLINTBEGIN(bugprone-derived-method-shadowing-base-method): Deliberately refines the base class's getters with the more specific types.
     /**
      * Returns the descriptor of the cubemap.
      */
@@ -39,6 +40,7 @@ public:
      * Returns the extent of each face, in pixels.
      */
     const TextureExtent2D& get_extent() const { return _desc.extent; }
+    // NOLINTEND(bugprone-derived-method-shadowing-base-method)
 
     /**
      * Returns an "image view" of the specified texture face data.

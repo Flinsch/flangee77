@@ -124,6 +124,19 @@ protected:
 
 
     // #############################################################################
+    // Prototypes
+    // #############################################################################
+
+    /**
+     * Called right after a child has been added or removed (see `add_child()`,
+     * `remove_child()`). Default: no-op. Override to react to a change of children
+     * (e.g., `Container` re-performing its layout).
+     */
+    virtual void _on_children_changed() {}
+
+
+
+    // #############################################################################
     // Face Implementations
     // #############################################################################
 

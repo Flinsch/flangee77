@@ -61,6 +61,8 @@ namespace fl7::gui {
             Shell::CollectionAttorney::handle_face_removed(*shell, &child);
 
         _children.erase(it);
+
+        _on_children_changed();
     }
 
 
@@ -135,6 +137,8 @@ namespace fl7::gui {
     {
         child->_parent = this;
         _children.push_back(std::move(child));
+
+        _on_children_changed();
     }
 
 

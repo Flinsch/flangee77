@@ -93,36 +93,37 @@ public:
 
     /**
      * Constructs a new child Face of the specified type in place, adds it,
-     * re-performs this container's layout (if any; see `set_layout()`), and returns
-     * a reference to the new child. If a layout is attached, prefer adding through
-     * its own `add_child()` instead: a child added here bypasses whatever placement
-     * bookkeeping that layout does, so it's simply left wherever it already is,
-     * unarranged by it.
+     * re-performs this container's layout (if any; see `set_layout()` and
+     * `_on_children_changed()`), and returns a reference to the new child. If a
+     * layout is attached, prefer adding through its own `add_child()` instead: a
+     * child added here bypasses whatever placement bookkeeping that layout does, so
+     * it's simply left wherever it already is, unarranged by it.
      */
-    template <class TFace, class... Args>
-        requires(std::derived_from<TFace, Face>)
-    TFace& add_child(Args&&... args)
-    {
-        TFace& ref = Collection::add_child<TFace>(std::forward<Args>(args)...);
-        if (_layout)
-            _layout->perform(*this);
-        return ref;
-    }
+    using Collection::add_child;
 
     /**
      * Removes the specified child (see `Collection::remove_child()`), then
-     * re-performs this container's layout (if any; see `set_layout()`).
+     * re-performs this container's layout (if any; see `set_layout()` and
+     * `_on_children_changed()`).
      */
-    void remove_child(Face& child)
-    {
-        Collection::remove_child(child);
-        if (_layout)
-            _layout->perform(*this);
-    }
+    using Collection::remove_child;
 
 
 
 protected:
+
+    // #############################################################################
+    // Collection Implementations
+    // #############################################################################
+
+    /** Re-performs this container's layout (if any; see `set_layout()`). */
+    void _on_children_changed() override
+    {
+        if (_layout)
+            _layout->perform(*this);
+    }
+
+
 
     // #############################################################################
     // Face Implementations
