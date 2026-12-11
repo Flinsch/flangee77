@@ -26,7 +26,7 @@ public:
 
     D3DConstantBufferWrapper() = delete;
 
-    D3DConstantBufferWrapper(graphics::shaders::ConstantBufferLayout layout);
+    explicit D3DConstantBufferWrapper(graphics::shaders::ConstantBufferLayout layout);
 
     D3DConstantBufferWrapper(const D3DConstantBufferWrapper&) = delete;
     D3DConstantBufferWrapper& operator=(const D3DConstantBufferWrapper&) = delete;

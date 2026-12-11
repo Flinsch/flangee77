@@ -32,7 +32,8 @@ public:
 
     using Tptr = std::conditional_t<is_const, const Tbase*, Tbase*>;
 
-    contiguous_iterator(Tptr ptr = nullptr) : _ptr(ptr) {}
+    contiguous_iterator() = default;
+    explicit contiguous_iterator(Tptr ptr) : _ptr(ptr) {}
 
     friend void swap(contiguous_iterator& a, contiguous_iterator& b) noexcept { std::swap(a._ptr, b._ptr); }
 
@@ -44,9 +45,9 @@ public:
     friend bool operator==(contiguous_iterator a, contiguous_iterator b) noexcept { return a._ptr == b._ptr; }
     friend auto operator<=>(contiguous_iterator a, contiguous_iterator b) noexcept { return a._ptr <=> b._ptr; }
 
-    friend contiguous_iterator operator+(difference_type n, contiguous_iterator it) noexcept { return {it._ptr + n}; }
-    friend contiguous_iterator operator+(contiguous_iterator it, difference_type n) noexcept { return {it._ptr + n}; }
-    friend contiguous_iterator operator-(contiguous_iterator it, difference_type n) noexcept { return {it._ptr - n}; }
+    friend contiguous_iterator operator+(difference_type n, contiguous_iterator it) noexcept { return contiguous_iterator(it._ptr + n); }
+    friend contiguous_iterator operator+(contiguous_iterator it, difference_type n) noexcept { return contiguous_iterator(it._ptr + n); }
+    friend contiguous_iterator operator-(contiguous_iterator it, difference_type n) noexcept { return contiguous_iterator(it._ptr - n); }
     friend difference_type operator-(contiguous_iterator a, contiguous_iterator b) noexcept { return a._ptr - b._ptr; }
     contiguous_iterator& operator+=(difference_type n) noexcept { _ptr += n; return *this; }
     contiguous_iterator& operator-=(difference_type n) noexcept { _ptr -= n; return *this; }
@@ -55,10 +56,10 @@ public:
     reference operator*() const { return *reinterpret_cast<pointer>(_ptr); }
     pointer operator->() const { return reinterpret_cast<pointer>(_ptr); }
 
-    operator contiguous_iterator<true, Titem, Tbase>() const { return {_ptr}; }
+    operator contiguous_iterator<true, Titem, Tbase>() const { return contiguous_iterator<true, Titem, Tbase>(_ptr); } // NOLINT(cppcoreguidelines-explicit-constructor): The usual implicit conversion from a mutable to a const iterator.
 
 private:
-    Tptr _ptr;
+    Tptr _ptr = nullptr;
 }; // class contiguous_iterator
 
 static_assert(std::contiguous_iterator<contiguous_iterator<false, int>>);
@@ -77,7 +78,7 @@ public:
     using pointer = const Titem*;
 
     const_ptr_forward_iterator() = default;
-    const_ptr_forward_iterator(Tcontainer::const_iterator it) : _it(std::move(it)) {}
+    explicit const_ptr_forward_iterator(Tcontainer::const_iterator it) : _it(std::move(it)) {}
 
     friend void swap(const_ptr_forward_iterator& a, const_ptr_forward_iterator& b) noexcept { a._it.swap(b._it); }
 

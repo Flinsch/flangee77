@@ -21,7 +21,7 @@ class File
 
 public:
     File() = default;
-    File(cl7::u8string_view path, OpenMode open_mode = OpenMode::Read | OpenMode::Write);
+    explicit File(cl7::u8string_view path, OpenMode open_mode = OpenMode::Read | OpenMode::Write);
 
     File(const File&) = delete;
     File& operator=(const File&) = delete;

@@ -34,7 +34,7 @@ namespace cl7 {
 class u8isstream
 {
 public:
-    u8isstream(u8string_view str);
+    explicit u8isstream(u8string_view str);
 
     void str(const u8string& s);
     void str(u8string&& s);

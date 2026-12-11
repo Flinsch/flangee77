@@ -18,7 +18,7 @@ struct Padding
     Padding() = default;
 
     /** The same padding on every side. */
-    Padding(float uniform) : left(uniform), top(uniform), right(uniform), bottom(uniform) {} // Deliberately not explicit: the whole point is to allow a bare float as padding.
+    Padding(float uniform) : left(uniform), top(uniform), right(uniform), bottom(uniform) {} // NOLINT(cppcoreguidelines-explicit-constructor): Deliberately implicit: the whole point is to allow a bare float as padding.
     Padding(float left, float top, float right, float bottom) : left(left), top(top), right(right), bottom(bottom) {}
 
     float left = 0.0f;

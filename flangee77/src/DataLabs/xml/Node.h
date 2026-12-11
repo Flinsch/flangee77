@@ -51,7 +51,7 @@ public:
 
 
 protected:
-    Node(Type type, Element* parent_element = nullptr) noexcept : _type(type), _parent_element(parent_element) {}
+    explicit Node(Type type, Element* parent_element = nullptr) noexcept : _type(type), _parent_element(parent_element) {}
 
 
 

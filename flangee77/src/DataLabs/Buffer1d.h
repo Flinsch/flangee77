@@ -29,13 +29,13 @@ public:
 
     constexpr Buffer1d() noexcept = default;
 
-    constexpr Buffer1d(std::span<element_type> data)
+    explicit constexpr Buffer1d(std::span<element_type> data)
         requires(!std::is_same_v<std::remove_cv_t<element_type>, std::byte>)
         : Buffer1d({reinterpret_cast<byte_pointer>(data.data()), data.size_bytes()}, data.size())
     {
     }
 
-    constexpr Buffer1d(std::span<byte_type> data)
+    explicit constexpr Buffer1d(std::span<byte_type> data)
         : Buffer1d(data, data.size_bytes() / sizeof(element_type))
     {
     }

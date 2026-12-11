@@ -27,7 +27,7 @@ public:
      * can be forced to binary values despite any anti-aliasing (to use edge
      * smoothing only internally for intermediate results).
      */
-    SimpleBitmapRasterizer(unsigned aa_quality = 0, bool force_binary = false) noexcept;
+    explicit SimpleBitmapRasterizer(unsigned aa_quality = 0, bool force_binary = false) noexcept;
 
     ~SimpleBitmapRasterizer() noexcept override = default;
 

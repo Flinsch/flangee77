@@ -42,7 +42,7 @@ public:
         using reference = codepoint;
 
         iterator() = default;
-        iterator(string_view_type input, const ErrorHandler* error_handler = nullptr)
+        explicit iterator(string_view_type input, const ErrorHandler* error_handler = nullptr)
             : _input(input)
             , _default_error_handler()
             , _error_handler(error_handler ? error_handler : &_default_error_handler)

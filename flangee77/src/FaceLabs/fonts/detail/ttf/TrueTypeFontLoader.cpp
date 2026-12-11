@@ -231,7 +231,7 @@ namespace fl7::fonts::detail::ttf {
             return {};
         }
 
-        return buffer;
+        return cl7::io::ReadableMemory(std::move(buffer));
     }
 
     bool TrueTypeFontLoader::_try_read_font_name()

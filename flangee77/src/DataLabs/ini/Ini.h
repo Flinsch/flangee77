@@ -18,14 +18,14 @@ public:
 
     template <typename Tsections>
         requires(std::constructible_from<sections_t, Tsections>)
-    Ini(Tsections&& sections)
+    explicit Ini(Tsections&& sections)
         : Section(std::forward<Tsections>(sections))
     {
     }
 
     template <typename Tproperties>
         requires(std::constructible_from<properties_t, Tproperties>)
-    Ini(Tproperties&& properties)
+    explicit Ini(Tproperties&& properties)
         : Section(std::forward<Tproperties>(properties))
     {
     }

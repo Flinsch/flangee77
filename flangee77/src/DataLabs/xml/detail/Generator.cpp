@@ -100,7 +100,7 @@ namespace dl7::xml::detail {
                 _write_element(oss, *reinterpret_cast<const Element*>(node), indent_level);
                 break;
             case Node::Type::Text:
-                _write_text(oss, *reinterpret_cast<const Text*>(node), indent_level);
+                _write_text(oss, reinterpret_cast<const Text*>(node)->get_content(), indent_level);
                 break;
             default:
                 assert(false);
@@ -110,13 +110,13 @@ namespace dl7::xml::detail {
         } // for each child node
     }
 
-    void Generator::_write_text(cl7::u8osstream& oss, const Text& text, unsigned indent_level) const
+    void Generator::_write_text(cl7::u8osstream& oss, cl7::u8string_view content, unsigned indent_level) const
     {
-        if (text.get_content().empty())
+        if (content.empty())
             return;
 
         util::Escaper escaper{get_diagnostics()->get_log_context()};
-        escaper.escape_string(oss, text.get_content(), util::Escaper::EscapeType::ElementContent, {.force_escape = _format.force_escape, .escape_unicode = _format.escape_unicode});
+        escaper.escape_string(oss, content, util::Escaper::EscapeType::ElementContent, {.force_escape = _format.force_escape, .escape_unicode = _format.escape_unicode});
     }
 
 

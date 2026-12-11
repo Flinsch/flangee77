@@ -14,7 +14,7 @@ class Text
 
 public:
     Text() noexcept : Node(Type::Text) {}
-    Text(cl7::u8string content, Element* parent_element = nullptr) noexcept : Node(Type::Text, parent_element), _content(std::move(content)) {}
+    explicit Text(cl7::u8string content, Element* parent_element = nullptr) noexcept : Node(Type::Text, parent_element), _content(std::move(content)) {}
 
     Text(const Text& other, Element* parent_element);
     Text(Text&& other, Element* parent_element) noexcept;

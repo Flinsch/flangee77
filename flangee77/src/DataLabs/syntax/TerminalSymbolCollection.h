@@ -25,8 +25,8 @@ class TerminalSymbolCollection
 public:
     using const_iterator = cl7::const_ptr_forward_iterator<TerminalSymbol>;
 
-    const_iterator begin() const { return {_terminal_symbols.cbegin()}; }
-    const_iterator end() const { return {_terminal_symbols.cend()}; }
+    const_iterator begin() const { return const_iterator(_terminal_symbols.cbegin()); }
+    const_iterator end() const { return const_iterator(_terminal_symbols.cend()); }
 
 
 

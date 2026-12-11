@@ -3,6 +3,7 @@
 
 #include <MathLabs/functions.h>
 
+#include <CoreLabs/VersionedId.h>
 #include <CoreLabs/string.h>
 
 #include <cfloat>
@@ -142,6 +143,14 @@ namespace tl7::internals {
     cl7::u8string to_string(const char8_t* val);
     cl7::u8string to_string(const char16_t* val);
     cl7::u8string to_string(const char32_t* val);
+
+    template <std::unsigned_integral T, unsigned VersionSizeBits, typename TagT>
+    inline cl7::u8string to_string(const cl7::VersionedId<T, VersionSizeBits, TagT>& id)
+    {
+        if (!id.is_valid())
+            return u8"(invalid)";
+        return u8"[index: " + cl7::to_string(id.index()) + u8", version: " + cl7::to_string(id.version()) + u8"]";
+    }
 
     // Declared last so its own (non-dependent, unqualified) call to `to_string(*val)`
     // already sees every overload above at this template's definition point: inside

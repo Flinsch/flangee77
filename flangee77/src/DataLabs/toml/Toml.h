@@ -21,7 +21,7 @@ public:
 
     template <typename Ttable>
         requires(std::constructible_from<table_t, Ttable>)
-    Toml(Ttable&& root)
+    explicit Toml(Ttable&& root)
         : _root(std::forward<Ttable>(root))
     {
     }

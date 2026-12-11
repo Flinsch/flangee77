@@ -29,7 +29,7 @@ public:
      * Constructs an abstract rasterizer with the specified pixel format for the
      * output images and an (optional) channel order (which defaults to RGBA).
      */
-    AbstractRasterizer(xl7::graphics::PixelFormat pixel_format, xl7::graphics::ChannelOrder channel_order = xl7::graphics::ChannelOrder::RGBA) noexcept;
+    explicit AbstractRasterizer(xl7::graphics::PixelFormat pixel_format, xl7::graphics::ChannelOrder channel_order = xl7::graphics::ChannelOrder::RGBA) noexcept;
 
     virtual ~AbstractRasterizer() noexcept = default;
 

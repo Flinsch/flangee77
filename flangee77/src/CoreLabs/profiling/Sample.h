@@ -56,7 +56,7 @@ struct Sample
 
 
 
-    Sample(cl7::u8string_view name, Sample* parent_sample = nullptr)
+    explicit Sample(cl7::u8string_view name, Sample* parent_sample = nullptr)
         : name(name)
         , parent_sample(parent_sample)
         , parent_count(parent_sample ? parent_sample->parent_count + 1 : 0)

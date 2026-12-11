@@ -24,14 +24,14 @@ public:
 
     template <typename Tsections>
         requires(std::constructible_from<sections_t, Tsections>)
-    Section(Tsections&& sections)
+    Section(Tsections&& sections) // NOLINT(cppcoreguidelines-explicit-constructor): Implicit, so section trees can be written as nested literals.
         : _sections(std::make_unique<sections_t>(std::forward<Tsections>(sections)))
     {
     }
 
     template <typename Tproperties>
         requires(std::constructible_from<properties_t, Tproperties>)
-    Section(Tproperties&& properties)
+    Section(Tproperties&& properties) // NOLINT(cppcoreguidelines-explicit-constructor): Implicit, so section trees can be written as nested literals.
         : _properties(std::make_unique<properties_t>(std::forward<Tproperties>(properties)))
     {
     }

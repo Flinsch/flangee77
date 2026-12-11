@@ -28,7 +28,7 @@ public:
      * However, this only helps with the final result to a limited extent; one
      * cannot really speak of "quality" here.
      */
-    OversampledBitmapRasterizer(unsigned oversampling, unsigned basic_aa_quality = 0) noexcept;
+    explicit OversampledBitmapRasterizer(unsigned oversampling, unsigned basic_aa_quality = 0) noexcept;
 
     /**
      * Constructs a bitmap rasterizer with the specified oversampling factor (e.g.,

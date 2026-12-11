@@ -32,7 +32,7 @@ struct Angle
     // Construction / Destruction
     // #############################################################################
 
-    constexpr Angle(T radians = T{0}) noexcept
+    constexpr Angle(T radians = T{0}) noexcept // NOLINT(cppcoreguidelines-explicit-constructor): Implicit, as a thin wrapper around radians.
         : radians(radians)
     {
     }
@@ -219,7 +219,7 @@ struct Angle
     // Conversion Operators
     // #############################################################################
 
-    operator T() const { return radians; }
+    operator T() const { return radians; } // NOLINT(cppcoreguidelines-explicit-constructor): Implicit, as a thin wrapper around radians.
 
 
 

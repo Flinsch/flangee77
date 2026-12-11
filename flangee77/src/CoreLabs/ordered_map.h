@@ -45,7 +45,7 @@ public:
         , _table(_compare)
     {}
 
-    ordered_map(const Compare& comp, const Allocator& alloc = Allocator())
+    explicit ordered_map(const Compare& comp, const Allocator& alloc = Allocator())
         : _vector(alloc)
         , _compare(&_vector, comp)
         , _table(_compare)
@@ -197,7 +197,7 @@ public:
         auto it = _table.find(Lookup{key});
         if (it == _table.end())
             return end();
-        return {_vector.data() + it->index};
+        return iterator(_vector.data() + it->index);
     }
 
     /** Finds element with specific key. */
@@ -206,7 +206,7 @@ public:
         auto it = _table.find(Lookup{key});
         if (it == _table.end())
             return cend();
-        return {_vector.data() + it->index};
+        return const_iterator(_vector.data() + it->index);
     }
 
     /** Checks if the container contains element with specific key. */
@@ -288,7 +288,7 @@ public:
         if (index >= _vector.size())
             return end();
         _erase(index);
-        return {_vector.data() + index};
+        return iterator(_vector.data() + index);
     }
 
     /** Erases elements. */
@@ -298,7 +298,7 @@ public:
         if (index >= _vector.size())
             return end();
         _erase(index);
-        return {_vector.data() + index};
+        return iterator(_vector.data() + index);
     }
 
     /** Erases elements. */
@@ -313,13 +313,13 @@ public:
 
 
 
-    iterator begin() noexcept { return {_vector.data()}; }
-    const_iterator begin() const noexcept { return {_vector.data()}; }
-    const_iterator cbegin() const noexcept { return {_vector.data()}; }
+    iterator begin() noexcept { return iterator(_vector.data()); }
+    const_iterator begin() const noexcept { return const_iterator(_vector.data()); }
+    const_iterator cbegin() const noexcept { return const_iterator(_vector.data()); }
 
-    iterator end() noexcept { return {_vector.data() + _vector.size()}; }
-    const_iterator end() const noexcept { return {_vector.data() + _vector.size()}; }
-    const_iterator cend() const noexcept { return {_vector.data() + _vector.size()}; }
+    iterator end() noexcept { return iterator(_vector.data() + _vector.size()); }
+    const_iterator end() const noexcept { return const_iterator(_vector.data() + _vector.size()); }
+    const_iterator cend() const noexcept { return const_iterator(_vector.data() + _vector.size()); }
 
     reverse_iterator rbegin() noexcept { return std::reverse_iterator<iterator>(end()); }
     const_reverse_iterator rbegin() const noexcept { return std::reverse_iterator<const_iterator>(end()); }
@@ -469,13 +469,13 @@ private:
     std::pair<iterator, bool> _update_and_return_iterator_false(const table_type::iterator& it, T_&& value)
     {
         _vector[it->index].second = std::forward<T_>(value);
-        return {{_vector.data() + it->index}, false};
+        return {iterator(_vector.data() + it->index), false};
     }
 
     std::pair<iterator, bool> _map_after_insert_and_return_iterator_true(table_type::iterator it)
     {
         _map_after_insert(std::move(it));
-        return {{_vector.data() + _vector.size() - 1}, true};
+        return {iterator(_vector.data() + _vector.size() - 1), true};
     }
 
     T& _map_after_insert_and_return_reference(table_type::iterator it)

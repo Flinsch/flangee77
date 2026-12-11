@@ -17,8 +17,8 @@ class ReadableMemory
 
 public:
     ReadableMemory() = default;
-    ReadableMemory(cl7::byte_vector&& source_data);
-    ReadableMemory(cl7::byte_view source_data);
+    explicit ReadableMemory(cl7::byte_vector&& source_data);
+    explicit ReadableMemory(cl7::byte_view source_data);
 
     ReadableMemory(const ReadableMemory&) = default;
     ReadableMemory& operator=(const ReadableMemory&) = default;

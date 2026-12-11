@@ -84,7 +84,7 @@ class ScopedConnection
 
 public:
     ScopedConnection() noexcept = default;
-    ScopedConnection(Connection connection) noexcept
+    ScopedConnection(Connection connection) noexcept // NOLINT(cppcoreguidelines-explicit-constructor): Deliberately implicit (see above).
         : _connection(std::move(connection))
     {
     }

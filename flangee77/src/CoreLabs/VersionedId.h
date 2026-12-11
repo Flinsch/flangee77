@@ -101,7 +101,7 @@ public:
     // Conversion Operators
     // #############################################################################
 
-    constexpr operator bool() const noexcept { return is_valid(); }
+    explicit constexpr operator bool() const noexcept { return is_valid(); }
 
 
 

@@ -17,7 +17,7 @@ struct CodepointResult
 
 
     CodepointResult() = default;
-    CodepointResult(codec::codepoint codepoint) : codepoint(codepoint) {}
+    CodepointResult(codec::codepoint codepoint) : codepoint(codepoint) {} // NOLINT(cppcoreguidelines-explicit-constructor): Implicit, like a plain code point.
 };
 
 

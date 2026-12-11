@@ -35,7 +35,7 @@ public:
 
     codepoint_iterator() = default;
 
-    codepoint_iterator(string_view_type input, const ErrorHandler* error_handler = nullptr)
+    explicit codepoint_iterator(string_view_type input, const ErrorHandler* error_handler = nullptr)
         : _decoder_iterator(input, error_handler)
     {
         Decoder<Tchar, PlainErrorHandler> decoder;

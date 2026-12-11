@@ -22,7 +22,7 @@ class Element
 
 public:
     Element() noexcept : Node(Type::Element) {}
-    Element(cl7::u8string name, Element* parent_element = nullptr) noexcept : Node(Type::Element, parent_element), _name(std::move(name)) {}
+    explicit Element(cl7::u8string name, Element* parent_element = nullptr) noexcept : Node(Type::Element, parent_element), _name(std::move(name)) {}
 
     Element(const Element& other, Element* parent_element);
     Element(Element&& other, Element* parent_element);

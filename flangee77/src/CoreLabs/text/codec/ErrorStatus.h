@@ -22,7 +22,7 @@ struct ErrorStatus
     ErrorStatus() = default;
 
     /** Initializes a status with the specified error code and an error counter of 1. */
-    ErrorStatus(EncodingError error) : error(error), error_count(1)
+    ErrorStatus(EncodingError error) : error(error), error_count(1) // NOLINT(cppcoreguidelines-explicit-constructor): Implicit, like a plain error code.
     {
         assert(error != EncodingError::None);
     }
