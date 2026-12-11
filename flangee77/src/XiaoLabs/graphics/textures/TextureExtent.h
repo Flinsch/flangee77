@@ -24,6 +24,8 @@ struct TextureExtent
     {
         return width * height * depth;
     }
+
+    bool operator==(const TextureExtent& other) const = default;
 };
 
 

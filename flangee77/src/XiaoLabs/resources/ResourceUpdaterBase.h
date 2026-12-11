@@ -54,7 +54,7 @@ public:
         , _desc(desc)
         , _dirty_state(dirty_state ? dirty_state : &_dummy_state)
     {
-        assert(!resource || std::memcmp(&resource->get_desc(), &desc, sizeof(TResourceDesc)) == 0);
+        assert(!resource || resource->get_desc() == desc);
     }
 
     ResourceUpdaterBase(const ResourceUpdaterBase&) = delete;

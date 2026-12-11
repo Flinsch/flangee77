@@ -72,7 +72,7 @@ private:
         struct TextureSamplerStates
         {
             IDirect3DBaseTexture9* base_textures[pipeline::AbstractShaderStage::MAX_TEXTURE_SAMPLER_SLOTS] = {};
-            states::D3DSamplerStateTypeValues sampler_state_type_values[pipeline::AbstractShaderStage::MAX_TEXTURE_SAMPLER_SLOTS] = {};
+            states::D3DSamplerStateTypeValues sampler_state_type_values[pipeline::AbstractShaderStage::MAX_TEXTURE_SAMPLER_SLOTS] = {}; // NOLINT(bugprone-invalid-enum-default-initialization): Zeroed placeholders, filled in before use.
         };
 
         struct AbstractShaderStates
@@ -93,9 +93,11 @@ private:
 
         D3DVIEWPORT9 viewport = {};
 
+        // NOLINTBEGIN(bugprone-invalid-enum-default-initialization): Zeroed placeholders, filled in before use.
         states::D3DRasterizerStateTypeValues rasterizer_state_type_values = {};
         states::D3DDepthStencilStateTypeValues depth_stencil_state_type_values = {};
         states::D3DBlendStateTypeValues blend_state_type_values = {};
+        // NOLINTEND(bugprone-invalid-enum-default-initialization)
 
         unsigned stencil_reference_value = 0;
         Color blend_factor;

@@ -12,6 +12,7 @@ namespace xl7::graphics::meshes {
 
 struct IndexBufferDesc
 {
+
     /** Identifies how the buffer is expected to be updated. */
     MeshBufferUsage usage;
 
@@ -22,7 +23,12 @@ struct IndexBufferDesc
 
     /** The type/format (16 or 32 bits) of the index buffer. */
     IndexType index_type;
-};
+
+
+
+    bool operator==(const IndexBufferDesc& other) const = default;
+
+}; // struct IndexBufferDesc
 
 
 

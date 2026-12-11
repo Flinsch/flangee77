@@ -31,6 +31,8 @@ struct TextureExtent2D
             .depth = 1,
         };
     }
+
+    bool operator==(const TextureExtent2D& other) const = default;
 };
 
 

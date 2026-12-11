@@ -920,7 +920,7 @@ namespace {
         const auto& first = _line.tokens[from];
         const auto& last = _line.tokens[to - 1];
 
-        return {first.lexeme.data(), last.source_offset + last.lexeme.size() - first.source_offset};
+        return {first.lexeme.data(), last.source_offset + last.lexeme.size() - first.source_offset}; // NOLINT(bugprone-suspicious-stringview-data-usage): The size is given explicitly.
     }
 
     /**

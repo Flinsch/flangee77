@@ -304,7 +304,7 @@ namespace xl7::graphics::impl::direct3d9 {
      */
     bool RenderingDeviceImpl::_determine_video_memory(Capabilities::Memory& memory_capabilities)
     {
-        std::memset(&memory_capabilities, 0, sizeof(memory_capabilities));
+        memory_capabilities = {};
 
         const HMODULE hDXGI = ::LoadLibraryW(L"dxgi.dll");
         if (!hDXGI)

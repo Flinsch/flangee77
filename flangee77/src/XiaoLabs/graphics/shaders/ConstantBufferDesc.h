@@ -11,9 +11,15 @@ namespace xl7::graphics::shaders {
 
 struct ConstantBufferDesc
 {
+
     /** The layout specification of the constant buffer. */
     ConstantBufferLayout layout;
-};
+
+
+
+    bool operator==(const ConstantBufferDesc& other) const = default;
+
+}; // struct ConstantBufferDesc
 
 
 

@@ -300,9 +300,10 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  PixelLayout" )
                     TESTLABS_CHECK_EQ( pixel_layout.a, entry.a );
                 }
 
+                const xl7::graphics::PixelLayout::Channel* const entry_channels[4] = { &entry.r, &entry.g, &entry.b, &entry.a };
                 for ( unsigned k = 0; k < 4; ++k )
                 {
-                    const xl7::graphics::PixelLayout::Channel& entry_channel = *((&entry.r) + k);
+                    const xl7::graphics::PixelLayout::Channel& entry_channel = *entry_channels[k];
                     TESTLABS_CHECK_EQ( pixel_layout.channels[k].depth, entry_channel.depth );
                     TESTLABS_CHECK_EQ( pixel_layout.channels[k].mask0, entry_channel.mask0 );
                 }

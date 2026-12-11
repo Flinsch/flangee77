@@ -174,6 +174,7 @@ TESTLABS_CASE(u8"scratch:  FaceLabs:  raster inspection")
 
     for (char ch : {'8', '9', 'A', 'B', 'Q', 'V', 'W', 'e', 'g', 'k', 'o', 'y'})
     {
+        (void)ch; // Every use below is commented in/out on demand.
         //dump_simple_glyph(loader, ch, 16.0f);
         //dump_oversampled_glyph(loader, ch, 16.0f);
         //dump_coverage_glyph(loader, ch, 16.0f);

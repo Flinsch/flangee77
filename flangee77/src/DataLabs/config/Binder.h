@@ -271,10 +271,14 @@ private:
 
         bool found = false;
 
-        std::apply([&](const auto&... names)
-        {
-            ((found || (names.name == value.as_string() ? (target = names.value, found = true) : false)), ...);
-        }, EnumNames<Tenum>::names);
+        const auto try_match = [&](const auto& names) {
+            if (found || names.name != value.as_string())
+                return;
+            target = names.value;
+            found = true;
+        };
+
+        std::apply([&](const auto&... names) { (try_match(names), ...); }, EnumNames<Tenum>::names);
 
         if (!found)
             _error(u8"Unknown name.", path);
@@ -484,10 +488,14 @@ private:
         bool found = false;
         cl7::u8string_view name;
 
-        std::apply([&](const auto&... names)
-        {
-            ((found || (names.value == source ? (name = names.name, found = true) : false)), ...);
-        }, EnumNames<Tenum>::names);
+        const auto try_match = [&](const auto& names) {
+            if (found || names.value != source)
+                return;
+            name = names.name;
+            found = true;
+        };
+
+        std::apply([&](const auto&... names) { (try_match(names), ...); }, EnumNames<Tenum>::names);
 
         if (!found)
         {

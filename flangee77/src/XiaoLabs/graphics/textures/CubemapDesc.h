@@ -12,6 +12,7 @@ namespace xl7::graphics::textures {
 
 struct CubemapDesc
 {
+
     /** Identifies how the texture is expected to be updated. */
     TextureUsage usage;
 
@@ -25,7 +26,12 @@ struct CubemapDesc
 
     /** The extent of each face, in pixels. */
     TextureExtent2D extent;
-};
+
+
+
+    bool operator==(const CubemapDesc& other) const = default;
+
+}; // struct CubemapDesc
 
 
 

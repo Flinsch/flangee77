@@ -1144,6 +1144,8 @@ TESTLABS_CASE( u8"MathLabs:  functions:  is_power_of_two" )
         case (1u << 31):
             expected = true;
             break;
+        default:
+            break;
         }
 
         TESTLABS_CHECK_EQ( ml7::is_power_of_two( x ), expected );

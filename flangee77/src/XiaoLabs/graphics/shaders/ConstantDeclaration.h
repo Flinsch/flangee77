@@ -37,6 +37,10 @@ struct ConstantDeclaration
     /** The padded total size of the constant, in bytes. It is wise not to set this value manually, but via ConstantBufferLayout::sort_and_adjust_padded_sizes. */
     unsigned padded_size;
 
+
+
+    bool operator==(const ConstantDeclaration& other) const = default;
+
 }; // struct ConstantDeclaration
 
 

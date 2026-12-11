@@ -1154,6 +1154,11 @@ namespace helloworld {
         y2 += line_height;
         _msdf_renderer->draw_text(markup.text, _font.get(), &text_style, {x2 - 178.0f, y2}, markup.style_runs, markup.icon_runs);
         y2 += line_height;
+
+
+        // Kept up to date for further demos (appended to either column).
+        (void)y;
+        (void)y2;
     }
 
     /**

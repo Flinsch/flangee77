@@ -12,6 +12,7 @@ namespace xl7::graphics::textures {
 
 struct Texture2DArrayDesc
 {
+
     /** Identifies how the texture is expected to be updated. */
     TextureUsage usage;
 
@@ -28,7 +29,12 @@ struct Texture2DArrayDesc
 
     /** The number of texture layers in the texture array. */
     unsigned layer_count;
-};
+
+
+
+    bool operator==(const Texture2DArrayDesc& other) const = default;
+
+}; // struct Texture2DArrayDesc
 
 
 

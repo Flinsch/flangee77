@@ -33,6 +33,8 @@ struct TextureExtent3D
             .depth = depth,
         };
     }
+
+    bool operator==(const TextureExtent3D& other) const = default;
 };
 
 

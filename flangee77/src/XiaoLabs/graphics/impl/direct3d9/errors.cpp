@@ -126,6 +126,9 @@ namespace xl7::graphics::impl::direct3d9::errors {
             message = "D3DERR_PRESENT_STATISTICS_DISJOINT: The present statistics have no orderly sequence.";
             break;
 #endif
+
+        default:
+            break;
         } // switch error code
 
         if (!message)

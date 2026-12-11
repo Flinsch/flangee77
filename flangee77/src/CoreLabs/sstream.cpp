@@ -117,19 +117,15 @@ namespace cl7 {
 
 
 
-} // namespace cl7
-
-
-
-namespace std {
-
-    cl7::u8isstream& getline(cl7::u8isstream& input, cl7::u8string& str, cl7::u8char_t delim)
+    u8isstream& getline(u8isstream& input, u8string& str, u8char_t delim)
     {
         str.clear();
-        cl7::u8char_t ch;
+        u8char_t ch;
         while (input.get(ch) && ch != delim)
             str.push_back(ch);
         return input;
     }
 
-} // namespace std
+
+
+} // namespace cl7

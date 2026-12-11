@@ -75,6 +75,8 @@ struct VertexLayout
         static unsigned get_size(DataType data_type);
         /** Returns the data size of this element, in bytes. */
         unsigned get_size() const;
+
+        bool operator==(const Element& other) const = default;
     };
 
 
@@ -86,6 +88,8 @@ struct VertexLayout
 
     /** Calculates the total size of the vertex layout, in bytes. */
     unsigned calculate_size() const;
+
+    bool operator==(const VertexLayout& other) const = default;
 
 }; // struct VertexLayout
 

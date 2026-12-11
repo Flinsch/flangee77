@@ -42,7 +42,7 @@ namespace fl7::fonts::detail::ttf {
             assert(end_point_index >= start_point_index);
 
             const size_t number_of_points = end_point_index - start_point_index + 1;
-            const auto points = std::span(contour_points.begin() + static_cast<ptrdiff_t>(start_point_index), number_of_points);
+            const auto points = std::span(contour_points.begin() + static_cast<ptrdiff_t>(start_point_index), number_of_points); // NOLINT(bugprone-dangling-handle): Views the member `contour_points`, not a temporary.
             assert(points.size() >= 2); // Two points are actually nonsense semantically, but from a technical point of view this precondition is enough for us.
 
             // Count the number of quadratic Bézier curves (segments):

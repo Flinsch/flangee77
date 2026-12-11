@@ -419,10 +419,10 @@ namespace fl7::gui::faces {
     // #############################################################################
 
     /**
-     * Returns `_Layout` for `_text`, or empty if `get_effective_style()` has no
+     * Returns `LaidOutText` for `_text`, or empty if `get_effective_style()` has no
      * font to lay out against (yet).
      */
-    std::optional<TextField::_Layout> TextField::_lay_out() const
+    std::optional<TextField::LaidOutText> TextField::_lay_out() const
     {
         Style style = get_effective_style();
         if (!style.font)
@@ -433,14 +433,14 @@ namespace fl7::gui::faces {
         std::vector<cl7::text::codec::codepoint> codepoints = fonts::TextLayout::decode(_text);
         fonts::TextBlockLayout block = fonts::TextLayout::lay_out_box(codepoints, *style.font, style.text_style, {padding.left, padding.top - _scroll_offset_y}, _effective_text_box_size());
 
-        return _Layout{std::move(style), std::move(codepoints), std::move(block)};
+        return LaidOutText{std::move(style), std::move(codepoints), std::move(block)};
     }
 
     /**
      * Returns the index, within `line`, of the code point whose caret position
      * is closest to target_x (relative to the line's own start).
      */
-    size_t TextField::_nearest_codepoint_in_line(const _Layout& layout, const fonts::TextLine& line, float target_x)
+    size_t TextField::_nearest_codepoint_in_line(const LaidOutText& layout, const fonts::TextLine& line, float target_x)
     {
         if (target_x <= 0.0f)
             return line.codepoint_begin;
@@ -480,7 +480,7 @@ namespace fl7::gui::faces {
      */
     size_t TextField::_codepoint_index_at(ml7::Vector2f local_position) const
     {
-        const std::optional<_Layout> layout = _lay_out();
+        const std::optional<LaidOutText> layout = _lay_out();
         if (!layout)
             return _text.size();
 
@@ -502,7 +502,7 @@ namespace fl7::gui::faces {
      */
     void TextField::_move_caret_vertically(int line_delta)
     {
-        const std::optional<_Layout> layout = _lay_out();
+        const std::optional<LaidOutText> layout = _lay_out();
         if (!layout)
             return;
 
@@ -523,7 +523,7 @@ namespace fl7::gui::faces {
      */
     size_t TextField::_line_start(size_t codepoint_index) const
     {
-        const std::optional<_Layout> layout = _lay_out();
+        const std::optional<LaidOutText> layout = _lay_out();
         if (!layout)
             return 0;
 
@@ -536,7 +536,7 @@ namespace fl7::gui::faces {
      */
     size_t TextField::_line_end(size_t codepoint_index) const
     {
-        const std::optional<_Layout> layout = _lay_out();
+        const std::optional<LaidOutText> layout = _lay_out();
         if (!layout)
             return _text.size();
 
@@ -721,7 +721,7 @@ namespace fl7::gui::faces {
         if (!_multiline_enabled)
             return;
 
-        const std::optional<_Layout> layout = _lay_out();
+        const std::optional<LaidOutText> layout = _lay_out();
         if (!layout)
             return;
 

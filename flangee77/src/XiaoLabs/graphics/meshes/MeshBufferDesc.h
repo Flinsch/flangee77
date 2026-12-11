@@ -12,6 +12,7 @@ namespace xl7::graphics::meshes {
 
 struct MeshBufferDesc
 {
+
     /** Identifies how the buffer is expected to be updated. */
     MeshBufferUsage usage;
 
@@ -22,7 +23,12 @@ struct MeshBufferDesc
 
     /** The size of each buffer element, in bytes. */
     unsigned element_stride;
-};
+
+
+
+    bool operator==(const MeshBufferDesc& other) const = default;
+
+}; // struct MeshBufferDesc
 
 
 

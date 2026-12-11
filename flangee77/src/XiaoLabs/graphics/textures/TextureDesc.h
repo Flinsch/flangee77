@@ -15,6 +15,7 @@ namespace xl7::graphics::textures {
 
 struct TextureDesc
 {
+
     /** Identifies how the texture is expected to be updated. */
     TextureUsage usage;
 
@@ -31,7 +32,12 @@ struct TextureDesc
 
     /** The number of texture layers (if texture array or cubemap, otherwise trivially 1). */
     unsigned layer_count;
-};
+
+
+
+    bool operator==(const TextureDesc& other) const = default;
+
+}; // struct TextureDesc
 
 
 

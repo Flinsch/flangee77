@@ -100,14 +100,10 @@ private:
 
 
 
+    u8isstream& getline(u8isstream& input, u8string& str, u8char_t delim = u8char_t{'\n'});
+
+
+
 } // namespace cl7
-
-
-
-namespace std {
-
-    cl7::u8isstream& getline(cl7::u8isstream& input, cl7::u8string& str, cl7::u8char_t delim = cl7::u8char_t{'\n'});
-
-} // namespace std
 
 #endif // CL7_SSTREAM_H

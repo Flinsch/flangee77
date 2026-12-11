@@ -72,7 +72,7 @@ public:
     void set_step(float step) { _slider.set_step(step); }
 
     /** Returns how much of the larger content this scroll bar represents is currently visible, in (0, 1]. */
-    float get_visible_fraction() const { return *_slider.get_handle_fraction(); }
+    float get_visible_fraction() const { return _slider.get_handle_fraction().value_or(1.0f); }
 
     /**
      * Sets how much of the larger content this scroll bar represents is currently

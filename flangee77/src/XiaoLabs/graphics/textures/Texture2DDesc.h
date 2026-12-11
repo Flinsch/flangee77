@@ -12,6 +12,7 @@ namespace xl7::graphics::textures {
 
 struct Texture2DDesc
 {
+
     /** Identifies how the texture is expected to be updated. */
     TextureUsage usage;
 
@@ -25,7 +26,12 @@ struct Texture2DDesc
 
     /** The extent of the texture, in pixels. */
     TextureExtent2D extent;
-};
+
+
+
+    bool operator==(const Texture2DDesc& other) const = default;
+
+}; // struct Texture2DDesc
 
 
 

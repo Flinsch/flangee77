@@ -112,6 +112,7 @@ TESTLABS_CASE( u8"AlgoLabs:  packing:  ShelfPacker:  don't flip if not necessary
     auto a = packer.insert( { 1, 21 }, { .allow_flip = false } );
     auto b = packer.insert( { 10, 20 }, { .allow_flip = true } );
 
+    TESTLABS_ASSERT( a.has_value() );
     TESTLABS_ASSERT( b.has_value() );
     TESTLABS_CHECK_EQ( b->size.width, 10 );
     TESTLABS_CHECK_EQ( b->size.height, 20 );
@@ -124,6 +125,7 @@ TESTLABS_CASE( u8"AlgoLabs:  packing:  ShelfPacker:  do flip if not necessary, b
     auto a = packer.insert( { 1, 21 }, { .allow_flip = false } );
     auto b = packer.insert( { 20, 10 }, { .allow_flip = true } );
 
+    TESTLABS_ASSERT( a.has_value() );
     TESTLABS_ASSERT( b.has_value() );
     TESTLABS_CHECK_EQ( b->size.width, 10 );
     TESTLABS_CHECK_EQ( b->size.height, 20 );

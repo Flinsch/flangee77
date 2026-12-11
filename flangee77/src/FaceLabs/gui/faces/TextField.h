@@ -272,7 +272,7 @@ private:
     // #############################################################################
 
     /** `_text`, already decoded, laid out against this field's own current size/style (see `fonts::TextLayout::lay_out_box()`); bundled since every caret/selection/hit-testing helper below needs all three together. */
-    struct _Layout
+    struct LaidOutText
     {
         Style style;
         std::vector<cl7::text::codec::codepoint> codepoints;
@@ -280,16 +280,16 @@ private:
     };
 
     /**
-     * Returns `_Layout` for `_text`, or empty if `get_effective_style()` has no
+     * Returns `LaidOutText` for `_text`, or empty if `get_effective_style()` has no
      * font to lay out against (yet).
      */
-    std::optional<_Layout> _lay_out() const;
+    std::optional<LaidOutText> _lay_out() const;
 
     /**
      * Returns the index, within `line`, of the code point whose caret position
      * is closest to target_x (relative to the line's own start).
      */
-    static size_t _nearest_codepoint_in_line(const _Layout& layout, const fonts::TextLine& line, float target_x);
+    static size_t _nearest_codepoint_in_line(const LaidOutText& layout, const fonts::TextLine& line, float target_x);
 
     /**
      * Returns the index into `lines` of the line that `codepoint_index` falls

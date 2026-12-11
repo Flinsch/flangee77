@@ -28,6 +28,10 @@ struct ConstantBufferLayout
      */
     void sort_and_adjust_padded_sizes();
 
+
+
+    bool operator==(const ConstantBufferLayout& other) const = default;
+
 }; // struct ConstantBufferLayout
 
 

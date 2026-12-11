@@ -345,8 +345,8 @@ TESTLABS_CASE( u8"DataLabs:  json:  util::Escaper::escape_string" )
         { u8"Quote: \"", { dl7::json::util::Escaper::QuoteChar::SingleQuote }, u8"Quote: \"" },
         { u8"Quote: '", { dl7::json::util::Escaper::QuoteChar::SingleQuote }, u8"Quote: \\'" },
         { u8"\x01", {}, u8"\\u0001" },
-        { u8"\U0001f610", { {}, false }, u8"\U0001f610" },
-        { u8"\U0001f610", { {}, true }, u8"\\uD83D\\uDE10" },
+        { u8"\U0001f610", { .escape_unicode = false }, u8"\U0001f610" },
+        { u8"\U0001f610", { .escape_unicode = true }, u8"\\uD83D\\uDE10" },
         { u8"\x07\x08\x09\x0a\x0b\x0c\x0d\x1a\x1b/\\", {}, u8"\\u0007\\b\\t\\n\\u000B\\f\\r\\u001A\\u001B/\\\\" },
     };
 

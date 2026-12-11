@@ -93,7 +93,7 @@ namespace cl7 {
         {
             iss.ignore(1); // Skip hyphen
             cl7::u8string pre_release_identifier;
-            std::getline(iss, pre_release_identifier, u8'.');
+            cl7::getline(iss, pre_release_identifier, u8'.');
 
             if (pre_release_identifier == u8"alpha")
                 version.pre_release_type = PreReleaseType::Alpha;
@@ -102,7 +102,7 @@ namespace cl7 {
             else if (pre_release_identifier == u8"rc")
                 version.pre_release_type = PreReleaseType::ReleaseCandidate;
 
-            if (version.pre_release_type != PreReleaseType::None) // Dot already skipped by std::getline
+            if (version.pre_release_type != PreReleaseType::None) // Dot already skipped by cl7::getline
                 iss >> version.pre_release_number;
         }
         else if (peek == u8'a' || peek == u8'b' || peek == u8'r')
@@ -125,6 +125,8 @@ namespace cl7 {
                         version.pre_release_type = PreReleaseType::ReleaseCandidate;
                     }
                     break;
+                default:
+                    break;
             }
 
             if (version.pre_release_type != PreReleaseType::None && iss.peek() != u8' ')
@@ -134,7 +136,7 @@ namespace cl7 {
         if (iss.peek() == u8'+' || iss.peek() == u8' ')
         {
             iss.ignore(1); // Skip plus/space
-            std::getline(iss, version.build, u8' ');
+            cl7::getline(iss, version.build, u8' ');
         }
 
         return version;
