@@ -8,7 +8,7 @@ var searchData=
   ['incrclamp_5',['IncrClamp',['../dc/d8d/namespacexl7_1_1graphics_1_1states.html#a11bd1b51cb737b5f85dddf45e40114d6a4ea9324e777598fd8aaf8480353108f1',1,'xl7::graphics::states']]],
   ['incrwrap_6',['IncrWrap',['../dc/d8d/namespacexl7_1_1graphics_1_1states.html#a11bd1b51cb737b5f85dddf45e40114d6a893d5395c39e90eca72ccb89e2e90312',1,'xl7::graphics::states']]],
   ['indexbuffer_7',['IndexBuffer',['../dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#a48ead427fac8dae8bd894d8c7d598b69a7c3895116254ff0417e58b6286de27c0',1,'xl7::graphics::meshes::MeshBuffer']]],
-  ['info_8',['Info',['../df/d9d/namespacetl7_1_1reporting.html#a2076a4332e2f7ada874779153be0a740a8f8b7b6f5296a5279cba94c1485337b1',1,'tl7::reporting::Info'],['../df/de5/namespacecl7_1_1logging.html#a53bbe4bc2f351711756b93248cf062f3a4059b0251f66a18cb56f544728796875',1,'cl7::logging::Info']]],
+  ['info_8',['Info',['../df/de5/namespacecl7_1_1logging.html#a53bbe4bc2f351711756b93248cf062f3a4059b0251f66a18cb56f544728796875',1,'cl7::logging::Info'],['../df/d9d/namespacetl7_1_1reporting.html#adc0ee4d38fdffcfdb670603c205b2136a4059b0251f66a18cb56f544728796875',1,'tl7::reporting::Info']]],
   ['insert_9',['Insert',['../df/d6d/namespacexl7_1_1input.html#abe528627c6556cb308cd570df5723c45aa458be0f08b7e4ff3c0f633c100176c0',1,'xl7::input']]],
   ['insufficientoutputspace_10',['InsufficientOutputSpace',['../da/d47/namespacecl7_1_1text_1_1codec.html#aab042571c0cfb310ad0152768b2c8ac9ae49a033b028684cbd39180d4a9bebfeb',1,'cl7::text::codec']]],
   ['int_11',['Int',['../d7/db8/namespacexl7_1_1graphics_1_1shaders.html#a085c34184496b18274daf7e0044b82e8a1686a6c336b71b36d77354cea19a8b52',1,'xl7::graphics::shaders']]],

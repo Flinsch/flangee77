@@ -133,39 +133,41 @@ $(function(){initNavTree('df/d34/metrics_8h_source.html','../../',''); });
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>            <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> j = 1; j &lt;= size2; ++j)</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>            {</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>                <span class="keyword">const</span> <span class="keywordtype">size_t</span> cost = sv1[i - 1] == sv2[j - 1] ? 0 : 1;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>                mat[i * len + j] = (std::min)({</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>                    mat[(i - 1) * len + (j)] + 1,</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>                    mat[(i) * len + (j - 1)] + 1,</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>                    mat[(i - 1) * len + (j - 1)] + cost,</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>                });</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>            } <span class="comment">// for ... j</span></div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        } <span class="comment">// for ... i</span></div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keywordflow">return</span> mat[size1 * len + size2];</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    }</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>                <span class="comment">// NOLINTBEGIN(readability-redundant-parentheses): Symmetric, for readability.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>                mat[i * len + j] = (std::min)({</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>                    mat[(i - 1) * len + (j)] + 1,</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>                    mat[(i) * len + (j - 1)] + 1,</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>                    mat[(i - 1) * len + (j - 1)] + cost,</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>                });</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>                <span class="comment">// NOLINTEND(readability-redundant-parentheses)</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>            } <span class="comment">// for ... j</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        } <span class="comment">// for ... i</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordflow">return</span> mat[size1 * len + size2];</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    }</div>
 </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T<span class="keywordtype">float</span> = <span class="keywordtype">float</span>, any_<span class="keywordtype">string</span>_or_view T<span class="keywordtype">string</span>_or_view1, any_<span class="keywordtype">string</span>_or_view T<span class="keywordtype">string</span>_or_view2&gt;</div>
-<div class="foldopen" id="foldopen00063" data-start="{" data-end="}">
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a76d244c8c314431c91ae85f01eb53e1f">   63</a></span>    Tfloat <a class="code hl_function" href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a76d244c8c314431c91ae85f01eb53e1f">levenshtein_normalized</a>(Tstring_or_view1&amp;&amp; s1, Tstring_or_view2&amp;&amp; s2)</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    {</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <span class="keyword">auto</span> sv1 = <a class="code hl_function" href="../../d1/d2e/namespacecl7.html#af1297ab86ca58d276dfefc1c64d48021">make_string_view</a>(std::forward&lt;Tstring_or_view1&gt;(s1));</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keyword">auto</span> sv2 = <a class="code hl_function" href="../../d1/d2e/namespacecl7.html#af1297ab86ca58d276dfefc1c64d48021">make_string_view</a>(std::forward&lt;Tstring_or_view2&gt;(s2));</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keyword">const</span> <span class="keywordtype">size_t</span> size = (std::max)(sv1.size(), sv2.size());</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordflow">if</span> (size == 0) <span class="keywordflow">return</span> 0.0f;</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>Tfloat<span class="keyword">&gt;</span>(<a class="code hl_function" href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a1c1cad879227c3a3a08b6a73a838207f">levenshtein</a>(sv1, sv2)) / <span class="keyword">static_cast&lt;</span>Tfloat<span class="keyword">&gt;</span>(size);</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    }</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T<span class="keywordtype">float</span> = <span class="keywordtype">float</span>, any_<span class="keywordtype">string</span>_or_view T<span class="keywordtype">string</span>_or_view1, any_<span class="keywordtype">string</span>_or_view T<span class="keywordtype">string</span>_or_view2&gt;</div>
+<div class="foldopen" id="foldopen00065" data-start="{" data-end="}">
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a76d244c8c314431c91ae85f01eb53e1f">   65</a></span>    Tfloat <a class="code hl_function" href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a76d244c8c314431c91ae85f01eb53e1f">levenshtein_normalized</a>(Tstring_or_view1&amp;&amp; s1, Tstring_or_view2&amp;&amp; s2)</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <span class="keyword">auto</span> sv1 = <a class="code hl_function" href="../../d1/d2e/namespacecl7.html#af1297ab86ca58d276dfefc1c64d48021">make_string_view</a>(std::forward&lt;Tstring_or_view1&gt;(s1));</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keyword">auto</span> sv2 = <a class="code hl_function" href="../../d1/d2e/namespacecl7.html#af1297ab86ca58d276dfefc1c64d48021">make_string_view</a>(std::forward&lt;Tstring_or_view2&gt;(s2));</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        <span class="keyword">const</span> <span class="keywordtype">size_t</span> size = (std::max)(sv1.size(), sv2.size());</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <span class="keywordflow">if</span> (size == 0) <span class="keywordflow">return</span> 0.0f;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>Tfloat<span class="keyword">&gt;</span>(<a class="code hl_function" href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a1c1cad879227c3a3a08b6a73a838207f">levenshtein</a>(sv1, sv2)) / <span class="keyword">static_cast&lt;</span>Tfloat<span class="keyword">&gt;</span>(size);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    }</div>
 </div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>} <span class="comment">// namespace cl7::text::metrics</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="preprocessor">#endif </span><span class="comment">// CL7_TEXT_METRICS_H</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>} <span class="comment">// namespace cl7::text::metrics</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="preprocessor">#endif </span><span class="comment">// CL7_TEXT_METRICS_H</span></div>
 <div class="ttc" id="anamespacecl7_1_1text_1_1metrics_html"><div class="ttname"><a href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html">cl7::text::metrics</a></div><div class="ttdef"><b>Definition</b> metrics.cpp:5</div></div>
 <div class="ttc" id="anamespacecl7_1_1text_1_1metrics_html_a1c1cad879227c3a3a08b6a73a838207f"><div class="ttname"><a href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a1c1cad879227c3a3a08b6a73a838207f">cl7::text::metrics::levenshtein</a></div><div class="ttdeci">size_t levenshtein(Tstring_or_view1 &amp;&amp;s1, Tstring_or_view2 &amp;&amp;s2)</div><div class="ttdef"><b>Definition</b> metrics.h:20</div></div>
-<div class="ttc" id="anamespacecl7_1_1text_1_1metrics_html_a76d244c8c314431c91ae85f01eb53e1f"><div class="ttname"><a href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a76d244c8c314431c91ae85f01eb53e1f">cl7::text::metrics::levenshtein_normalized</a></div><div class="ttdeci">Tfloat levenshtein_normalized(Tstring_or_view1 &amp;&amp;s1, Tstring_or_view2 &amp;&amp;s2)</div><div class="ttdef"><b>Definition</b> metrics.h:63</div></div>
+<div class="ttc" id="anamespacecl7_1_1text_1_1metrics_html_a76d244c8c314431c91ae85f01eb53e1f"><div class="ttname"><a href="../../d5/dcc/namespacecl7_1_1text_1_1metrics.html#a76d244c8c314431c91ae85f01eb53e1f">cl7::text::metrics::levenshtein_normalized</a></div><div class="ttdeci">Tfloat levenshtein_normalized(Tstring_or_view1 &amp;&amp;s1, Tstring_or_view2 &amp;&amp;s2)</div><div class="ttdef"><b>Definition</b> metrics.h:65</div></div>
 <div class="ttc" id="anamespacecl7_html_af1297ab86ca58d276dfefc1c64d48021"><div class="ttname"><a href="../../d1/d2e/namespacecl7.html#af1297ab86ca58d276dfefc1c64d48021">cl7::make_string_view</a></div><div class="ttdeci">auto make_string_view(const Tstring_or_view &amp;s)</div><div class="ttdef"><b>Definition</b> string.h:250</div></div>
 <div class="ttc" id="astring_8h_html"><div class="ttname"><a href="../../da/d66/string_8h.html">string.h</a></div></div>
 </div><!-- fragment --></div><!-- contents -->

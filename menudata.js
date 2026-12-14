@@ -51,8 +51,7 @@ var menudata={children:[
 {text:"t",url:"namespacemembers_t.html#index_t"},
 {text:"u",url:"namespacemembers_u.html#index_u"},
 {text:"v",url:"namespacemembers_v.html#index_v"},
-{text:"w",url:"namespacemembers_w.html#index_w"},
-{text:"y",url:"namespacemembers_y.html#index_y"}]},
+{text:"w",url:"namespacemembers_w.html#index_w"}]},
 {text:"Functions",url:"namespacemembers_func.html",children:[
 {text:"_",url:"namespacemembers_func.html#index__5F"},
 {text:"a",url:"namespacemembers_func_a.html#index_a"},
@@ -130,7 +129,6 @@ var menudata={children:[
 {text:"d",url:"namespacemembers_eval.html#index_d"},
 {text:"e",url:"namespacemembers_eval.html#index_e"},
 {text:"f",url:"namespacemembers_eval.html#index_f"},
-{text:"g",url:"namespacemembers_eval.html#index_g"},
 {text:"i",url:"namespacemembers_eval.html#index_i"},
 {text:"k",url:"namespacemembers_eval.html#index_k"},
 {text:"l",url:"namespacemembers_eval.html#index_l"},
@@ -142,8 +140,7 @@ var menudata={children:[
 {text:"r",url:"namespacemembers_eval.html#index_r"},
 {text:"s",url:"namespacemembers_eval.html#index_s"},
 {text:"t",url:"namespacemembers_eval.html#index_t"},
-{text:"w",url:"namespacemembers_eval.html#index_w"},
-{text:"y",url:"namespacemembers_eval.html#index_y"}]}]}]},
+{text:"w",url:"namespacemembers_eval.html#index_w"}]}]}]},
 {text:"Concepts",url:"concepts.html"},
 {text:"Classes",url:"annotated.html",children:[
 {text:"Class List",url:"annotated.html"},

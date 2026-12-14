@@ -45,7 +45,7 @@ var searchData=
   ['_7ediagnostics_42',['~Diagnostics',['../d3/deb/classdl7_1_1syntax_1_1Diagnostics.html#a8d61c9889017256343a4b77507c6cd41',1,'dl7::syntax::Diagnostics']]],
   ['_7edocument_43',['~Document',['../de/dd5/classdl7_1_1xml_1_1Document.html#a78f6ebfdfa9aa8cf063e0327a1db9e69',1,'dl7::xml::Document']]],
   ['_7edropdown_44',['~DropDown',['../d6/d2a/classfl7_1_1gui_1_1faces_1_1DropDown.html#a588e720850acf8bf8a22b294e58662cd',1,'fl7::gui::faces::DropDown']]],
-  ['_7eedit_45',['~Edit',['../db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a6f50f6a296a7d8dda68c37235acce01c',1,'xl7::resources::UpdatableResource::Edit']]],
+  ['_7eedit_45',['~Edit',['../db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a97b6ece3fd8f3cada6bed92ffe8854f8',1,'xl7::resources::UpdatableResource::Edit']]],
   ['_7eelement_46',['~Element',['../de/dc8/classdl7_1_1xml_1_1Element.html#aeae15e8114050fe116db394cbbecc190',1,'dl7::xml::Element']]],
   ['_7eerrorhandler_47',['~ErrorHandler',['../d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a5cab98116c6bdd546d94d93dcff6c20e',1,'cl7::text::codec::ErrorHandler::~ErrorHandler()'],['../d0/d2a/structdl7_1_1json_1_1util_1_1Unescaper_1_1ErrorHandler.html#a4fbecace5817e66205cf61c98306c562',1,'dl7::json::util::Unescaper::ErrorHandler::~ErrorHandler()'],['../d9/dfd/structdl7_1_1xml_1_1util_1_1Unescaper_1_1ErrorHandler.html#add9c16d7b3945250117bc20de31c667d',1,'dl7::xml::util::Unescaper::ErrorHandler::~ErrorHandler()']]],
   ['_7eface_48',['~Face',['../d9/d1a/classfl7_1_1gui_1_1Face.html#a70e0274c39f61fab4fd9efd13342c387',1,'fl7::gui::Face']]],

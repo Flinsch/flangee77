@@ -1,5 +1,15 @@
 var NAVTREEINDEX22 =
 {
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#aa754492c847d8744d6a0aa0675d933a2":[5,0,7,4,7,6],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#aa754492c847d8744d6a0aa0675d933a2":[7,0,8,3,7,6],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#abaea47f4b89b3c66d1e5a8629d20afa8":[5,0,7,4,7,5],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#abaea47f4b89b3c66d1e5a8629d20afa8":[7,0,8,3,7,5],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#ac5e1736a108cfda5ff1ebee2862f1f8e":[5,0,7,4,7,7],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#ac5e1736a108cfda5ff1ebee2862f1f8e":[7,0,8,3,7,7],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#ad2143856e2bb09d0a03f1d9e4db95fcb":[5,0,7,4,7,14],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#ad2143856e2bb09d0a03f1d9e4db95fcb":[7,0,8,3,7,14],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#ada1f323783da255875abe056dcdbcb77":[5,0,7,4,7,2],
+"d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#ada1f323783da255875abe056dcdbcb77":[7,0,8,3,7,2],
 "d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#adeeab42c3e76f31916d2e3f1dcf88c2a":[5,0,7,4,7,18],
 "d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#adeeab42c3e76f31916d2e3f1dcf88c2a":[7,0,8,3,7,18],
 "d5/d87/classxl7_1_1resources_1_1UpdatableResource.html#ae9de050e1fbb3865e1b3a397cbbda045":[5,0,7,4,7,17],
@@ -239,15 +249,5 @@ var NAVTREEINDEX22 =
 "d5/dc8/structal7_1_1packing_1_1SkylinePacker_1_1ScoredRect.html#ac5725b5a5c88124c429e2fea0b46297f":[5,0,0,1,10,3,1],
 "d5/dc8/structal7_1_1packing_1_1SkylinePacker_1_1ScoredRect.html#ac5725b5a5c88124c429e2fea0b46297f":[7,0,0,0,10,3,1],
 "d5/dc8/structal7_1_1packing_1_1SkylinePacker_1_1ScoredRect.html#ada90b9428c638f703ce1135cefd96918":[5,0,0,1,10,3,2],
-"d5/dc8/structal7_1_1packing_1_1SkylinePacker_1_1ScoredRect.html#ada90b9428c638f703ce1135cefd96918":[7,0,0,0,10,3,2],
-"d5/dcc/namespacecl7_1_1text_1_1metrics.html":[5,0,1,11,3],
-"d5/dcc/namespacecl7_1_1text_1_1metrics.html#a1c1cad879227c3a3a08b6a73a838207f":[5,0,1,11,3,0],
-"d5/dcc/namespacecl7_1_1text_1_1metrics.html#a76d244c8c314431c91ae85f01eb53e1f":[5,0,1,11,3,1],
-"d5/dd3/namespacexl7_1_1graphics_1_1pipeline.html":[5,0,7,2,3],
-"d5/dd4/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1IconDrawBatch.html":[5,0,3,0,2,1,6],
-"d5/dd4/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1IconDrawBatch.html":[7,0,3,0,2,1,6],
-"d5/dd4/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1IconDrawBatch.html#a56fdc3cbfe6468dbc4cbea8e7c81874d":[5,0,3,0,2,1,6,1],
-"d5/dd4/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1IconDrawBatch.html#a56fdc3cbfe6468dbc4cbea8e7c81874d":[7,0,3,0,2,1,6,1],
-"d5/dd4/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1IconDrawBatch.html#a7b81f0c488ef23286d53009860386151":[5,0,3,0,2,1,6,0],
-"d5/dd4/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1IconDrawBatch.html#a7b81f0c488ef23286d53009860386151":[7,0,3,0,2,1,6,0]
+"d5/dc8/structal7_1_1packing_1_1SkylinePacker_1_1ScoredRect.html#ada90b9428c638f703ce1135cefd96918":[7,0,0,0,10,3,2]
 };

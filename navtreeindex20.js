@@ -1,5 +1,15 @@
 var NAVTREEINDEX20 =
 {
+"d5/d33/structxl7_1_1graphics_1_1textures_1_1TextureWrite.html#a6ca66656550840c1f9ddd51d146878e2":[5,0,7,2,7,31,2],
+"d5/d33/structxl7_1_1graphics_1_1textures_1_1TextureWrite.html#a6ca66656550840c1f9ddd51d146878e2":[7,0,8,1,7,31,2],
+"d5/d33/structxl7_1_1graphics_1_1textures_1_1TextureWrite.html#a883e4842d2bf533667384cedf69ecf14":[5,0,7,2,7,31,4],
+"d5/d33/structxl7_1_1graphics_1_1textures_1_1TextureWrite.html#a883e4842d2bf533667384cedf69ecf14":[7,0,8,1,7,31,4],
+"d5/d33/structxl7_1_1graphics_1_1textures_1_1TextureWrite.html#ab4070a95524b14b79b88de96b54ebe83":[5,0,7,2,7,31,0],
+"d5/d33/structxl7_1_1graphics_1_1textures_1_1TextureWrite.html#ab4070a95524b14b79b88de96b54ebe83":[7,0,8,1,7,31,0],
+"d5/d34/classxl7_1_1input_1_1GameController_1_1Attorney.html":[5,0,7,3,2,2],
+"d5/d34/classxl7_1_1input_1_1GameController_1_1Attorney.html":[7,0,8,2,2,2],
+"d5/d34/classxl7_1_1input_1_1GameController_1_1Attorney.html#a24b6e202158994764f8d95dd13257bda":[5,0,7,3,2,2,0],
+"d5/d34/classxl7_1_1input_1_1GameController_1_1Attorney.html#a24b6e202158994764f8d95dd13257bda":[7,0,8,2,2,2,0],
 "d5/d34/classxl7_1_1input_1_1GameController_1_1Attorney.html#a6e45a08815d2bd92a76549cd6a8f2328":[5,0,7,3,2,2,1],
 "d5/d34/classxl7_1_1input_1_1GameController_1_1Attorney.html#a6e45a08815d2bd92a76549cd6a8f2328":[7,0,8,2,2,2,1],
 "d5/d35/classfl7_1_1gui_1_1faces_1_1Slider.html":[5,0,3,1,1,11],
@@ -239,15 +249,5 @@ var NAVTREEINDEX20 =
 "d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a1a3c3a0d8f706779634e54c60aff1fd9":[7,0,1,9,0,10,7],
 "d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a1c7ddc5395095cc5f550790e7fbbe8f1":[5,0,1,11,0,10,45],
 "d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a1c7ddc5395095cc5f550790e7fbbe8f1":[7,0,1,9,0,10,45],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a1e2a937f96d8df3bd0abae1fd9f1139e":[5,0,1,11,0,10,20],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a1e2a937f96d8df3bd0abae1fd9f1139e":[7,0,1,9,0,10,20],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a240da6e76f06ecf87d9a339eda2b34b3":[5,0,1,11,0,10,47],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a240da6e76f06ecf87d9a339eda2b34b3":[7,0,1,9,0,10,47],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a29b90e7c54cfa3236510b62f362630f3":[5,0,1,11,0,10,40],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a29b90e7c54cfa3236510b62f362630f3":[7,0,1,9,0,10,40],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a2d4effab784b3d4ff339f5509ba6c1b5":[5,0,1,11,0,10,9],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a2d4effab784b3d4ff339f5509ba6c1b5":[7,0,1,9,0,10,9],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a30f8ec737442eb9947258b5d097211a9":[5,0,1,11,0,10,51],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a30f8ec737442eb9947258b5d097211a9":[7,0,1,9,0,10,51],
-"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a329dcbef0462703fb6fa53eedb428179":[5,0,1,11,0,10,25]
+"d5/d6f/classcl7_1_1text_1_1codec_1_1ErrorHandler.html#a1e2a937f96d8df3bd0abae1fd9f1139e":[5,0,1,11,0,10,20]
 };

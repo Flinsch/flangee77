@@ -7,7 +7,7 @@ var searchData=
   ['macros_2eh_4',['macros.h',['../de/d3c/macros_8h.html',1,'']]],
   ['mag_5ffilter_5ftype_5',['mag_filter_type',['../d4/d56/structxl7_1_1graphics_1_1states_1_1SamplerStateDesc.html#a6fe78792045d648a913576f62fa3fac0',1,'xl7::graphics::states::SamplerStateDesc']]],
   ['magenta_6',['MAGENTA',['../de/df3/structxl7_1_1graphics_1_1Color.html#abb2fb37f664edc844cf05eba11c7f9fe',1,'xl7::graphics::Color']]],
-  ['magenta_7',['Magenta',['../df/d9d/namespacetl7_1_1reporting.html#a2076a4332e2f7ada874779153be0a740a0f62bd7bdea7467a7f1e8ba33c7a4e67',1,'tl7::reporting']]],
+  ['magenta_7',['Magenta',['../df/d9d/namespacetl7_1_1reporting.html#adc0ee4d38fdffcfdb670603c205b2136ab91cc2c1416fcca942b61c7ac5b1a9ac',1,'tl7::reporting']]],
   ['main_5fwindow_8',['main_window',['../dc/d6e/namespacexl7.html#a018bc5fef57fb363489373f35b5fe4ff',1,'xl7']]],
   ['mainwindow_9',['MainWindow',['../da/df2/classxl7_1_1MainWindow.html',1,'xl7::MainWindow'],['../da/df2/classxl7_1_1MainWindow.html#a2243d6e5bf1a8e1a00091737e79dc5f5',1,'xl7::MainWindow::MainWindow(const MainWindow &amp;)=delete'],['../da/df2/classxl7_1_1MainWindow.html#ade8ca69bf44afce8d5c93146386fe16c',1,'xl7::MainWindow::MainWindow(MainWindow &amp;&amp;)=delete'],['../da/df2/classxl7_1_1MainWindow.html#a8b58bbb962735d617ae26f85aafdd433',1,'xl7::MainWindow::MainWindow()']]],
   ['mainwindow_2ecpp_10',['MainWindow.cpp',['../d3/db7/MainWindow_8cpp.html',1,'']]],

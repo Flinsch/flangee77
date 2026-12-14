@@ -9,7 +9,7 @@ var classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer =
     [ "~Writer", "d3/d2d/classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer.html#a67ede6bc6d1e7990648358c27e32a9e0", null ],
     [ "_dump_to", "d3/d2d/classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer.html#a042379f778ee9f6d2d792682a227eb06", null ],
     [ "_write_compressed", "d3/d2d/classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer.html#a35c51a2c4ffdc8d60f60ec100341e987", null ],
-    [ "_write_header", "d3/d2d/classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer.html#a270bee7bc4462486dfeae6d8cbcc7760", null ],
+    [ "_write_header", "d3/d2d/classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer.html#a4c03c84fe776e73c8b7bb2148ef3c537", null ],
     [ "_write_uncompressed", "d3/d2d/classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer.html#a27cbc46f8ebaa49b0881685aa5e6c734", null ],
     [ "_options", "d3/d2d/classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer.html#a73e781382079c57a4147bda1c46b5bcf", null ],
     [ "DEFAULT_OPTIONS", "d3/d2d/classxl7_1_1graphics_1_1images_1_1codecs_1_1targa_1_1Writer.html#afc0beb312a201fb7191971d53dc1fe68", null ]

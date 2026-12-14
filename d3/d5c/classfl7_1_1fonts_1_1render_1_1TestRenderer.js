@@ -1,6 +1,9 @@
 var classfl7_1_1fonts_1_1render_1_1TestRenderer =
 [
     [ "Vertex", "de/d0b/structfl7_1_1fonts_1_1render_1_1TestRenderer_1_1Vertex.html", "de/d0b/structfl7_1_1fonts_1_1render_1_1TestRenderer_1_1Vertex" ],
+    [ "TestRenderer", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#abe8c3b1d83de50a188cd68b40c03d3af", null ],
+    [ "TestRenderer", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#ae3cfc159b1a62ebfac5dfd20cd2b065b", null ],
+    [ "TestRenderer", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a0a1ec4366dba87a722f700852efdcd67", null ],
     [ "~TestRenderer", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#adb6cefb6119d1d1a4953d3f2a707d7bb", null ],
     [ "_after_end", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a6184d8b9d104815361c2e24336cebf12", null ],
     [ "_before_begin", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a2b3d8ad26f66541873397157902daa6e", null ],
@@ -8,6 +11,8 @@ var classfl7_1_1fonts_1_1render_1_1TestRenderer =
     [ "_emit_glyph", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a8c4e1444dddbe39714bbfb767c62a30d", null ],
     [ "_ensure_gpu_resources", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a2ff682c6198d224909ab2191ae089e06", null ],
     [ "_release_gpu_resources", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a8ed92bc01fd21120fb19ad4a1717f9f3", null ],
+    [ "operator=", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a2db4b11b031f505d7cf0c763e51fa42d", null ],
+    [ "operator=", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#ab5cc1195c905e2a3182fd47f2714c101", null ],
     [ "_blend_state_id", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a88eed74653cdaf8c5e6d4996d2e9fdaf", null ],
     [ "_constant_buffer_id", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#aae4f81a2e095d71b8cecd03d4cf4c8c8", null ],
     [ "_depth_stencil_state_id", "d3/d5c/classfl7_1_1fonts_1_1render_1_1TestRenderer.html#a08e9fed36d5bf64439785cabd190d8ad", null ],

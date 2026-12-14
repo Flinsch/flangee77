@@ -1,5 +1,15 @@
 var NAVTREEINDEX39 =
 {
+"d8/d86/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1GraphicsSystemImpl.html#adc4ec2fcfa1db3c162cda02f62e80c39":[5,0,7,2,1,0,6,6],
+"d8/d86/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1GraphicsSystemImpl.html#adc4ec2fcfa1db3c162cda02f62e80c39":[7,0,8,1,1,0,4,6],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html":[5,0,3,0,18],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html":[7,0,3,0,17],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a061bf4cf75d29f44e9cab3039def6df9":[5,0,3,0,18,7],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a061bf4cf75d29f44e9cab3039def6df9":[7,0,3,0,17,7],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a31422a2539fe240103a37c4850b20a64":[5,0,3,0,18,4],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a31422a2539fe240103a37c4850b20a64":[7,0,3,0,17,4],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a330f79bc43c84f2095a53b75c022e6ce":[5,0,3,0,18,6],
+"d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a330f79bc43c84f2095a53b75c022e6ce":[7,0,3,0,17,6],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a335b86fcd1d24c073d40d33f0b0d669d":[5,0,3,0,18,5],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a335b86fcd1d24c073d40d33f0b0d669d":[7,0,3,0,17,5],
 "d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a38b14535283cfa21368a798acaa4cc50":[5,0,3,0,18,11],
@@ -239,15 +249,5 @@ var NAVTREEINDEX39 =
 "d8/da4/syntax_2Lexer_8cpp.html":[8,0,2,4,17],
 "d8/da5/ini_2detail_2Builder_8cpp.html":[8,0,2,2,0,4],
 "d8/da6/ParseStage_8h.html":[8,0,2,4,23],
-"d8/da6/ParseStage_8h_source.html":[8,0,2,4,23],
-"d8/da7/structdl7_1_1config_1_1detail_1_1is__bound__sequence.html":[5,0,2,1,0,0],
-"d8/da7/structdl7_1_1config_1_1detail_1_1is__bound__sequence.html":[7,0,2,1,0,0],
-"d8/da8/classfl7_1_1gui_1_1ChromeManager.html":[5,0,3,1,4],
-"d8/da8/classfl7_1_1gui_1_1ChromeManager.html":[7,0,3,1,4],
-"d8/da8/classfl7_1_1gui_1_1ChromeManager.html#a34d7de34e161f2880c835faeaa7c0af2":[5,0,3,1,4,3],
-"d8/da8/classfl7_1_1gui_1_1ChromeManager.html#a34d7de34e161f2880c835faeaa7c0af2":[7,0,3,1,4,3],
-"d8/da8/classfl7_1_1gui_1_1ChromeManager.html#a3e6bd59f08bdc3ab700487168bc8bae4":[5,0,3,1,4,1],
-"d8/da8/classfl7_1_1gui_1_1ChromeManager.html#a3e6bd59f08bdc3ab700487168bc8bae4":[7,0,3,1,4,1],
-"d8/da8/classfl7_1_1gui_1_1ChromeManager.html#a659afadb2824642694cf6b0073052f8a":[5,0,3,1,4,0],
-"d8/da8/classfl7_1_1gui_1_1ChromeManager.html#a659afadb2824642694cf6b0073052f8a":[7,0,3,1,4,0]
+"d8/da6/ParseStage_8h_source.html":[8,0,2,4,23]
 };

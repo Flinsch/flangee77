@@ -1,5 +1,15 @@
 var NAVTREEINDEX13 =
 {
+"d3/d69/classdl7_1_1xml_1_1detail_1_1Builder.html#adb0dae7c67f3f3a45ed53f50b8608667":[5,0,2,6,0,0,3],
+"d3/d69/classdl7_1_1xml_1_1detail_1_1Builder.html#adb0dae7c67f3f3a45ed53f50b8608667":[7,0,2,6,0,0,3],
+"d3/d69/classdl7_1_1xml_1_1detail_1_1Builder.html#ae6c379c6d5ace30c2d2bab1243b16312":[5,0,2,6,0,0,6],
+"d3/d69/classdl7_1_1xml_1_1detail_1_1Builder.html#ae6c379c6d5ace30c2d2bab1243b16312":[7,0,2,6,0,0,6],
+"d3/d69/classdl7_1_1xml_1_1detail_1_1Builder.html#af3f667bfb7bcb48ec43b476be1be9391":[5,0,2,6,0,0,12],
+"d3/d69/classdl7_1_1xml_1_1detail_1_1Builder.html#af3f667bfb7bcb48ec43b476be1be9391":[7,0,2,6,0,0,12],
+"d3/d6a/Header_8h.html":[8,0,7,1,0,0,2,0],
+"d3/d6a/Header_8h_source.html":[8,0,7,1,0,0,2,0],
+"d3/d6a/ini_2Format_8h.html":[8,0,2,2,1],
+"d3/d6a/ini_2Format_8h_source.html":[8,0,2,2,1],
 "d3/d6a/namespacedl7_1_1syntax_1_1matchers.html":[5,0,2,4,0],
 "d3/d6a/namespacedl7_1_1syntax_1_1matchers.html#a3febb873cf18a10edb53d4037dcfe997":[5,0,2,4,0,9],
 "d3/d6a/namespacedl7_1_1syntax_1_1matchers.html#a3febb873cf18a10edb53d4037dcfe997a18bd78d52f3a9693f59c738d71893529":[5,0,2,4,0,9,2],
@@ -239,15 +249,5 @@ var NAVTREEINDEX13 =
 "d3/d95/classtl7_1_1SubcaseBranchSwitch.html#ab2955d0d709155251829421be213c337":[7,0,7,8,2],
 "d3/d95/classtl7_1_1SubcaseBranchSwitch.html#ab6ea3bc9c5958f8657088eda7a15e2c9":[5,0,6,9,3],
 "d3/d95/classtl7_1_1SubcaseBranchSwitch.html#ab6ea3bc9c5958f8657088eda7a15e2c9":[7,0,7,8,3],
-"d3/d95/classtl7_1_1SubcaseBranchSwitch.html#abd579bc0a4216ceef2254b33148098b6":[5,0,6,9,7],
-"d3/d95/classtl7_1_1SubcaseBranchSwitch.html#abd579bc0a4216ceef2254b33148098b6":[7,0,7,8,7],
-"d3/d95/classtl7_1_1SubcaseBranchSwitch.html#af372af4ad434a1d28150b8b07210261c":[5,0,6,9,9],
-"d3/d95/classtl7_1_1SubcaseBranchSwitch.html#af372af4ad434a1d28150b8b07210261c":[7,0,7,8,9],
-"d3/d95/classtl7_1_1SubcaseBranchSwitch.html#aff3572cc1838f58d0d61ce9d2d28d1a0":[5,0,6,9,8],
-"d3/d95/classtl7_1_1SubcaseBranchSwitch.html#aff3572cc1838f58d0d61ce9d2d28d1a0":[7,0,7,8,8],
-"d3/d95/xml_2detail_2UnescaperErrorHandler_8h.html":[8,0,2,6,0,8],
-"d3/d95/xml_2detail_2UnescaperErrorHandler_8h_source.html":[8,0,2,6,0,8],
-"d3/d96/Theme_8h.html":[8,0,3,1,33],
-"d3/d96/Theme_8h_source.html":[8,0,3,1,33],
-"d3/d9a/SourceLocation_8h.html":[8,0,2,4,33]
+"d3/d95/classtl7_1_1SubcaseBranchSwitch.html#abd579bc0a4216ceef2254b33148098b6":[5,0,6,9,7]
 };

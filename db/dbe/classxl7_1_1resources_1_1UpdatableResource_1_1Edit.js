@@ -3,7 +3,7 @@ var classxl7_1_1resources_1_1UpdatableResource_1_1Edit =
     [ "Edit", "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a04a1741a432dfba8b987e98b0c6ffa79", null ],
     [ "Edit", "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a17178dcf844313df60c3dfed19f000", null ],
     [ "Edit", "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a6a52c404b7fa68bc0fcf80d3ad8dfa", null ],
-    [ "~Edit", "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a6f50f6a296a7d8dda68c37235acce01c", null ],
+    [ "~Edit", "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a97b6ece3fd8f3cada6bed92ffe8854f8", null ],
     [ "Edit", "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a33a98d4dd89c59d3b5d19b870639608e", null ],
     [ "operator=", "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a24859ccfa32085715891dd9a421f1b01", null ],
     [ "operator=", "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#afe3389a50f185101dad8d53e228aac70", null ],
