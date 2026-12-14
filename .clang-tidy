@@ -51,6 +51,7 @@ Checks: >
 
   -readability-avoid-unconditional-preprocessor-if,
   -readability-braces-around-statements,
+  -readability-convert-member-functions-to-static,
   -readability-enum-initial-value,
   -readability-function-cognitive-complexity,
   -readability-identifier-length,
@@ -58,7 +59,9 @@ Checks: >
   -readability-magic-numbers,
   -readability-math-missing-parentheses,
   -readability-redundant-lambda-parameter-list,
+  -readability-trivial-switch,
   -readability-uppercase-literal-suffix,
+  -readability-use-concise-preprocessor-directives,
   -readability-use-std-min-max,
 
 #WarningsAsErrors: false
