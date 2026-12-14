@@ -1,0 +1,124 @@
+name: Clang-Tidy
+
+# Pushes and pull requests analyze only the translation units affected by their
+# changes. The nightly and manual runs analyze everything.
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+# A newer push to a pull request supersedes the running analysis, as the pull
+# request's changes are analyzed as a whole. Pushes to main are each analyzed
+# on their own, so they queue up instead.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+env:
+  # The version the Clang-Tidy configuration is maintained for (see tools/run-clang-tidy.py).
+  LLVM_VERSION: 23.1.7
+
+jobs:
+  clang-tidy:
+    runs-on: windows-latest
+
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+
+    - name: Determine changed files
+      id: changed
+      if: github.event_name == 'push' || github.event_name == 'pull_request'
+      shell: bash
+      env:
+        EVENT_NAME: ${{ github.event_name }}
+        BEFORE: ${{ github.event.before }}
+        AFTER: ${{ github.sha }}
+      run: |
+        list="$(cygpath -m "$RUNNER_TEMP")/changed-files.txt"
+        if [ "$EVENT_NAME" = "pull_request" ]; then
+          # The checked-out merge commit's first parent is the base branch.
+          git diff --name-only HEAD^1 HEAD > "$list"
+        elif git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+          git diff --name-only "$BEFORE" "$AFTER" > "$list"
+        else
+          echo "No previous commit to compare with (new branch or force push); analyzing everything."
+          exit 0
+        fi
+        cat "$list"
+        echo "args=--changed-files \"$list\"" >> "$GITHUB_OUTPUT"
+
+    - name: Set up zlib
+      uses: ./.github/actions/setup-zlib
+
+    - name: Set up MSVC environment
+      shell: pwsh
+      run: |
+        $vs = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+        cmd /c "`"$vs\VC\Auxiliary\Build\vcvarsall.bat`" x64 >nul && set" | ForEach-Object {
+          if ($_ -match '^([^=]+)=(.*)$') { "$($Matches[1])=$($Matches[2])" >> $env:GITHUB_ENV }
+        }
+
+    # Only clang-tidy and Clang's builtin headers are kept (and cached), not the
+    # whole LLVM installation. They are kept apart from the LLVM version that comes
+    # preinstalled on the runner.
+    - name: Restore clang-tidy from cache
+      id: cache-clang-tidy
+      uses: actions/cache@v4
+      with:
+        path: ${{ runner.temp }}\clang-tidy-${{ env.LLVM_VERSION }}
+        key: clang-tidy-${{ env.LLVM_VERSION }}-windows-x64
+
+    - name: Download and extract clang-tidy
+      if: steps.cache-clang-tidy.outputs.cache-hit != 'true'
+      shell: pwsh
+      working-directory: ${{ runner.temp }}
+      run: |
+        $msi = "LLVM-$env:LLVM_VERSION-win64.msi"
+        curl.exe --fail --location --silent --show-error -o $msi "https://github.com/llvm/llvm-project/releases/download/llvmorg-$env:LLVM_VERSION/$msi"
+        $extract = "$env:RUNNER_TEMP\llvm-msi"
+        $process = Start-Process msiexec.exe -ArgumentList "/a `"$env:RUNNER_TEMP\$msi`" /qn TARGETDIR=`"$extract`"" -Wait -NoNewWindow -PassThru
+        if ($process.ExitCode -ne 0) { throw "msiexec failed with exit code $($process.ExitCode)." }
+        $exe = Get-ChildItem $extract -Recurse -Filter clang-tidy.exe | Select-Object -First 1
+        if (-not $exe) { throw "clang-tidy.exe not found in the extracted MSI." }
+        $root = Split-Path (Split-Path $exe.FullName)
+        $major = $env:LLVM_VERSION.Split('.')[0]
+        $dest = "$env:RUNNER_TEMP\clang-tidy-$env:LLVM_VERSION"
+        New-Item -ItemType Directory -Force "$dest\bin", "$dest\lib\clang\$major" | Out-Null
+        Copy-Item $exe.FullName "$dest\bin"
+        Copy-Item -Recurse "$root\lib\clang\$major\include" "$dest\lib\clang\$major\include"
+
+    - name: Select clang-tidy
+      shell: pwsh
+      run: |
+        "CLANG_TIDY=$env:RUNNER_TEMP\clang-tidy-$env:LLVM_VERSION\bin\clang-tidy.exe" >> $env:GITHUB_ENV
+
+    - name: Configure CMake
+      # Configuring is enough: clang-tidy only needs the compilation database.
+      run: cmake --preset msvc-x64-debug
+
+    - name: Run clang-tidy
+      run: python tools/run-clang-tidy.py --require-version --log clang-tidy.log ${{ steps.changed.outputs.args }}
+
+    - name: Annotate diagnostics
+      if: always() && hashFiles('clang-tidy.log') != ''
+      shell: bash
+      run: |
+        echo "::add-matcher::.github/clang-tidy-problem-matcher.json"
+        cat clang-tidy.log
+        echo "::remove-matcher owner=clang-tidy::"
+
+    - name: Upload log
+      if: always() && hashFiles('clang-tidy.log') != ''
+      uses: actions/upload-artifact@v4
+      with:
+        name: clang-tidy-log
+        path: clang-tidy.log

@@ -10,6 +10,11 @@ once, however many translation units include them.
 Writes the complete, deduplicated diagnostics to a log file and prints a summary.
 Exits with 1 if there are any diagnostics, otherwise 0.
 
+With --changed-files, only the translation units affected by the listed files are
+analyzed: the changed source files themselves and every source file that includes
+a changed header, at least transitively. A change to a Clang-Tidy or CMake
+configuration file (or to this script) affects all translation units.
+
 With --fix, the suggested fixes are collected per translation unit and applied
 afterward in one go (via clang-apply-replacements), so that a header included by
 several translation units is not edited concurrently or more than once.
@@ -38,6 +43,10 @@ DEFAULT_CLANG_TIDY_LOCATIONS = [
     r'C:\Program Files\LLVM\bin\clang-tidy.exe',
     '/usr/bin/clang-tidy-23',
 ]
+
+# Files whose change affects every translation unit, matched against the file name.
+GLOBAL_CONFIG_RE = re.compile(r'^(\.clang-tidy|CMakeLists\.txt|CMakePresets\.json|.*\.cmake|run-clang-tidy\.py)$')
+INCLUDE_RE = re.compile(r'^\s*#\s*include\s*([<"])([^>"]+)[>"]')
 
 DIAGNOSTIC_RE = re.compile(r'^(?P<path>.+?):(?P<line>\d+):(?P<col>\d+): (?P<level>warning|error): (?P<message>.*?)(?: \[(?P<check>[^\]]+)\])?$')
 NOTE_RE = re.compile(r'^.+?:\d+:\d+: note: ')
@@ -72,6 +81,59 @@ def load_translation_units(build_dir, filters):
             continue
         units.add(repo_path)
     return sorted(units)
+
+
+def resolve_include(including_path, kind, name):
+    """Resolves an include to a project file (as tools/check-includes.py does), or None."""
+    candidates = []
+    if kind == '"':
+        candidates.append(os.path.join(os.path.dirname(including_path), name))
+    candidates.extend(os.path.join(root, name) for root in SOURCE_ROOTS)
+    for candidate in candidates:
+        candidate = os.path.normpath(candidate).replace(os.sep, '/')
+        if os.path.isfile(os.path.join(REPO_ROOT, candidate)):
+            return candidate
+    return None
+
+
+def collect_includers():
+    """Maps each project file to the project files that include it directly."""
+    includers = collections.defaultdict(set)
+    for root in SOURCE_ROOTS:
+        for directory, _, names in os.walk(os.path.join(REPO_ROOT, root)):
+            for name in names:
+                if not name.endswith(('.h', '.cpp')):
+                    continue
+                path = to_repo_path(os.path.join(directory, name))
+                with open(os.path.join(REPO_ROOT, path), encoding='utf-8', errors='replace') as f:
+                    for line in f:
+                        m = INCLUDE_RE.match(line)
+                        included = m and resolve_include(path, *m.groups())
+                        if included:
+                            includers[included].add(path)
+    return includers
+
+
+def affected_units(units, changed_files_path):
+    """
+    Returns the translation units affected by the files listed (one repository path
+    per line) in the given file, or all of them if a global configuration file changed.
+    """
+    with open(changed_files_path, encoding='utf-8') as f:
+        changed = {line.strip().replace('\\', '/') for line in f if line.strip()}
+    if any(GLOBAL_CONFIG_RE.match(os.path.basename(path)) for path in changed):
+        return units
+    # Deleted files are of no interest; their includers have changed as well.
+    affected = {path for path in changed if is_project_source(path) and os.path.isfile(os.path.join(REPO_ROOT, path))}
+    if any(path.endswith('.h') for path in affected):
+        includers = collect_includers()
+        pending = list(affected)
+        while pending:
+            for includer in includers[pending.pop()]:
+                if includer not in affected:
+                    affected.add(includer)
+                    pending.append(includer)
+    return [unit for unit in units if unit in affected]
 
 
 def parse_output(output):
@@ -173,6 +235,8 @@ def main():
     parser.add_argument('--log', help='log file (default: clang-tidy-<timestamp>.log in the repository root)')
     parser.add_argument('--checks', help='overrides the enabled checks, e.g., "-*,readability-trailing-comma" (passed through to clang-tidy)')
     parser.add_argument('--fix', action='store_true', help='apply the suggested fixes')
+    parser.add_argument('--changed-files', metavar='FILE', help='only analyze the translation units affected by the files listed in FILE (one repository path per line)')
+    parser.add_argument('--require-version', action='store_true', help=f'fail unless clang-tidy is of the LLVM version the configuration is maintained for ({EXPECTED_VERSION})')
     parser.add_argument('--extra-arg', action='append', default=[], help='additional argument passed through to clang-tidy')
     parser.add_argument('filters', nargs='*', help='only analyze translation units whose repository path matches any of these regular expressions')
     args = parser.parse_args()
@@ -186,7 +250,19 @@ def main():
     version = get_version(clang_tidy)
     print(f'{clang_tidy} (LLVM {version})')
     if version != EXPECTED_VERSION:
+        if args.require_version:
+            sys.exit(f'ERROR: The configuration is maintained for LLVM {EXPECTED_VERSION}.')
         print(f'WARNING: The configuration is maintained for LLVM {EXPECTED_VERSION}; results may differ.')
+
+    log_path = args.log or os.path.join(REPO_ROOT, f'clang-tidy-{datetime.datetime.now():%Y-%m-%d_%H-%M-%S}.log')
+
+    if args.changed_files:
+        units = affected_units(units, args.changed_files)
+        if not units:
+            open(log_path, 'w', encoding='utf-8').close()
+            print('No translation units affected by the changed files.')
+            return 0
+
     print(f'Analyzing {len(units)} translation unit(s) with {args.jobs} job(s) ...')
 
     extra_args = list(args.extra_arg)
@@ -224,7 +300,6 @@ def main():
 
     diagnostics = sorted(unique.values(), key=lambda d: (d['path'], d['line'], d['col'], d['check']))
 
-    log_path = args.log or os.path.join(REPO_ROOT, f'clang-tidy-{datetime.datetime.now():%Y-%m-%d_%H-%M-%S}.log')
     with open(log_path, 'w', encoding='utf-8') as log:
         for d in diagnostics:
             log.write(f"{d['path']}:{d['line']}:{d['col']}: {d['level']}: {d['message']} [{d['check']}]\n")
