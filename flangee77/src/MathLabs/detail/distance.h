@@ -59,7 +59,7 @@ struct PointResult_t
 
 
 
-    template <typename clamp, class TPointResult, class TVector, std::floating_point T = typename TVector::scalar_type>
+    template <typename clamp, class TPointResult, class TVector, std::floating_point T = TVector::scalar_type>
         requires(requires (T distance_squared, const TVector& point, T t) {
             TPointResult{distance_squared, point, t};
         } && requires {
@@ -88,7 +88,7 @@ struct PointResult_t
 
 
 
-    template <class TPointResult, class TVector, class TBezier, std::floating_point T = typename TVector::scalar_type>
+    template <class TPointResult, class TVector, class TBezier, std::floating_point T = TVector::scalar_type>
         requires(requires (T distance_squared, const TVector& point, T t) {
             TPointResult{distance_squared, point, t};
         } && std::same_as<T, typename TVector::scalar_type> && std::same_as<T, typename TBezier::scalar_type>)

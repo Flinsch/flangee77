@@ -9,7 +9,7 @@ namespace ml7::detail::subdivide {
 
 
 
-    template <class TQuadraticBezier, std::floating_point T = typename TQuadraticBezier::scalar_type>
+    template <class TQuadraticBezier, std::floating_point T = TQuadraticBezier::scalar_type>
         requires(std::same_as<T, typename TQuadraticBezier::scalar_type>)
     std::pair<TQuadraticBezier, TQuadraticBezier> subdivide_quadratic_bezier(const TQuadraticBezier& bezier, T t)
     {
@@ -30,7 +30,7 @@ namespace ml7::detail::subdivide {
 
 
 
-    template <class TCubicBezier, std::floating_point T = typename TCubicBezier::scalar_type>
+    template <class TCubicBezier, std::floating_point T = TCubicBezier::scalar_type>
         requires(std::same_as<T, typename TCubicBezier::scalar_type>)
     std::pair<TCubicBezier, TCubicBezier> subdivide_cubic_bezier(const TCubicBezier& bezier, T t)
     {

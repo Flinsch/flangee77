@@ -5,6 +5,8 @@
 
 #include "./shared.h"
 
+#include <numbers>
+
 
 
 
@@ -279,8 +281,8 @@ TESTLABS_CASE( u8"CoreLabs:  Matrix3x3:  rotation etc." )
         { -ml7::Vector3f::Z, 2.0f/4.0f * ml7::constantsf::pi2, ml7::Matrix3x3f( -1.0f, 0.0f, 0.0f, 0.0f, -1.0f, 0.0f, 0.0f, 0.0f, 1.0f ) },
         { -ml7::Vector3f::Z, 3.0f/4.0f * ml7::constantsf::pi2, ml7::Matrix3x3f( 0.0f, -1.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f ) },
 
-        { ml7::Vector3f( 1.0f, 1.0f, 1.0f ) * 1.0f/::sqrtf(3.0f), ml7::constantsf::pi * 1.0f/6.0f, ml7::Matrix3x3f( 0.9106835f, -0.2440170f, 0.3333335f, 0.3333335f, 0.9106835f, -0.2440170f, -0.2440170f, 0.3333335f, 0.9106835f ) },
-        { ml7::Vector3f( 1.0f, 0.0f, 1.0f ) * 1.0f/::sqrtf(2.0f), ml7::constantsf::pi * 1.0f/4.0f, ml7::Matrix3x3f( 0.8535535f, -0.4999999f, 0.1464466f, 0.4999999f, 0.7071069f, -0.4999999f, 0.1464466f, 0.4999999f, 0.8535535f ) },
+        { ml7::Vector3f( 1.0f, 1.0f, 1.0f ) * 1.0f/std::numbers::sqrt3_v<float>, ml7::constantsf::pi * 1.0f/6.0f, ml7::Matrix3x3f( 0.9106835f, -0.2440170f, 0.3333335f, 0.3333335f, 0.9106835f, -0.2440170f, -0.2440170f, 0.3333335f, 0.9106835f ) },
+        { ml7::Vector3f( 1.0f, 0.0f, 1.0f ) * 1.0f/std::numbers::sqrt2_v<float>, ml7::constantsf::pi * 1.0f/4.0f, ml7::Matrix3x3f( 0.8535535f, -0.4999999f, 0.1464466f, 0.4999999f, 0.7071069f, -0.4999999f, 0.1464466f, 0.4999999f, 0.8535535f ) },
         { ml7::Vector3f( 1.0f, 2.0f, 0.0f ) * 1.0f/::sqrtf(5.0f), ml7::constantsf::pi * 1.0f/3.0f, ml7::Matrix3x3f( 0.5999998f, 0.2000003f, 0.7745967f, 0.2000003f, 0.8999997f, -0.3872988f, -0.7745967f, 0.3872988f, 0.4999996f ) },
         { ml7::Vector3f( 3.0f, 1.0f, 2.0f ) * 1.0f/::sqrtf(10.0f), ml7::constantsf::pi * 1.0f/6.0f, ml7::Matrix3x3f( 0.9521518f, -0.2385526f, 0.1910485f, 0.2959704f, 0.8755949f, -0.3817526f, -0.0762130f, 0.4200311f, 0.9043038f ) },
         { ml7::Vector3f( 2.0f, 1.0f, -1.0f ) * 1.0f/::sqrtf(6.0f), ml7::constantsf::pi * 2.0f/3.0f, ml7::Matrix3x3f( 0.5000008f, 0.8535529f, -0.1464466f, 0.1464466f, -0.2500003f, -0.9571067f, -0.8535529f, 0.4571075f, -0.2500003f ) },
@@ -334,7 +336,7 @@ TESTLABS_CASE( u8"CoreLabs:  Matrix3x3:  compose(float, ...) / decompose" )
         ml7::Vector3f axis{ ax, ay, az };
         float angle = float(::rand() % 11) * 0.2f * ml7::constantsf::pi2 - ml7::constantsf::pi2;
         assert( scaling > 0.0f );
-        if ( !axis.length_squared() )
+        if ( axis.length_squared() == 0.0f )
             continue;
         container.push_back( { scaling, axis, angle } );
     }
@@ -379,7 +381,7 @@ TESTLABS_CASE( u8"CoreLabs:  Matrix3x3:  compose(Vector3, ...) / decompose (and 
         ml7::Vector3f axis{ ax, ay, az };
         float angle = float(::rand() % 11) * 0.2f * ml7::constantsf::pi2 - ml7::constantsf::pi2;
         assert( scaling.x > 0.0f && scaling.y > 0.0f && scaling.z > 0.0f );
-        if ( !axis.length_squared() )
+        if ( axis.length_squared() == 0.0f )
             continue;
         container.push_back( { scaling, axis, angle } );
     }

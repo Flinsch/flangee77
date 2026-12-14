@@ -153,7 +153,7 @@ namespace xl7::input::impl::rawinput {
      */
     void KeyboardMouseSystemImpl::_handle_input_device_change_message(WPARAM wparam, LPARAM lparam)
     {
-        const auto device = std::bit_cast<HANDLE>(lparam);
+        auto* const device = std::bit_cast<HANDLE>(lparam);
 
         if (wparam == GIDC_ARRIVAL)
             _register_device(device);
@@ -310,7 +310,7 @@ namespace xl7::input::impl::rawinput {
 
         std::vector<RAWINPUTDEVICELIST> device_list(device_count);
         const UINT result = ::GetRawInputDeviceList(device_list.data(), &device_count, sizeof(RAWINPUTDEVICELIST));
-        if (result == static_cast<UINT>(-1))
+        if (result == static_cast<UINT>(-1)) // NOLINT(modernize-use-integer-sign-comparison): The documented error value.
         {
             LOG_WARNING(cl7::platform::errors::system_result(static_cast<int>(::GetLastError()), u8"::GetRawInputDeviceList"));
             return;

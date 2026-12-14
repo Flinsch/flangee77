@@ -53,10 +53,8 @@ namespace dl7::ini::detail {
 
     void Generator::_write_subsections(cl7::u8osstream& oss, const Section::sections_t& sections, cl7::u8string_view section_name_prefix) const
     {
-        for (const auto& p : sections)
+        for (const auto& [section_name, section] : sections)
         {
-            const auto& section_name = p.first;
-            const auto& section = p.second;
 
             cl7::u8osstream tmp;
             tmp << section_name_prefix;
@@ -84,10 +82,8 @@ namespace dl7::ini::detail {
 
     void Generator::_write_properties(cl7::u8osstream& oss, const Section::properties_t& properties) const
     {
-        for (const auto& p : properties)
+        for (const auto& [key, value] : properties)
         {
-            const auto& key = p.first;
-            const auto& value = p.second;
 
             _write_key(oss, key);
 

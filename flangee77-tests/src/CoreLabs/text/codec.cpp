@@ -906,8 +906,8 @@ TESTLABS_CASE( u8"CoreLabs:  text::to_utf8(u32string_view)" )
         TESTLABS_ASSERT( !entry.u32d.empty() && entry.u32d.back() == 0 );
         TESTLABS_ASSERT( !entry.u8d.empty() && entry.u8d.back() == 0 );
 
-        const cl7::u32string_view u32s{ reinterpret_cast<const cl7::u32char_t*>( &entry.u32d[0] ) };
-        const cl7::u8string_view u8s{ reinterpret_cast<const cl7::u8char_t*>( &entry.u8d[0] ) };
+        const cl7::u32string_view u32s{ reinterpret_cast<const cl7::u32char_t*>( entry.u32d.data() ) };
+        const cl7::u8string_view u8s{ reinterpret_cast<const cl7::u8char_t*>( entry.u8d.data() ) };
 
         TESTLABS_CHECK_EQ( cl7::text::codec::to_utf8( u32s ), u8s );
     }
@@ -950,8 +950,8 @@ TESTLABS_CASE( u8"CoreLabs:  text::to_utf16(u32string_view)" )
         TESTLABS_ASSERT( !entry.u32d.empty() && entry.u32d.back() == 0 );
         TESTLABS_ASSERT( !entry.u16d.empty() && entry.u16d.back() == 0 );
 
-        const cl7::u32string_view u32s{ reinterpret_cast<const cl7::u32char_t*>( &entry.u32d[0] ) };
-        const cl7::u16string_view u16s{ reinterpret_cast<const cl7::u16char_t*>( &entry.u16d[0] ) };
+        const cl7::u32string_view u32s{ reinterpret_cast<const cl7::u32char_t*>( entry.u32d.data() ) };
+        const cl7::u16string_view u16s{ reinterpret_cast<const cl7::u16char_t*>( entry.u16d.data() ) };
 
         TESTLABS_CHECK_EQ( cl7::text::codec::to_utf16( u32s ), u16s );
     }
@@ -1321,7 +1321,7 @@ TESTLABS_CASE( u8"CoreLabs:  text::parse_utf16(u16string_view, u32string&)" )
     {
         TESTLABS_ASSERT( !entry.input_data.empty() && entry.input_data.back() == 0 );
 
-        cl7::u16string_view input( reinterpret_cast<const cl7::u16char_t*>( &entry.input_data[0] ) );
+        cl7::u16string_view input( reinterpret_cast<const cl7::u16char_t*>( entry.input_data.data() ) );
         cl7::u32string actual;
         TESTLABS_CHECK_EQ( cl7::text::codec::parse_utf16( input, actual ), entry.check );
         TESTLABS_CHECK_EQ( actual, entry.expected );
@@ -1362,7 +1362,7 @@ TESTLABS_CASE( u8"CoreLabs:  text::check_utf32(u32string_view)" )
     {
         TESTLABS_ASSERT( !entry.input_data.empty() && entry.input_data.back() == 0 );
 
-        cl7::u32string_view input( reinterpret_cast<const cl7::u32char_t*>( &entry.input_data[0] ) );
+        cl7::u32string_view input( reinterpret_cast<const cl7::u32char_t*>( entry.input_data.data() ) );
         TESTLABS_CHECK_EQ( cl7::text::codec::check_utf32( input ), entry.expected );
     }
 }
@@ -1442,7 +1442,7 @@ TESTLABS_CASE( u8"CoreLabs:  text::utf16_length(u16string_view)" )
     {
         TESTLABS_ASSERT( !entry.input_data.empty() && entry.input_data.back() == 0 );
 
-        cl7::u16string_view input( reinterpret_cast<const cl7::u16char_t*>( &entry.input_data[0] ) );
+        cl7::u16string_view input( reinterpret_cast<const cl7::u16char_t*>( entry.input_data.data() ) );
         TESTLABS_CHECK_EQ( cl7::text::codec::utf16_length( input ), entry.expected );
     }
 }

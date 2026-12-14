@@ -176,11 +176,8 @@ namespace {
         }
 
         UINT d3d_clear_flags = _d3d_clear_flags_from(clear_flags);
-        if (d3d_clear_flags)
-        {
-            if (hardware_states.depth_stencil_view)
-                _d3d_device_context->ClearDepthStencilView(hardware_states.depth_stencil_view, d3d_clear_flags, depth, stencil);
-        }
+        if (d3d_clear_flags && hardware_states.depth_stencil_view)
+            _d3d_device_context->ClearDepthStencilView(hardware_states.depth_stencil_view, d3d_clear_flags, depth, stencil);
 
         return true;
     }

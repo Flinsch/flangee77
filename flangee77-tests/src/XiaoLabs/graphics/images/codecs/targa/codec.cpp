@@ -29,8 +29,7 @@ TESTLABS_CASE(u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE decoder dec
     cl7::io::ReadableMemory readable( input );
     cl7::byte_vector output( 9 );
 
-    xl7::graphics::images::codecs::targa::RleDecoder decoder;
-    auto result = decoder.decode( readable, 24, output );
+    auto result = xl7::graphics::images::codecs::targa::RleDecoder::decode( readable, 24, output );
 
     TESTLABS_CHECK( result == xl7::graphics::images::codecs::targa::RleDecoder::Result::Success );
     TESTLABS_CHECK_EQ( output, expected );
@@ -52,8 +51,7 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE decoder de
     cl7::io::ReadableMemory readable( input );
     cl7::byte_vector output( 9 );
 
-    xl7::graphics::images::codecs::targa::RleDecoder decoder;
-    auto result = decoder.decode( readable, 24, output );
+    auto result = xl7::graphics::images::codecs::targa::RleDecoder::decode( readable, 24, output );
 
     TESTLABS_CHECK( result == xl7::graphics::images::codecs::targa::RleDecoder::Result::Success );
     TESTLABS_CHECK_EQ( output, expected );
@@ -78,8 +76,7 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE encoder em
 
     cl7::io::WritableMemory writable;
 
-    xl7::graphics::images::codecs::targa::RleEncoder encoder;
-    auto result = encoder.encode( writable, 24, input );
+    auto result = xl7::graphics::images::codecs::targa::RleEncoder::encode( writable, 24, input );
 
     cl7::byte_vector output;
     writable.swap_data( output );
@@ -103,8 +100,7 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE encoder em
 
     cl7::io::WritableMemory writable;
 
-    xl7::graphics::images::codecs::targa::RleEncoder encoder;
-    auto result = encoder.encode( writable, 24, input );
+    auto result = xl7::graphics::images::codecs::targa::RleEncoder::encode( writable, 24, input );
 
     cl7::byte_vector output;
     writable.swap_data( output );
@@ -131,8 +127,7 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE roundtrip 
 
     cl7::io::WritableMemory writable;
 
-    xl7::graphics::images::codecs::targa::RleEncoder encoder;
-    auto encoder_result = encoder.encode( writable, 24, original );
+    auto encoder_result = xl7::graphics::images::codecs::targa::RleEncoder::encode( writable, 24, original );
 
     cl7::byte_vector encoded;
     writable.swap_data( encoded );
@@ -140,8 +135,7 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE roundtrip 
     cl7::io::ReadableMemory readable( encoded );
     cl7::byte_vector decoded( original.size() );
 
-    xl7::graphics::images::codecs::targa::RleDecoder decoder;
-    auto decoder_result = decoder.decode( readable, 24, decoded );
+    auto decoder_result = xl7::graphics::images::codecs::targa::RleDecoder::decode( readable, 24, decoded );
 
     TESTLABS_CHECK( encoder_result == xl7::graphics::images::codecs::targa::RleEncoder::Result::Success );
     TESTLABS_CHECK( decoder_result == xl7::graphics::images::codecs::targa::RleDecoder::Result::Success );
@@ -157,8 +151,7 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE random rou
 
     cl7::io::WritableMemory writable;
 
-    xl7::graphics::images::codecs::targa::RleEncoder encoder;
-    auto encoder_result = encoder.encode( writable, 24, original );
+    auto encoder_result = xl7::graphics::images::codecs::targa::RleEncoder::encode( writable, 24, original );
 
     cl7::byte_vector encoded;
     writable.swap_data( encoded );
@@ -166,8 +159,7 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE random rou
     cl7::io::ReadableMemory readable( encoded );
     cl7::byte_vector decoded( original.size() );
 
-    xl7::graphics::images::codecs::targa::RleDecoder decoder;
-    auto decoder_result = decoder.decode( readable, 24, decoded );
+    auto decoder_result = xl7::graphics::images::codecs::targa::RleDecoder::decode( readable, 24, decoded );
 
     TESTLABS_CHECK( encoder_result == xl7::graphics::images::codecs::targa::RleEncoder::Result::Success );
     TESTLABS_CHECK( decoder_result == xl7::graphics::images::codecs::targa::RleDecoder::Result::Success );
@@ -190,8 +182,7 @@ TESTLABS_CASE( u8"XiaoLabs:  graphics:  images:  codecs:  targa:  RLE encoder sp
 
     cl7::io::WritableMemory writable;
 
-    xl7::graphics::images::codecs::targa::RleEncoder encoder;
-    auto result = encoder.encode( writable, 24, input );
+    auto result = xl7::graphics::images::codecs::targa::RleEncoder::encode( writable, 24, input );
 
     cl7::byte_vector output;
     writable.swap_data( output );

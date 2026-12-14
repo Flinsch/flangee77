@@ -261,7 +261,7 @@ namespace fl7::gui {
                     const bool is_focused = shell->get_focused_face() == state_face;
 
                     return theme->resolve(theme_key, {
-                        .checked = checkable && checkable->is_checked(),
+                        .checked = checkable != nullptr && checkable->is_checked(),
                         // Mouse capture (see Shell::_pressed_face) deliberately stays
                         // "pressed" for the whole gesture even once the cursor leaves
                         // the face (e.g., Frame's drag relies on that), but the
@@ -274,7 +274,7 @@ namespace fl7::gui {
                         // pressed button onto a second one shouldn't light up that
                         // second one), so hover only counts while nothing else is
                         // captured, or this is the face that is.
-                        .hovered = is_hovered && (!pressed_face || is_pressed),
+                        .hovered = is_hovered && (pressed_face == nullptr || is_pressed),
                         .pressed = is_hovered && is_pressed,
                         .focused = is_focused,
                     });

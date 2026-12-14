@@ -7,6 +7,7 @@
 #include "../Shell.h"
 
 #include <algorithm>
+#include <utility>
 
 
 
@@ -49,7 +50,7 @@ namespace fl7::gui::faces {
      */
     void DropDown::set_selected_index(int index)
     {
-        if (index < -1 || index >= static_cast<int>(_items.size()) || index == _selected_index)
+        if (index < -1 || std::cmp_greater_equal(index, _items.size()) || index == _selected_index)
             return;
 
         _selected_index = index;
@@ -185,7 +186,7 @@ namespace fl7::gui::faces {
      */
     void DropDown::_sync_label()
     {
-        const bool has_selection = _selected_index >= 0 && _selected_index < static_cast<int>(_items.size());
+        const bool has_selection = _selected_index >= 0 && std::cmp_less(_selected_index, _items.size());
         _label.set_text(has_selection ? _items[_selected_index] : cl7::u32string{});
     }
 
@@ -206,7 +207,7 @@ namespace fl7::gui::faces {
      */
     bool DropDown::_is_popup_open() const
     {
-        return _popup_list && _popup_list->is_visible();
+        return _popup_list != nullptr && _popup_list->is_visible();
     }
 
     /**
@@ -268,7 +269,7 @@ namespace fl7::gui::faces {
         Shell* const shell = get_shell();
         assert(shell);
 
-        ListBox& popup = shell->add_face<ListBox>();
+        auto& popup = shell->add_face<ListBox>();
         popup.set_visible(false);
         for (const cl7::u32string& item : _items)
             popup.add_item<Label>(item);

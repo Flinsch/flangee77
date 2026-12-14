@@ -140,7 +140,7 @@ protected:
      * `false` while a layout is attached (see `get_layout()`); `true` otherwise:
      * see this class's own doc comment.
      */
-    bool _applies_own_padding() const override { return !get_layout(); }
+    bool _applies_own_padding() const override { return get_layout() == nullptr; }
 
     /**
      * With no layout set (children just keep whatever position/size they're

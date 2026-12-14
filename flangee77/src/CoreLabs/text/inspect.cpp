@@ -15,12 +15,10 @@ namespace cl7::text::inspect {
      */
     size_t is_whitespace_strict(u8char_t c0, u8char_t c1, u8char_t c2)
     {
-        if (c1 == 0 && c2 == 0)
-        {
-            if ((c0 >= 0x09 && c0 <= 0x0d) || // tab ... carriage return
-                c0 == 0x20)                   // space
-                return 1;
-        }
+        if (c1 == 0 && c2 == 0 &&
+            ((c0 >= 0x09 && c0 <= 0x0d) || // tab ... carriage return
+             c0 == 0x20))                  // space
+            return 1;
 
         if (c2 == 0)
         {

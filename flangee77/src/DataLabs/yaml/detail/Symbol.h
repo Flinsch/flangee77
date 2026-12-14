@@ -21,7 +21,7 @@ namespace dl7::yaml::detail {
  * reassembled by the builder from the token run up to the end of the line (or up to
  * the next flow indicator inside flow collections).
  */
-enum Symbol : syntax::SymbolId
+enum Symbol : syntax::SymbolId // NOLINT(cppcoreguidelines-use-enum-class): Unscoped on purpose, to be used directly as symbol IDs.
 {
     WHITESPACE = 1,
     NEWLINE,

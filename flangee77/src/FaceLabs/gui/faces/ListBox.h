@@ -221,7 +221,7 @@ public:
         requires(std::derived_from<TFace, Face>)
     TFace& set_content(Args&&... args)
     {
-        TFace& content = add_child<TFace>(std::forward<Args>(args)...);
+        auto& content = add_child<TFace>(std::forward<Args>(args)...);
         content.set_enabled(false);
         content.set_position({0.0f, 0.0f});
         content.set_size(get_size());
@@ -377,7 +377,7 @@ template <class TFace, class... Args>
 TFace& ListBox::add_item(Args&&... args)
 {
     Row& row = _row_area.add_child<Row>(*this, static_cast<int>(_rows.size()));
-    TFace& content = row.template set_content<TFace>(std::forward<Args>(args)...);
+    auto& content = row.template set_content<TFace>(std::forward<Args>(args)...);
 
     _rows.push_back(&row);
     _relayout_rows();

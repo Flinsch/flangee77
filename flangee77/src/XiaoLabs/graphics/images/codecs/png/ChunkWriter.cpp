@@ -32,10 +32,7 @@ namespace xl7::graphics::images::codecs::png {
 
         auto crc32_val = static_cast<uint32_t>(crc);
         crc32_val = cl7::bits::swap_bytes_unless_endian<std::endian::big>(crc32_val);
-        if (writable.write(cl7::make_byte_view(crc32_val)) != 4)
-            return false;
-
-        return true;
+        return writable.write(cl7::make_byte_view(crc32_val)) == 4;
     }
 
 

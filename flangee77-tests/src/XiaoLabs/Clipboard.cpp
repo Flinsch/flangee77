@@ -21,6 +21,14 @@ namespace {
     struct ClipboardRestoreGuard
     {
         cl7::u32string original_text;
+
+        explicit ClipboardRestoreGuard(cl7::u32string original_text) : original_text(std::move(original_text)) {}
+
+        ClipboardRestoreGuard(const ClipboardRestoreGuard&) = delete;
+        ClipboardRestoreGuard& operator=(const ClipboardRestoreGuard&) = delete;
+        ClipboardRestoreGuard(ClipboardRestoreGuard&&) = delete;
+        ClipboardRestoreGuard& operator=(ClipboardRestoreGuard&&) = delete;
+
         ~ClipboardRestoreGuard() { xl7::clipboard().set_text(original_text); }
     };
 

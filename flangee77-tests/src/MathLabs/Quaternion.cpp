@@ -5,6 +5,8 @@
 
 #include "./shared.h"
 
+#include <numbers>
+
 
 
 namespace tl7::internals {
@@ -303,8 +305,8 @@ TESTLABS_CASE( u8"CoreLabs:  Quaternion:  rotation etc." )
         { -ml7::Vector3f::Z, 2.0f/4.0f * ml7::constantsf::pi2, ml7::QuaternionF( 0.0f, 0.0f, -1.0f, 0.0f ) },
         { -ml7::Vector3f::Z, 3.0f/4.0f * ml7::constantsf::pi2, ml7::QuaternionF( 0.0f, 0.0f, -0.7071f, -0.7071f ) },
 
-        { ml7::Vector3f( 1.0f, 1.0f, 1.0f ) * 1.0f/::sqrtf(3.0f), ml7::constantsf::pi * 1.0f/6.0f, ml7::QuaternionF( 0.1494293f, 0.1494293f, 0.1494293f, 0.9659258f ) },
-        { ml7::Vector3f( 1.0f, 0.0f, 1.0f ) * 1.0f/::sqrtf(2.0f), ml7::constantsf::pi * 1.0f/4.0f, ml7::QuaternionF( 0.270598f, 0.0f, 0.270598f, 0.9238796f ) },
+        { ml7::Vector3f( 1.0f, 1.0f, 1.0f ) * 1.0f/std::numbers::sqrt3_v<float>, ml7::constantsf::pi * 1.0f/6.0f, ml7::QuaternionF( 0.1494293f, 0.1494293f, 0.1494293f, 0.9659258f ) },
+        { ml7::Vector3f( 1.0f, 0.0f, 1.0f ) * 1.0f/std::numbers::sqrt2_v<float>, ml7::constantsf::pi * 1.0f/4.0f, ml7::QuaternionF( 0.270598f, 0.0f, 0.270598f, 0.9238796f ) },
         { ml7::Vector3f( 1.0f, 2.0f, 0.0f ) * 1.0f/::sqrtf(5.0f), ml7::constantsf::pi * 1.0f/3.0f, ml7::QuaternionF( 0.2236075f, 0.4472144f, 0.0f, 0.8660248f ) },
         { ml7::Vector3f( 3.0f, 1.0f, 2.0f ) * 1.0f/::sqrtf(10.0f), ml7::constantsf::pi * 1.0f/6.0f, ml7::QuaternionF( 0.2075169f, 0.0691724f, 0.1383448f, 0.9659258f ) },
         { ml7::Vector3f( 2.0f, 1.0f, -1.0f ) * 1.0f/::sqrtf(6.0f), ml7::constantsf::pi * 2.0f/3.0f, ml7::QuaternionF( 0.7071081f, 0.3535536f, -0.3535536f, 0.4999979f ) },

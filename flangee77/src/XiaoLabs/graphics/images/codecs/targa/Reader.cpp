@@ -44,12 +44,10 @@ namespace xl7::graphics::images::codecs::targa {
         cl7::byte_vector image_data(pixel_count * static_cast<size_t>(header.pixel_depth / 8));
 
         // ... and read image data.
-        if (header.image_type >= 1 && header.image_type <= 3)
-            if (!_read_uncompressed(readable, source_name, image_data))
-                return false;
-        if (header.image_type >= 9 && header.image_type <= 11)
-            if (!_read_compressed(readable, source_name, header.pixel_depth, image_data))
-                return false;
+        if (header.image_type >= 1 && header.image_type <= 3 && !_read_uncompressed(readable, source_name, image_data))
+            return false;
+        if (header.image_type >= 9 && header.image_type <= 11 && !_read_compressed(readable, source_name, header.pixel_depth, image_data))
+            return false;
 
         // Assume the number of bits per pixel.
         auto effective_depth = header.pixel_depth;

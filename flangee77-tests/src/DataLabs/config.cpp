@@ -456,7 +456,7 @@ namespace dl7::config {
         static bool from_string( cl7::u8string_view string, binding_test::Tag& target )
         {
             constexpr cl7::u8string_view prefix = u8"tag:";
-            if ( string.size() < prefix.size() || string.substr( 0, prefix.size() ) != prefix )
+            if ( !string.starts_with( prefix ) )
                 return false;
 
             target.name = cl7::u8string{ string.substr( prefix.size() ) };

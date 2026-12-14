@@ -15,7 +15,7 @@ struct SampleHandler
 
     Sample* sample;
 
-    Stopwatch stopwatch{};
+    Stopwatch stopwatch{}; // NOLINT(readability-redundant-member-init): Needed, since the default constructor is explicit and the member is omitted in designated initializers.
 
 
 

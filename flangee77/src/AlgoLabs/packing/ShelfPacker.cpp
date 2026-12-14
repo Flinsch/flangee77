@@ -112,17 +112,15 @@ namespace al7::packing {
 
     bool ShelfPacker::_try_fit_on_shelf(const Shelf& shelf, Size& padded_size, bool allow_flip) const
     {
-        if (allow_flip)
+        // Prefer a flat, sideways orientation to an upright orientation if it's the
+        // first item on the shelf, in order to keep the shelf height as low as possible.
+        // Otherwise, prefer upright items to save horizontal shelf space.
+        if (allow_flip &&
+            ((padded_size.width > padded_size.height && shelf.current_x + padded_size.width > bin_size().width) || // Forced reorientation (but without any guarantee that it fits that way).
+             (padded_size.width > padded_size.height && shelf.current_x > 0 && padded_size.width <= shelf.height) || // Prefer upright orientation if not first item.
+             (padded_size.width < padded_size.height && shelf.current_x == 0 && padded_size.height <= bin_size().width))) // Prefer sideways orientation if first item.
         {
-            // Prefer a flat, sideways orientation to an upright orientation if it's the
-            // first item on the shelf, in order to keep the shelf height as low as possible.
-            // Otherwise, prefer upright items to save horizontal shelf space.
-            if ((padded_size.width > padded_size.height && shelf.current_x + padded_size.width > bin_size().width) || // Forced reorientation (but without any guarantee that it fits that way).
-                (padded_size.width > padded_size.height && shelf.current_x > 0 && padded_size.width <= shelf.height) || // Prefer upright orientation if not first item.
-                (padded_size.width < padded_size.height && shelf.current_x == 0 && padded_size.height <= bin_size().width)) // Prefer sideways orientation if first item.
-            {
-                std::swap(padded_size.width, padded_size.height);
-            }
+            std::swap(padded_size.width, padded_size.height);
         }
 
         return shelf.current_x + padded_size.width <= bin_size().width && padded_size.height <= shelf.height;

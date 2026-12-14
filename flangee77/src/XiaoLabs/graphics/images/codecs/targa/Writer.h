@@ -77,7 +77,7 @@ private:
     /**
      * Writes the Targa header.
      */
-    bool _write_header(cl7::io::IWritable& writable, const cl7::u8string& target_name, const ImageDesc& image_desc);
+    bool _write_header(cl7::io::IWritable& writable, const cl7::u8string& target_name, const ImageDesc& image_desc) const;
 
     /**
      * Writes uncompressed image data.

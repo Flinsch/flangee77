@@ -9,6 +9,7 @@
 #include <algorithm>
 #include <bit>
 #include <limits>
+#include <utility>
 
 
 
@@ -237,7 +238,7 @@ namespace fl7::fonts::raster {
                         bool conflict = false;
                         for (size_t other : graph[r])
                         {
-                            if (other < r && run_color_signed[other] == c)
+                            if (other < r && std::cmp_equal(run_color_signed[other], c))
                             {
                                 conflict = true;
                                 break;

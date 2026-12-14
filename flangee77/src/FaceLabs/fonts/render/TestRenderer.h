@@ -30,6 +30,13 @@ class TestRenderer
 {
 
 public:
+    TestRenderer() = default;
+
+    TestRenderer(const TestRenderer&) = delete;
+    TestRenderer& operator=(const TestRenderer&) = delete;
+    TestRenderer(TestRenderer&&) = delete;
+    TestRenderer& operator=(TestRenderer&&) = delete;
+
     ~TestRenderer() noexcept override;
 
 

@@ -33,7 +33,7 @@ public:
 
 
     Value();
-    explicit Value(none_t);
+    explicit Value(none_t /*none*/);
     explicit Value(array_t array);
     explicit Value(table_t table);
     explicit Value(string_t string);

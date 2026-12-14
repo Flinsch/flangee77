@@ -13,6 +13,7 @@
 
 #include <algorithm>
 #include <span>
+#include <utility>
 
 
 
@@ -53,7 +54,7 @@ namespace fl7::gui::faces {
     bool TextField::is_caret_visible() const
     {
         const Shell* shell = get_shell();
-        return shell && shell->get_focused_face() == this;
+        return shell != nullptr && shell->get_focused_face() == this;
     }
 
 
@@ -433,7 +434,7 @@ namespace fl7::gui::faces {
         std::vector<cl7::text::codec::codepoint> codepoints = fonts::TextLayout::decode(_text);
         fonts::TextBlockLayout block = fonts::TextLayout::lay_out_box(codepoints, *style.font, style.text_style, {padding.left, padding.top - _scroll_offset_y}, _effective_text_box_size());
 
-        return LaidOutText{std::move(style), std::move(codepoints), std::move(block)};
+        return LaidOutText{.style = std::move(style), .codepoints = std::move(codepoints), .block = std::move(block)};
     }
 
     /**
@@ -508,7 +509,7 @@ namespace fl7::gui::faces {
 
         const size_t current_line = _line_index_at(layout->block.lines, _caret_index);
         const ptrdiff_t target_line = static_cast<ptrdiff_t>(current_line) + line_delta;
-        if (target_line < 0 || target_line >= static_cast<ptrdiff_t>(layout->block.lines.size()))
+        if (target_line < 0 || std::cmp_greater_equal(target_line, layout->block.lines.size()))
             return;
 
         const fonts::TextLine& from = layout->block.lines[current_line];

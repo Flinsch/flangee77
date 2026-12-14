@@ -10,6 +10,8 @@
 
 #include "../shared.h"
 
+#include <numbers>
+
 
 
 TESTLABS_CASE( u8"AlgoLabs:  math:  find_quadratic_roots" )
@@ -73,7 +75,7 @@ TESTLABS_CASE( u8"AlgoLabs:  math:  find_cubic_roots" )
         { 3.0f, 3.0f, 4.0f, 0.0f, { 0.0f } },
         { 0.0f, -4.0f, 4.0f, 0.0f, { 0.0f, 1.0f } },
         { -0.7f, 3.0f, -1.0f, -3.0f, { -0.78895f, 1.53441f, 3.54025f } },
-        { 1.0f, -2.0f, 0.0f, 1.0f, { -0.61803f, 1.0f, 1.61803f } },
+        { 1.0f, -2.0f, 0.0f, 1.0f, { 1.0f - std::numbers::phi_v<float>, 1.0f, std::numbers::phi_v<float> } },
         { -0.5f, 1.0f, 1.0f, -1.0f, { -1.17009f, 0.68889f, 2.48119f } },
     };
 
@@ -128,7 +130,7 @@ TESTLABS_CASE( u8"AlgoLabs:  math:  find_roots_by_sign_change_and_newton" )
         { 3.0f, 3.0f, 4.0f, 0.0f, { 0.0f } },
         { 0.0f, -4.0f, 4.0f, 0.0f, { 0.0f, 1.0f } },
         { -0.7f, 3.0f, -1.0f, -3.0f, { -0.78895f, 1.53441f, 3.54025f } },
-        { 1.0f, -2.0f, 0.0f, 1.0f, { -0.61803f, 1.0f, 1.61803f } },
+        { 1.0f, -2.0f, 0.0f, 1.0f, { 1.0f - std::numbers::phi_v<float>, 1.0f, std::numbers::phi_v<float> } },
         { -0.5f, 1.0f, 1.0f, -1.0f, { -1.17009f, 0.68889f, 2.48119f } },
     };
 

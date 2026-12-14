@@ -218,8 +218,10 @@ namespace xl7::detail::windows {
         // Assert (rather than silently no-op) if some other backend
         // is somehow active, since that would mean these messages are
         // being generated without anything registered to receive them.
+        // NOLINTBEGIN(cppcoreguidelines-pro-type-static-cast-downcast): Checked via dynamic_cast in debug builds.
         assert(dynamic_cast<xl7::input::impl::rawinput::KeyboardMouseSystemImpl*>(&system) == static_cast<xl7::input::impl::rawinput::KeyboardMouseSystemImpl*>(&system));
         static_cast<xl7::input::impl::rawinput::KeyboardMouseSystemImpl&>(system).handle_window_message(msg, wparam, lparam);
+        // NOLINTEND(cppcoreguidelines-pro-type-static-cast-downcast)
 #else
         // Without the Raw Input backend, nothing registers for these messages.
         static_cast<void>(msg);

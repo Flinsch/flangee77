@@ -42,11 +42,13 @@ namespace cl7::text::metrics {
             for (size_t j = 1; j <= size2; ++j)
             {
                 const size_t cost = sv1[i - 1] == sv2[j - 1] ? 0 : 1;
+                // NOLINTBEGIN(readability-redundant-parentheses): Symmetric, for readability.
                 mat[i * len + j] = (std::min)({
                     mat[(i - 1) * len + (j)] + 1,
                     mat[(i) * len + (j - 1)] + 1,
                     mat[(i - 1) * len + (j - 1)] + cost,
                 });
+                // NOLINTEND(readability-redundant-parentheses)
             } // for ... j
         } // for ... i
 

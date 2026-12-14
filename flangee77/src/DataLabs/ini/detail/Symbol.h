@@ -9,7 +9,7 @@ namespace dl7::ini::detail {
 
 
 
-enum Symbol : syntax::SymbolId
+enum Symbol : syntax::SymbolId // NOLINT(cppcoreguidelines-use-enum-class): Unscoped on purpose, to be used directly as symbol IDs.
 {
     WHITESPACE = 1,
     NEWLINE,

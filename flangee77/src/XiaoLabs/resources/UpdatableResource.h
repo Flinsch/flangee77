@@ -35,7 +35,7 @@ public:
         Edit(Edit&& other) = default;
         Edit& operator=(Edit&& other) = default;
 
-        ~Edit()
+        ~Edit() override
         {
             // If the resource exists and its "dirty" state is actually "dirty",
             // then flush the data, but only if the resource is usable (i.e., acquired).

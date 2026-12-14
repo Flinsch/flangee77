@@ -584,7 +584,7 @@ namespace {
             if (array.empty() || !array.back().is_table())
             {
                 _error(u8"Key is not an array of tables.", token);
-                array.push_back(Value{Value::Type::Table});
+                array.emplace_back(Value::Type::Table);
             }
             return array.back().as_table();
         }
@@ -612,7 +612,7 @@ namespace {
         }
 
         // Each `[[name]]` header appends a new table to the array.
-        value.as_array().push_back(Value{Value::Type::Table});
+        value.as_array().emplace_back(Value::Type::Table);
         return value.as_array().back().as_table();
     }
 

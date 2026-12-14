@@ -81,7 +81,7 @@ namespace xl7::graphics::images::codecs::png {
 
 
 
-    uint8_t FilterEncoder::_best_filter(cl7::byte_view src, size_t si, size_t row,
+    uint8_t FilterEncoder::_best_filter(cl7::byte_view src, size_t scanline_offset, size_t row,
                                         size_t bytes_per_pixel, size_t bytes_per_scanline)
     {
         uint8_t best_ft = 0;
@@ -93,15 +93,17 @@ namespace xl7::graphics::images::codecs::png {
 
             for (size_t col = 0; col < bytes_per_scanline; ++col)
             {
-                const auto x = static_cast<uint8_t>(src[si + col]);
+                const auto x = static_cast<uint8_t>(src[scanline_offset + col]);
 
-                uint8_t a = 0, b = 0, c = 0;
+                uint8_t a = 0;
+                uint8_t b = 0;
+                uint8_t c = 0;
                 if (col >= bytes_per_pixel)
-                    a = static_cast<uint8_t>(src[si + col - bytes_per_pixel]);
+                    a = static_cast<uint8_t>(src[scanline_offset + col - bytes_per_pixel]);
                 if (row > 0)
-                    b = static_cast<uint8_t>(src[si + col - bytes_per_scanline]);
+                    b = static_cast<uint8_t>(src[scanline_offset + col - bytes_per_scanline]);
                 if (row > 0 && col >= bytes_per_pixel)
-                    c = static_cast<uint8_t>(src[si + col - bytes_per_scanline - bytes_per_pixel]);
+                    c = static_cast<uint8_t>(src[scanline_offset + col - bytes_per_scanline - bytes_per_pixel]);
 
                 uint8_t filt;
                 switch (ft)

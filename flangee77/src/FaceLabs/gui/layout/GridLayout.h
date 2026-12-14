@@ -194,7 +194,7 @@ public:
         requires(std::derived_from<TFace, Face>)
     TFace& add_child(size_t row, size_t column, Args&&... args)
     {
-        TFace& ref = _get_container()->add_child<TFace>(std::forward<Args>(args)...);
+        auto& ref = _get_container()->add_child<TFace>(std::forward<Args>(args)...);
         _place(ref, row, column);
         return ref;
     }

@@ -231,10 +231,10 @@ namespace fl7::gui::config {
     {
         FrameConfig config;
         dl7::config::Binder binder;
-        binder.load(builder.without_reserved_keys(entry), config);
+        binder.load(FaceBuilder::without_reserved_keys(entry), config);
         builder.merge_diagnostics(binder.get_diagnostics());
 
-        builder.apply_common(config, frame);
+        FaceBuilder::apply_common(config, frame);
         if (config.title)
             frame.set_title(*config.title);
         if (config.horizontal_resize_enabled)

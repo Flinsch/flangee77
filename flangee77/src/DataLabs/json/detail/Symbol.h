@@ -9,7 +9,7 @@ namespace dl7::json::detail {
 
 
 
-enum Symbol : syntax::SymbolId
+enum Symbol : syntax::SymbolId // NOLINT(cppcoreguidelines-use-enum-class): Unscoped on purpose, to be used directly as symbol IDs.
 {
     NULL_CONSTANT = 1,
     TRUE_CONSTANT,

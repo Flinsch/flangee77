@@ -141,18 +141,18 @@ namespace xl7::input {
      * friendship (granted to KeyboardMouseSystem itself) isn't inherited by
      * subclasses.
      */
-    void KeyboardMouseSystem::_apply_keyboard(Keyboard& keyboard, const std::array<bool, static_cast<size_t>(Key::COUNT)>& key_values, const cl7::u32string& text_input_delta, std::chrono::steady_clock::time_point now)
+    void KeyboardMouseSystem::_apply_keyboard(Keyboard& keyboard, const std::array<bool, static_cast<size_t>(Key::COUNT)>& levels, const cl7::u32string& text_input_delta, std::chrono::steady_clock::time_point now)
     {
-        Keyboard::Attorney::apply(keyboard, key_values, text_input_delta, now);
+        Keyboard::Attorney::apply(keyboard, levels, text_input_delta, now);
     }
 
     /**
      * Feeds newly observed levels/deltas into an individual mouse instance.
      * See _apply_keyboard() for why this bridge exists.
      */
-    void KeyboardMouseSystem::_apply_mouse(Mouse& mouse, const std::array<bool, static_cast<size_t>(MouseButton::COUNT)>& button_values, int delta_x, int delta_y, int wheel_delta, std::chrono::steady_clock::time_point now)
+    void KeyboardMouseSystem::_apply_mouse(Mouse& mouse, const std::array<bool, static_cast<size_t>(MouseButton::COUNT)>& levels, int delta_x, int delta_y, int wheel_delta, std::chrono::steady_clock::time_point now)
     {
-        Mouse::Attorney::apply(mouse, button_values, delta_x, delta_y, wheel_delta, now);
+        Mouse::Attorney::apply(mouse, levels, delta_x, delta_y, wheel_delta, now);
     }
 
     /**

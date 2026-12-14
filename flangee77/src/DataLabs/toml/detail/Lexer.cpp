@@ -37,8 +37,8 @@ namespace dl7::toml::detail {
         _terminal_symbols.add_literal(LEFT_BRACE, u8"{");
         _terminal_symbols.add_literal(RIGHT_BRACE, u8"}");
 
-        _terminal_symbols.add_custom(MULTILINE_STRING_LITERAL, MultilineStringMatcher{u8'"', true});
-        _terminal_symbols.add_custom(MULTILINE_STRING_LITERAL, MultilineStringMatcher{u8'\'', false});
+        _terminal_symbols.add_custom(MULTILINE_STRING_LITERAL, MultilineStringMatcher{.quote_char = u8'"', .allow_escapes = true});
+        _terminal_symbols.add_custom(MULTILINE_STRING_LITERAL, MultilineStringMatcher{.quote_char = u8'\'', .allow_escapes = false});
 
         _terminal_symbols.add_custom(QUOTED_STRING_LITERAL, syntax::matchers::DoubleQuotedStringMatcher{});
         _terminal_symbols.add_custom(QUOTED_STRING_LITERAL, syntax::matchers::SingleQuotedStringMatcher{});

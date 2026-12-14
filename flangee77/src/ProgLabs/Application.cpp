@@ -225,11 +225,8 @@ namespace pl7 {
 
             // Pause the application logic while the
             // rendering device is lost and not reset.
-            if (xl7::graphics::rendering_device()->check_device_lost())
-            {
-                if (!xl7::graphics::rendering_device()->handle_device_lost())
-                    continue;
-            }
+            if (xl7::graphics::rendering_device()->check_device_lost() && !xl7::graphics::rendering_device()->handle_device_lost())
+                continue;
 
 
 

@@ -19,6 +19,13 @@ namespace {
         : public fl7::gui::Container
     {
     public:
+        TrackedContainer() = default;
+
+        TrackedContainer(const TrackedContainer&) = delete;
+        TrackedContainer& operator=(const TrackedContainer&) = delete;
+        TrackedContainer(TrackedContainer&&) = delete;
+        TrackedContainer& operator=(TrackedContainer&&) = delete;
+
         ~TrackedContainer() override { if (destroyed) *destroyed = true; }
 
         bool* destroyed = nullptr;

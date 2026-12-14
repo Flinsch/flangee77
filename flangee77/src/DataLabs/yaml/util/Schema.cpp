@@ -17,6 +17,15 @@ namespace {
     bool _is_octal_digit(cl7::u8char_t ch) { return ch >= u8'0' && ch <= u8'7'; }
     bool _is_hex_digit(cl7::u8char_t ch) { return _is_digit(ch) || (ch >= u8'a' && ch <= u8'f') || (ch >= u8'A' && ch <= u8'F'); }
 
+    bool _is_digit_of_base(cl7::u8char_t ch, int base)
+    {
+        if (base == 8)
+            return _is_octal_digit(ch);
+        if (base == 16)
+            return _is_hex_digit(ch);
+        return _is_digit(ch);
+    }
+
     /**
      * Tries to parse an integer scalar according to the core schema, i.e., a
      * decimal, `0o`-prefixed octal, or `0x`-prefixed hexadecimal literal. Returns
@@ -48,8 +57,7 @@ namespace {
 
         for (const auto ch : digits)
         {
-            const bool ok = base == 8 ? _is_octal_digit(ch) : (base == 16 ? _is_hex_digit(ch) : _is_digit(ch));
-            if (!ok)
+            if (!_is_digit_of_base(ch, base))
                 return std::nullopt;
         }
 

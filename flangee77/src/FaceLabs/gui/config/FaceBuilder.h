@@ -87,7 +87,7 @@ public:
         {
             TConfig config;
             dl7::config::Binder binder;
-            binder.load(builder.without_reserved_keys(entry), config);
+            binder.load(FaceBuilder::without_reserved_keys(entry), config);
             builder._diagnostics.add_all(binder.get_diagnostics());
 
             TFace* face = construct(parent, config);
@@ -97,7 +97,7 @@ public:
                 return nullptr;
             }
 
-            builder.apply_common(config, *face);
+            FaceBuilder::apply_common(config, *face);
             apply(*face, config);
 
             build_children(*face, entry, builder);

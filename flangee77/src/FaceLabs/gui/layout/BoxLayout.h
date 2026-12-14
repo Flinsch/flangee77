@@ -175,7 +175,7 @@ public:
     TFace& insert_child(size_t index, Args&&... args)
     {
         assert(index <= _order.size());
-        TFace& ref = _get_container()->add_child<TFace>(std::forward<Args>(args)...);
+        auto& ref = _get_container()->add_child<TFace>(std::forward<Args>(args)...);
         _order.insert(_order.begin() + static_cast<std::ptrdiff_t>(index), &ref);
         perform(*_get_container());
         return ref;

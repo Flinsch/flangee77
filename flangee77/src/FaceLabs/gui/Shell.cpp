@@ -255,7 +255,7 @@ namespace fl7::gui {
      */
     bool Shell::can_click_focus() const
     {
-        return _focused_face && _focused_face->_is_clickable() && _focused_face->is_enabled() && _focused_face->is_visible();
+        return _focused_face != nullptr && _focused_face->_is_clickable() && _focused_face->is_enabled() && _focused_face->is_visible();
     }
 
     /**
@@ -315,7 +315,7 @@ namespace fl7::gui {
         if (it != _popups.end())
             it->owner = owner;
         else
-            _popups.push_back({popup, owner});
+            _popups.push_back({.popup = popup, .owner = owner});
     }
 
     /**
@@ -440,7 +440,7 @@ namespace fl7::gui {
             return true;
         });
 
-        const bool was_top_most = !hidden->get_parent()
+        const bool was_top_most = hidden->get_parent() == nullptr
             && !_top_level_faces.empty() && _top_level_faces.back().get() == hidden;
         if (!was_top_most)
             return;
@@ -671,7 +671,7 @@ namespace fl7::gui {
         {
             const size_t current_index = static_cast<size_t>(it - tab_stops.begin());
             next_index = backward
-                ? (current_index == 0 ? tab_stops.size() - 1 : current_index - 1)
+                ? (current_index + tab_stops.size() - 1) % tab_stops.size()
                 : (current_index + 1) % tab_stops.size();
         }
 
@@ -713,7 +713,7 @@ namespace fl7::gui {
         if (candidates.empty())
             return nullptr;
 
-        const bool focus_is_anchor = _focused_face && _focused_face->is_visible();
+        const bool focus_is_anchor = _focused_face != nullptr && _focused_face->is_visible();
         const bool focus_is_navigable = focus_is_anchor && std::ranges::find(candidates, _focused_face) != candidates.end();
 
         // Yield to a navigable focused face that wants this arrow for
@@ -816,7 +816,7 @@ namespace fl7::gui {
             // any that does not, so a directly adjacent element beats a
             // closer but diagonal one. The weighted distance orders
             // candidates within the same group.
-            const bool better = !best
+            const bool better = best == nullptr
                 || (in_beam && !best_in_beam)
                 || (in_beam == best_in_beam && score < best_score);
             if (better)

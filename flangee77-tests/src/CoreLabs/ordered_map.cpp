@@ -161,7 +161,7 @@ TESTLABS_CASE( u8"CoreLabs:  ordered_map:  find / contains" )
     };
 
     TESTLABS_CHECK_EQ( ordered_map.size(), 4 );
-    TESTLABS_CHECK( ordered_map.find(-2) == ordered_map.end() );
+    TESTLABS_CHECK( !ordered_map.contains(-2) );
     TESTLABS_CHECK( ordered_map.find(2) == std::next(ordered_map.begin()) );
     TESTLABS_CHECK( !ordered_map.contains(-2) );
     TESTLABS_CHECK( ordered_map.contains(2) );

@@ -117,7 +117,7 @@ namespace xl7::graphics::images {
         // starts before the other one ends. Note that std::less is used rather than
         // the relational operators, because the latter yield unspecified results on
         // pointers into distinct objects.
-        constexpr std::less<const std::byte*> less;
+        constexpr std::less<> less;
         if (less(source_data.data(), target_data.data() + target_data.size()) &&
             less(target_data.data(), source_data.data() + source_data.size()))
         {

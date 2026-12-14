@@ -29,11 +29,8 @@ namespace dl7::xml::detail {
 
     std::unique_ptr<Document> Builder::_parse_document(syntax::TokenReader& token_reader)
     {
-        if (token_reader.check_symbol_id(PI_START))
-        {
-            if (!_parse_prolog(token_reader))
-                return {};
-        }
+        if (token_reader.check_symbol_id(PI_START) && !_parse_prolog(token_reader))
+            return {};
 
         auto document = std::make_unique<Document>();
 

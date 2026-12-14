@@ -81,7 +81,7 @@ namespace xl7::graphics::images::codecs::targa {
     /**
      * Writes the Targa header.
      */
-    bool Writer::_write_header(cl7::io::IWritable& writable, const cl7::u8string& target_name, const ImageDesc& image_desc)
+    bool Writer::_write_header(cl7::io::IWritable& writable, const cl7::u8string& target_name, const ImageDesc& image_desc) const
     {
         const PixelLayout pixel_layout{image_desc.pixel_format, image_desc.channel_order};
         const unsigned channel_count = pixel_layout.channel_count;

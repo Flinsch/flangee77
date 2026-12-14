@@ -13,7 +13,7 @@ namespace dl7::syntax {
     {
         assert(symbol_id > 0);
         assert(!symbol_name.empty());
-        assert(_names_by_id.find(symbol_id) == _names_by_id.end());
+        assert(!_names_by_id.contains(symbol_id));
         auto [it, inserted] = _names_by_id.emplace(symbol_id, cl7::u8string(symbol_name));
         assert(inserted);
     }

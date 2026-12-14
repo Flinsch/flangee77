@@ -180,7 +180,7 @@ private:
         if (it == mapping.end())
             return;
 
-        _load_value(it->second, target.*(field.member), _extend(path, field.key));
+        _load_value(it->second, target.*(field.member), _extend(path, field.key)); // NOLINT(readability-redundant-parentheses): For readability.
     }
 
     template <typename Tstruct>
@@ -440,7 +440,7 @@ private:
     template <typename Tstruct, typename Tfield>
     void _save_field(mapping_t& mapping, const Tstruct& source, const Tfield& field)
     {
-        const auto& member = source.*(field.member);
+        const auto& member = source.*(field.member); // NOLINT(readability-redundant-parentheses): For readability.
 
         // Left out entirely rather than written as an explicit null:
         // a field not set at this level is the normal case, and a

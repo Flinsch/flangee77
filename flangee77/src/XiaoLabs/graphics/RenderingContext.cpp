@@ -319,13 +319,10 @@ namespace xl7::graphics {
             }
         } // instanced?
 
-        if (indexed)
+        if (indexed && !resolved_draw_states.index_buffer)
         {
-            if (!resolved_draw_states.index_buffer)
-            {
-                LOG_ERROR(u8"No index buffer has been set.");
-                return false;
-            }
+            LOG_ERROR(u8"No index buffer has been set.");
+            return false;
         }
 
         if (resolved_draw_states.topology == meshes::Topology::Undefined)

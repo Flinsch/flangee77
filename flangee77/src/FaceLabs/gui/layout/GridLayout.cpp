@@ -69,7 +69,7 @@ namespace fl7::gui::layout {
     GridLayout::Span GridLayout::get_span(const Face& child) const
     {
         const auto it = _spans.find(&child);
-        return it != _spans.end() ? Span{it->second.row_span, it->second.column_span} : Span{};
+        return it != _spans.end() ? Span{.row_span = it->second.row_span, .column_span = it->second.column_span} : Span{};
     }
 
     /**
@@ -141,7 +141,7 @@ namespace fl7::gui::layout {
         if (row_span == 1 && column_span == 1)
             _spans.erase(&child);
         else
-            _spans[&child] = {origin_row, origin_column, row_span, column_span};
+            _spans[&child] = {.row = origin_row, .column = origin_column, .row_span = row_span, .column_span = column_span};
 
         perform(*_get_container());
     }
@@ -470,9 +470,9 @@ namespace fl7::gui::layout {
             if (entry.second.column_span > 1)
                 column_spanning.push_back(&entry.second);
         }
-        std::stable_sort(row_spanning.begin(), row_spanning.end(),
+        std::ranges::stable_sort(row_spanning,
             [](const SpanEntry* a, const SpanEntry* b) { return a->row_span < b->row_span; });
-        std::stable_sort(column_spanning.begin(), column_spanning.end(),
+        std::ranges::stable_sort(column_spanning,
             [](const SpanEntry* a, const SpanEntry* b) { return a->column_span < b->column_span; });
 
         for (const SpanEntry* span : row_spanning)

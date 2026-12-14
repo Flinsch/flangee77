@@ -12,7 +12,7 @@ namespace tl7::reporting {
 
 
 
-    enum ColorCode
+    enum struct ColorCode : unsigned
     {
         Black = 0,
         Red,
@@ -38,7 +38,7 @@ namespace tl7::reporting {
         Error = Red,
         Info = LightBlue,
         Code = Cyan,
-    }; // enum ColorCode
+    }; // enum struct ColorCode
 
 
 
@@ -60,8 +60,9 @@ namespace {
         }
         else
         {
-            char c = color_code > 0x7 ? '1' : '0';
-            cout << "[" << c << ";" << std::to_string((color_code & 0x7) + 30).c_str() << "m";
+            const auto code = static_cast<unsigned>(color_code);
+            char c = code > 0x7 ? '1' : '0';
+            cout << "[" << c << ";" << std::to_string((code & 0x7) + 30).c_str() << "m";
         }
         return cout;
     }

@@ -53,6 +53,12 @@ public:
 
 
     AbstractTextureAtlasBasedRenderer(raster::AbstractRasterizer* rasterizer, Config config);
+
+    AbstractTextureAtlasBasedRenderer(const AbstractTextureAtlasBasedRenderer&) = delete;
+    AbstractTextureAtlasBasedRenderer& operator=(const AbstractTextureAtlasBasedRenderer&) = delete;
+    AbstractTextureAtlasBasedRenderer(AbstractTextureAtlasBasedRenderer&&) = delete;
+    AbstractTextureAtlasBasedRenderer& operator=(AbstractTextureAtlasBasedRenderer&&) = delete;
+
     ~AbstractTextureAtlasBasedRenderer() noexcept override;
 
 

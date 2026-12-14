@@ -62,7 +62,7 @@ TESTLABS_CASE( u8"CoreLabs:  detail:  is_contiguous_without_gaps( standard conta
         const int& operator[](size_t i) const {
             return *reinterpret_cast<const int*>(&backing[i * 8]); // stride of 8 bytes
         }
-        const int* begin() const noexcept { return &operator[](0); }
+        const int* begin() const noexcept { return data(); }
         const int* end() const noexcept { return &operator[](size()); }
     };
 

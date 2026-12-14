@@ -221,7 +221,7 @@ public:
      * Creates a new ScopedClipRect object to manage a push_clip_rect()/
      * pop_clip_rect() pair in a scoped way.
      */
-    ScopedClipRect push_scoped_clip_rect(ml7::Vector2f clip_min, ml7::Vector2f clip_max) { return ScopedClipRect(this, clip_min, clip_max); }
+    ScopedClipRect push_scoped_clip_rect(ml7::Vector2f clip_min, ml7::Vector2f clip_max) { return {this, clip_min, clip_max}; }
 
 
 

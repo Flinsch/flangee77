@@ -45,7 +45,7 @@ namespace cl7::detail {
     template <std::ranges::contiguous_range Tcontainer>
     bool is_contiguous_without_gaps(const Tcontainer& container)
     {
-        using Telement = typename Tcontainer::value_type;
+        using Telement = Tcontainer::value_type;
 
         static_assert(std::is_trivially_copyable_v<Telement>);
 

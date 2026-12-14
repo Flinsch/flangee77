@@ -78,7 +78,7 @@ namespace xl7::graphics::textures {
         }
 
         const auto* texture = dynamic_cast<const Texture*>(get_resource());
-        const bool needs_channel_reorder = texture && texture->get_channel_order() != desc.preferred_channel_order;
+        const bool needs_channel_reorder = texture != nullptr && texture->get_channel_order() != desc.preferred_channel_order;
 
         // Every row is converted with the very same "geometry", so the row
         // description and the receiving buffer are hoisted out of the loops below
