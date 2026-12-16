@@ -1,7 +1,5 @@
 var NAVTREEINDEX42 =
 {
-"d8/ddc/classfl7_1_1gui_1_1faces_1_1Button.html#affc8045bbb144c21b28908a8e9187f3c":[5,0,3,1,1,0,12],
-"d8/ddc/classfl7_1_1gui_1_1faces_1_1Button.html#affc8045bbb144c21b28908a8e9187f3c":[7,0,3,1,1,0,12],
 "d8/dde/XiaoLabs_2graphics_2impl_2shared_2errors_8h.html":[8,0,7,1,1,2,4],
 "d8/dde/XiaoLabs_2graphics_2impl_2shared_2errors_8h_source.html":[8,0,7,1,1,2,4],
 "d8/de0/classcl7_1_1text_1_1codec_1_1Utf16Codec.html":[5,0,1,11,0,20],
@@ -249,5 +247,7 @@ var NAVTREEINDEX42 =
 "d9/d1a/classfl7_1_1gui_1_1Face.html#a1ca02aca7b85bbf5d0e90b4883d09b5f":[7,0,3,1,9,39],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#a2121a450927cab24058313bd86661aeb":[5,0,3,1,10,41],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#a2121a450927cab24058313bd86661aeb":[7,0,3,1,9,41],
-"d9/d1a/classfl7_1_1gui_1_1Face.html#a2535645991f1b26804598bf17d77ace0":[5,0,3,1,10,34]
+"d9/d1a/classfl7_1_1gui_1_1Face.html#a2535645991f1b26804598bf17d77ace0":[5,0,3,1,10,34],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#a2535645991f1b26804598bf17d77ace0":[7,0,3,1,9,34],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#a29116ae76a87ffed6795a265a2070291":[5,0,3,1,10,31]
 };

@@ -1,7 +1,5 @@
 var NAVTREEINDEX52 =
 {
-"da/d74/structtl7_1_1Stats_1_1Group.html#ae270b995dd7db421f17f5a5e299daf44":[7,0,7,7,0,3],
-"da/d74/structtl7_1_1Stats_1_1Group.html#ae69d56ffde53230b69123dd575e5afed":[5,0,6,8,0,0],
 "da/d74/structtl7_1_1Stats_1_1Group.html#ae69d56ffde53230b69123dd575e5afed":[7,0,7,7,0,0],
 "da/d77/xml_2detail_2Lexer_8cpp.html":[8,0,2,6,0,4],
 "da/d7a/CubicBezier3_8h.html":[8,0,4,5],
@@ -249,5 +247,7 @@ var NAVTREEINDEX52 =
 "da/dc0/namespaceal7_1_1math.html#afeab632072444715e7613727b9128969":[5,0,0,0,1],
 "da/dc1/structtl7_1_1Signature_1_1equal__to.html":[5,0,6,7,1],
 "da/dc1/structtl7_1_1Signature_1_1equal__to.html":[7,0,7,6,1],
-"da/dc1/structtl7_1_1Signature_1_1equal__to.html#a539245150f323a10f6651113322c8644":[5,0,6,7,1,0]
+"da/dc1/structtl7_1_1Signature_1_1equal__to.html#a539245150f323a10f6651113322c8644":[5,0,6,7,1,0],
+"da/dc1/structtl7_1_1Signature_1_1equal__to.html#a539245150f323a10f6651113322c8644":[7,0,7,6,1,0],
+"da/dc9/ini_2detail_2Lexer_8cpp.html":[8,0,2,2,0,8]
 };

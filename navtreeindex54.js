@@ -1,8 +1,5 @@
 var NAVTREEINDEX54 =
 {
-"db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a2e55a9210a5881954f4cc76aeab079b6":[5,0,3,1,3,1,0,0],
-"db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a2e55a9210a5881954f4cc76aeab079b6":[7,0,3,1,2,1,0,0],
-"db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a5f9317b41ec6ae4fb7f4da03a7185043":[5,0,3,1,3,1,0,1],
 "db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a5f9317b41ec6ae4fb7f4da03a7185043":[7,0,3,1,2,1,0,1],
 "db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#af65de18006f538d2a120867fc7ab341d":[5,0,3,1,3,1,0,3],
 "db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#af65de18006f538d2a120867fc7ab341d":[7,0,3,1,2,1,0,3],
@@ -249,5 +246,8 @@ var NAVTREEINDEX54 =
 "db/d4f/namespaceml7_1_1distance2.html#aec5ca880b80dff53f583430a96b06e01":[5,0,4,1,6],
 "db/d4f/namespaceml7_1_1distance2.html#afe641454cfeb858566eade44f57ce950":[5,0,4,1,2],
 "db/d53/classtl7_1_1TestSuite.html":[5,0,6,12],
-"db/d53/classtl7_1_1TestSuite.html":[7,0,7,11]
+"db/d53/classtl7_1_1TestSuite.html":[7,0,7,11],
+"db/d53/classtl7_1_1TestSuite.html#a1d0fd14763d4298ec0f57eebabd230cd":[5,0,6,12,9],
+"db/d53/classtl7_1_1TestSuite.html#a1d0fd14763d4298ec0f57eebabd230cd":[7,0,7,11,9],
+"db/d53/classtl7_1_1TestSuite.html#a2717ea3150a0ed4d72bdae23f45d2644":[5,0,6,12,18]
 };

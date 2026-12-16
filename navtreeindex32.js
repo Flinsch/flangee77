@@ -1,6 +1,5 @@
 var NAVTREEINDEX32 =
 {
-"d7/db1/structml7_1_1Vector2.html#a5458719bc378a22a504945251dd1a62a":[7,0,4,22,41],
 "d7/db1/structml7_1_1Vector2.html#a559b7ae9e6af2904023b8e62825c9390":[5,0,4,22,55],
 "d7/db1/structml7_1_1Vector2.html#a559b7ae9e6af2904023b8e62825c9390":[7,0,4,22,55],
 "d7/db1/structml7_1_1Vector2.html#a5653a1ead8c77104639917f550c224b3":[5,0,4,22,7],
@@ -249,5 +248,6 @@ var NAVTREEINDEX32 =
 "d7/dbb/classdl7_1_1toml_1_1Value.html#aaefaabd7c212d0d4bc9b1f6a25ac5d88":[7,0,2,5,5,25],
 "d7/dbb/classdl7_1_1toml_1_1Value.html#ab0f21a8e3c80d06178e6df7b3a6ff5f4":[5,0,2,5,5,22],
 "d7/dbb/classdl7_1_1toml_1_1Value.html#ab0f21a8e3c80d06178e6df7b3a6ff5f4":[7,0,2,5,5,22],
-"d7/dbb/classdl7_1_1toml_1_1Value.html#ab1edf7eede6cbb5d31fec23738f11978":[5,0,2,5,5,86]
+"d7/dbb/classdl7_1_1toml_1_1Value.html#ab1edf7eede6cbb5d31fec23738f11978":[5,0,2,5,5,86],
+"d7/dbb/classdl7_1_1toml_1_1Value.html#ab1edf7eede6cbb5d31fec23738f11978":[7,0,2,5,5,86]
 };

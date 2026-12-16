@@ -1,7 +1,5 @@
 var NAVTREEINDEX45 =
 {
-"d9/d7c/classxl7_1_1input_1_1GameController.html#a9cb3eede4ee1f275aecc2c9d41f38978":[5,0,7,3,2,5],
-"d9/d7c/classxl7_1_1input_1_1GameController.html#a9cb3eede4ee1f275aecc2c9d41f38978":[7,0,8,2,2,5],
 "d9/d7c/classxl7_1_1input_1_1GameController.html#aa1932977c61b2956581d476b47503166":[5,0,7,3,2,25],
 "d9/d7c/classxl7_1_1input_1_1GameController.html#aa1932977c61b2956581d476b47503166":[7,0,8,2,2,25],
 "d9/d7c/classxl7_1_1input_1_1GameController.html#aafa7da034f92c98d531769aee59cb697":[5,0,7,3,2,3],
@@ -249,5 +247,7 @@ var NAVTREEINDEX45 =
 "d9/dba/classdl7_1_1xml_1_1XmlWriter.html":[5,0,2,6,9],
 "d9/dba/classdl7_1_1xml_1_1XmlWriter.html":[7,0,2,6,9],
 "d9/dba/classdl7_1_1xml_1_1XmlWriter.html#a0067261ccf0370949d4f1619f2efe642":[5,0,2,6,9,8],
-"d9/dba/classdl7_1_1xml_1_1XmlWriter.html#a0067261ccf0370949d4f1619f2efe642":[7,0,2,6,9,8]
+"d9/dba/classdl7_1_1xml_1_1XmlWriter.html#a0067261ccf0370949d4f1619f2efe642":[7,0,2,6,9,8],
+"d9/dba/classdl7_1_1xml_1_1XmlWriter.html#a476ef8c57b7154f510c3310a50e24d12":[5,0,2,6,9,6],
+"d9/dba/classdl7_1_1xml_1_1XmlWriter.html#a476ef8c57b7154f510c3310a50e24d12":[7,0,2,6,9,6]
 };

@@ -1,8 +1,5 @@
 var NAVTREEINDEX61 =
 {
-"dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a7b43547d70b2476bb8b8541f1a1f5e31":[5,0,3,1,1,3,16],
-"dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a7b43547d70b2476bb8b8541f1a1f5e31":[7,0,3,1,1,3,16],
-"dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a8b41dd0cca486369e346baa52b4e89af":[5,0,3,1,1,3,20],
 "dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a8b41dd0cca486369e346baa52b4e89af":[7,0,3,1,1,3,20],
 "dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a8bab18f33343bad93e963f68ee62b4bb":[5,0,3,1,1,3,25],
 "dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a8bab18f33343bad93e963f68ee62b4bb":[7,0,3,1,1,3,25],
@@ -249,5 +246,8 @@ var NAVTREEINDEX61 =
 "dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a21cefebfeccbb9cb38364b01eab3b092":[7,0,2,4,26,10],
 "dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a3493a9fe2f5394dc1f426cdf3005b495":[5,0,2,4,26,13],
 "dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a3493a9fe2f5394dc1f426cdf3005b495":[7,0,2,4,26,13],
-"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a3d304f22655071dfec7426cf66890430":[5,0,2,4,26,9]
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a3d304f22655071dfec7426cf66890430":[5,0,2,4,26,9],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a3d304f22655071dfec7426cf66890430":[7,0,2,4,26,9],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a45d84416150547cfabf14f1eb80f3aa0":[5,0,2,4,26,1],
+"dc/d84/classdl7_1_1syntax_1_1TerminalSymbolCollection.html#a45d84416150547cfabf14f1eb80f3aa0":[7,0,2,4,26,1]
 };

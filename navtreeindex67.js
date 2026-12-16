@@ -1,8 +1,5 @@
 var NAVTREEINDEX67 =
 {
-"dd/d6b/XiaoLabs_2graphics_2impl_2direct3d11_2errors_8cpp.html":[8,0,7,1,1,0,4],
-"dd/d6b/png_2Writer_8cpp.html":[8,0,7,1,0,0,1,12],
-"dd/d6f/XmlWriter_8h.html":[8,0,2,6,17],
 "dd/d6f/XmlWriter_8h_source.html":[8,0,2,6,17],
 "dd/d72/structdl7_1_1syntax_1_1Lexer_1_1Options.html":[5,0,2,4,13,0],
 "dd/d72/structdl7_1_1syntax_1_1Lexer_1_1Options.html":[7,0,2,4,13,0],
@@ -249,5 +246,8 @@ var NAVTREEINDEX67 =
 "dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#a8940587bed124b5f283bcf0d67234b91":[5,0,7,2,2,7,14],
 "dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#a8940587bed124b5f283bcf0d67234b91":[7,0,8,1,2,7,14],
 "dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#a94d021f40d2ba04c074039a4a9286cc7":[5,0,7,2,2,7,5],
-"dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#a94d021f40d2ba04c074039a4a9286cc7":[7,0,8,1,2,7,5]
+"dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#a94d021f40d2ba04c074039a4a9286cc7":[7,0,8,1,2,7,5],
+"dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#a9adf2f82b7791ebcd3c74c41bb01a939":[5,0,7,2,2,7,11],
+"dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#a9adf2f82b7791ebcd3c74c41bb01a939":[7,0,8,1,2,7,11],
+"dd/da8/classxl7_1_1graphics_1_1meshes_1_1MeshBuffer.html#ad16b31f0129cb95075d7ab5825dd7cb3":[5,0,7,2,2,7,7]
 };

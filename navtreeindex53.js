@@ -1,7 +1,5 @@
 var NAVTREEINDEX53 =
 {
-"da/dc1/structtl7_1_1Signature_1_1equal__to.html#a539245150f323a10f6651113322c8644":[7,0,7,6,1,0],
-"da/dc9/ini_2detail_2Lexer_8cpp.html":[8,0,2,2,0,8],
 "da/dca/unionxl7_1_1graphics_1_1Color_1_1Value32.html":[5,0,7,2,8,0],
 "da/dca/unionxl7_1_1graphics_1_1Color_1_1Value32.html":[7,0,8,1,8,0],
 "da/dca/unionxl7_1_1graphics_1_1Color_1_1Value32.html#a34ffee333d2de74ca5fc66c782e97ba8":[5,0,7,2,8,0,1],
@@ -21,7 +19,6 @@ var NAVTREEINDEX53 =
 "da/dd9/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities_1_1Memory.html#af54be10787de32dda0dcee77f5c82fcf":[7,0,8,1,14,1,0,1],
 "da/de1/Deflate_8cpp.html":[8,0,2,0,0],
 "da/de1/Deflate_8cpp.html#a154b2afe4e942b77e935d0dcd2742478":[8,0,2,0,0,0],
-"da/de1/Deflate_8cpp.html#a76d1573dfa888b0db9f4955adcb33f2d":[8,0,2,0,0,1],
 "da/de1/MeshBufferDesc_8h.html":[8,0,7,1,2,13],
 "da/de1/MeshBufferDesc_8h_source.html":[8,0,7,1,2,13],
 "da/de2/BitmapRenderer_8h.html":[8,0,3,0,2,5],
@@ -249,5 +246,8 @@ var NAVTREEINDEX53 =
 "db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html":[5,0,3,1,3,1,0],
 "db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html":[7,0,3,1,2,1,0],
 "db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a1ea1736b250c6abef99eef035bcb58ec":[5,0,3,1,3,1,0,2],
-"db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a1ea1736b250c6abef99eef035bcb58ec":[7,0,3,1,2,1,0,2]
+"db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a1ea1736b250c6abef99eef035bcb58ec":[7,0,3,1,2,1,0,2],
+"db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a2e55a9210a5881954f4cc76aeab079b6":[5,0,3,1,3,1,0,0],
+"db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a2e55a9210a5881954f4cc76aeab079b6":[7,0,3,1,2,1,0,0],
+"db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html#a5f9317b41ec6ae4fb7f4da03a7185043":[5,0,3,1,3,1,0,1]
 };

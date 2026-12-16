@@ -1,6 +1,5 @@
 var NAVTREEINDEX39 =
 {
-"d8/d7d/json_2detail_2Builder_8h_source.html":[8,0,2,3,0,1],
 "d8/d7f/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1TrackControl_1_1Orientation_01_4.html":[5,0,2,1,20],
 "d8/d7f/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1TrackControl_1_1Orientation_01_4.html":[7,0,2,1,20],
 "d8/d7f/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1TrackControl_1_1Orientation_01_4.html#a2c328c433e9294630d664d42a6786e5d":[5,0,2,1,20,0],
@@ -246,8 +245,9 @@ var NAVTREEINDEX39 =
 "d8/d97/XiaoLabs_2graphics_2impl_2shared_2errors_8cpp.html":[8,0,7,1,1,2,3],
 "d8/d99/ChunkWriter_8cpp.html":[8,0,7,1,0,0,1,2],
 "d8/d99/ChunkWriter_8cpp.html#a154b2afe4e942b77e935d0dcd2742478":[8,0,7,1,0,0,1,2,0],
-"d8/d99/ChunkWriter_8cpp.html#a76d1573dfa888b0db9f4955adcb33f2d":[8,0,7,1,0,0,1,2,1],
 "d8/d99/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager_1_1Attorney.html":[5,0,7,2,6,6,0],
 "d8/d99/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager_1_1Attorney.html":[7,0,8,1,6,6,0],
-"d8/d99/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager_1_1Attorney.html#a2d050b63c9472ca464cb0515b33bdeb4":[5,0,7,2,6,6,0,2]
+"d8/d99/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager_1_1Attorney.html#a2d050b63c9472ca464cb0515b33bdeb4":[5,0,7,2,6,6,0,2],
+"d8/d99/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager_1_1Attorney.html#a2d050b63c9472ca464cb0515b33bdeb4":[7,0,8,1,6,6,0,2],
+"d8/d99/classxl7_1_1graphics_1_1surfaces_1_1SurfaceManager_1_1Attorney.html#a3f54c9e0dbf2e92a2d1ae713400207df":[5,0,7,2,6,6,0,0]
 };

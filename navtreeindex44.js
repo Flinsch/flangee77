@@ -1,7 +1,5 @@
 var NAVTREEINDEX44 =
 {
-"d9/d3b/structxl7_1_1graphics_1_1images_1_1ImageConverter.html":[5,0,7,2,0,4],
-"d9/d3b/structxl7_1_1graphics_1_1images_1_1ImageConverter.html":[7,0,8,1,0,4],
 "d9/d3b/structxl7_1_1graphics_1_1images_1_1ImageConverter.html#a1f2d74338d063b81d630fdbfce213d4b":[5,0,7,2,0,4,0],
 "d9/d3b/structxl7_1_1graphics_1_1images_1_1ImageConverter.html#a1f2d74338d063b81d630fdbfce213d4b":[7,0,8,1,0,4,0],
 "d9/d3b/structxl7_1_1graphics_1_1images_1_1ImageConverter.html#a7572d1a5245c80ff4c633ca7dd9818b4":[5,0,7,2,0,4,1],
@@ -249,5 +247,7 @@ var NAVTREEINDEX44 =
 "d9/d7c/classxl7_1_1input_1_1GameController.html#a6fdd62fcc4ddaed969464e5430865376":[5,0,7,3,2,28],
 "d9/d7c/classxl7_1_1input_1_1GameController.html#a6fdd62fcc4ddaed969464e5430865376":[7,0,8,2,2,28],
 "d9/d7c/classxl7_1_1input_1_1GameController.html#a72a582e602fa06f0dcea3a06775092f2":[5,0,7,3,2,22],
-"d9/d7c/classxl7_1_1input_1_1GameController.html#a72a582e602fa06f0dcea3a06775092f2":[7,0,8,2,2,22]
+"d9/d7c/classxl7_1_1input_1_1GameController.html#a72a582e602fa06f0dcea3a06775092f2":[7,0,8,2,2,22],
+"d9/d7c/classxl7_1_1input_1_1GameController.html#a9cb3eede4ee1f275aecc2c9d41f38978":[5,0,7,3,2,5],
+"d9/d7c/classxl7_1_1input_1_1GameController.html#a9cb3eede4ee1f275aecc2c9d41f38978":[7,0,8,2,2,5]
 };

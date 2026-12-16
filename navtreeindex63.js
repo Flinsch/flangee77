@@ -1,8 +1,5 @@
 var NAVTREEINDEX63 =
 {
-"dc/dbd/structcl7_1_1Guid.html#af5b552b984ef2daca762a7d0fadaab4b":[7,0,1,11,3],
-"dc/dbf/GameControllerSystemImpl_8cpp.html":[8,0,7,2,0,1,0],
-"dc/dc0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1textures_1_1Texture2DImpl_1_1Attorney.html":[5,0,7,2,1,0,5,0,0],
 "dc/dc0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1textures_1_1Texture2DImpl_1_1Attorney.html":[7,0,8,1,1,0,3,0,0],
 "dc/dc0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1textures_1_1Texture2DImpl_1_1Attorney.html#a9f990da05c734b3b9a66f72fc65f0efc":[5,0,7,2,1,0,5,0,0,0],
 "dc/dc0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1textures_1_1Texture2DImpl_1_1Attorney.html#a9f990da05c734b3b9a66f72fc65f0efc":[7,0,8,1,1,0,3,0,0,0],
@@ -249,5 +246,8 @@ var NAVTREEINDEX63 =
 "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a0b64ef6901fdddbec25fe7b3c62eef1e":[5,0,7,2,14,1,8],
 "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a0b64ef6901fdddbec25fe7b3c62eef1e":[7,0,8,1,14,1,8],
 "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a0b9dd2b1de93360166103681171c00a5":[5,0,7,2,14,1,16],
-"dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a0b9dd2b1de93360166103681171c00a5":[7,0,8,1,14,1,16]
+"dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a0b9dd2b1de93360166103681171c00a5":[7,0,8,1,14,1,16],
+"dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a25b71b948355060341f47cccc3555511":[5,0,7,2,14,1,24],
+"dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a25b71b948355060341f47cccc3555511":[7,0,8,1,14,1,24],
+"dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a2e4fbd8db1f5c582635433ab01dda837":[5,0,7,2,14,1,20]
 };

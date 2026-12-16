@@ -1,8 +1,5 @@
 var NAVTREEINDEX60 =
 {
-"dc/d41/structfl7_1_1fonts_1_1Contour.html#ad30d8c88e3041aa87dfbda5451be833d":[7,0,3,0,4,2],
-"dc/d41/structfl7_1_1fonts_1_1Contour.html#af07f651dd998c084c4a1626c28c08100":[5,0,3,0,5,0],
-"dc/d41/structfl7_1_1fonts_1_1Contour.html#af07f651dd998c084c4a1626c28c08100":[7,0,3,0,4,0],
 "dc/d43/conceptdl7_1_1config_1_1detail_1_1bound__optional.html":[5,0,2,1,0,7],
 "dc/d43/conceptdl7_1_1config_1_1detail_1_1bound__optional.html":[6,1,0,0,1],
 "dc/d45/structxl7_1_1graphics_1_1RenderingContext_1_1ResolvedTextureSamplerStates.html":[5,0,7,2,13,2],
@@ -249,5 +246,8 @@ var NAVTREEINDEX60 =
 "dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a6ce73032f1128df3f5e97398c5c3aa98":[5,0,3,1,1,3,1],
 "dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a6ce73032f1128df3f5e97398c5c3aa98":[7,0,3,1,1,3,1],
 "dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a6f7dd1fa58afba02a77b4432bf3d12e9":[5,0,3,1,1,3,33],
-"dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a6f7dd1fa58afba02a77b4432bf3d12e9":[7,0,3,1,1,3,33]
+"dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a6f7dd1fa58afba02a77b4432bf3d12e9":[7,0,3,1,1,3,33],
+"dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a7b43547d70b2476bb8b8541f1a1f5e31":[5,0,3,1,1,3,16],
+"dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a7b43547d70b2476bb8b8541f1a1f5e31":[7,0,3,1,1,3,16],
+"dc/d79/classfl7_1_1gui_1_1faces_1_1Frame.html#a8b41dd0cca486369e346baa52b4e89af":[5,0,3,1,1,3,20]
 };
