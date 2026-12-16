@@ -28,6 +28,8 @@ env:
 jobs:
   clang-tidy:
     runs-on: windows-latest
+    # A full run takes about 15 minutes, so anything well beyond that is likely stuck.
+    timeout-minutes: 45
 
     steps:
     - uses: actions/checkout@v4
