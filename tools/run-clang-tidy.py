@@ -172,8 +172,10 @@ def run_one(clang_tidy, build_dir, unit, extra_args, fixes_path):
     # the unit at all (e.g., no checks enabled or a broken configuration).
     failure = None
     if proc.returncode != 0 and not diagnostics:
-        lines = (proc.stderr + '\n' + proc.stdout).splitlines()
-        failure = next((l.strip() for l in lines if l.strip()), f'exit code {proc.returncode}')
+        # Prefers the actual error (e.g., a location-less one about the command
+        # line) over the generic "Error while processing ..." summary.
+        lines = [l.strip() for l in (proc.stderr + '\n' + proc.stdout).splitlines() if l.strip()]
+        failure = next((l for l in lines if 'error:' in l), lines[0] if lines else f'exit code {proc.returncode}')
     return unit, failure, diagnostics
 
 
