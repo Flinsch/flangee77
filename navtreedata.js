@@ -90,27 +90,33 @@ var NAVTREE = [
           [
             "Naming Conventions",
             "de/d95/md_code-style-guide.html#autotoc_md18",
-            null
+            [
+              [
+                "Prefixes",
+                "de/d95/md_code-style-guide.html#autotoc_md19",
+                null
+              ]
+            ]
           ],
           [
             "Comments",
-            "de/d95/md_code-style-guide.html#autotoc_md20",
+            "de/d95/md_code-style-guide.html#autotoc_md21",
             [
               [
                 "Doc Comments (<span class=\"tt\">/** ... */</span>)",
-                "de/d95/md_code-style-guide.html#autotoc_md21",
+                "de/d95/md_code-style-guide.html#autotoc_md22",
                 null
               ],
               [
                 "Inline Comments (<span class=\"tt\">//</span>)",
-                "de/d95/md_code-style-guide.html#autotoc_md22",
+                "de/d95/md_code-style-guide.html#autotoc_md23",
                 null
               ]
             ]
           ],
           [
             "Other Stuff",
-            "de/d95/md_code-style-guide.html#autotoc_md24",
+            "de/d95/md_code-style-guide.html#autotoc_md25",
             null
           ]
         ]
@@ -121,7 +127,7 @@ var NAVTREE = [
         [
           [
             "The Journey of (Re)building My Framework",
-            "d1/d55/md_personal-intention.html#autotoc_md26",
+            "d1/d55/md_personal-intention.html#autotoc_md27",
             null
           ]
         ]
@@ -357,13 +363,13 @@ var NAVTREEINDEX =
 "de/d3a/classfl7_1_1gui_1_1layout_1_1BoxLayout.html#ae4553d66096bf3fd366ab7bbc157893aac1b5fa03ecdb95d4a45dd1c40b02527f",
 "de/d90/structfl7_1_1gui_1_1config_1_1ThemeConfig.html#ac11d531b803bbb6cf8657587eab77ecd",
 "de/dc8/classdl7_1_1xml_1_1Element.html#a17814e76e0cab347b3040b04d6420384",
-"de/df3/structxl7_1_1graphics_1_1Color.html#a5d46d4d91a8fe1f34ca77f96a37f3141",
+"de/df3/structxl7_1_1graphics_1_1Color.html#a5ac08609fc95be4b3f0bf41f12bebe07",
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a168cdd103c9c32ab4285b85118743dd3",
-"df/d52/structdl7_1_1json_1_1Format.html#a7b4346aabdbd131ec8e0deee8e7ec2a7",
+"df/d52/structdl7_1_1json_1_1Format.html#a6a8a994bee9e67bd29d6ff5bd5eb6b64ad16a748b5543974384bc43d392f1e566",
 "df/d84/classcl7_1_1io_1_1AsciiReader.html#a455cf5abf97d8044eb00e61dcebe3ca8",
 "df/db8/classcl7_1_1io_1_1IWritable.html#a37224ef544b4739672f393a48b4341fd",
-"df/de5/namespacecl7_1_1logging.html",
-"functions_vars_p.html"
+"df/de3/structxl7_1_1graphics_1_1shaders_1_1ConstantBufferMapping.html#a534c4fd5ebce3327da33e7da97971611",
+"functions_vars_o.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

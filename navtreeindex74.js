@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"de/df3/structxl7_1_1graphics_1_1Color.html#a5ac08609fc95be4b3f0bf41f12bebe07":[7,0,8,1,8,12],
 "de/df3/structxl7_1_1graphics_1_1Color.html#a5d46d4d91a8fe1f34ca77f96a37f3141":[5,0,7,2,8,27],
 "de/df3/structxl7_1_1graphics_1_1Color.html#a5d46d4d91a8fe1f34ca77f96a37f3141":[7,0,8,1,8,27],
 "de/df3/structxl7_1_1graphics_1_1Color.html#a63e2a0ba88e99d3955a3effecc6fd682":[5,0,7,2,8,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "df/d0a/namespaceml7_1_1distance3.html#a71daaa649e02a954d2c2cb6fc75eed6d":[5,0,4,2,4],
 "df/d0a/namespaceml7_1_1distance3.html#ad1d6dad23d3db275d57957db76ea12b9":[5,0,4,2,5],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html":[5,0,2,2,4],
-"df/d0b/classdl7_1_1ini_1_1IniWriter.html":[7,0,2,2,4],
-"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a168cdd103c9c32ab4285b85118743dd3":[5,0,2,2,4,0]
+"df/d0b/classdl7_1_1ini_1_1IniWriter.html":[7,0,2,2,4]
 };

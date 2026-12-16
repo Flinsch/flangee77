@@ -226,8 +226,16 @@ Naming Conventions</h1>
 <li>Use <b>lowercase letters (without underscores)</b> for namespaces.</li>
 <li>Prefix <b>protected</b> and <b>private</b> functions and variables with a single underscore (<span class="tt">_</span>).</li>
 </ul>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+Prefixes</h2>
+<p>Names that could collide with names from other code get a prefix. Which one depends on where the name lives and what it belongs to:</p>
+<ul>
+<li><b>In C++ code</b> (macros, include guards), use the short prefix: <span class="tt">F77_</span> for names that concern the framework as a whole (e.g., <span class="tt"><a class="el" href="../../de/d99/root_8h.html#aebf81077bcdf951a9c040857ecb940df">F77_IS_WINDOWS</a></span>), and the module prefix for names that belong to a module (e.g., <span class="tt">CL7_ROOT_H</span>, <span class="tt">XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED</span>).</li>
+<li><b>Outside of C++ code</b> (CMake variables and options, CMake functions, targets, environment variables), write out the project name: <span class="tt">FLANGEE77_</span> for variables and options (e.g., <span class="tt">FLANGEE77_BUILD_TESTS</span>), <span class="tt">flangee77_</span> for functions (e.g., <span class="tt">flangee77_copy_assets</span>). These names end up in namespaces shared with a consuming project or the whole process (and in the build world, &ldquo;F77&rdquo; already stands for &ldquo;Fortran 77&rdquo;, which doesn't need to concern us much, but then again, who knows).</li>
+<li>Outside of C++ code, too, names that belong to a module keep the module prefix (e.g., the CMake option <span class="tt">XL7_GRAPHICS_DIRECT3D11</span> or the function <span class="tt">xl7_declare_backend</span>), as they correspond directly to the module's macros.</li>
+</ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
 Comments</h1>
 <ul>
 <li>Write comments in <b>American English</b>, regardless of the language used in commit messages or discussions.</li>
@@ -238,7 +246,7 @@ Comments</h1>
 <li>This extends to type names and keywords too: say &ldquo;a collection&rdquo; rather than &ldquo;a <span class="tt">Collection</span>&rdquo;, or &ldquo;null&rdquo;/&ldquo;NULL&rdquo; rather than &ldquo;<span class="tt">nullptr</span>&rdquo;, whenever the exact identifier isn't actually what the reader would need to go look up. The same goes for a parameter name that's already an ordinary word (style, key, state, overlay, ...): just use it as prose. Reserve backticks for an actual pointer to a specific symbol (e.g., &ldquo;see <span class="tt">_is_focusable()</span>&rdquo;) or for telling apart two different senses of the same word appearing close together. Backticks are great at marking a technical identifier as such, but they also break up a human reader's flow, so use them only where that's worth it.</li>
 <li>This isn't about whether the word happens to look ordinary, though: naming a specific value to state a precise, checkable fact (e.g., contrasting two exact enum values, <span class="tt">Baseline</span> vs. <span class="tt">Middle</span>) still calls for backticks, even though both read as plain English words, because the exact spelling is the point, not just the general idea. Lowercasing into plain prose (baseline, middle) is a fine alternative there instead, but don't leave a PascalCase name bare without either.</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 Doc Comments (<span class="tt">/** ... */</span>)</h2>
 <ul>
 <li>A function's doc comment is its <b>public contract</b>: describe <em>what</em> it does/returns and, briefly, <em>why</em>, at the level a caller needs, not <em>how</em> it's implemented. One or two sentences is usually enough. Reserve more for something genuinely non-obvious.</li>
@@ -252,7 +260,7 @@ Doc Comments (<span class="tt">/** ... */</span>)</h2>
 </li>
 <li>Single-line <span class="tt">/** ... */</span> is mainly for members/attributes and other declarations without a separate out-of-line definition. For a function declared in a header and defined in a <span class="tt">.cpp</span>, decide on single-line or multi-line once and use it consistently in both places. When in doubt, prefer multi-line.</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 Inline Comments (<span class="tt">//</span>)</h2>
 <ul>
 <li>Use inline comments sparingly, and only where the <em>why</em> isn't obvious from the code itself (a hidden constraint, a workaround, a non-obvious invariant).</li>
@@ -262,7 +270,7 @@ Inline Comments (<span class="tt">//</span>)</h2>
 <li>Being more implementation-focused than doc comments, and not formatted for tooling like Doxygen, inline comments may get more technical, and don't strictly need backticks around a code reference the way doc comments do. Plain prose is still preferable regardless, which usually makes backticks unnecessary anyway.</li>
 </ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
 Other Stuff</h1>
 <ul>
 <li>Prefer <span class="tt">enum struct</span> over <span class="tt">enum class</span> for defining scoped enumerations. While both are functionally identical, <span class="tt">struct</span> has <span class="tt">public</span> as the default access specifier, whereas <span class="tt">class</span> defaults to <span class="tt">private</span>. Using <span class="tt">enum struct</span> ensures consistency with this expected behavior. It also aligns with the convention that <span class="tt">struct</span> is the default choice for POD-like types.</li>

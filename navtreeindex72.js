@@ -60,10 +60,11 @@ var NAVTREEINDEX72 =
 "de/d95/md_code-style-guide.html#autotoc_md14":[1,6],
 "de/d95/md_code-style-guide.html#autotoc_md16":[1,7],
 "de/d95/md_code-style-guide.html#autotoc_md18":[1,8],
-"de/d95/md_code-style-guide.html#autotoc_md20":[1,9],
-"de/d95/md_code-style-guide.html#autotoc_md21":[1,9,0],
-"de/d95/md_code-style-guide.html#autotoc_md22":[1,9,1],
-"de/d95/md_code-style-guide.html#autotoc_md24":[1,10],
+"de/d95/md_code-style-guide.html#autotoc_md19":[1,8,0],
+"de/d95/md_code-style-guide.html#autotoc_md21":[1,9],
+"de/d95/md_code-style-guide.html#autotoc_md22":[1,9,0],
+"de/d95/md_code-style-guide.html#autotoc_md23":[1,9,1],
+"de/d95/md_code-style-guide.html#autotoc_md25":[1,10],
 "de/d95/md_code-style-guide.html#autotoc_md7":[1,0],
 "de/d95/md_code-style-guide.html#autotoc_md8":[1,1],
 "de/d95/md_code-style-guide.html#autotoc_md9":[1,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "de/dc8/classdl7_1_1xml_1_1Element.html#a0643e925fae54a249891d8b885be1229":[5,0,2,6,4,10],
 "de/dc8/classdl7_1_1xml_1_1Element.html#a0643e925fae54a249891d8b885be1229":[7,0,2,6,4,10],
 "de/dc8/classdl7_1_1xml_1_1Element.html#a16a93a20b2f38f87edb9c2027a7a475d":[5,0,2,6,4,49],
-"de/dc8/classdl7_1_1xml_1_1Element.html#a16a93a20b2f38f87edb9c2027a7a475d":[7,0,2,6,4,49],
-"de/dc8/classdl7_1_1xml_1_1Element.html#a17814e76e0cab347b3040b04d6420384":[5,0,2,6,4,18]
+"de/dc8/classdl7_1_1xml_1_1Element.html#a16a93a20b2f38f87edb9c2027a7a475d":[7,0,2,6,4,49]
 };

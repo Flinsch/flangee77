@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"de/dc8/classdl7_1_1xml_1_1Element.html#a17814e76e0cab347b3040b04d6420384":[5,0,2,6,4,18],
 "de/dc8/classdl7_1_1xml_1_1Element.html#a17814e76e0cab347b3040b04d6420384":[7,0,2,6,4,18],
 "de/dc8/classdl7_1_1xml_1_1Element.html#a1aa3d92e41fc4cca3d66ad39c768bb39":[5,0,2,6,4,39],
 "de/dc8/classdl7_1_1xml_1_1Element.html#a1aa3d92e41fc4cca3d66ad39c768bb39":[7,0,2,6,4,39],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "de/df3/structxl7_1_1graphics_1_1Color.html#a57facdaa37bb0876aaaab10fb8f3268e":[7,0,8,1,8,51],
 "de/df3/structxl7_1_1graphics_1_1Color.html#a591898e489d0c1c33679c886a380bba1":[5,0,7,2,8,53],
 "de/df3/structxl7_1_1graphics_1_1Color.html#a591898e489d0c1c33679c886a380bba1":[7,0,8,1,8,53],
-"de/df3/structxl7_1_1graphics_1_1Color.html#a5ac08609fc95be4b3f0bf41f12bebe07":[5,0,7,2,8,12],
-"de/df3/structxl7_1_1graphics_1_1Color.html#a5ac08609fc95be4b3f0bf41f12bebe07":[7,0,8,1,8,12]
+"de/df3/structxl7_1_1graphics_1_1Color.html#a5ac08609fc95be4b3f0bf41f12bebe07":[5,0,7,2,8,12]
 };

@@ -248,7 +248,7 @@ var searchData=
   ['dl7_3a_3ayaml_245',['yaml',['../d1/d18/namespacedl7_1_1yaml.html',1,'dl7']]],
   ['dl7_3a_3ayaml_3a_3adetail_246',['detail',['../d8/dd3/namespacedl7_1_1yaml_1_1detail.html',1,'dl7::yaml']]],
   ['dl7_3a_3ayaml_3a_3autil_247',['util',['../d0/d22/namespacedl7_1_1yaml_1_1util.html',1,'dl7::yaml']]],
-  ['doc_20comments_248',['Doc Comments (&lt;span class=&quot;tt&quot;&gt;/** ... */&lt;/span&gt;)',['../de/d95/md_code-style-guide.html#autotoc_md21',1,'']]],
+  ['doc_20comments_248',['Doc Comments (&lt;span class=&quot;tt&quot;&gt;/** ... */&lt;/span&gt;)',['../de/d95/md_code-style-guide.html#autotoc_md22',1,'']]],
   ['doctype_249',['DOCTYPE',['../d4/dc2/namespacedl7_1_1xml_1_1detail.html#a763cf7809cd96b73b261448238faf1f7a5cfb8928d9329fb5b1a8812dddfaaeb8',1,'dl7::xml::detail']]],
   ['document_250',['Document',['../de/dd5/classdl7_1_1xml_1_1Document.html',1,'dl7::xml::Document'],['../de/dd5/classdl7_1_1xml_1_1Document.html#a07fb54e2bdd4989808ba36e14ae66c94',1,'dl7::xml::Document::Document() noexcept=default'],['../de/dd5/classdl7_1_1xml_1_1Document.html#a8e37c658deb5b64a2910c82f8d8c6ad6',1,'dl7::xml::Document::Document(const Document &amp;other)'],['../de/dd5/classdl7_1_1xml_1_1Document.html#a9a761bce289663c1d1c3bf8a541e14e1',1,'dl7::xml::Document::Document(Document &amp;&amp;other) noexcept=default']]],
   ['document_2ecpp_251',['Document.cpp',['../df/d3d/Document_8cpp.html',1,'']]],

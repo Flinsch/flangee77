@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a168cdd103c9c32ab4285b85118743dd3":[5,0,2,2,4,0],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a168cdd103c9c32ab4285b85118743dd3":[7,0,2,2,4,0],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a4943888b8a9e67c9921992ef3bac6bb0":[5,0,2,2,4,3],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a4943888b8a9e67c9921992ef3bac6bb0":[7,0,2,2,4,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX75 =
 "df/d52/structdl7_1_1json_1_1Format.html#a6a8a994bee9e67bd29d6ff5bd5eb6b64":[7,0,2,3,2,3],
 "df/d52/structdl7_1_1json_1_1Format.html#a6a8a994bee9e67bd29d6ff5bd5eb6b64a3e5c1fb76b6543ac61af54b185f02af9":[5,0,2,3,2,3,0],
 "df/d52/structdl7_1_1json_1_1Format.html#a6a8a994bee9e67bd29d6ff5bd5eb6b64a3e5c1fb76b6543ac61af54b185f02af9":[7,0,2,3,2,3,0],
-"df/d52/structdl7_1_1json_1_1Format.html#a6a8a994bee9e67bd29d6ff5bd5eb6b64ad16a748b5543974384bc43d392f1e566":[5,0,2,3,2,3,1],
-"df/d52/structdl7_1_1json_1_1Format.html#a6a8a994bee9e67bd29d6ff5bd5eb6b64ad16a748b5543974384bc43d392f1e566":[7,0,2,3,2,3,1]
+"df/d52/structdl7_1_1json_1_1Format.html#a6a8a994bee9e67bd29d6ff5bd5eb6b64ad16a748b5543974384bc43d392f1e566":[5,0,2,3,2,3,1]
 };
