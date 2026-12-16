@@ -3,6 +3,7 @@
 [![C++](https://img.shields.io/badge/C%2B%2B-20-blue?logo=C%2B%2B)](https://en.cppreference.com/w/cpp/20)
 [![Build & Test](https://github.com/Flinsch/flangee77/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/Flinsch/flangee77/actions/workflows/cmake-multi-platform.yml)
 [![Documentation](https://github.com/Flinsch/flangee77/actions/workflows/documentation.yml/badge.svg)](https://github.com/Flinsch/flangee77/actions/workflows/documentation.yml)
+[![Clang-Tidy](https://github.com/Flinsch/flangee77/actions/workflows/clang-tidy.yml/badge.svg?event=schedule)](https://github.com/Flinsch/flangee77/actions/workflows/clang-tidy.yml)
 
 # flangee77
 *An unlikely modular game framework*
