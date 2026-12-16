@@ -19,7 +19,6 @@ function(copy_assets target)
     set(destination ${CMAKE_CURRENT_BINARY_DIR}/assets)
 
     set(commands
-        COMMAND ${CMAKE_COMMAND} -E copy_if_different $ENV{ZLIB_DIR}/bin/zlibwapi.dll ${CMAKE_CURRENT_BINARY_DIR}
         COMMAND ${CMAKE_COMMAND} -E copy_directory_if_different ${library_assets}/XiaoLabs ${destination}
         COMMAND ${CMAKE_COMMAND} -E copy_directory_if_different ${library_assets}/FaceLabs ${destination}
     )

@@ -24,16 +24,9 @@ if(MSVC)
     )
 endif()
 
-if(NOT DEFINED ENV{ZLIB_DIR})
-    message(FATAL_ERROR "ZLIB_DIR is not defined. Please set it in your environment.")
-endif()
-
-target_include_directories(flangee77
-    PRIVATE
-    $ENV{ZLIB_DIR}/include
-)
+include(zlib)
 
 target_link_libraries(flangee77
     PRIVATE
-    $ENV{ZLIB_DIR}/lib/zlibwapi.lib
+    ZLIB::ZLIB
 )

@@ -56,9 +56,6 @@ jobs:
         cat "$list"
         echo "args=--changed-files \"$list\"" >> "$GITHUB_OUTPUT"
 
-    - name: Set up zlib
-      uses: ./.github/actions/setup-zlib
-
     - name: Set up MSVC environment
       shell: pwsh
       run: |
