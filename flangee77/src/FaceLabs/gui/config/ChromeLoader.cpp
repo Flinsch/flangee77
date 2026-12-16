@@ -1,5 +1,7 @@
 #include "./ChromeLoader.h"
 
+#include "../detail/overlay.h"
+
 
 
 namespace fl7::gui::config {
@@ -23,10 +25,10 @@ namespace fl7::gui::config {
                 _warning(u8"Unknown texture name '" + *config.texture_name + u8"'.");
         }
 
-        _overlay_field(target.uv_min, config.uv_min);
-        _overlay_field(target.uv_max, config.uv_max);
-        _overlay_field(target.sprite_size, config.sprite_size);
-        _overlay_field(target.inset, config.inset);
+        detail::assign_if_set(target.uv_min, config.uv_min);
+        detail::assign_if_set(target.uv_max, config.uv_max);
+        detail::assign_if_set(target.sprite_size, config.sprite_size);
+        detail::assign_if_set(target.inset, config.inset);
     }
 
 

@@ -3,6 +3,7 @@
 
 #include "./NineSliceChrome.h"
 #include "./Padding.h"
+#include "./Style.h"
 #include "./TextStyleOverlay.h"
 
 #include <FaceLabs/fonts/Font.h>
@@ -52,6 +53,14 @@ struct ThemeOverlay
     std::optional<float> scroll_bar_thickness;
     std::optional<float> title_bar_height;
     std::optional<float> resize_handle_size;
+
+
+
+    /**
+     * Overwrites the given style's fields with whichever ones this overlay actually
+     * has set, leaving the rest of the style untouched.
+     */
+    void apply_to(Style& style) const;
 
 }; // struct ThemeOverlay
 

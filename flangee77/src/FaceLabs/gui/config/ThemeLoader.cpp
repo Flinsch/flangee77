@@ -1,5 +1,7 @@
 #include "./ThemeLoader.h"
 
+#include "../detail/overlay.h"
+
 
 
 namespace fl7::gui::config {
@@ -42,14 +44,14 @@ namespace fl7::gui::config {
 
         if (config.text_style)
             target.text_style.overlay(*config.text_style);
-        _overlay_field(target.background_color, config.background_color);
-        _overlay_field(target.border_color, config.border_color);
-        _overlay_field(target.border_width, config.border_width);
-        _overlay_field(target.selection_color, config.selection_color);
-        _overlay_field(target.padding, config.padding);
-        _overlay_field(target.scroll_bar_thickness, config.scroll_bar_thickness);
-        _overlay_field(target.title_bar_height, config.title_bar_height);
-        _overlay_field(target.resize_handle_size, config.resize_handle_size);
+        detail::assign_if_set(target.background_color, config.background_color);
+        detail::assign_if_set(target.border_color, config.border_color);
+        detail::assign_if_set(target.border_width, config.border_width);
+        detail::assign_if_set(target.selection_color, config.selection_color);
+        detail::assign_if_set(target.padding, config.padding);
+        detail::assign_if_set(target.scroll_bar_thickness, config.scroll_bar_thickness);
+        detail::assign_if_set(target.title_bar_height, config.title_bar_height);
+        detail::assign_if_set(target.resize_handle_size, config.resize_handle_size);
     }
 
     void ThemeLoader::_apply_overlay(ThemeLevel& target, const ThemeLevelConfig& config, const FontRegistry& font_registry, const ChromeRegistry& chrome_registry, const cl7::u8string& path)

@@ -62,16 +62,6 @@ private:
      */
     void _warning(cl7::u8string_view message);
 
-    /**
-     * Overwrites the target field, but only if the configuration field is set.
-     */
-    template <typename T>
-    static void _overlay_field(T& target, const std::optional<T>& config)
-    {
-        if (config)
-            target = *config;
-    }
-
 
 
     // #############################################################################

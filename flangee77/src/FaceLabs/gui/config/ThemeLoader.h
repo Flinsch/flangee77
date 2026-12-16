@@ -71,16 +71,6 @@ private:
     void _warning(cl7::u8string_view message, const cl7::u8string& path);
 
     /**
-     * Overwrites the target field, but only if the configuration field is set.
-     */
-    template <typename T>
-    static void _overlay_field(std::optional<T>& target, const std::optional<T>& config)
-    {
-        if (config)
-            target = config;
-    }
-
-    /**
      * Appends the given key to the given (possibly still empty) path, dot-separated.
      */
     static cl7::u8string _extend(const cl7::u8string& path, cl7::u8string_view key);

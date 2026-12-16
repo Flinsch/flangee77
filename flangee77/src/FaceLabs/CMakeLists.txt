@@ -39,6 +39,7 @@ target_sources(flangee77
     gui/TextStyleOverlay.cpp
     gui/Theme.cpp
     gui/ThemeManager.cpp
+    gui/ThemeOverlay.cpp
     gui/TrackControl.cpp
 
     gui/config/ChromeLoader.cpp

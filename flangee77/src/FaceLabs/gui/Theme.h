@@ -96,18 +96,6 @@ public:
 private:
 
     // #############################################################################
-    // Helpers
-    // #############################################################################
-
-    /**
-     * Overwrites the given style's fields with whichever ones the specified
-     * overlay actually has set, leaving the rest of the style untouched.
-     */
-    static void _apply_overlay(Style& style, const ThemeOverlay& overlay);
-
-
-
-    // #############################################################################
     // Attributes
     // #############################################################################
 

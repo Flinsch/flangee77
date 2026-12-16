@@ -51,70 +51,25 @@ namespace fl7::gui {
         const auto it = _levels.find(key);
         const ThemeLevel* level = it != _levels.end() ? &it->second : nullptr;
 
-        style.font = (level && level->font) ? level->font : _default_level.font;
-        style.chrome = level ? level->chrome : nullptr;
-
-        _default_level.text_style.apply_to(style.text_style);
-        if (level)
-            level->text_style.apply_to(style.text_style);
-
-        style.background_color = (level && level->background_color) ? *level->background_color : _default_level.background_color.value_or(style.background_color);
-        style.border_color = (level && level->border_color) ? *level->border_color : _default_level.border_color.value_or(style.border_color);
-        style.border_width = (level && level->border_width) ? *level->border_width : _default_level.border_width.value_or(style.border_width);
-        style.selection_color = (level && level->selection_color) ? *level->selection_color : _default_level.selection_color.value_or(style.selection_color);
-        style.padding = (level && level->padding) ? *level->padding : _default_level.padding.value_or(style.padding);
-        style.scroll_bar_thickness = (level && level->scroll_bar_thickness) ? *level->scroll_bar_thickness : _default_level.scroll_bar_thickness.value_or(style.scroll_bar_thickness);
-        style.title_bar_height = (level && level->title_bar_height) ? *level->title_bar_height : _default_level.title_bar_height.value_or(style.title_bar_height);
-        style.resize_handle_size = (level && level->resize_handle_size) ? *level->resize_handle_size : _default_level.resize_handle_size.value_or(style.resize_handle_size);
+        _default_level.apply_to(style);
+        // A chrome never falls through from the theme-wide default level.
+        style.chrome = nullptr;
 
         if (level)
         {
+            level->apply_to(style);
+
             if (state.checked && level->checked)
-                _apply_overlay(style, *level->checked);
+                level->checked->apply_to(style);
             if (state.hovered && level->hovered)
-                _apply_overlay(style, *level->hovered);
+                level->hovered->apply_to(style);
             if (state.pressed && level->pressed)
-                _apply_overlay(style, *level->pressed);
+                level->pressed->apply_to(style);
             if (state.focused && level->focused)
-                _apply_overlay(style, *level->focused);
+                level->focused->apply_to(style);
         }
 
         return style;
-    }
-
-
-
-    // #############################################################################
-    // Helpers
-    // #############################################################################
-
-    /**
-     * Overwrites the given style's fields with whichever ones the specified
-     * overlay actually has set, leaving the rest of the style untouched.
-     */
-    void Theme::_apply_overlay(Style& style, const ThemeOverlay& overlay)
-    {
-        if (overlay.font)
-            style.font = overlay.font;
-        if (overlay.chrome)
-            style.chrome = overlay.chrome;
-        overlay.text_style.apply_to(style.text_style);
-        if (overlay.background_color)
-            style.background_color = *overlay.background_color;
-        if (overlay.border_color)
-            style.border_color = *overlay.border_color;
-        if (overlay.border_width)
-            style.border_width = *overlay.border_width;
-        if (overlay.selection_color)
-            style.selection_color = *overlay.selection_color;
-        if (overlay.padding)
-            style.padding = *overlay.padding;
-        if (overlay.scroll_bar_thickness)
-            style.scroll_bar_thickness = *overlay.scroll_bar_thickness;
-        if (overlay.title_bar_height)
-            style.title_bar_height = *overlay.title_bar_height;
-        if (overlay.resize_handle_size)
-            style.resize_handle_size = *overlay.resize_handle_size;
     }
 
 
