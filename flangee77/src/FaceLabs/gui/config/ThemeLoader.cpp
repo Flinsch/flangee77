@@ -40,7 +40,8 @@ namespace fl7::gui::config {
                 _warning(u8"Unknown font name '" + *config.font_name + u8"'.", _extend(path, u8"font_name"));
         }
 
-        _overlay_field(target.text_style, config.text_style);
+        if (config.text_style)
+            target.text_style.overlay(*config.text_style);
         _overlay_field(target.background_color, config.background_color);
         _overlay_field(target.border_color, config.border_color);
         _overlay_field(target.border_width, config.border_width);

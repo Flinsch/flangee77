@@ -4,6 +4,7 @@
 #include "./HasImage.h"
 #include "./Padding.h"
 #include "./ScrollBarVisibility.h"
+#include "./TextStyleOverlay.h"
 #include "./config/BoxLayoutConfig.h"
 #include "./config/BoxLayoutSlotConfig.h"
 #include "./config/ButtonConfig.h"
@@ -40,6 +41,50 @@ namespace dl7::config {
 
 
 
+    /**
+     * Lets a `cl7::u32string` field (every face's own display text, e.g.,
+     * `LabelConfig::text`) read from and write as a plain UTF-8 string, same as
+     * `cl7::u8string` itself, just transcoded.
+     */
+    template <>
+    struct StringBinding<cl7::u32string>
+    {
+        static cl7::u8string to_string(const cl7::u32string& value) { return cl7::text::codec::to_utf8(value); }
+        static bool from_string(cl7::u8string_view string, cl7::u32string& target)
+        {
+            target = cl7::text::codec::to_utf32(string);
+            return true;
+        }
+    };
+
+
+
+    template <>
+    struct Binding<fl7::gui::TextStyleOverlay>
+    {
+        static constexpr auto fields = std::make_tuple(
+            // Mirroring `fl7::fonts::GlyphStyle`'s fields.
+            field(u8"weight", &fl7::gui::TextStyleOverlay::weight),
+            field(u8"italic_intensity", &fl7::gui::TextStyleOverlay::italic_intensity),
+            field(u8"text_color", &fl7::gui::TextStyleOverlay::text_color),
+            field(u8"outline_color", &fl7::gui::TextStyleOverlay::outline_color),
+            field(u8"outline_width", &fl7::gui::TextStyleOverlay::outline_width),
+            // Mirroring `fl7::fonts::TextStyle`'s own fields.
+            field(u8"horizontal_align", &fl7::gui::TextStyleOverlay::horizontal_align),
+            field(u8"vertical_align", &fl7::gui::TextStyleOverlay::vertical_align),
+            field(u8"wrap_mode", &fl7::gui::TextStyleOverlay::wrap_mode),
+            field(u8"preserve_whitespace", &fl7::gui::TextStyleOverlay::preserve_whitespace),
+            field(u8"font_size", &fl7::gui::TextStyleOverlay::font_size),
+            field(u8"scaling", &fl7::gui::TextStyleOverlay::scaling),
+            field(u8"line_spacing", &fl7::gui::TextStyleOverlay::line_spacing),
+            field(u8"letter_spacing", &fl7::gui::TextStyleOverlay::letter_spacing),
+            field(u8"word_spacing", &fl7::gui::TextStyleOverlay::word_spacing),
+            field(u8"background_padding", &fl7::gui::TextStyleOverlay::background_padding),
+            field(u8"background_color", &fl7::gui::TextStyleOverlay::background_color));
+    };
+
+
+
     template <>
     struct Binding<fl7::gui::Padding>
     {
@@ -61,24 +106,6 @@ namespace dl7::config {
         static bool from_number(float_t number, fl7::gui::Padding& target)
         {
             target = fl7::gui::Padding(static_cast<float>(number));
-            return true;
-        }
-    };
-
-
-
-    /**
-     * Lets a `cl7::u32string` field (every face's own display text, e.g.,
-     * `LabelConfig::text`) read from and write as a plain UTF-8 string, same as
-     * `cl7::u8string` itself, just transcoded.
-     */
-    template <>
-    struct StringBinding<cl7::u32string>
-    {
-        static cl7::u8string to_string(const cl7::u32string& value) { return cl7::text::codec::to_utf8(value); }
-        static bool from_string(cl7::u8string_view string, cl7::u32string& target)
-        {
-            target = cl7::text::codec::to_utf32(string);
             return true;
         }
     };

@@ -3,9 +3,9 @@
 
 #include "./NineSliceChrome.h"
 #include "./Padding.h"
+#include "./TextStyleOverlay.h"
 
 #include <FaceLabs/fonts/Font.h>
-#include <FaceLabs/fonts/TextStyle.h>
 
 #include <XiaoLabs/graphics/Color.h>
 
@@ -37,7 +37,11 @@ struct ThemeOverlay
     /** Non-owning: whoever builds the theme keeps the font alive. */
     fonts::Font* font = nullptr;
 
-    std::optional<fonts::TextStyle> text_style;
+    /**
+     * Unlike the other fields, not optional as a whole: each of its own fields
+     * cascades individually instead.
+     */
+    TextStyleOverlay text_style;
 
     std::optional<xl7::graphics::Color> background_color;
     std::optional<xl7::graphics::Color> border_color;

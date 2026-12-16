@@ -31,15 +31,16 @@ namespace fl7::gui {
     /**
      * Resolves the specified face-type/role key into a complete style: each field
      * individually falls back from that key's own level to the theme-wide default
-     * level, then to style's own hard-coded default, except chrome, which only
-     * ever comes from the key's own level. Unknown keys resolve as if their level
-     * were empty (falling through to the theme-wide default/style's own defaults
-     * for everything but chrome). The key's own level's checked/hovered/pressed/
-     * focused overlays (if any) whose state is currently active in `state` are then
-     * applied on top, in that fixed order: checked, then hovered, then pressed,
-     * then focused (each later one's set fields winning over the earlier ones'):
-     * checked comes first, rather than alongside the transient hovered/pressed/
-     * focused trio, because it's a persistent, semantic value (see
+     * level, then to style's own hard-coded default, except chrome, which only ever
+     * comes from the key's own level. The text style counts as many fields here,
+     * not one: each of its own fields cascades individually. Unknown keys resolve
+     * as if their level were empty (falling through to the theme-wide default or
+     * the style's own defaults for everything but chrome). The key's own level's
+     * checked/hovered/pressed/focused overlays (if any) whose state is currently
+     * active in `state` are then applied on top, in that fixed order: checked, then
+     * hovered, then pressed, then focused (each later one's set fields winning over
+     * the earlier ones'): checked comes first, rather than alongside the transient
+     * hovered/pressed/focused trio, because it's a persistent, semantic value (see
      * `HasCheckedState`), not a passing interaction: momentary feedback should tint
      * whichever (checked or unchecked) look is currently in effect, not replace it.
      */
@@ -53,7 +54,10 @@ namespace fl7::gui {
         style.font = (level && level->font) ? level->font : _default_level.font;
         style.chrome = level ? level->chrome : nullptr;
 
-        style.text_style = (level && level->text_style) ? *level->text_style : _default_level.text_style.value_or(style.text_style);
+        _default_level.text_style.apply_to(style.text_style);
+        if (level)
+            level->text_style.apply_to(style.text_style);
+
         style.background_color = (level && level->background_color) ? *level->background_color : _default_level.background_color.value_or(style.background_color);
         style.border_color = (level && level->border_color) ? *level->border_color : _default_level.border_color.value_or(style.border_color);
         style.border_width = (level && level->border_width) ? *level->border_width : _default_level.border_width.value_or(style.border_width);
@@ -94,8 +98,7 @@ namespace fl7::gui {
             style.font = overlay.font;
         if (overlay.chrome)
             style.chrome = overlay.chrome;
-        if (overlay.text_style)
-            style.text_style = *overlay.text_style;
+        overlay.text_style.apply_to(style.text_style);
         if (overlay.background_color)
             style.background_color = *overlay.background_color;
         if (overlay.border_color)

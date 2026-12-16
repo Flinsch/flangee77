@@ -150,3 +150,30 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  Theme:  padding cascades field-by-field (own 
     resolved = theme.resolve(u8"button", {}); // not pressed: back to the button level's own.
     TESTLABS_CHECK_EQ_FLT( resolved.padding.left, button_padding.left );
 }
+
+TESTLABS_CASE( u8"FaceLabs:  gui:  Theme:  the text style cascades field by field, not as a whole, through the default level, the key's own level, and its state overlays" )
+{
+    fl7::gui::Theme theme;
+
+    const xl7::graphics::Color button_text_color{0.8f, 0.8f, 0.8f, 1.0f};
+    const xl7::graphics::Color hovered_text_color{1.0f, 0.85f, 0.3f, 1.0f};
+
+    theme.get_default_level().text_style.font_size = 24.0f;
+
+    fl7::gui::ThemeLevel& button_level = theme.get_level(u8"button");
+    button_level.text_style.text_color = button_text_color;
+    button_level.hovered = fl7::gui::ThemeOverlay{};
+    button_level.hovered->text_style.text_color = hovered_text_color; // nothing else
+
+    fl7::gui::Style resolved = theme.resolve(u8"button", {});
+    TESTLABS_CHECK_EQ( resolved.text_style.text_color, button_text_color );
+    TESTLABS_CHECK_EQ( resolved.text_style.font_size, 24.0f ); // fell through from the default level
+    TESTLABS_CHECK( resolved.text_style.vertical_align == fl7::fonts::TextStyle::VerticalAlign::Middle ); // style's own default
+
+    // Hovered: only the text color changes, everything else stays as resolved
+    // below it (in particular not reset to a plain text style's own `Baseline`).
+    resolved = theme.resolve(u8"button", { .hovered = true });
+    TESTLABS_CHECK_EQ( resolved.text_style.text_color, hovered_text_color );
+    TESTLABS_CHECK_EQ( resolved.text_style.font_size, 24.0f );
+    TESTLABS_CHECK( resolved.text_style.vertical_align == fl7::fonts::TextStyle::VerticalAlign::Middle );
+}

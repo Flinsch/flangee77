@@ -217,7 +217,11 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  ConfigBinding:  ThemeOverlayConfig:  load" )
     TESTLABS_CHECK_EQ( overlay.chrome_name, std::optional<cl7::u8string>( u8"button_chrome" ) );
     TESTLABS_CHECK_EQ( overlay.font_name, std::optional<cl7::u8string>( u8"default_font" ) );
     TESTLABS_CHECK( overlay.text_style.has_value() );
-    TESTLABS_CHECK_EQ( overlay.text_style->font_size, 24.0f );
+    if ( overlay.text_style.has_value() )
+    {
+        TESTLABS_CHECK_EQ( overlay.text_style->font_size, std::optional<float>( 24.0f ) );
+        TESTLABS_CHECK( !overlay.text_style->vertical_align.has_value() ); // not mentioned: still not set
+    }
     TESTLABS_CHECK( overlay.background_color.has_value() );
     TESTLABS_CHECK_EQ( *overlay.background_color, xl7::graphics::Color( uint8_t(0xff), uint8_t(0x00), uint8_t(0x00) ) );
     TESTLABS_CHECK( overlay.border_color.has_value() );

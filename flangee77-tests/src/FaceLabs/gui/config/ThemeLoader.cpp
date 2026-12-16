@@ -62,6 +62,30 @@ TESTLABS_CASE( u8"FaceLabs:  gui:  config:  ThemeLoader:  load() leaves a field 
         TESTLABS_CHECK_EQ( theme.get_default_level().background_color.value(), background_color ); // overlaid
 }
 
+TESTLABS_CASE( u8"FaceLabs:  gui:  config:  ThemeLoader:  load() overlays the text style field by field, keeping the fields the configuration doesn't mention" )
+{
+    const xl7::graphics::Color text_color{1.0f, 1.0f, 0.0f, 1.0f};
+
+    fl7::gui::config::FontRegistry font_registry;
+    fl7::gui::config::ChromeRegistry chrome_registry;
+
+    fl7::gui::Theme theme;
+    theme.get_default_level().text_style.font_size = 24.0f;
+
+    fl7::gui::config::ThemeConfig config;
+    config.default_level.text_style = fl7::gui::TextStyleOverlay{};
+    config.default_level.text_style->text_color = text_color;
+
+    fl7::gui::config::ThemeLoader loader;
+    loader.load( config, font_registry, chrome_registry, theme );
+
+    TESTLABS_CHECK_EQ( loader.get_diagnostics().get_count(), 0 );
+    TESTLABS_CHECK_EQ( theme.get_default_level().text_style.font_size, std::optional<float>( 24.0f ) ); // kept
+    TESTLABS_CHECK( theme.get_default_level().text_style.text_color.has_value() );
+    if ( theme.get_default_level().text_style.text_color.has_value() )
+        TESTLABS_CHECK_EQ( theme.get_default_level().text_style.text_color.value(), text_color ); // overlaid
+}
+
 TESTLABS_CASE( u8"FaceLabs:  gui:  config:  ThemeLoader:  load() reports an unknown chrome/font name as a warning and leaves that field untouched" )
 {
     fl7::gui::config::FontRegistry font_registry;

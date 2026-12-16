@@ -62,6 +62,7 @@ target_sources(flangee77-tests
     FaceLabs/gui/Face.cpp
     FaceLabs/gui/RadioGroup.cpp
     FaceLabs/gui/Shell.cpp
+    FaceLabs/gui/TextStyleOverlay.cpp
     FaceLabs/gui/Theme.cpp
     FaceLabs/gui/ThemeIntegration.cpp
     FaceLabs/gui/ThemeManager.cpp

@@ -2,8 +2,7 @@
 #define FL7_GUI_CONFIG_THEMECONFIG_H
 
 #include "../Padding.h"
-
-#include <FaceLabs/fonts/TextStyle.h>
+#include "../TextStyleOverlay.h"
 
 #include <XiaoLabs/graphics/Color.h>
 
@@ -29,7 +28,7 @@ struct ThemeOverlayConfig
     std::optional<cl7::u8string> chrome_name;
     std::optional<cl7::u8string> font_name;
 
-    std::optional<fonts::TextStyle> text_style;
+    std::optional<TextStyleOverlay> text_style;
 
     std::optional<xl7::graphics::Color> background_color;
     std::optional<xl7::graphics::Color> border_color;

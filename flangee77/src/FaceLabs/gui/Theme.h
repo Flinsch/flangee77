@@ -76,15 +76,16 @@ public:
     /**
      * Resolves the specified face-type/role key into a complete style: each field
      * individually falls back from that key's own level to the theme-wide default
-     * level, then to style's own hard-coded default, except chrome, which only
-     * ever comes from the key's own level. Unknown keys resolve as if their level
-     * were empty (falling through to the theme-wide default/style's own defaults
-     * for everything but chrome). The key's own level's checked/hovered/pressed/
-     * focused overlays (if any) whose state is currently active in `state` are then
-     * applied on top, in that fixed order: checked, then hovered, then pressed,
-     * then focused (each later one's set fields winning over the earlier ones'):
-     * checked comes first, rather than alongside the transient hovered/pressed/
-     * focused trio, because it's a persistent, semantic value (see
+     * level, then to style's own hard-coded default, except chrome, which only ever
+     * comes from the key's own level. The text style counts as many fields here,
+     * not one: each of its own fields cascades individually. Unknown keys resolve
+     * as if their level were empty (falling through to the theme-wide default or
+     * the style's own defaults for everything but chrome). The key's own level's
+     * checked/hovered/pressed/focused overlays (if any) whose state is currently
+     * active in `state` are then applied on top, in that fixed order: checked, then
+     * hovered, then pressed, then focused (each later one's set fields winning over
+     * the earlier ones'): checked comes first, rather than alongside the transient
+     * hovered/pressed/focused trio, because it's a persistent, semantic value (see
      * `HasCheckedState`), not a passing interaction: momentary feedback should tint
      * whichever (checked or unchecked) look is currently in effect, not replace it.
      */

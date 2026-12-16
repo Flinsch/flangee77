@@ -36,6 +36,7 @@ target_sources(flangee77
     gui/Face.cpp
     gui/RadioGroup.cpp
     gui/Shell.cpp
+    gui/TextStyleOverlay.cpp
     gui/Theme.cpp
     gui/ThemeManager.cpp
     gui/TrackControl.cpp
