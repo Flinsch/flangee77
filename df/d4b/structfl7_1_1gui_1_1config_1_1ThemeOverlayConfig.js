@@ -9,6 +9,6 @@ var structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig =
     [ "resize_handle_size", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html#a91d970d1b7effe80639c662ace0b1423", null ],
     [ "scroll_bar_thickness", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html#a2a9ca3dcabc00f4d60aea81581c9b90b", null ],
     [ "selection_color", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html#aae4ef813e48cc4ea6256092a68492750", null ],
-    [ "text_style", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html#aba7b76a9bfa5ec6b7f5ed50d345d0d81", null ],
+    [ "text_style", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html#aca4a7ce1c4cccbd93d8b33335ddd4349", null ],
     [ "title_bar_height", "df/d4b/structfl7_1_1gui_1_1config_1_1ThemeOverlayConfig.html#a0e87ccc2f1c69ca1cd52ef9db97c576c", null ]
 ];

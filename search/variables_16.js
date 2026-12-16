@@ -2,7 +2,7 @@ var searchData=
 [
   ['w_0',['w',['../d8/d1f/structml7_1_1Quaternion.html#a0be1f2ec0b9d31a595fcbd787c69ec9d',1,'ml7::Quaternion::w'],['../db/dad/structml7_1_1Vector4.html#a3de05dabe130a359d3e641c7f2a20fad',1,'ml7::Vector4::w']]],
   ['warning_5fcount_1',['warning_count',['../de/d12/structtl7_1_1Stats.html#ab93f1b281d17499e8790031942f0435c',1,'tl7::Stats']]],
-  ['weight_2',['weight',['../de/d34/structfl7_1_1fonts_1_1GlyphStyle.html#ab6328693eb46e9654c4fda027c3f7c60',1,'fl7::fonts::GlyphStyle::weight'],['../d9/d99/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Vertex.html#a677de686069c16e0c01c0688293fd37d',1,'fl7::fonts::render::AbstractTextureAtlasBasedRenderer::Vertex::weight'],['../de/d0b/structfl7_1_1fonts_1_1render_1_1TestRenderer_1_1Vertex.html#a5402323b28fab236ef6362336cb2ca27',1,'fl7::fonts::render::TestRenderer::Vertex::weight']]],
+  ['weight_2',['weight',['../de/d34/structfl7_1_1fonts_1_1GlyphStyle.html#ab6328693eb46e9654c4fda027c3f7c60',1,'fl7::fonts::GlyphStyle::weight'],['../d9/d99/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Vertex.html#a677de686069c16e0c01c0688293fd37d',1,'fl7::fonts::render::AbstractTextureAtlasBasedRenderer::Vertex::weight'],['../de/d0b/structfl7_1_1fonts_1_1render_1_1TestRenderer_1_1Vertex.html#a5402323b28fab236ef6362336cb2ca27',1,'fl7::fonts::render::TestRenderer::Vertex::weight'],['../d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html#a5d70670029cac6371955766b009a44ce',1,'fl7::gui::TextStyleOverlay::weight']]],
   ['wheel_5fstep_3',['wheel_step',['../d4/d02/structfl7_1_1gui_1_1config_1_1ScrollPanelConfig.html#a9d09cde4d0a0028524caccdd46040729',1,'fl7::gui::config::ScrollPanelConfig']]],
   ['white_4',['WHITE',['../de/df3/structxl7_1_1graphics_1_1Color.html#a2a32ff7eea3791331919f6a3721da8b4',1,'xl7::graphics::Color']]],
   ['whitespace_5fhandling_5',['whitespace_handling',['../dd/d72/structdl7_1_1syntax_1_1Lexer_1_1Options.html#a7517f760e67aaa8f8aa3f110fc5d1fb9',1,'dl7::syntax::Lexer::Options']]],
@@ -10,6 +10,6 @@ var searchData=
   ['winding_5forder_7',['winding_order',['../d7/d7a/structxl7_1_1graphics_1_1states_1_1RasterizerStateDesc.html#a2d4935a660cb16c48b95a58ea6730df1',1,'xl7::graphics::states::RasterizerStateDesc']]],
   ['with_5fprefix_8',['with_prefix',['../dd/d3c/structcl7_1_1text_1_1format_1_1IntFormatOptions.html#aa6533a630c5e66105c98711663409683',1,'cl7::text::format::IntFormatOptions']]],
   ['word_5fcount_9',['word_count',['../d5/daa/structfl7_1_1fonts_1_1TextLine.html#a76a49aa6d814549cc02853e61279fddd',1,'fl7::fonts::TextLine']]],
-  ['word_5fspacing_10',['word_spacing',['../d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a53ca82dc211d4440c5958242aef9e364',1,'fl7::fonts::TextStyle']]],
-  ['wrap_5fmode_11',['wrap_mode',['../d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a4d6a8329300f0c898f187561aa211f07',1,'fl7::fonts::TextStyle']]]
+  ['word_5fspacing_10',['word_spacing',['../d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a53ca82dc211d4440c5958242aef9e364',1,'fl7::fonts::TextStyle::word_spacing'],['../d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html#a2f286b35c2c44deebca72025dce087bd',1,'fl7::gui::TextStyleOverlay::word_spacing']]],
+  ['wrap_5fmode_11',['wrap_mode',['../d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a4d6a8329300f0c898f187561aa211f07',1,'fl7::fonts::TextStyle::wrap_mode'],['../d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html#ad098501278ba6f1b4edcb1e51f14c724',1,'fl7::gui::TextStyleOverlay::wrap_mode']]]
 ];

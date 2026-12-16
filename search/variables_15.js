@@ -28,7 +28,7 @@ var searchData=
   ['vertex_5flayout_25',['vertex_layout',['../d9/df5/structxl7_1_1graphics_1_1meshes_1_1VertexBufferDesc.html#a1912acb2c1cdbd78036da110b03853d9',1,'xl7::graphics::meshes::VertexBufferDesc']]],
   ['vertex_5flayouts_26',['vertex_layouts',['../d2/d0c/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout.html#a9a2c68b663444241ac9921e8a6bfbe25',1,'xl7::graphics::impl::shared::meshes::ComposedVertexLayout']]],
   ['vertex_5fstride_27',['vertex_stride',['../d9/df5/structxl7_1_1graphics_1_1meshes_1_1VertexBufferDesc.html#a46e5b10e9c30c136c79b25a6e45e65a3',1,'xl7::graphics::meshes::VertexBufferDesc']]],
-  ['vertical_5falign_28',['vertical_align',['../d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a38b14535283cfa21368a798acaa4cc50',1,'fl7::fonts::TextStyle']]],
+  ['vertical_5falign_28',['vertical_align',['../d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a38b14535283cfa21368a798acaa4cc50',1,'fl7::fonts::TextStyle::vertical_align'],['../d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html#a434a5b43ceab4a0899232e3dc02ea6b7',1,'fl7::gui::TextStyleOverlay::vertical_align']]],
   ['vertical_5fresize_5fenabled_29',['vertical_resize_enabled',['../dd/dbe/structfl7_1_1gui_1_1config_1_1FrameConfig.html#ada91a65c5295098ef1d9d8ee9d416379',1,'fl7::gui::config::FrameConfig']]],
   ['vertical_5fscroll_5fbar_5fvisibility_30',['vertical_scroll_bar_visibility',['../d4/d02/structfl7_1_1gui_1_1config_1_1ScrollPanelConfig.html#a746f2e3370facfb6902cf0724c439381',1,'fl7::gui::config::ScrollPanelConfig']]],
   ['vertical_5fscroll_5fenabled_31',['vertical_scroll_enabled',['../d4/d02/structfl7_1_1gui_1_1config_1_1ScrollPanelConfig.html#ab9f7e32bb6f7780ca60dad10631578da',1,'fl7::gui::config::ScrollPanelConfig']]],

@@ -1,7 +1,5 @@
 var NAVTREEINDEX10 =
 {
-"d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a261d021eff41cf3a475e5a178ea4b9cc":[7,0,1,7,4,2],
-"d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a3b21176eaf56dff2a35be338e4cdb69c":[5,0,1,9,4,8],
 "d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a3b21176eaf56dff2a35be338e4cdb69c":[7,0,1,7,4,8],
 "d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a3b3b201bdb4864235cd0e08692dbcf83":[5,0,1,9,4,5],
 "d2/da1/classcl7_1_1profiling_1_1StandardRegistry.html#a3b3b201bdb4864235cd0e08692dbcf83":[7,0,1,7,4,5],
@@ -55,8 +53,8 @@ var NAVTREEINDEX10 =
 "d2/db1/classcl7_1_1text_1_1codec_1_1Utf8Codec.html#af0365df64a81f417db6227c77afc929c":[5,0,1,11,0,22,0],
 "d2/db1/classcl7_1_1text_1_1codec_1_1Utf8Codec.html#af0365df64a81f417db6227c77afc929c":[7,0,1,9,0,22,0],
 "d2/db6/Application_8cpp.html":[8,0,5,0],
-"d2/db9/Static_8h.html":[8,0,3,1,30],
-"d2/db9/Static_8h_source.html":[8,0,3,1,30],
+"d2/db9/Static_8h.html":[8,0,3,1,31],
+"d2/db9/Static_8h_source.html":[8,0,3,1,31],
 "d2/dba/namespacecl7_1_1platform_1_1memory.html":[5,0,1,8,2],
 "d2/dba/namespacexl7_1_1graphics_1_1impl_1_1direct3d9_1_1textures.html":[5,0,7,2,1,1,5],
 "d2/dbc/json_2detail_2Generator_8cpp.html":[8,0,2,3,0,2],
@@ -249,5 +247,7 @@ var NAVTREEINDEX10 =
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#a9eca7c8677c42b42a601159cb8f777d7":[7,0,8,3,4,20],
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aa14a2ca889d15a0e43ad673adef2d318":[5,0,7,4,4,6],
 "d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aa14a2ca889d15a0e43ad673adef2d318":[7,0,8,3,4,6],
-"d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aa1c158b416e89fbf7e9765c8196fdfb5":[5,0,7,4,4,19]
+"d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aa1c158b416e89fbf7e9765c8196fdfb5":[5,0,7,4,4,19],
+"d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aa1c158b416e89fbf7e9765c8196fdfb5":[7,0,8,3,4,19],
+"d3/d00/classxl7_1_1resources_1_1ResourceManager.html#aa4669fd0b9024f1aad65770615e78317":[5,0,7,4,4,30]
 };

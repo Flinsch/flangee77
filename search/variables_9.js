@@ -54,7 +54,7 @@ var searchData=
   ['is_5fstenciling_5fenabled_51',['is_stenciling_enabled',['../df/d10/structxl7_1_1graphics_1_1states_1_1DepthStencilStateDesc.html#aa02953d0938534b173695ee85698c4c4',1,'xl7::graphics::states::DepthStencilStateDesc']]],
   ['is_5fstring_5fconstructible_5fv_52',['is_string_constructible_v',['../d1/d2e/namespacecl7.html#a2b7716202f0260d0a155173ff6811aac',1,'cl7']]],
   ['is_5ftrue_5fdistance_53',['is_true_distance',['../d8/dcb/structfl7_1_1fonts_1_1raster_1_1MsdfRasterizer_1_1EdgeQuery.html#adac448bd0c363e4cf462e5d9b0f721b8',1,'fl7::fonts::raster::MsdfRasterizer::EdgeQuery']]],
-  ['italic_5fintensity_54',['italic_intensity',['../de/d34/structfl7_1_1fonts_1_1GlyphStyle.html#aba9d373ab5364ba5281ff6917b537f37',1,'fl7::fonts::GlyphStyle']]],
+  ['italic_5fintensity_54',['italic_intensity',['../de/d34/structfl7_1_1fonts_1_1GlyphStyle.html#aba9d373ab5364ba5281ff6917b537f37',1,'fl7::fonts::GlyphStyle::italic_intensity'],['../d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html#a3834299de989aca6b8d93dd1a3451795',1,'fl7::gui::TextStyleOverlay::italic_intensity']]],
   ['item_5fheight_55',['item_height',['../d5/d56/structal7_1_1packing_1_1ShelfPacker_1_1Shelf.html#a1573f0ede1e145d90036864cb408c2d8',1,'al7::packing::ShelfPacker::Shelf']]],
   ['items_56',['items',['../d4/d16/structfl7_1_1gui_1_1config_1_1DropDownConfig.html#a4cc0790fbb6edc9936dc2998680704b6',1,'fl7::gui::config::DropDownConfig::items'],['../d0/d58/structfl7_1_1gui_1_1config_1_1ListBoxConfig.html#a0701def2b6cc92c165bca6739a59abd4',1,'fl7::gui::config::ListBoxConfig::items']]],
   ['iteration_5fnumber_57',['iteration_number',['../d1/d32/structtl7_1_1Signature.html#a42be262107926c787757bf3131f2848e',1,'tl7::Signature']]]

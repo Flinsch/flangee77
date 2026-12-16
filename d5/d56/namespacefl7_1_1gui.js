@@ -2,6 +2,9 @@ var namespacefl7_1_1gui =
 [
     [ "config", "d5/d0d/namespacefl7_1_1gui_1_1config.html", "d5/d0d/namespacefl7_1_1gui_1_1config" ],
     [ "faces", "da/d58/namespacefl7_1_1gui_1_1faces.html", "da/d58/namespacefl7_1_1gui_1_1faces" ],
+    [ "detail", "d5/de9/namespacefl7_1_1gui_1_1detail.html", [
+      [ "assign_if_set", "d5/de9/namespacefl7_1_1gui_1_1detail.html#a3c370051d557d0a5b0277dcbab3cfdc2", null ]
+    ] ],
     [ "layout", "df/dcc/namespacefl7_1_1gui_1_1layout.html", "df/dcc/namespacefl7_1_1gui_1_1layout" ],
     [ "render", "df/df8/namespacefl7_1_1gui_1_1render.html", "df/df8/namespacefl7_1_1gui_1_1render" ],
     [ "ChromeManager", "d8/da8/classfl7_1_1gui_1_1ChromeManager.html", "d8/da8/classfl7_1_1gui_1_1ChromeManager" ],
@@ -23,6 +26,7 @@ var namespacefl7_1_1gui =
     [ "Shell", "d6/d9c/classfl7_1_1gui_1_1Shell.html", "d6/d9c/classfl7_1_1gui_1_1Shell" ],
     [ "Static", "dc/dfd/classfl7_1_1gui_1_1Static.html", "dc/dfd/classfl7_1_1gui_1_1Static" ],
     [ "Style", "dd/d02/structfl7_1_1gui_1_1Style.html", "dd/d02/structfl7_1_1gui_1_1Style" ],
+    [ "TextStyleOverlay", "d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html", "d6/d13/structfl7_1_1gui_1_1TextStyleOverlay" ],
     [ "Theme", "d8/dc4/classfl7_1_1gui_1_1Theme.html", "d8/dc4/classfl7_1_1gui_1_1Theme" ],
     [ "ThemeLevel", "d0/d60/structfl7_1_1gui_1_1ThemeLevel.html", "d0/d60/structfl7_1_1gui_1_1ThemeLevel" ],
     [ "ThemeManager", "da/dc0/classfl7_1_1gui_1_1ThemeManager.html", "da/dc0/classfl7_1_1gui_1_1ThemeManager" ],

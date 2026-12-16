@@ -1,10 +1,8 @@
 var NAVTREEINDEX15 =
 {
-"d3/dd8/classfl7_1_1gui_1_1HasImage.html#a32d849107860735b78ed447f9884612a":[5,0,3,1,13,2],
-"d3/dd8/classfl7_1_1gui_1_1HasImage.html#a32d849107860735b78ed447f9884612a":[7,0,3,1,13,2],
-"d3/dd8/classfl7_1_1gui_1_1HasImage.html#a38613ff3f4ce105c21f35725f8d2bae1":[5,0,3,1,13,1],
+"d3/dd8/classfl7_1_1gui_1_1HasImage.html#a38613ff3f4ce105c21f35725f8d2bae1":[5,0,3,1,14,1],
 "d3/dd8/classfl7_1_1gui_1_1HasImage.html#a38613ff3f4ce105c21f35725f8d2bae1":[7,0,3,1,13,1],
-"d3/dd8/classfl7_1_1gui_1_1HasImage.html#acd6512e1c3026a9ddc4795a3606d0e0b":[5,0,3,1,13,0],
+"d3/dd8/classfl7_1_1gui_1_1HasImage.html#acd6512e1c3026a9ddc4795a3606d0e0b":[5,0,3,1,14,0],
 "d3/dd8/classfl7_1_1gui_1_1HasImage.html#acd6512e1c3026a9ddc4795a3606d0e0b":[7,0,3,1,13,0],
 "d3/dd8/classfl7_1_1gui_1_1faces_1_1Label.html":[5,0,3,1,1,4],
 "d3/dd8/classfl7_1_1gui_1_1faces_1_1Label.html":[7,0,3,1,1,4],
@@ -87,7 +85,7 @@ var NAVTREEINDEX15 =
 "d3/ddc/Utf16Codec_8h.html":[8,0,1,8,0,24],
 "d3/ddc/Utf16Codec_8h_source.html":[8,0,1,8,0,24],
 "d3/de4/Validator_8cpp.html":[8,0,2,3,1,4],
-"d3/de5/ScrollBar_8cpp.html":[8,0,3,1,1,16],
+"d3/de5/ScrollBar_8cpp.html":[8,0,3,1,2,16],
 "d3/de5/Utf8Writer_8cpp.html":[8,0,1,3,22],
 "d3/de6/classfl7_1_1fonts_1_1raster_1_1GlyphRasterCache.html":[5,0,3,0,1,4],
 "d3/de6/classfl7_1_1fonts_1_1raster_1_1GlyphRasterCache.html":[7,0,3,0,1,3],
@@ -249,5 +247,7 @@ var NAVTREEINDEX15 =
 "d3/dee/classxl7_1_1input_1_1Mouse.html#aeaf7a3b06722c64e9225eb4cf36e3564":[5,0,7,3,6,24],
 "d3/dee/classxl7_1_1input_1_1Mouse.html#aeaf7a3b06722c64e9225eb4cf36e3564":[7,0,8,2,6,24],
 "d3/dee/classxl7_1_1input_1_1Mouse.html#aeede88c318005ce606c8b878521f5117":[5,0,7,3,6,15],
-"d3/dee/classxl7_1_1input_1_1Mouse.html#aeede88c318005ce606c8b878521f5117":[7,0,8,2,6,15]
+"d3/dee/classxl7_1_1input_1_1Mouse.html#aeede88c318005ce606c8b878521f5117":[7,0,8,2,6,15],
+"d3/dee/classxl7_1_1input_1_1Mouse.html#af2f2e9bfa03c225b8c5723e75137994c":[5,0,7,3,6,7],
+"d3/dee/classxl7_1_1input_1_1Mouse.html#af2f2e9bfa03c225b8c5723e75137994c":[7,0,8,2,6,7]
 };

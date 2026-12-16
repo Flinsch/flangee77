@@ -1,8 +1,9 @@
 var FaceLabs_2gui_2ConfigBinding_8h =
 [
+    [ "dl7::config::StringBinding&lt; cl7::u32string &gt;", "da/db9/structdl7_1_1config_1_1StringBinding_3_01cl7_1_1u32string_01_4.html", "da/db9/structdl7_1_1config_1_1StringBinding_3_01cl7_1_1u32string_01_4" ],
+    [ "dl7::config::Binding&lt; fl7::gui::TextStyleOverlay &gt;", "d5/d47/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1TextStyleOverlay_01_4.html", "d5/d47/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1TextStyleOverlay_01_4" ],
     [ "dl7::config::Binding&lt; fl7::gui::Padding &gt;", "d3/d7a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1Padding_01_4.html", "d3/d7a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1Padding_01_4" ],
     [ "dl7::config::NumberBinding&lt; fl7::gui::Padding &gt;", "d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4.html", "d3/d4a/structdl7_1_1config_1_1NumberBinding_3_01fl7_1_1gui_1_1Padding_01_4" ],
-    [ "dl7::config::StringBinding&lt; cl7::u32string &gt;", "da/db9/structdl7_1_1config_1_1StringBinding_3_01cl7_1_1u32string_01_4.html", "da/db9/structdl7_1_1config_1_1StringBinding_3_01cl7_1_1u32string_01_4" ],
     [ "dl7::config::EnumNames&lt; fl7::gui::Anchor &gt;", "d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html", "d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4" ],
     [ "dl7::config::EnumNames&lt; fl7::gui::ImageScaleMode &gt;", "de/d53/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ImageScaleMode_01_4.html", "de/d53/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ImageScaleMode_01_4" ],
     [ "dl7::config::EnumNames&lt; fl7::gui::ScrollBarVisibility &gt;", "d2/d56/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ScrollBarVisibility_01_4.html", "d2/d56/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1ScrollBarVisibility_01_4" ],

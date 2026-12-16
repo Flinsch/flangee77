@@ -9,7 +9,7 @@ var searchData=
   ['hex_5fcase_6',['hex_case',['../dd/d3c/structcl7_1_1text_1_1format_1_1IntFormatOptions.html#ae8192d9b946b89a5004b21d3c47cc7b1',1,'cl7::text::format::IntFormatOptions']]],
   ['high_5fsurrogate_5fmax_7',['high_surrogate_max',['../db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#a10ca0ed707b961aafd98aec739769db3',1,'cl7::text::codec::codepoint']]],
   ['high_5fsurrogate_5fmin_8',['high_surrogate_min',['../db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#aec469f95cf707232b0a6df3b3e72e628',1,'cl7::text::codec::codepoint']]],
-  ['horizontal_5falign_9',['horizontal_align',['../d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a330f79bc43c84f2095a53b75c022e6ce',1,'fl7::fonts::TextStyle']]],
+  ['horizontal_5falign_9',['horizontal_align',['../d8/d86/structfl7_1_1fonts_1_1TextStyle.html#a330f79bc43c84f2095a53b75c022e6ce',1,'fl7::fonts::TextStyle::horizontal_align'],['../d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html#ac6ac21d92ae4d8231ed72e75c50083fb',1,'fl7::gui::TextStyleOverlay::horizontal_align']]],
   ['horizontal_5fresize_5fenabled_10',['horizontal_resize_enabled',['../dd/dbe/structfl7_1_1gui_1_1config_1_1FrameConfig.html#a1df21144d71b4e8719cad31363e11937',1,'fl7::gui::config::FrameConfig']]],
   ['horizontal_5fscroll_5fbar_5fvisibility_11',['horizontal_scroll_bar_visibility',['../d4/d02/structfl7_1_1gui_1_1config_1_1ScrollPanelConfig.html#ab97bebbb4d8f9baaec8258044fd2f9e1',1,'fl7::gui::config::ScrollPanelConfig']]],
   ['horizontal_5fscroll_5fenabled_12',['horizontal_scroll_enabled',['../d4/d02/structfl7_1_1gui_1_1config_1_1ScrollPanelConfig.html#a24564fa42a8d04900849eb39b1c1baf7',1,'fl7::gui::config::ScrollPanelConfig']]],

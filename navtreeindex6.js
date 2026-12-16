@@ -1,7 +1,5 @@
 var NAVTREEINDEX6 =
 {
-"d1/ddf/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeOverlayConfig_01_4.html#a9db191a6c9eee9621834bac4fd90ba8f":[5,0,2,1,37,0],
-"d1/ddf/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeOverlayConfig_01_4.html#a9db191a6c9eee9621834bac4fd90ba8f":[7,0,2,1,37,0],
 "d1/ddf/structdl7_1_1config_1_1Field.html":[5,0,2,1,2],
 "d1/ddf/structdl7_1_1config_1_1Field.html":[7,0,2,1,2],
 "d1/ddf/structdl7_1_1config_1_1Field.html#a20b9f37ee62dcfd1acf7798017f8e4cc":[5,0,2,1,2,1],
@@ -134,8 +132,8 @@ var NAVTREEINDEX6 =
 "d2/d00/classxl7_1_1graphics_1_1shaders_1_1IShaderFactory.html#ab00da334952385b2295d3cbfe1603802":[7,0,8,1,4,13,3],
 "d2/d00/classxl7_1_1graphics_1_1shaders_1_1IShaderFactory.html#aefd498ccae8836b94208501cb65f832f":[5,0,7,2,4,13,2],
 "d2/d00/classxl7_1_1graphics_1_1shaders_1_1IShaderFactory.html#aefd498ccae8836b94208501cb65f832f":[7,0,8,1,4,13,2],
-"d2/d01/Compound_8h.html":[8,0,3,1,9],
-"d2/d01/Compound_8h_source.html":[8,0,3,1,9],
+"d2/d01/Compound_8h.html":[8,0,3,1,10],
+"d2/d01/Compound_8h_source.html":[8,0,3,1,10],
 "d2/d03/GlyphMetrics_8h.html":[8,0,3,0,14],
 "d2/d03/GlyphMetrics_8h_source.html":[8,0,3,0,14],
 "d2/d03/classxl7_1_1graphics_1_1shaders_1_1ShaderCode.html":[5,0,7,2,4,17],
@@ -164,10 +162,10 @@ var NAVTREEINDEX6 =
 "d2/d03/classxl7_1_1graphics_1_1shaders_1_1ShaderCode.html#aaae4868eee47747c6eec276c6a2036ab":[7,0,8,1,4,17,1],
 "d2/d03/classxl7_1_1graphics_1_1shaders_1_1ShaderCode.html#ac7aea3db7a7c7bc26193d299be3eb289":[5,0,7,2,4,17,2],
 "d2/d03/classxl7_1_1graphics_1_1shaders_1_1ShaderCode.html#ac7aea3db7a7c7bc26193d299be3eb289":[7,0,8,1,4,17,2],
-"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html":[5,0,2,1,46],
-"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html":[7,0,2,1,46],
-"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html#acfe2ae6761b6a70cb1a1ca1184567c02":[5,0,2,1,46,0],
-"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html#acfe2ae6761b6a70cb1a1ca1184567c02":[7,0,2,1,46,0],
+"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html":[5,0,2,1,47],
+"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html":[7,0,2,1,47],
+"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html#acfe2ae6761b6a70cb1a1ca1184567c02":[5,0,2,1,47,0],
+"d2/d05/structdl7_1_1config_1_1EnumNames_3_01xl7_1_1Config_1_1Video_1_1PresentationMode_01_4.html#acfe2ae6761b6a70cb1a1ca1184567c02":[7,0,2,1,47,0],
 "d2/d06/classxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy.html":[5,0,7,2,1,2,1,1],
 "d2/d06/classxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy.html":[7,0,8,1,1,2,0,1],
 "d2/d06/classxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy.html#a2087a2b3952fd4e72909cc683ca4ea34":[5,0,7,2,1,2,1,1,5],
@@ -249,5 +247,7 @@ var NAVTREEINDEX6 =
 "d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#a6cd3668321066e4d72991be1d5899f4e":[5,0,7,2,1,0,3,3,1],
 "d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#a6cd3668321066e4d72991be1d5899f4e":[7,0,8,1,1,0,1,3,1],
 "d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#a752463aef33e269b86f2f0871ad74dbb":[5,0,7,2,1,0,3,3,13],
-"d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#a752463aef33e269b86f2f0871ad74dbb":[7,0,8,1,1,0,1,3,13]
+"d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#a752463aef33e269b86f2f0871ad74dbb":[7,0,8,1,1,0,1,3,13],
+"d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#a7db3a25999557cdd5e26617df294f964":[5,0,7,2,1,0,3,3,2],
+"d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html#a7db3a25999557cdd5e26617df294f964":[7,0,8,1,1,0,1,3,2]
 };

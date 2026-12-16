@@ -10,7 +10,8 @@ var searchData=
   ['fl7_3a_3afonts_3a_3atextlayout_7',['TextLayout',['../dc/d6e/namespacefl7_1_1fonts_1_1TextLayout.html',1,'fl7::fonts']]],
   ['fl7_3a_3agui_8',['gui',['../d5/d56/namespacefl7_1_1gui.html',1,'fl7']]],
   ['fl7_3a_3agui_3a_3aconfig_9',['config',['../d5/d0d/namespacefl7_1_1gui_1_1config.html',1,'fl7::gui']]],
-  ['fl7_3a_3agui_3a_3afaces_10',['faces',['../da/d58/namespacefl7_1_1gui_1_1faces.html',1,'fl7::gui']]],
-  ['fl7_3a_3agui_3a_3alayout_11',['layout',['../df/dcc/namespacefl7_1_1gui_1_1layout.html',1,'fl7::gui']]],
-  ['fl7_3a_3agui_3a_3arender_12',['render',['../df/df8/namespacefl7_1_1gui_1_1render.html',1,'fl7::gui']]]
+  ['fl7_3a_3agui_3a_3adetail_10',['detail',['../d5/de9/namespacefl7_1_1gui_1_1detail.html',1,'fl7::gui']]],
+  ['fl7_3a_3agui_3a_3afaces_11',['faces',['../da/d58/namespacefl7_1_1gui_1_1faces.html',1,'fl7::gui']]],
+  ['fl7_3a_3agui_3a_3alayout_12',['layout',['../df/dcc/namespacefl7_1_1gui_1_1layout.html',1,'fl7::gui']]],
+  ['fl7_3a_3agui_3a_3arender_13',['render',['../df/df8/namespacefl7_1_1gui_1_1render.html',1,'fl7::gui']]]
 ];

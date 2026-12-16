@@ -334,7 +334,7 @@ var searchData=
   ['istatefactory_2eh_331',['IStateFactory.h',['../db/dad/IStateFactory_8h.html',1,'']]],
   ['isurfacefactory_332',['ISurfaceFactory',['../dc/d17/classxl7_1_1graphics_1_1surfaces_1_1ISurfaceFactory.html',1,'xl7::graphics::surfaces']]],
   ['isurfacefactory_2eh_333',['ISurfaceFactory.h',['../d4/da8/ISurfaceFactory_8h.html',1,'']]],
-  ['italic_5fintensity_334',['italic_intensity',['../de/d34/structfl7_1_1fonts_1_1GlyphStyle.html#aba9d373ab5364ba5281ff6917b537f37',1,'fl7::fonts::GlyphStyle']]],
+  ['italic_5fintensity_334',['italic_intensity',['../de/d34/structfl7_1_1fonts_1_1GlyphStyle.html#aba9d373ab5364ba5281ff6917b537f37',1,'fl7::fonts::GlyphStyle::italic_intensity'],['../d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html#a3834299de989aca6b8d93dd1a3451795',1,'fl7::gui::TextStyleOverlay::italic_intensity']]],
   ['item_335',['Item',['../df/de5/namespacecl7_1_1logging.html#a53bbe4bc2f351711756b93248cf062f3a7d74f3b92b19da5e606d737d339a9679',1,'cl7::logging']]],
   ['item_5fcount_336',['item_count',['../d2/d09/classal7_1_1packing_1_1AbstractRectPacker.html#a80d5d0c3898dc623123b50ffc46d17e5',1,'al7::packing::AbstractRectPacker']]],
   ['item_5fheight_337',['item_height',['../d5/d56/structal7_1_1packing_1_1ShelfPacker_1_1Shelf.html#a1573f0ede1e145d90036864cb408c2d8',1,'al7::packing::ShelfPacker::Shelf']]],

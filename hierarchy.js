@@ -157,6 +157,7 @@ var hierarchy =
     [ "dl7::config::Binding&lt; fl7::gui::config::ThemeLevelConfig &gt;", "dc/d6a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeLevelConfig_01_4.html", null ],
     [ "dl7::config::Binding&lt; fl7::gui::config::ThemeOverlayConfig &gt;", "d1/ddf/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeOverlayConfig_01_4.html", null ],
     [ "dl7::config::Binding&lt; fl7::gui::Padding &gt;", "d3/d7a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1Padding_01_4.html", null ],
+    [ "dl7::config::Binding&lt; fl7::gui::TextStyleOverlay &gt;", "d5/d47/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1TextStyleOverlay_01_4.html", null ],
     [ "dl7::config::Binding&lt; ml7::Vector2&lt; T &gt; &gt;", "de/d78/structdl7_1_1config_1_1Binding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config &gt;", "db/d37/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config::General &gt;", "d2/d8b/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1General_01_4.html", null ],
@@ -963,6 +964,7 @@ var hierarchy =
     [ "fl7::gui::render::TextHelper", "d1/d12/classfl7_1_1gui_1_1render_1_1TextHelper.html", null ],
     [ "fl7::fonts::TextLine", "d5/daa/structfl7_1_1fonts_1_1TextLine.html", null ],
     [ "fl7::fonts::TextMetrics", "d2/dc2/structfl7_1_1fonts_1_1TextMetrics.html", null ],
+    [ "fl7::gui::TextStyleOverlay", "d6/d13/structfl7_1_1gui_1_1TextStyleOverlay.html", null ],
     [ "Texture", null, [
       [ "xl7::resources::ResourceBase< Cubemap, Texture >", "d5/d18/classxl7_1_1resources_1_1ResourceBase.html", [
         [ "xl7::graphics::textures::Cubemap", "d1/de1/classxl7_1_1graphics_1_1textures_1_1Cubemap.html", null ]
