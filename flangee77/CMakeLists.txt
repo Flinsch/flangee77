@@ -37,7 +37,3 @@ target_link_libraries(flangee77
     PRIVATE
     $ENV{ZLIB_DIR}/lib/zlibwapi.lib
 )
-
-copy_assets_post_build(flangee77
-    COMMAND ${CMAKE_COMMAND} -E copy_directory ${CMAKE_CURRENT_SOURCE_DIR}/assets ${CMAKE_CURRENT_BINARY_DIR}/assets
-)
