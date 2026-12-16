@@ -7,6 +7,6 @@ target_link_libraries(HelloWorld
     flangee77
 )
 
-equip_windows_app(HelloWorld)
+flangee77_equip_windows_app(HelloWorld)
 
-copy_assets(HelloWorld)
+flangee77_copy_assets(HelloWorld)

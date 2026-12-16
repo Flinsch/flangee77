@@ -134,6 +134,21 @@ This can make the class interface easier to read and understand.
 - Use **lowercase letters (without underscores)** for namespaces.
 - Prefix **protected** and **private** functions and variables with a single underscore (`_`).
 
+### Prefixes
+
+Names that could collide with names from other code get a prefix.
+Which one depends on where the name lives and what it belongs to:
+
+- **In C++ code** (macros, include guards), use the short prefix:
+  `F77_` for names that concern the framework as a whole (e.g., `F77_IS_WINDOWS`),
+  and the module prefix for names that belong to a module (e.g., `CL7_ROOT_H`, `XL7_GRAPHICS_IMPL_DIRECT3D11_ENABLED`).
+- **Outside of C++ code** (CMake variables and options, CMake functions, targets, environment variables), write out the project name:
+  `FLANGEE77_` for variables and options (e.g., `FLANGEE77_BUILD_TESTS`), `flangee77_` for functions (e.g., `flangee77_copy_assets`).
+  These names end up in namespaces shared with a consuming project or the whole process
+  (and in the build world, &ldquo;F77&rdquo; already stands for &ldquo;Fortran 77&rdquo;, which doesn't need to concern us much, but then again, who knows).
+- Outside of C++ code, too, names that belong to a module keep the module prefix (e.g., the CMake option `XL7_GRAPHICS_DIRECT3D11` or the function `xl7_declare_backend`),
+  as they correspond directly to the module's macros.
+
 ---
 
 ## Comments

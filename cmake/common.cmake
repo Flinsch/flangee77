@@ -1,4 +1,4 @@
-function(equip_windows_app target)
+function(flangee77_equip_windows_app target)
     set_target_properties(${target} PROPERTIES WIN32_EXECUTABLE TRUE)
     if(MINGW)
         # Without this, MinGW looks for a narrow entry point instead of wWinMain.
@@ -6,17 +6,19 @@ function(equip_windows_app target)
     endif()
 endfunction()
 
-function(equip_console_app target)
-    # Nothing to do for now. Kept as the counterpart of equip_windows_app.
+function(flangee77_equip_console_app target)
+    # Nothing to do for now. Kept as the counterpart of the Windows variant.
 endfunction()
 
 # Copies the assets of the flangee77 library, followed by those of the given
-# target, into the target's assets directory. This runs on every build of the
+# target, into an assets directory next to the target's executable. The
+# target's own assets are expected in an assets directory next to the
+# CMakeLists.txt that calls this function. This runs on every build of the
 # target, not just when it relinks, so changes to assets alone get copied too.
 # Only changed files are copied, and the target's own files take precedence.
-function(copy_assets target)
+function(flangee77_copy_assets target)
     set(library_assets $<TARGET_PROPERTY:flangee77,SOURCE_DIR>/assets)
-    set(destination ${CMAKE_CURRENT_BINARY_DIR}/assets)
+    set(destination $<TARGET_FILE_DIR:${target}>/assets)
 
     set(commands
         COMMAND ${CMAKE_COMMAND} -E copy_directory_if_different ${library_assets}/XiaoLabs ${destination}
