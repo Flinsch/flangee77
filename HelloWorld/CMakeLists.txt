@@ -1,5 +1,3 @@
-include(../cmake/common.cmake)
-
 add_executable(HelloWorld)
 
 add_subdirectory(src)

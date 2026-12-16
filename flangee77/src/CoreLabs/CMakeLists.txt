@@ -65,3 +65,11 @@ target_sources(flangee77
 
     system/datetime.cpp
 )
+
+if(WIN32)
+    # For GetUserNameExW.
+    target_link_libraries(flangee77
+        PRIVATE
+        Secur32
+    )
+endif()

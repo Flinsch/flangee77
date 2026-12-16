@@ -1,5 +1,3 @@
-include(../cmake/common.cmake)
-
 add_executable(flangee77-tests)
 
 add_subdirectory(src)
