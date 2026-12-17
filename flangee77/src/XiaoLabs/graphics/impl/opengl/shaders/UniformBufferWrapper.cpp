@@ -22,7 +22,7 @@ namespace {
         for (const auto& constant_declaration : layout.constant_declarations)
             end = (std::max)(end, constant_declaration.offset + constant_declaration.size);
 
-        return static_cast<size_t>((end + 15) / 16 * 16);
+        return (static_cast<size_t>(end) + 15) / 16 * 16;
     }
 
 } // namespace

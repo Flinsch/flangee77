@@ -80,7 +80,7 @@ namespace {
     {
     public:
         Preprocessor(const graphics::shaders::CompileOptions& compile_options, graphics::shaders::IncludeHandler* include_handler)
-            : _compile_options(compile_options)
+            : _compile_options(&compile_options)
             , _include_handler(include_handler)
         {
         }
@@ -200,7 +200,7 @@ namespace {
             cl7::u8string file_path = _try_path(directory, filename);
 
             // 2. Try the include directories of the compile options.
-            for (const auto& include_directory : _compile_options.include_directories)
+            for (const auto& include_directory : _compile_options->include_directories)
             {
                 if (!file_path.empty())
                     break;
@@ -214,7 +214,7 @@ namespace {
             return file_path;
         }
 
-        const graphics::shaders::CompileOptions& _compile_options;
+        const graphics::shaders::CompileOptions* _compile_options;
         graphics::shaders::IncludeHandler* _include_handler;
 
         cl7::u8string _version_directive;

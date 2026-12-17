@@ -87,7 +87,7 @@ private:
      * Generates the mipmaps from the local data copy and uploads them to the
      * mipmap levels after the first one.
      */
-    void _upload_mipmaps();
+    void _upload_mipmaps(const mappings::GlPixelFormat& gl_pixel_format);
 
 
 

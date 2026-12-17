@@ -7,6 +7,7 @@
 #include <CoreLabs/text/codec.h>
 
 #include <algorithm>
+#include <utility>
 #include <vector>
 
 
@@ -133,8 +134,8 @@ namespace {
 
     unsigned _to_stage_local(GLint binding, unsigned offset)
     {
-        assert(binding >= 0 && static_cast<unsigned>(binding) >= offset);
-        if (binding < 0 || static_cast<unsigned>(binding) < offset)
+        assert(std::cmp_greater_equal(binding, offset));
+        if (std::cmp_less(binding, offset))
             return static_cast<unsigned>((std::max)(binding, 0));
         return static_cast<unsigned>(binding) - offset;
     }
@@ -342,7 +343,7 @@ namespace {
         // Any compiler messages end up in the info log of the program.
         GLint link_status = GL_FALSE;
         glGetProgramiv(program, GL_LINK_STATUS, &link_status);
-        if (link_status != GL_TRUE)
+        if (std::cmp_not_equal(link_status, GL_TRUE))
         {
             _log_info_log(program, true);
             glDeleteProgram(program);

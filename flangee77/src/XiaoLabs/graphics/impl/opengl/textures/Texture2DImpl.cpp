@@ -39,6 +39,8 @@ namespace xl7::graphics::impl::opengl::textures {
             return false;
         }
 
+        const mappings::GlPixelFormat gl_pixel_format = *_gl_pixel_format;
+
         // Just like with Direct3D 11, a dynamic texture gets no mipmaps.
         _mip_levels = get_desc().mip_levels;
         if (get_desc().usage >= graphics::textures::TextureUsage::Dynamic && _mip_levels != 1)
@@ -62,9 +64,9 @@ namespace xl7::graphics::impl::opengl::textures {
 
         // An immutable storage also keeps a texture without mipmaps
         // complete under a minification filter that uses mipmaps.
-        glTextureStorage2D(_gl_texture, static_cast<GLsizei>(_mip_levels), _gl_pixel_format->internal_format, static_cast<GLsizei>(get_width()), static_cast<GLsizei>(get_height()));
+        glTextureStorage2D(_gl_texture, static_cast<GLsizei>(_mip_levels), gl_pixel_format.internal_format, static_cast<GLsizei>(get_width()), static_cast<GLsizei>(get_height()));
 
-        if (_gl_pixel_format->is_alpha_only)
+        if (gl_pixel_format.is_alpha_only)
         {
             // Sample (0, 0, 0, a), just like Direct3D with DXGI_FORMAT_A8_UNORM.
             static constexpr GLint SWIZZLE[4] = {GL_ZERO, GL_ZERO, GL_ZERO, GL_RED};
@@ -73,10 +75,10 @@ namespace xl7::graphics::impl::opengl::textures {
 
         if (get_dirty_state().is_dirty())
         {
-            glTextureSubImage2D(_gl_texture, 0, 0, 0, static_cast<GLsizei>(get_width()), static_cast<GLsizei>(get_height()), _gl_pixel_format->format, _gl_pixel_format->type, get_data().data());
+            glTextureSubImage2D(_gl_texture, 0, 0, 0, static_cast<GLsizei>(get_width()), static_cast<GLsizei>(get_height()), gl_pixel_format.format, gl_pixel_format.type, get_data().data());
 
             if (_mip_levels != 1)
-                _upload_mipmaps();
+                _upload_mipmaps(gl_pixel_format);
         }
 
         return true;
@@ -106,8 +108,10 @@ namespace xl7::graphics::impl::opengl::textures {
     {
         static constexpr shared::textures::TextureDiscardPolicy discard_policy;
 
-        if (!_gl_texture)
+        if (!_gl_texture || !_gl_pixel_format)
             return false;
+
+        const mappings::GlPixelFormat gl_pixel_format = *_gl_pixel_format;
 
         const auto& dirty_state = get_dirty_state();
 
@@ -126,11 +130,11 @@ namespace xl7::graphics::impl::opengl::textures {
         // The source rows are those of the whole local data copy.
         const std::byte* src = get_data().data() + static_cast<ptrdiff_t>((update.region.y * get_width() + update.region.x) * get_bytes_per_pixel());
         glPixelStorei(GL_UNPACK_ROW_LENGTH, static_cast<GLint>(get_width()));
-        glTextureSubImage2D(_gl_texture, 0, static_cast<GLint>(update.region.x), static_cast<GLint>(update.region.y), static_cast<GLsizei>(update.region.width), static_cast<GLsizei>(update.region.height), _gl_pixel_format->format, _gl_pixel_format->type, src);
+        glTextureSubImage2D(_gl_texture, 0, static_cast<GLint>(update.region.x), static_cast<GLint>(update.region.y), static_cast<GLsizei>(update.region.width), static_cast<GLsizei>(update.region.height), gl_pixel_format.format, gl_pixel_format.type, src);
         glPixelStorei(GL_UNPACK_ROW_LENGTH, 0);
 
         if (_mip_levels != 1)
-            _upload_mipmaps();
+            _upload_mipmaps(gl_pixel_format);
 
         return true;
     }
@@ -145,7 +149,7 @@ namespace xl7::graphics::impl::opengl::textures {
      * Generates the mipmaps from the local data copy and uploads them to the
      * mipmap levels after the first one.
      */
-    void Texture2DImpl::_upload_mipmaps()
+    void Texture2DImpl::_upload_mipmaps(const mappings::GlPixelFormat& gl_pixel_format)
     {
         const std::vector<images::Image> mipmaps = create_mipmaps();
 
@@ -155,7 +159,7 @@ namespace xl7::graphics::impl::opengl::textures {
             if (mip_level >= _mip_levels)
                 break;
 
-            glTextureSubImage2D(_gl_texture, static_cast<GLint>(mip_level), 0, 0, static_cast<GLsizei>(mipmap.get_width()), static_cast<GLsizei>(mipmap.get_height()), _gl_pixel_format->format, _gl_pixel_format->type, mipmap.get_data().data());
+            glTextureSubImage2D(_gl_texture, static_cast<GLint>(mip_level), 0, 0, static_cast<GLsizei>(mipmap.get_width()), static_cast<GLsizei>(mipmap.get_height()), gl_pixel_format.format, gl_pixel_format.type, mipmap.get_data().data());
 
             ++mip_level;
         } // for each mip level

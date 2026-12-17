@@ -4,7 +4,7 @@
 // include guard. All of the functions are required (OpenGL 4.5 core profile).
 
 // Errors and queries
-XL7_GL_FUNCTION(GLenum, glGetError, (void))
+XL7_GL_FUNCTION(GLenum, glGetError, ())
 XL7_GL_FUNCTION(const GLubyte*, glGetString, (GLenum name))
 XL7_GL_FUNCTION(const GLubyte*, glGetStringi, (GLenum name, GLuint index))
 XL7_GL_FUNCTION(void, glGetIntegerv, (GLenum pname, GLint* data))

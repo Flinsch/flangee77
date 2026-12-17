@@ -40,10 +40,7 @@ namespace xl7::graphics::impl::opengl::shaders {
     bool PixelShaderImpl::_acquire_impl()
     {
         _gl_program = _take_or_create_gl_program(get_bytecode());
-        if (!_gl_program)
-            return false;
-
-        return true;
+        return _gl_program != 0;
     }
 
     /**

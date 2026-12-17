@@ -20,9 +20,9 @@ namespace {
 
         switch (mip_filter_type)
         {
-        case graphics::states::MipFilterType::None:     return is_point ? GL_NEAREST : GL_LINEAR;
-        case graphics::states::MipFilterType::Point:    return is_point ? GL_NEAREST_MIPMAP_NEAREST : GL_LINEAR_MIPMAP_NEAREST;
-        default:                                        return is_point ? GL_NEAREST_MIPMAP_LINEAR : GL_LINEAR_MIPMAP_LINEAR;
+        case graphics::states::MipFilterType::None:     return static_cast<GLint>(is_point ? GL_NEAREST : GL_LINEAR);
+        case graphics::states::MipFilterType::Point:    return static_cast<GLint>(is_point ? GL_NEAREST_MIPMAP_NEAREST : GL_LINEAR_MIPMAP_NEAREST);
+        default:                                        return static_cast<GLint>(is_point ? GL_NEAREST_MIPMAP_LINEAR : GL_LINEAR_MIPMAP_LINEAR);
         }
     }
 
