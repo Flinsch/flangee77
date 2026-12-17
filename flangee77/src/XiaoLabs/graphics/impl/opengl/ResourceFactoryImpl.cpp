@@ -3,6 +3,10 @@
 #include "./meshes/VertexBufferImpl.h"
 #include "./meshes/IndexBufferImpl.h"
 
+#include "./shaders/ConstantBufferImpl.h"
+#include "./shaders/VertexShaderImpl.h"
+#include "./shaders/PixelShaderImpl.h"
+
 #include "./states/SamplerStateImpl.h"
 #include "./states/RasterizerStateImpl.h"
 #include "./states/DepthStencilStateImpl.h"
@@ -48,21 +52,21 @@ namespace xl7::graphics::impl::opengl {
 
 
 
-    graphics::shaders::ConstantBuffer* ResourceFactoryImpl::create_constant_buffer(const resources::Resource::CreateContext& /*ctx*/, const graphics::shaders::ConstantBufferDesc& /*desc*/)
+    graphics::shaders::ConstantBuffer* ResourceFactoryImpl::create_constant_buffer(const resources::Resource::CreateContext& ctx, const graphics::shaders::ConstantBufferDesc& desc)
     {
-        return nullptr;
+        return shaders::ConstantBufferImpl::Attorney::create(ctx, desc);
     }
 
 
 
-    graphics::shaders::VertexShader* ResourceFactoryImpl::create_vertex_shader(const resources::Resource::CreateContext& /*ctx*/, const graphics::shaders::ShaderDesc& /*desc*/)
+    graphics::shaders::VertexShader* ResourceFactoryImpl::create_vertex_shader(const resources::Resource::CreateContext& ctx, const graphics::shaders::ShaderDesc& desc)
     {
-        return nullptr;
+        return shaders::VertexShaderImpl::Attorney::create(ctx, desc);
     }
 
-    graphics::shaders::PixelShader* ResourceFactoryImpl::create_pixel_shader(const resources::Resource::CreateContext& /*ctx*/, const graphics::shaders::ShaderDesc& /*desc*/)
+    graphics::shaders::PixelShader* ResourceFactoryImpl::create_pixel_shader(const resources::Resource::CreateContext& ctx, const graphics::shaders::ShaderDesc& desc)
     {
-        return nullptr;
+        return shaders::PixelShaderImpl::Attorney::create(ctx, desc);
     }
 
 

@@ -4,6 +4,7 @@
 #include "./RenderingContextImpl.h"
 #include "./ResourceFactoryImpl.h"
 #include "./errors.h"
+#include "./shaders/VertexShaderImpl.h"
 
 #include <XiaoLabs/MainWindow.h>
 
@@ -132,6 +133,19 @@ namespace {
 
         _determine_capabilities(capabilities);
 
+        // The separable programs of the shader stages are combined by one program
+        // pipeline object that stays bound.
+        glCreateProgramPipelines(1, &_gl_program_pipeline);
+        if (!_gl_program_pipeline)
+        {
+            LOG_ERROR(u8"The OpenGL program pipeline object could not be created.");
+            return false;
+        }
+        glBindProgramPipeline(_gl_program_pipeline);
+
+        // Like Direct3D 10 and later, restart strips at the maximum index value.
+        glEnable(GL_PRIMITIVE_RESTART_FIXED_INDEX);
+
         return true;
     }
 
@@ -144,6 +158,7 @@ namespace {
 
         if (_context_impl)
         {
+            _delete_gl_objects();
             _context_impl->destroy_context();
             _context_impl.reset();
         }
@@ -200,6 +215,109 @@ namespace {
     {
         // Textures are not supported yet.
         return false;
+    }
+
+
+
+    // #############################################################################
+    // "Public" (Internal) Helpers
+    // #############################################################################
+
+    /**
+     * Tries to find a suitable OpenGL vertex array object for the specified vertex
+     * buffer(s) and vertex shader, and otherwise creates a new one. Returns 0 on
+     * failure.
+     */
+    GLuint RenderingDeviceImpl::_find_or_create_gl_vertex_array(const shared::meshes::VertexBufferBinding& vertex_buffer_binding, const shaders::VertexShaderImpl& vertex_shader)
+    {
+        meshes::VertexArrayBindingKey binding_key{.vertex_buffer_binding = vertex_buffer_binding, .vertex_shader_id = vertex_shader.get_id()};
+
+        auto it = _gl_vertex_arrays_by_binding.find(binding_key);
+        if (it != _gl_vertex_arrays_by_binding.end())
+            return it->second;
+
+        meshes::VertexArrayLayoutKey layout_key{.composed_vertex_layout = shared::meshes::ComposedVertexLayout{vertex_buffer_binding}, .vertex_attribute_locations = vertex_shader.get_vertex_attribute_locations()};
+
+        GLuint vertex_array;
+        auto it2 = _gl_vertex_arrays_by_layout.find(layout_key);
+        if (it2 != _gl_vertex_arrays_by_layout.end())
+        {
+            vertex_array = it2->second;
+        }
+        else
+        {
+            vertex_array = meshes::create_gl_vertex_array(layout_key.composed_vertex_layout, layout_key.vertex_attribute_locations);
+            if (!vertex_array)
+                return 0;
+            _gl_vertex_arrays_by_layout.emplace(std::move(layout_key), vertex_array);
+        }
+
+        _gl_vertex_arrays_by_binding.emplace(std::move(binding_key), vertex_array);
+        return vertex_array;
+    }
+
+    /**
+     * Releases the lookup entries of the vertex array objects for the specified
+     * vertex shader. The vertex array objects themselves can be shared by other
+     * vertex shaders and are kept.
+     */
+    void RenderingDeviceImpl::_release_gl_vertex_arrays(resources::ResourceId vertex_shader_id)
+    {
+        std::erase_if(_gl_vertex_arrays_by_binding, [vertex_shader_id](const auto& entry) {
+            return entry.first.vertex_shader_id == vertex_shader_id;
+        });
+    }
+
+    /**
+     * Tries to find uniform buffers for the specified shader, and otherwise
+     * creates some.
+     */
+    const RenderingDeviceImpl::UniformBufferWrappers& RenderingDeviceImpl::_find_or_create_gl_uniform_buffers(const graphics::shaders::Shader& shader)
+    {
+        auto it = _uniform_buffers_by_shader_id.find(shader.get_id());
+        if (it != _uniform_buffers_by_shader_id.end())
+            return it->second;
+
+        UniformBufferWrappers& uniform_buffer_wrappers = _uniform_buffers_by_shader_id[shader.get_id()];
+        uniform_buffer_wrappers.fill(nullptr);
+
+        for (const auto& constant_buffer_declaration : shader.get_reflection_result().constant_buffer_declarations)
+        {
+            assert(constant_buffer_declaration.index < uniform_buffer_wrappers.size());
+            if (constant_buffer_declaration.index >= uniform_buffer_wrappers.size())
+                continue;
+
+            shaders::UniformBufferWrapper* uniform_buffer_wrapper = _find_or_create_gl_uniform_buffer(constant_buffer_declaration.layout);
+            if (!uniform_buffer_wrapper)
+                continue;
+
+            uniform_buffer_wrapper->add_reference();
+            uniform_buffer_wrappers[constant_buffer_declaration.index] = uniform_buffer_wrapper;
+        } // for each constant buffer declaration
+
+        return uniform_buffer_wrappers;
+    }
+
+    /**
+     * Releases the uniform buffers associated with the specified shader.
+     */
+    void RenderingDeviceImpl::_release_gl_uniform_buffers(resources::ResourceId shader_id)
+    {
+        auto it = _uniform_buffers_by_shader_id.find(shader_id);
+        if (it == _uniform_buffers_by_shader_id.end())
+            return;
+
+        for (shaders::UniformBufferWrapper* uniform_buffer_wrapper : it->second)
+        {
+            if (!uniform_buffer_wrapper || uniform_buffer_wrapper->release() > 0)
+                continue;
+
+            std::erase_if(_uniform_buffer_registry, [uniform_buffer_wrapper](const auto& entry_ptr) {
+                return entry_ptr.get() == uniform_buffer_wrapper;
+            });
+        }
+
+        _uniform_buffers_by_shader_id.erase(it);
     }
 
 
@@ -294,6 +412,47 @@ namespace {
         // OpenGL has no standard query for the amount of video memory.
         if (is_extension_supported("GL_NVX_gpu_memory_info"))
             capabilities.memory.dedicated_video_memory = static_cast<size_t>(_get_gl_unsigned(GL_GPU_MEMORY_INFO_DEDICATED_VIDMEM_NVX)) * 1024;
+    }
+
+    /**
+     * Tries to find a uniform buffer that matches the specified layout, otherwise
+     * creates a new one based on said layout.
+     */
+    shaders::UniformBufferWrapper* RenderingDeviceImpl::_find_or_create_gl_uniform_buffer(const graphics::shaders::ConstantBufferLayout& constant_buffer_layout)
+    {
+        for (const auto& entry_ptr : _uniform_buffer_registry)
+        {
+            if (entry_ptr->matches(constant_buffer_layout))
+                return entry_ptr.get();
+        }
+
+        auto entry_ptr = std::make_unique<shaders::UniformBufferWrapper>(constant_buffer_layout);
+        if (!entry_ptr->get_gl_buffer())
+            return nullptr;
+
+        _uniform_buffer_registry.emplace_back(std::move(entry_ptr));
+        return _uniform_buffer_registry.back().get();
+    }
+
+    /**
+     * Deletes the OpenGL objects owned by the device (vertex arrays, uniform
+     * buffers, program pipeline).
+     */
+    void RenderingDeviceImpl::_delete_gl_objects()
+    {
+        _gl_vertex_arrays_by_binding.clear();
+        for (const auto& entry : _gl_vertex_arrays_by_layout)
+            glDeleteVertexArrays(1, &entry.second);
+        _gl_vertex_arrays_by_layout.clear();
+
+        _uniform_buffers_by_shader_id.clear();
+        _uniform_buffer_registry.clear();
+
+        if (_gl_program_pipeline)
+        {
+            glDeleteProgramPipelines(1, &_gl_program_pipeline);
+            _gl_program_pipeline = 0;
+        }
     }
 
 

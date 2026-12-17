@@ -33,6 +33,39 @@ XL7_GL_FUNCTION(void, glNamedBufferData, (GLuint buffer, GLsizeiptr size, const 
 XL7_GL_FUNCTION(void, glNamedBufferSubData, (GLuint buffer, GLintptr offset, GLsizeiptr size, const void* data))
 XL7_GL_FUNCTION(void*, glMapNamedBufferRange, (GLuint buffer, GLintptr offset, GLsizeiptr length, GLbitfield access))
 XL7_GL_FUNCTION(GLboolean, glUnmapNamedBuffer, (GLuint buffer))
+XL7_GL_FUNCTION(void, glBindBufferBase, (GLenum target, GLuint index, GLuint buffer))
+
+// Vertex arrays
+XL7_GL_FUNCTION(void, glCreateVertexArrays, (GLsizei n, GLuint* arrays))
+XL7_GL_FUNCTION(void, glDeleteVertexArrays, (GLsizei n, const GLuint* arrays))
+XL7_GL_FUNCTION(void, glBindVertexArray, (GLuint array))
+XL7_GL_FUNCTION(void, glEnableVertexArrayAttrib, (GLuint vaobj, GLuint index))
+XL7_GL_FUNCTION(void, glVertexArrayAttribFormat, (GLuint vaobj, GLuint attribindex, GLint size, GLenum type, GLboolean normalized, GLuint relativeoffset))
+XL7_GL_FUNCTION(void, glVertexArrayAttribIFormat, (GLuint vaobj, GLuint attribindex, GLint size, GLenum type, GLuint relativeoffset))
+XL7_GL_FUNCTION(void, glVertexArrayAttribBinding, (GLuint vaobj, GLuint attribindex, GLuint bindingindex))
+XL7_GL_FUNCTION(void, glVertexArrayBindingDivisor, (GLuint vaobj, GLuint bindingindex, GLuint divisor))
+XL7_GL_FUNCTION(void, glVertexArrayVertexBuffer, (GLuint vaobj, GLuint bindingindex, GLuint buffer, GLintptr offset, GLsizei stride))
+XL7_GL_FUNCTION(void, glVertexArrayElementBuffer, (GLuint vaobj, GLuint buffer))
+
+// Shader programs and program pipelines
+XL7_GL_FUNCTION(GLuint, glCreateShaderProgramv, (GLenum type, GLsizei count, const GLchar* const* strings))
+XL7_GL_FUNCTION(void, glDeleteProgram, (GLuint program))
+XL7_GL_FUNCTION(void, glGetProgramiv, (GLuint program, GLenum pname, GLint* params))
+XL7_GL_FUNCTION(void, glGetProgramInfoLog, (GLuint program, GLsizei buf_size, GLsizei* length, GLchar* info_log))
+XL7_GL_FUNCTION(void, glGetProgramInterfaceiv, (GLuint program, GLenum program_interface, GLenum pname, GLint* params))
+XL7_GL_FUNCTION(void, glGetProgramResourceiv, (GLuint program, GLenum program_interface, GLuint index, GLsizei prop_count, const GLenum* props, GLsizei count, GLsizei* length, GLint* params))
+XL7_GL_FUNCTION(void, glGetProgramResourceName, (GLuint program, GLenum program_interface, GLuint index, GLsizei buf_size, GLsizei* length, GLchar* name))
+XL7_GL_FUNCTION(void, glUniformBlockBinding, (GLuint program, GLuint uniform_block_index, GLuint uniform_block_binding))
+XL7_GL_FUNCTION(void, glGetUniformiv, (GLuint program, GLint location, GLint* params))
+XL7_GL_FUNCTION(void, glProgramUniform1i, (GLuint program, GLint location, GLint v0))
+XL7_GL_FUNCTION(void, glCreateProgramPipelines, (GLsizei n, GLuint* pipelines))
+XL7_GL_FUNCTION(void, glDeleteProgramPipelines, (GLsizei n, const GLuint* pipelines))
+XL7_GL_FUNCTION(void, glBindProgramPipeline, (GLuint pipeline))
+XL7_GL_FUNCTION(void, glUseProgramStages, (GLuint pipeline, GLbitfield stages, GLuint program))
+
+// Drawing
+XL7_GL_FUNCTION(void, glDrawArrays, (GLenum mode, GLint first, GLsizei count))
+XL7_GL_FUNCTION(void, glDrawElementsBaseVertex, (GLenum mode, GLsizei count, GLenum type, const void* indices, GLint basevertex))
 
 // Debug output
 XL7_GL_FUNCTION(void, glDebugMessageCallback, (GLDEBUGPROC callback, const void* user_param))

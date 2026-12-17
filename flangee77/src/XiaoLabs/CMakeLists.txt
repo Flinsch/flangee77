@@ -277,7 +277,15 @@ if(XL7_GRAPHICS_OPENGL)
 
         graphics/impl/opengl/meshes/IndexBufferImpl.cpp
         graphics/impl/opengl/meshes/mesh_buffers.cpp
+        graphics/impl/opengl/meshes/vertex_arrays.cpp
         graphics/impl/opengl/meshes/VertexBufferImpl.cpp
+
+        graphics/impl/opengl/shaders/ConstantBufferImpl.cpp
+        graphics/impl/opengl/shaders/glsl_preprocessor.cpp
+        graphics/impl/opengl/shaders/PixelShaderImpl.cpp
+        graphics/impl/opengl/shaders/shader_programs.cpp
+        graphics/impl/opengl/shaders/UniformBufferWrapper.cpp
+        graphics/impl/opengl/shaders/VertexShaderImpl.cpp
 
         graphics/impl/opengl/states/BlendStateImpl.cpp
         graphics/impl/opengl/states/DepthStencilStateImpl.cpp

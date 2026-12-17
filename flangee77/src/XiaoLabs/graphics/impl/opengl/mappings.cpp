@@ -34,6 +34,22 @@ namespace xl7::graphics::impl::opengl::mappings {
         return GL_UNSIGNED_SHORT;
     }
 
+    GLenum _gl_primitive_mode_from(graphics::meshes::Topology topology)
+    {
+        switch (topology)
+        {
+        case graphics::meshes::Topology::PointList:     return GL_POINTS;
+        case graphics::meshes::Topology::LineList:      return GL_LINES;
+        case graphics::meshes::Topology::LineStrip:     return GL_LINE_STRIP;
+        case graphics::meshes::Topology::TriangleList:  return GL_TRIANGLES;
+        case graphics::meshes::Topology::TriangleStrip: return GL_TRIANGLE_STRIP;
+        default:
+            assert(false);
+        }
+
+        return GL_TRIANGLES;
+    }
+
 
 
 } // namespace xl7::graphics::impl::opengl::mappings

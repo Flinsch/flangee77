@@ -80,10 +80,14 @@ namespace xl7::graphics::impl::opengl {
     static constexpr GLenum GL_DEPTH_STENCIL                                = 0x84F9;
 
     // Data types
+    static constexpr GLenum GL_BYTE                                         = 0x1400;
     static constexpr GLenum GL_UNSIGNED_BYTE                                = 0x1401;
+    static constexpr GLenum GL_SHORT                                        = 0x1402;
     static constexpr GLenum GL_UNSIGNED_SHORT                               = 0x1403;
+    static constexpr GLenum GL_INT                                          = 0x1404;
     static constexpr GLenum GL_UNSIGNED_INT                                 = 0x1405;
     static constexpr GLenum GL_FLOAT                                        = 0x1406;
+    static constexpr GLenum GL_BGRA                                         = 0x80E1;
 
     // Buffers
     static constexpr GLenum GL_STREAM_DRAW                                  = 0x88E0;
@@ -96,6 +100,85 @@ namespace xl7::graphics::impl::opengl {
     static constexpr GLbitfield GL_MAP_FLUSH_EXPLICIT_BIT                   = 0x0010;
     static constexpr GLbitfield GL_MAP_UNSYNCHRONIZED_BIT                   = 0x0020;
     static constexpr GLbitfield GL_DYNAMIC_STORAGE_BIT                      = 0x0100;
+
+    // Primitives
+    static constexpr GLenum GL_POINTS                                       = 0x0000;
+    static constexpr GLenum GL_LINES                                        = 0x0001;
+    static constexpr GLenum GL_LINE_STRIP                                   = 0x0003;
+    static constexpr GLenum GL_TRIANGLES                                    = 0x0004;
+    static constexpr GLenum GL_TRIANGLE_STRIP                               = 0x0005;
+    static constexpr GLenum GL_PRIMITIVE_RESTART_FIXED_INDEX                = 0x8D69;
+
+    // Shaders and programs
+    static constexpr GLenum GL_FRAGMENT_SHADER                              = 0x8B30;
+    static constexpr GLenum GL_VERTEX_SHADER                                = 0x8B31;
+    static constexpr GLenum GL_LINK_STATUS                                  = 0x8B82;
+    static constexpr GLenum GL_INFO_LOG_LENGTH                              = 0x8B84;
+    static constexpr GLenum GL_UNIFORM_BUFFER                               = 0x8A11;
+    static constexpr GLbitfield GL_VERTEX_SHADER_BIT                        = 0x00000001;
+    static constexpr GLbitfield GL_FRAGMENT_SHADER_BIT                      = 0x00000002;
+
+    // Program interfaces and their properties
+    static constexpr GLenum GL_UNIFORM                                      = 0x92E1;
+    static constexpr GLenum GL_UNIFORM_BLOCK                                = 0x92E2;
+    static constexpr GLenum GL_PROGRAM_INPUT                                = 0x92E3;
+    static constexpr GLenum GL_ACTIVE_RESOURCES                             = 0x92F5;
+    static constexpr GLenum GL_NAME_LENGTH                                  = 0x92F9;
+    static constexpr GLenum GL_TYPE                                         = 0x92FA;
+    static constexpr GLenum GL_ARRAY_SIZE                                   = 0x92FB;
+    static constexpr GLenum GL_OFFSET                                       = 0x92FC;
+    static constexpr GLenum GL_BLOCK_INDEX                                  = 0x92FD;
+    static constexpr GLenum GL_ARRAY_STRIDE                                 = 0x92FE;
+    static constexpr GLenum GL_MATRIX_STRIDE                                = 0x92FF;
+    static constexpr GLenum GL_IS_ROW_MAJOR                                 = 0x9300;
+    static constexpr GLenum GL_BUFFER_BINDING                               = 0x9302;
+    static constexpr GLenum GL_NUM_ACTIVE_VARIABLES                         = 0x9304;
+    static constexpr GLenum GL_ACTIVE_VARIABLES                             = 0x9305;
+    static constexpr GLenum GL_LOCATION                                     = 0x930E;
+
+    // Uniform types (the scalar types are listed with the data types)
+    static constexpr GLenum GL_FLOAT_VEC2                                   = 0x8B50;
+    static constexpr GLenum GL_FLOAT_VEC3                                   = 0x8B51;
+    static constexpr GLenum GL_FLOAT_VEC4                                   = 0x8B52;
+    static constexpr GLenum GL_INT_VEC2                                     = 0x8B53;
+    static constexpr GLenum GL_INT_VEC3                                     = 0x8B54;
+    static constexpr GLenum GL_INT_VEC4                                     = 0x8B55;
+    static constexpr GLenum GL_BOOL                                         = 0x8B56;
+    static constexpr GLenum GL_BOOL_VEC2                                    = 0x8B57;
+    static constexpr GLenum GL_BOOL_VEC3                                    = 0x8B58;
+    static constexpr GLenum GL_BOOL_VEC4                                    = 0x8B59;
+    static constexpr GLenum GL_FLOAT_MAT2                                   = 0x8B5A;
+    static constexpr GLenum GL_FLOAT_MAT3                                   = 0x8B5B;
+    static constexpr GLenum GL_FLOAT_MAT4                                   = 0x8B5C;
+    static constexpr GLenum GL_FLOAT_MAT2x3                                 = 0x8B65;
+    static constexpr GLenum GL_FLOAT_MAT2x4                                 = 0x8B66;
+    static constexpr GLenum GL_FLOAT_MAT3x2                                 = 0x8B67;
+    static constexpr GLenum GL_FLOAT_MAT3x4                                 = 0x8B68;
+    static constexpr GLenum GL_FLOAT_MAT4x2                                 = 0x8B69;
+    static constexpr GLenum GL_FLOAT_MAT4x3                                 = 0x8B6A;
+    static constexpr GLenum GL_SAMPLER_1D                                   = 0x8B5D;
+    static constexpr GLenum GL_SAMPLER_2D                                   = 0x8B5E;
+    static constexpr GLenum GL_SAMPLER_3D                                   = 0x8B5F;
+    static constexpr GLenum GL_SAMPLER_CUBE                                 = 0x8B60;
+    static constexpr GLenum GL_SAMPLER_1D_SHADOW                            = 0x8B61;
+    static constexpr GLenum GL_SAMPLER_2D_SHADOW                            = 0x8B62;
+    static constexpr GLenum GL_SAMPLER_1D_ARRAY                             = 0x8DC0;
+    static constexpr GLenum GL_SAMPLER_2D_ARRAY                             = 0x8DC1;
+    static constexpr GLenum GL_SAMPLER_1D_ARRAY_SHADOW                      = 0x8DC3;
+    static constexpr GLenum GL_SAMPLER_2D_ARRAY_SHADOW                      = 0x8DC4;
+    static constexpr GLenum GL_SAMPLER_CUBE_SHADOW                          = 0x8DC5;
+    static constexpr GLenum GL_INT_SAMPLER_1D                               = 0x8DC9;
+    static constexpr GLenum GL_INT_SAMPLER_2D                               = 0x8DCA;
+    static constexpr GLenum GL_INT_SAMPLER_3D                               = 0x8DCB;
+    static constexpr GLenum GL_INT_SAMPLER_CUBE                             = 0x8DCC;
+    static constexpr GLenum GL_INT_SAMPLER_1D_ARRAY                         = 0x8DCE;
+    static constexpr GLenum GL_INT_SAMPLER_2D_ARRAY                         = 0x8DCF;
+    static constexpr GLenum GL_UNSIGNED_INT_SAMPLER_1D                      = 0x8DD1;
+    static constexpr GLenum GL_UNSIGNED_INT_SAMPLER_2D                      = 0x8DD2;
+    static constexpr GLenum GL_UNSIGNED_INT_SAMPLER_3D                      = 0x8DD3;
+    static constexpr GLenum GL_UNSIGNED_INT_SAMPLER_CUBE                    = 0x8DD4;
+    static constexpr GLenum GL_UNSIGNED_INT_SAMPLER_1D_ARRAY                = 0x8DD6;
+    static constexpr GLenum GL_UNSIGNED_INT_SAMPLER_2D_ARRAY                = 0x8DD7;
 
     // Debug output
     static constexpr GLenum GL_DONT_CARE                                    = 0x1100;
