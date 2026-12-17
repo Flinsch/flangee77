@@ -3,6 +3,7 @@ var structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities =
     [ "Memory", "da/dd9/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities_1_1Memory.html", "da/dd9/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities_1_1Memory" ],
     [ "buffers", "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a44058f3218f105afc0ec40ece1c249ea", null ],
     [ "cubemap_pow2_only", "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a8f6a111fc0420c50a723cde76d0a9686", null ],
+    [ "language", "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a8f6d3f624230229ebc8d12a491bd2171", null ],
     [ "max_anisotropy", "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#abc9b2740b2bc7f65fb9aa415792f6291", null ],
     [ "max_aspect_ratio", "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a749aa78f6e29422044911831696ab766", null ],
     [ "max_concurrent_vertex_stream_count", "dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a46195c717b20ef3136112873a7d63745", null ],

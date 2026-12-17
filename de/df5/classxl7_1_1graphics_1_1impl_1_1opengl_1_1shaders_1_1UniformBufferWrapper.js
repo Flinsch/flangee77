@@ -1,0 +1,27 @@
+var classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper =
+[
+    [ "UniformBufferWrapper", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a8ea90d854a419a276fa022ac0176b1a6", null ],
+    [ "UniformBufferWrapper", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a400436a70cebb434ede9ae4982ebc8a1", null ],
+    [ "UniformBufferWrapper", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#ad473fcf52c8207df0e6c7499406fa030", null ],
+    [ "UniformBufferWrapper", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#afd4adcee83b734e8f4041773abc3b0fc", null ],
+    [ "~UniformBufferWrapper", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a42e10206e5c71ac7a36e806f879deafc", null ],
+    [ "add_reference", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#abe8aec369e1c7c9007fc3c2cede60761", null ],
+    [ "flush", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a842b5752f93e4bcda456302011ebc419", null ],
+    [ "get_data", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#abd9b9b9b30932355350d1f2d38cbeb0e", null ],
+    [ "get_gl_buffer", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#af267575f964d3135055fad5c45b5feb2", null ],
+    [ "get_layout", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a269a9d694d3f8b304a5a5bd3b7728bcf", null ],
+    [ "get_reference_count", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a3db90c40f370bad9666eda52c117a958", null ],
+    [ "get_size", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#ac7f8172b73bb8f69b6be14bd06b7f426", null ],
+    [ "is_dirty", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#af7432375f4970caefbb98eab37b29947", null ],
+    [ "matches", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#af93f94a59bfceb501f617ac85f25e9b3", null ],
+    [ "operator=", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a47025e7fa3d32f451348f52647dd7459", null ],
+    [ "operator=", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a3a70ce780b262e6e28e9874ab4a80259", null ],
+    [ "release", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a81fe1b6dca9ae687b06d32256ac848dc", null ],
+    [ "update", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a5f685bb7398658d7256f6aa09a8669e9", null ],
+    [ "_data", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a95c12a8ef56daa9c02020b008f48f5a6", null ],
+    [ "_dirty_offset", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#abcb49902e6705955bcebbc29651eb6d3", null ],
+    [ "_dirty_size", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#ae08c26a6baa01f7dea207a82f3fc0cd7", null ],
+    [ "_gl_buffer", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#aa113dafa900f491cf967c50d66eb7ebb", null ],
+    [ "_layout", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a1513916f10be6bee24ad40b0603f049f", null ],
+    [ "_reference_count", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a0dca6a89d8358fab0be18ca955433847", null ]
+];

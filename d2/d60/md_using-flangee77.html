@@ -178,7 +178,7 @@ Presets</h2>
 </div><!-- fragment --><p><span class="tt">CMAKE_CXX_SCAN_FOR_MODULES</span> is worth turning off: flangee77 does not use C++20 modules, and otherwise CMake scans all of its source files for them, which costs build time.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md65"></a>
 Backends</h2>
-<p>Which backends are compiled in is decided by the CMake options <span class="tt">XL7_GRAPHICS_DIRECT3D11</span>, <span class="tt">XL7_GRAPHICS_DIRECT3D9</span>, <span class="tt">XL7_INPUT_RAWINPUT</span>, and <span class="tt">XL7_INPUT_XINPUT</span>. Each defaults to whether the platform and compiler support it. To leave a backend out, turn its option off, either on the command line or in a preset (<span class="tt">-DXL7_GRAPHICS_DIRECT3D9=OFF</span>), or in your <span class="tt">CMakeLists.txt</span> before including flangee77:</p>
+<p>Which backends are compiled in is decided by the CMake options <span class="tt">XL7_GRAPHICS_DIRECT3D11</span>, <span class="tt">XL7_GRAPHICS_DIRECT3D9</span>, <span class="tt">XL7_GRAPHICS_OPENGL</span>, <span class="tt">XL7_INPUT_RAWINPUT</span>, and <span class="tt">XL7_INPUT_XINPUT</span>. Each defaults to whether the platform and compiler support it. To leave a backend out, turn its option off, either on the command line or in a preset (<span class="tt">-DXL7_GRAPHICS_DIRECT3D9=OFF</span>), or in your <span class="tt">CMakeLists.txt</span> before including flangee77:</p>
 <div class="fragment"><div class="line">set(XL7_GRAPHICS_DIRECT3D9 OFF CACHE BOOL &quot;&quot;)</div>
 </div><!-- fragment --><hr  />
 <h1 class="doxsection"><a class="anchor" id="autotoc_md67"></a>

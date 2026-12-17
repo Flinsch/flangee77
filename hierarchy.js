@@ -113,6 +113,17 @@ var hierarchy =
     [ "xl7::graphics::impl::direct3d9::states::RasterizerStateImpl::Attorney", "da/de9/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl_1_1Attorney.html", null ],
     [ "xl7::graphics::impl::direct3d9::states::SamplerStateImpl::Attorney", "da/dbc/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1SamplerStateImpl_1_1Attorney.html", null ],
     [ "xl7::graphics::impl::direct3d9::textures::Texture2DImpl::Attorney", "d0/d10/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1textures_1_1Texture2DImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::meshes::IndexBufferImpl::Attorney", "d2/d96/classxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1IndexBufferImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::meshes::VertexBufferImpl::Attorney", "dc/d63/classxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexBufferImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::ResourceFactoryImpl::Attorney", "d6/dbb/classxl7_1_1graphics_1_1impl_1_1opengl_1_1ResourceFactoryImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::shaders::ConstantBufferImpl::Attorney", "d8/dd4/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1ConstantBufferImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::shaders::PixelShaderImpl::Attorney", "d3/d53/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1PixelShaderImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::shaders::VertexShaderImpl::Attorney", "d2/d73/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::states::BlendStateImpl::Attorney", "d7/d74/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1BlendStateImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::states::DepthStencilStateImpl::Attorney", "d6/dbe/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1DepthStencilStateImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::states::RasterizerStateImpl::Attorney", "de/d16/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1RasterizerStateImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::states::SamplerStateImpl::Attorney", "de/dc9/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1SamplerStateImpl_1_1Attorney.html", null ],
+    [ "xl7::graphics::impl::opengl::textures::Texture2DImpl::Attorney", "df/d72/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl_1_1Attorney.html", null ],
     [ "xl7::graphics::meshes::MeshManager::Attorney", "dc/df9/classxl7_1_1graphics_1_1meshes_1_1MeshManager_1_1Attorney.html", null ],
     [ "xl7::graphics::RenderingContext::Attorney", "da/d08/classxl7_1_1graphics_1_1RenderingContext_1_1Attorney.html", null ],
     [ "xl7::graphics::RenderingDevice::Attorney", "de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html", null ],
@@ -163,6 +174,7 @@ var hierarchy =
     [ "dl7::config::Binding&lt; xl7::Config::General &gt;", "d2/d8b/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1General_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config::Input &gt;", "d7/d63/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Input_01_4.html", null ],
     [ "dl7::config::Binding&lt; xl7::Config::Video &gt;", "d4/d46/structdl7_1_1config_1_1Binding_3_01xl7_1_1Config_1_1Video_01_4.html", null ],
+    [ "xl7::graphics::impl::opengl::shaders::BindingOffsets", "d2/d25/structxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1BindingOffsets.html", null ],
     [ "xl7::graphics::images::codecs::png::Reader::BitInfo", "de/d82/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1BitInfo.html", null ],
     [ "xl7::graphics::states::BlendStateDesc", "df/d43/structxl7_1_1graphics_1_1states_1_1BlendStateDesc.html", null ],
     [ "cl7::logging::HtmlLogHandler::Block", "dc/d37/structcl7_1_1logging_1_1HtmlLogHandler_1_1Block.html", null ],
@@ -247,6 +259,7 @@ var hierarchy =
     [ "cl7::text::codec::Decoder&lt; Tchar, TDefaultErrorHandler &gt;", "df/dd7/classcl7_1_1text_1_1codec_1_1Decoder.html", null ],
     [ "dl7::compression::Deflate", "d2/d26/structdl7_1_1compression_1_1Deflate.html", null ],
     [ "xl7::graphics::states::DepthStencilStateDesc", "df/d10/structxl7_1_1graphics_1_1states_1_1DepthStencilStateDesc.html", null ],
+    [ "xl7::graphics::impl::opengl::platform::IContextImpl::Desc", "d0/d6e/structxl7_1_1graphics_1_1impl_1_1opengl_1_1platform_1_1IContextImpl_1_1Desc.html", null ],
     [ "dl7::syntax::Diagnostic", "d0/d46/structdl7_1_1syntax_1_1Diagnostic.html", null ],
     [ "dl7::syntax::Diagnostics", "d3/deb/classdl7_1_1syntax_1_1Diagnostics.html", [
       [ "dl7::syntax::SourceAwareDiagnostics", "d2/d51/classdl7_1_1syntax_1_1SourceAwareDiagnostics.html", null ]
@@ -404,6 +417,11 @@ var hierarchy =
     ] ],
     [ "xl7::input::GameController", "d9/d7c/classxl7_1_1input_1_1GameController.html", null ],
     [ "xl7::Config::General", "dd/d38/structxl7_1_1Config_1_1General.html", null ],
+    [ "xl7::graphics::impl::opengl::mappings::GlPixelFormat", "db/d18/structxl7_1_1graphics_1_1impl_1_1opengl_1_1mappings_1_1GlPixelFormat.html", null ],
+    [ "xl7::graphics::impl::opengl::states::DepthStencilStateImpl::GlStencilFaceValues", "dc/ddb/structxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1DepthStencilStateImpl_1_1GlStencilFaceValues.html", null ],
+    [ "xl7::graphics::impl::opengl::states::BlendStateImpl::GlValues", "de/dab/structxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1BlendStateImpl_1_1GlValues.html", null ],
+    [ "xl7::graphics::impl::opengl::states::DepthStencilStateImpl::GlValues", "d9/dab/structxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1DepthStencilStateImpl_1_1GlValues.html", null ],
+    [ "xl7::graphics::impl::opengl::states::RasterizerStateImpl::GlValues", "d0/d4d/structxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1RasterizerStateImpl_1_1GlValues.html", null ],
     [ "fl7::fonts::Glyph", "d2/d26/structfl7_1_1fonts_1_1Glyph.html", null ],
     [ "fl7::fonts::render::AbstractTextureAtlasBasedRenderer::GlyphCacheEntry", "d2/d81/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1GlyphCacheEntry.html", null ],
     [ "fl7::fonts::render::AbstractTextureAtlasBasedRenderer::GlyphCacheKey", "df/dcd/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1GlyphCacheKey.html", null ],
@@ -421,6 +439,7 @@ var hierarchy =
     [ "cl7::Guid", "dc/dbd/structcl7_1_1Guid.html", null ],
     [ "xl7::graphics::impl::direct3d11::RenderingContextImpl::HardwareStates", "d7/d0a/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl_1_1HardwareStates.html", null ],
     [ "xl7::graphics::impl::direct3d9::RenderingContextImpl::HardwareStates", "d7/d8c/structxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl_1_1HardwareStates.html", null ],
+    [ "xl7::graphics::impl::opengl::RenderingContextImpl::HardwareStates", "d1/dab/structxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl_1_1HardwareStates.html", null ],
     [ "fl7::gui::HasBackground", "db/d13/classfl7_1_1gui_1_1HasBackground.html", [
       [ "fl7::gui::TrackControl", "d8/dac/classfl7_1_1gui_1_1TrackControl.html", null ],
       [ "fl7::gui::faces::Button", "d8/ddc/classfl7_1_1gui_1_1faces_1_1Button.html", null ],
@@ -445,6 +464,8 @@ var hierarchy =
       [ "fl7::gui::faces::RadioButton", "dd/d2d/classfl7_1_1gui_1_1faces_1_1RadioButton.html", null ]
     ] ],
     [ "tl7::Signature::hash", "dd/dc0/structtl7_1_1Signature_1_1hash.html", null ],
+    [ "std::hash&lt; xl7::graphics::impl::opengl::meshes::VertexArrayBindingKey &gt;", "d6/d4c/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey_01_4.html", null ],
+    [ "std::hash&lt; xl7::graphics::impl::opengl::meshes::VertexArrayLayoutKey &gt;", "d1/df1/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey_01_4.html", null ],
     [ "std::hash&lt; xl7::graphics::impl::shared::meshes::ComposedVertexLayout &gt;", "db/de3/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout_01_4.html", null ],
     [ "std::hash&lt; xl7::graphics::impl::shared::meshes::VertexBufferBinding &gt;", "dc/d08/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1VertexBufferBinding_01_4.html", null ],
     [ "std::hash&lt; xl7::resources::ResourceId &gt;", "dc/d11/structstd_1_1hash_3_01xl7_1_1resources_1_1ResourceId_01_4.html", null ],
@@ -466,6 +487,7 @@ var hierarchy =
     [ "fl7::fonts::Icon", "d8/d05/structfl7_1_1fonts_1_1Icon.html", null ],
     [ "fl7::fonts::render::AbstractTextureAtlasBasedRenderer::IconDrawBatch", "d5/dd4/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1IconDrawBatch.html", null ],
     [ "fl7::fonts::IconRun", "d1/d30/structfl7_1_1fonts_1_1IconRun.html", null ],
+    [ "xl7::graphics::impl::opengl::platform::IContextImpl", "d1/d0e/classxl7_1_1graphics_1_1impl_1_1opengl_1_1platform_1_1IContextImpl.html", null ],
     [ "TBase::Id", null, [
       [ "xl7::resources::ResourceBase< TDerived, TBase >::Id", "dc/df6/classxl7_1_1resources_1_1ResourceBase_1_1Id.html", null ]
     ] ],
@@ -503,7 +525,8 @@ var hierarchy =
     [ "xl7::graphics::meshes::IMeshFactory", "db/d25/classxl7_1_1graphics_1_1meshes_1_1IMeshFactory.html", [
       [ "xl7::graphics::IResourceFactory", "d3/daa/classxl7_1_1graphics_1_1IResourceFactory.html", [
         [ "xl7::graphics::impl::direct3d11::ResourceFactoryImpl", "df/d9d/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1ResourceFactoryImpl.html", null ],
-        [ "xl7::graphics::impl::direct3d9::ResourceFactoryImpl", "de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html", null ]
+        [ "xl7::graphics::impl::direct3d9::ResourceFactoryImpl", "de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html", null ],
+        [ "xl7::graphics::impl::opengl::ResourceFactoryImpl", "d8/ddd/classxl7_1_1graphics_1_1impl_1_1opengl_1_1ResourceFactoryImpl.html", null ]
       ] ]
     ] ],
     [ "cl7::behavioral::Signal&lt; Args &gt;::Impl", "d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html", null ],
@@ -584,7 +607,8 @@ var hierarchy =
         [ "xl7::resources::UpdatableResource< IndexBuffer, IndexBufferUpdater, MeshBuffer >", "d5/d87/classxl7_1_1resources_1_1UpdatableResource.html", [
           [ "xl7::graphics::meshes::IndexBuffer", "d9/d94/classxl7_1_1graphics_1_1meshes_1_1IndexBuffer.html", [
             [ "xl7::graphics::impl::direct3d11::meshes::IndexBufferImpl", "df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html", null ],
-            [ "xl7::graphics::impl::direct3d9::meshes::IndexBufferImpl", "dd/d8e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1meshes_1_1IndexBufferImpl.html", null ]
+            [ "xl7::graphics::impl::direct3d9::meshes::IndexBufferImpl", "dd/d8e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1meshes_1_1IndexBufferImpl.html", null ],
+            [ "xl7::graphics::impl::opengl::meshes::IndexBufferImpl", "d6/d8f/classxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1IndexBufferImpl.html", null ]
           ] ]
         ] ]
       ] ],
@@ -592,7 +616,8 @@ var hierarchy =
         [ "xl7::resources::UpdatableResource< VertexBuffer, VertexBufferUpdater, MeshBuffer >", "d5/d87/classxl7_1_1resources_1_1UpdatableResource.html", [
           [ "xl7::graphics::meshes::VertexBuffer", "d0/d66/classxl7_1_1graphics_1_1meshes_1_1VertexBuffer.html", [
             [ "xl7::graphics::impl::direct3d11::meshes::VertexBufferImpl", "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html", null ],
-            [ "xl7::graphics::impl::direct3d9::meshes::VertexBufferImpl", "d9/d15/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1meshes_1_1VertexBufferImpl.html", null ]
+            [ "xl7::graphics::impl::direct3d9::meshes::VertexBufferImpl", "d9/d15/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1meshes_1_1VertexBufferImpl.html", null ],
+            [ "xl7::graphics::impl::opengl::meshes::VertexBufferImpl", "d5/db9/classxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexBufferImpl.html", null ]
           ] ]
         ] ]
       ] ]
@@ -714,16 +739,19 @@ var hierarchy =
     [ "xl7::graphics::shaders::ReflectionResult", "d2/d19/structxl7_1_1graphics_1_1shaders_1_1ReflectionResult.html", null ],
     [ "xl7::graphics::impl::direct3d11::GraphicsSystemImpl::Registrar", "dc/d25/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1GraphicsSystemImpl_1_1Registrar.html", null ],
     [ "xl7::graphics::impl::direct3d9::GraphicsSystemImpl::Registrar", "d5/d15/structxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl_1_1Registrar.html", null ],
+    [ "xl7::graphics::impl::opengl::GraphicsSystemImpl::Registrar", "d8/d9c/structxl7_1_1graphics_1_1impl_1_1opengl_1_1GraphicsSystemImpl_1_1Registrar.html", null ],
     [ "cl7::profiling::Registry", "d5/d99/classcl7_1_1profiling_1_1Registry.html", null ],
     [ "xl7::BackendRegistry&lt; TBackendBase &gt;::RegistryEntry", "d6/d6b/structxl7_1_1BackendRegistry_1_1RegistryEntry.html", null ],
     [ "cl7::platform::CPUID::regs", "de/d82/structcl7_1_1platform_1_1CPUID_1_1regs.html", null ],
     [ "xl7::graphics::RenderingContext", "de/d0a/classxl7_1_1graphics_1_1RenderingContext.html", [
       [ "xl7::graphics::impl::direct3d11::RenderingContextImpl", "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html", null ],
-      [ "xl7::graphics::impl::direct3d9::RenderingContextImpl", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html", null ]
+      [ "xl7::graphics::impl::direct3d9::RenderingContextImpl", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html", null ],
+      [ "xl7::graphics::impl::opengl::RenderingContextImpl", "d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html", null ]
     ] ],
     [ "xl7::graphics::RenderingDevice", "dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html", [
       [ "xl7::graphics::impl::direct3d11::RenderingDeviceImpl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html", null ],
-      [ "xl7::graphics::impl::direct3d9::RenderingDeviceImpl", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html", null ]
+      [ "xl7::graphics::impl::direct3d9::RenderingDeviceImpl", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html", null ],
+      [ "xl7::graphics::impl::opengl::RenderingDeviceImpl", "d1/d7b/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingDeviceImpl.html", null ]
     ] ],
     [ "tl7::reporting::Reporter", "d1/de4/classtl7_1_1reporting_1_1Reporter.html", null ],
     [ "xl7::graphics::RenderingContext::ResolvedTargetStates", "d7/de1/structxl7_1_1graphics_1_1RenderingContext_1_1ResolvedTargetStates.html", [
@@ -748,7 +776,8 @@ var hierarchy =
             [ "xl7::resources::UpdatableResource< ConstantBuffer, ConstantBufferUpdater, resources::ResourceWithData< ConstantBuffer > >", "d5/d87/classxl7_1_1resources_1_1UpdatableResource.html", [
               [ "xl7::graphics::shaders::ConstantBuffer", "da/d6d/classxl7_1_1graphics_1_1shaders_1_1ConstantBuffer.html", [
                 [ "xl7::graphics::impl::direct3d11::shaders::ConstantBufferImpl", "d3/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1ConstantBufferImpl.html", null ],
-                [ "xl7::graphics::impl::direct3d9::shaders::ConstantBufferImpl", "d9/dd5/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1ConstantBufferImpl.html", null ]
+                [ "xl7::graphics::impl::direct3d9::shaders::ConstantBufferImpl", "d9/dd5/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1ConstantBufferImpl.html", null ],
+                [ "xl7::graphics::impl::opengl::shaders::ConstantBufferImpl", "dc/dff/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1ConstantBufferImpl.html", null ]
               ] ]
             ] ]
           ] ]
@@ -762,25 +791,29 @@ var hierarchy =
       [ "xl7::resources::ResourceBase< BlendState >", "d5/d18/classxl7_1_1resources_1_1ResourceBase.html", [
         [ "xl7::graphics::states::BlendState", "d0/d18/classxl7_1_1graphics_1_1states_1_1BlendState.html", [
           [ "xl7::graphics::impl::direct3d11::states::BlendStateImpl", "d2/d6e/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1BlendStateImpl.html", null ],
-          [ "xl7::graphics::impl::direct3d9::states::BlendStateImpl", "d6/d41/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1BlendStateImpl.html", null ]
+          [ "xl7::graphics::impl::direct3d9::states::BlendStateImpl", "d6/d41/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1BlendStateImpl.html", null ],
+          [ "xl7::graphics::impl::opengl::states::BlendStateImpl", "d7/d5a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1BlendStateImpl.html", null ]
         ] ]
       ] ],
       [ "xl7::resources::ResourceBase< DepthStencilState >", "d5/d18/classxl7_1_1resources_1_1ResourceBase.html", [
         [ "xl7::graphics::states::DepthStencilState", "db/d91/classxl7_1_1graphics_1_1states_1_1DepthStencilState.html", [
           [ "xl7::graphics::impl::direct3d11::states::DepthStencilStateImpl", "d7/d65/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1DepthStencilStateImpl.html", null ],
-          [ "xl7::graphics::impl::direct3d9::states::DepthStencilStateImpl", "db/de3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1DepthStencilStateImpl.html", null ]
+          [ "xl7::graphics::impl::direct3d9::states::DepthStencilStateImpl", "db/de3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1DepthStencilStateImpl.html", null ],
+          [ "xl7::graphics::impl::opengl::states::DepthStencilStateImpl", "d7/d46/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1DepthStencilStateImpl.html", null ]
         ] ]
       ] ],
       [ "xl7::resources::ResourceBase< RasterizerState >", "d5/d18/classxl7_1_1resources_1_1ResourceBase.html", [
         [ "xl7::graphics::states::RasterizerState", "d2/df3/classxl7_1_1graphics_1_1states_1_1RasterizerState.html", [
           [ "xl7::graphics::impl::direct3d11::states::RasterizerStateImpl", "d7/d46/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1RasterizerStateImpl.html", null ],
-          [ "xl7::graphics::impl::direct3d9::states::RasterizerStateImpl", "d3/dd8/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl.html", null ]
+          [ "xl7::graphics::impl::direct3d9::states::RasterizerStateImpl", "d3/dd8/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1RasterizerStateImpl.html", null ],
+          [ "xl7::graphics::impl::opengl::states::RasterizerStateImpl", "d4/dfa/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1RasterizerStateImpl.html", null ]
         ] ]
       ] ],
       [ "xl7::resources::ResourceBase< SamplerState >", "d5/d18/classxl7_1_1resources_1_1ResourceBase.html", [
         [ "xl7::graphics::states::SamplerState", "d8/de4/classxl7_1_1graphics_1_1states_1_1SamplerState.html", [
           [ "xl7::graphics::impl::direct3d11::states::SamplerStateImpl", "df/d23/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1states_1_1SamplerStateImpl.html", null ],
-          [ "xl7::graphics::impl::direct3d9::states::SamplerStateImpl", "de/d7b/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1SamplerStateImpl.html", null ]
+          [ "xl7::graphics::impl::direct3d9::states::SamplerStateImpl", "de/d7b/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1SamplerStateImpl.html", null ],
+          [ "xl7::graphics::impl::opengl::states::SamplerStateImpl", "d7/dc4/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1SamplerStateImpl.html", null ]
         ] ]
       ] ],
       [ "xl7::resources::ResourceBase< Surface >", "d5/d18/classxl7_1_1resources_1_1ResourceBase.html", [
@@ -836,13 +869,15 @@ var hierarchy =
       [ "xl7::resources::ResourceBase< PixelShader, Shader >", "d5/d18/classxl7_1_1resources_1_1ResourceBase.html", [
         [ "xl7::graphics::shaders::PixelShader", "db/d6b/classxl7_1_1graphics_1_1shaders_1_1PixelShader.html", [
           [ "xl7::graphics::impl::direct3d11::shaders::PixelShaderImpl", "d2/d09/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1PixelShaderImpl.html", null ],
-          [ "xl7::graphics::impl::direct3d9::shaders::PixelShaderImpl", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html", null ]
+          [ "xl7::graphics::impl::direct3d9::shaders::PixelShaderImpl", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html", null ],
+          [ "xl7::graphics::impl::opengl::shaders::PixelShaderImpl", "d9/dd4/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1PixelShaderImpl.html", null ]
         ] ]
       ] ],
       [ "xl7::resources::ResourceBase< VertexShader, Shader >", "d5/d18/classxl7_1_1resources_1_1ResourceBase.html", [
         [ "xl7::graphics::shaders::VertexShader", "dd/dae/classxl7_1_1graphics_1_1shaders_1_1VertexShader.html", [
           [ "xl7::graphics::impl::direct3d11::shaders::VertexShaderImpl", "de/d22/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1VertexShaderImpl.html", null ],
-          [ "xl7::graphics::impl::direct3d9::shaders::VertexShaderImpl", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html", null ]
+          [ "xl7::graphics::impl::direct3d9::shaders::VertexShaderImpl", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html", null ],
+          [ "xl7::graphics::impl::opengl::shaders::VertexShaderImpl", "d5/de8/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1VertexShaderImpl.html", null ]
         ] ]
       ] ]
     ] ],
@@ -888,7 +923,8 @@ var hierarchy =
           [ "xl7::DriverBasedComponent< GraphicsSystem >", "d8/d3d/classxl7_1_1DriverBasedComponent.html", [
             [ "xl7::graphics::GraphicsSystem", "da/d03/classxl7_1_1graphics_1_1GraphicsSystem.html", [
               [ "xl7::graphics::impl::direct3d11::GraphicsSystemImpl", "d8/d86/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1GraphicsSystemImpl.html", null ],
-              [ "xl7::graphics::impl::direct3d9::GraphicsSystemImpl", "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html", null ]
+              [ "xl7::graphics::impl::direct3d9::GraphicsSystemImpl", "da/d9e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1GraphicsSystemImpl.html", null ],
+              [ "xl7::graphics::impl::opengl::GraphicsSystemImpl", "d3/de5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1GraphicsSystemImpl.html", null ]
             ] ]
           ] ]
         ] ]
@@ -973,7 +1009,8 @@ var hierarchy =
         [ "xl7::resources::UpdatableResource< Texture2D, Texture2DUpdater, Texture >", "d5/d87/classxl7_1_1resources_1_1UpdatableResource.html", [
           [ "xl7::graphics::textures::Texture2D", "d4/d63/classxl7_1_1graphics_1_1textures_1_1Texture2D.html", [
             [ "xl7::graphics::impl::direct3d11::textures::Texture2DImpl", "d8/d11/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1textures_1_1Texture2DImpl.html", null ],
-            [ "xl7::graphics::impl::direct3d9::textures::Texture2DImpl", "dd/d64/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1textures_1_1Texture2DImpl.html", null ]
+            [ "xl7::graphics::impl::direct3d9::textures::Texture2DImpl", "dd/d64/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1textures_1_1Texture2DImpl.html", null ],
+            [ "xl7::graphics::impl::opengl::textures::Texture2DImpl", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html", null ]
           ] ]
         ] ]
       ] ],
@@ -1056,6 +1093,7 @@ var hierarchy =
     [ "dl7::json::util::Unescaper", "df/df1/classdl7_1_1json_1_1util_1_1Unescaper.html", null ],
     [ "dl7::xml::util::Unescaper", "d1/db6/classdl7_1_1xml_1_1util_1_1Unescaper.html", null ],
     [ "dl7::yaml::util::Unescaper", "dc/d2f/classdl7_1_1yaml_1_1util_1_1Unescaper.html", null ],
+    [ "xl7::graphics::impl::opengl::shaders::UniformBufferWrapper", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html", null ],
     [ "xl7::graphics::impl::shared::meshes::MeshBufferDiscardPolicy::UpdateRecommendation", "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html", null ],
     [ "xl7::graphics::impl::shared::textures::TextureDiscardPolicy&lt; TExtent, TRegion &gt;::UpdateRecommendation", "d3/dcb/structxl7_1_1graphics_1_1impl_1_1shared_1_1textures_1_1TextureDiscardPolicy_1_1UpdateRecommendation.html", null ],
     [ "cl7::text::codec::Utf16Codec", "d8/de0/classcl7_1_1text_1_1codec_1_1Utf16Codec.html", null ],
@@ -1079,6 +1117,9 @@ var hierarchy =
     [ "fl7::fonts::render::AbstractTextureAtlasBasedRenderer::Vertex", "d9/d99/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1Vertex.html", null ],
     [ "fl7::fonts::render::TestRenderer::Vertex", "de/d0b/structfl7_1_1fonts_1_1render_1_1TestRenderer_1_1Vertex.html", null ],
     [ "xl7::graphics::QuadRenderer::Vertex", "d7/d4b/structxl7_1_1graphics_1_1QuadRenderer_1_1Vertex.html", null ],
+    [ "xl7::graphics::impl::opengl::meshes::VertexArrayBindingKey", "d0/d63/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey.html", null ],
+    [ "xl7::graphics::impl::opengl::meshes::VertexArrayLayoutKey", "da/d38/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey.html", null ],
+    [ "xl7::graphics::impl::opengl::meshes::VertexAttributeLocation", "da/d22/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexAttributeLocation.html", null ],
     [ "xl7::graphics::impl::shared::meshes::VertexBufferBinding", "d8/de4/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1VertexBufferBinding.html", null ],
     [ "xl7::graphics::meshes::VertexBufferDesc", "d9/df5/structxl7_1_1graphics_1_1meshes_1_1VertexBufferDesc.html", null ],
     [ "xl7::graphics::meshes::VertexBufferWrite", "d6/d1a/structxl7_1_1graphics_1_1meshes_1_1VertexBufferWrite.html", null ],

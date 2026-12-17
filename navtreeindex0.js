@@ -3,6 +3,10 @@ var NAVTREEINDEX0 =
 "annotated.html":[9,0],
 "classes.html":[9,1],
 "concepts.html":[8],
+"d0/d03/namespacexl7_1_1graphics_1_1impl_1_1opengl_1_1platform.html":[7,0,7,2,1,2,3],
+"d0/d03/namespacexl7_1_1graphics_1_1impl_1_1opengl_1_1platform.html#a2d9e35a96568eeeb9fa3e1d5de7add95":[7,0,7,2,1,2,3,1],
+"d0/d08/XiaoLabs_2graphics_2impl_2opengl_2errors_8h.html":[10,0,7,1,1,2,7],
+"d0/d08/XiaoLabs_2graphics_2impl_2opengl_2errors_8h_source.html":[10,0,7,1,1,2,7],
 "d0/d08/direct3d9_2meshes_2IndexBufferImpl_8h.html":[10,0,7,1,1,1,0,1],
 "d0/d08/direct3d9_2meshes_2IndexBufferImpl_8h_source.html":[10,0,7,1,1,1,0,1],
 "d0/d08/namespacexl7_1_1graphics_1_1meshes.html":[7,0,7,2,2],
@@ -189,6 +193,8 @@ var NAVTREEINDEX0 =
 "d0/d30/XmlReader_8h.html":[10,0,2,6,15],
 "d0/d30/XmlReader_8h_source.html":[10,0,2,6,15],
 "d0/d33/TomlReader_8cpp.html":[10,0,2,5,4],
+"d0/d34/opengl_2meshes_2IndexBufferImpl_8h.html":[10,0,7,1,1,2,1,1],
+"d0/d34/opengl_2meshes_2IndexBufferImpl_8h_source.html":[10,0,7,1,1,2,1,1],
 "d0/d36/PixelFormat_8cpp.html":[10,0,7,1,19],
 "d0/d36/PixelFormat_8cpp.html#a37231beeacea2d13cdb6f43bb7bcadfa":[10,0,7,1,19,0],
 "d0/d3a/structcl7_1_1detail_1_1__is__any__string__span_3_01std_1_1span_3_01Tchar_01_4_01_4.html":[7,0,1,4,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX0 =
 "d0/d49/classdl7_1_1toml_1_1Toml.html#aa1a3c6c870a7874b5283a488ba0888e5":[9,0,2,5,2,14],
 "d0/d49/classdl7_1_1toml_1_1Toml.html#aaf8c3354ff51819d99cf96ebdd2ebb02":[7,0,2,5,2,4],
 "d0/d49/classdl7_1_1toml_1_1Toml.html#aaf8c3354ff51819d99cf96ebdd2ebb02":[9,0,2,5,2,4],
-"d0/d49/classdl7_1_1toml_1_1Toml.html#abbd3ed90dc9d9fc87ff6dc80778888b5":[7,0,2,5,2,10],
-"d0/d49/classdl7_1_1toml_1_1Toml.html#abbd3ed90dc9d9fc87ff6dc80778888b5":[9,0,2,5,2,10],
-"d0/d49/classdl7_1_1toml_1_1Toml.html#ac3e6b16479910fa3d57a264b7789bbdc":[7,0,2,5,2,12],
-"d0/d49/classdl7_1_1toml_1_1Toml.html#ac3e6b16479910fa3d57a264b7789bbdc":[9,0,2,5,2,12],
-"d0/d49/classdl7_1_1toml_1_1Toml.html#acb72e22aa6f2dd8e0382b22cf8d3fa81":[7,0,2,5,2,8],
-"d0/d49/classdl7_1_1toml_1_1Toml.html#acb72e22aa6f2dd8e0382b22cf8d3fa81":[9,0,2,5,2,8],
-"d0/d49/classdl7_1_1toml_1_1Toml.html#acedea313605ccf631548f79ade562407":[7,0,2,5,2,13]
+"d0/d49/classdl7_1_1toml_1_1Toml.html#abbd3ed90dc9d9fc87ff6dc80778888b5":[7,0,2,5,2,10]
 };

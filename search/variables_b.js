@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['language_0',['language',['../d2/de8/structxl7_1_1graphics_1_1shaders_1_1ShaderDesc.html#ae40ef38f1d0b3c8e4f7c0a7a92a5951b',1,'xl7::graphics::shaders::ShaderDesc']]],
+  ['language_0',['language',['../dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#a8f6d3f624230229ebc8d12a491bd2171',1,'xl7::graphics::RenderingDevice::Capabilities::language'],['../d2/de8/structxl7_1_1graphics_1_1shaders_1_1ShaderDesc.html#ae40ef38f1d0b3c8e4f7c0a7a92a5951b',1,'xl7::graphics::shaders::ShaderDesc::language']]],
   ['large_5fdirty_5ffraction_1',['large_dirty_fraction',['../db/dba/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1DiscardThresholds.html#a5e05acb5b58e4ec8cbe72573fc5db12d',1,'xl7::graphics::impl::shared::meshes::MeshBufferDiscardPolicy::DiscardThresholds::large_dirty_fraction'],['../df/d84/structxl7_1_1graphics_1_1impl_1_1shared_1_1textures_1_1TextureDiscardPolicy_1_1DiscardThresholds.html#a4fac580a27ea0677a61f8a4758d59b50',1,'xl7::graphics::impl::shared::textures::TextureDiscardPolicy::DiscardThresholds::large_dirty_fraction']]],
   ['last_5fclick_5fposition_2',['last_click_position',['../d1/d31/structxl7_1_1input_1_1Mouse_1_1MouseButtonState.html#a80d93fa4c5fb357cd45c75236c66227a',1,'xl7::input::Mouse::MouseButtonState']]],
   ['last_5fclick_5ftime_3',['last_click_time',['../d1/d31/structxl7_1_1input_1_1Mouse_1_1MouseButtonState.html#a173937dc0f1bd83784a857418ab92606',1,'xl7::input::Mouse::MouseButtonState']]],
@@ -31,7 +31,7 @@ var searchData=
   ['literal_28',['literal',['../d7/d6d/structdl7_1_1syntax_1_1LiteralSymbol.html#aa155e5eb1796606a49d129b094998df5',1,'dl7::syntax::LiteralSymbol']]],
   ['literal_5fprefix_29',['literal_prefix',['../d3/d62/structdl7_1_1syntax_1_1PatternSymbol.html#ab65f0050f2ad84d5b6ccfd4338b0aef8',1,'dl7::syntax::PatternSymbol']]],
   ['ln2_30',['ln2',['../d6/d9f/structml7_1_1constants.html#a6db3c88cc282d5188dd590ec7f07e6e7',1,'ml7::constants']]],
-  ['location_31',['location',['../d7/d8c/structdl7_1_1syntax_1_1SourceContext.html#ae91703df47b3c83dca8040ea048360ce',1,'dl7::syntax::SourceContext']]],
+  ['location_31',['location',['../d7/d8c/structdl7_1_1syntax_1_1SourceContext.html#ae91703df47b3c83dca8040ea048360ce',1,'dl7::syntax::SourceContext::location'],['../da/d22/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexAttributeLocation.html#a3ed310089e809e94b41903a4ed14717c',1,'xl7::graphics::impl::opengl::meshes::VertexAttributeLocation::location']]],
   ['lod_5fbias_32',['lod_bias',['../d4/d56/structxl7_1_1graphics_1_1states_1_1SamplerStateDesc.html#a5dcc92c30cfcbc953106e397f185c3e8',1,'xl7::graphics::states::SamplerStateDesc']]],
   ['log_5fcontext_33',['log_context',['../d0/d2a/structdl7_1_1json_1_1util_1_1Unescaper_1_1ErrorHandler.html#ae4b5998172de1e24f9756695565f41a1',1,'dl7::json::util::Unescaper::ErrorHandler::log_context'],['../d9/dfd/structdl7_1_1xml_1_1util_1_1Unescaper_1_1ErrorHandler.html#a6ae36079afa6ea6a523882ad7f92a172',1,'dl7::xml::util::Unescaper::ErrorHandler::log_context']]],
   ['logger_34',['logger',['../d9/d4c/structcl7_1_1logging_1_1LogContext.html#a7f8bb9e9cf3071b88972022362521bcd',1,'cl7::logging::LogContext']]],

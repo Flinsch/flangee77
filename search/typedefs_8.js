@@ -1,20 +1,5 @@
 var searchData=
 [
-  ['line2d_0',['Line2d',['../d3/d53/namespaceml7.html#a5abb159d2ab169f6c09e3677f18a05bb',1,'ml7']]],
-  ['line2f_1',['Line2f',['../d3/d53/namespaceml7.html#a09d6f38d1ea55cb11dd2af7e4e7b7820',1,'ml7']]],
-  ['line2ld_2',['Line2ld',['../d3/d53/namespaceml7.html#adbae05176b5183ae88ac88718682db02',1,'ml7']]],
-  ['line3d_3',['Line3d',['../d3/d53/namespaceml7.html#a5f84c0a19f664f0812ebe9fc6fdd3865',1,'ml7']]],
-  ['line3f_4',['Line3f',['../d3/d53/namespaceml7.html#a397e4ed376cf3b842af06eb665d20efe',1,'ml7']]],
-  ['line3ld_5',['Line3ld',['../d3/d53/namespaceml7.html#aef488bebe331dc62e5424632d04dea8d',1,'ml7']]],
-  ['linesegment2d_6',['LineSegment2d',['../d3/d53/namespaceml7.html#aca494ce2a0260c1f2a49a60f208610d9',1,'ml7']]],
-  ['linesegment2f_7',['LineSegment2f',['../d3/d53/namespaceml7.html#a7e5b01a22a2fdd8aeb387031e23b83d4',1,'ml7']]],
-  ['linesegment2ld_8',['LineSegment2ld',['../d3/d53/namespaceml7.html#a078712208734ebe065acff49f9b32bb6',1,'ml7']]],
-  ['linesegment3d_9',['LineSegment3d',['../d3/d53/namespaceml7.html#af2184218d0abdc0cc7c6f25fd06488f5',1,'ml7']]],
-  ['linesegment3f_10',['LineSegment3f',['../d3/d53/namespaceml7.html#a878a135229328abfcf4795e6397bf612',1,'ml7']]],
-  ['linesegment3ld_11',['LineSegment3ld',['../d3/d53/namespaceml7.html#a4d3339adb2ec92588da53856db694624',1,'ml7']]],
-  ['local_5fdate_5ft_12',['local_date_t',['../d9/dcb/namespacedl7_1_1toml.html#a33da63156f227bf5d833ccb00bdb4656',1,'dl7::toml']]],
-  ['local_5fdate_5ftime_5ft_13',['local_date_time_t',['../d9/dcb/namespacedl7_1_1toml.html#aa956114c253e1c59dd1a4cb4fe451b78',1,'dl7::toml']]],
-  ['local_5ftime_5ft_14',['local_time_t',['../d9/dcb/namespacedl7_1_1toml.html#a3aba2e77982a658ad25118c3da1f59c3',1,'dl7::toml']]],
-  ['loghandler_15',['LogHandler',['../df/dc2/classcl7_1_1logging_1_1Logger.html#a2075b25a0203d68d7e79a2bfc46ba59d',1,'cl7::logging::Logger']]],
-  ['loghandlerptr_16',['LogHandlerPtr',['../df/dc2/classcl7_1_1logging_1_1Logger.html#a56c7419e45e6d75ea629d7823cc2d02f',1,'cl7::logging::Logger']]]
+  ['key_5fcompare_0',['key_compare',['../dd/d42/classcl7_1_1ordered__map.html#aeacf4533159c4019ed127abec37caed5',1,'cl7::ordered_map']]],
+  ['key_5ftype_1',['key_type',['../dd/d42/classcl7_1_1ordered__map.html#adf8b9aa88192c99f25194a68301662cc',1,'cl7::ordered_map']]]
 ];

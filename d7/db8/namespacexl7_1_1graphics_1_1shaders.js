@@ -34,5 +34,11 @@ var namespacexl7_1_1graphics_1_1shaders =
       [ "Bool", "d7/db8/namespacexl7_1_1graphics_1_1shaders.html#a085c34184496b18274daf7e0044b82e8ac26f15e86e3de4c398a8273272aba034", null ],
       [ "Int", "d7/db8/namespacexl7_1_1graphics_1_1shaders.html#a085c34184496b18274daf7e0044b82e8a1686a6c336b71b36d77354cea19a8b52", null ],
       [ "Float", "d7/db8/namespacexl7_1_1graphics_1_1shaders.html#a085c34184496b18274daf7e0044b82e8a22ae0e2b89e5e3d477f988cc36d3272b", null ]
-    ] ]
+    ] ],
+    [ "ShadingLanguage", "d7/db8/namespacexl7_1_1graphics_1_1shaders.html#abf1b9a379c55c90e9b45a3139f110109", [
+      [ "Unknown", "d7/db8/namespacexl7_1_1graphics_1_1shaders.html#abf1b9a379c55c90e9b45a3139f110109a88183b946cc5f0e8c96b2e66e1c74a7e", null ],
+      [ "HLSL", "d7/db8/namespacexl7_1_1graphics_1_1shaders.html#abf1b9a379c55c90e9b45a3139f110109acdf45fdd8960ab47314fb33febc95d9f", null ],
+      [ "GLSL", "d7/db8/namespacexl7_1_1graphics_1_1shaders.html#abf1b9a379c55c90e9b45a3139f110109a2a2c1392bcbaececf702b611e7d7df25", null ]
+    ] ],
+    [ "get_source_file_extension", "d7/db8/namespacexl7_1_1graphics_1_1shaders.html#afa7fb0d94b6cdf806d677d484d0b46c1", null ]
 ];

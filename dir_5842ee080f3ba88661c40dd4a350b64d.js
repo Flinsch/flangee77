@@ -10,7 +10,7 @@ var dir_5842ee080f3ba88661c40dd4a350b64d =
     [ "IniWriter.h", "d4/dde/IniWriter_8h.html", "d4/dde/IniWriter_8h" ],
     [ "Section.cpp", "de/dc4/Section_8cpp.html", null ],
     [ "Section.h", "d0/db4/Section_8h.html", "d0/db4/Section_8h" ],
-    [ "types.h", "dc/df4/ini_2types_8h.html", "dc/df4/ini_2types_8h" ],
+    [ "types.h", "d1/d09/DataLabs_2ini_2types_8h.html", "d1/d09/DataLabs_2ini_2types_8h" ],
     [ "Value.cpp", "d0/d72/ini_2Value_8cpp.html", null ],
     [ "Value.h", "d4/d9d/ini_2Value_8h.html", "d4/d9d/ini_2Value_8h" ]
 ];

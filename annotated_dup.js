@@ -523,6 +523,8 @@ var annotated_dup =
       [ "ArgumentBag", "dd/d75/classpl7_1_1ArgumentBag.html", "dd/d75/classpl7_1_1ArgumentBag" ]
     ] ],
     [ "std", null, [
+      [ "hash&lt; xl7::graphics::impl::opengl::meshes::VertexArrayLayoutKey &gt;", "d1/df1/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey_01_4.html", "d1/df1/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey_01_4" ],
+      [ "hash&lt; xl7::graphics::impl::opengl::meshes::VertexArrayBindingKey &gt;", "d6/d4c/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey_01_4.html", "d6/d4c/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey_01_4" ],
       [ "hash&lt; xl7::graphics::impl::shared::meshes::ComposedVertexLayout &gt;", "db/de3/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout_01_4.html", "db/de3/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout_01_4" ],
       [ "hash&lt; xl7::graphics::impl::shared::meshes::VertexBufferBinding &gt;", "dc/d08/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1VertexBufferBinding_01_4.html", "dc/d08/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1VertexBufferBinding_01_4" ],
       [ "hash&lt; xl7::resources::ResourceId &gt;", "dc/d11/structstd_1_1hash_3_01xl7_1_1resources_1_1ResourceId_01_4.html", "dc/d11/structstd_1_1hash_3_01xl7_1_1resources_1_1ResourceId_01_4" ]
@@ -637,6 +639,41 @@ var annotated_dup =
             [ "RenderingContextImpl", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl" ],
             [ "RenderingDeviceImpl", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl" ],
             [ "ResourceFactoryImpl", "de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl.html", "de/d84/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1ResourceFactoryImpl" ]
+          ] ],
+          [ "opengl", "d8/dc0/namespacexl7_1_1graphics_1_1impl_1_1opengl.html", [
+            [ "mappings", "df/d69/namespacexl7_1_1graphics_1_1impl_1_1opengl_1_1mappings.html", [
+              [ "GlPixelFormat", "db/d18/structxl7_1_1graphics_1_1impl_1_1opengl_1_1mappings_1_1GlPixelFormat.html", "db/d18/structxl7_1_1graphics_1_1impl_1_1opengl_1_1mappings_1_1GlPixelFormat" ]
+            ] ],
+            [ "meshes", "da/d2e/namespacexl7_1_1graphics_1_1impl_1_1opengl_1_1meshes.html", [
+              [ "IndexBufferImpl", "d6/d8f/classxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1IndexBufferImpl.html", "d6/d8f/classxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1IndexBufferImpl" ],
+              [ "VertexAttributeLocation", "da/d22/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexAttributeLocation.html", "da/d22/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexAttributeLocation" ],
+              [ "VertexArrayLayoutKey", "da/d38/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey.html", "da/d38/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey" ],
+              [ "VertexArrayBindingKey", "d0/d63/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey.html", "d0/d63/structxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey" ],
+              [ "VertexBufferImpl", "d5/db9/classxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexBufferImpl.html", "d5/db9/classxl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexBufferImpl" ]
+            ] ],
+            [ "platform", "d0/d03/namespacexl7_1_1graphics_1_1impl_1_1opengl_1_1platform.html", [
+              [ "IContextImpl", "d1/d0e/classxl7_1_1graphics_1_1impl_1_1opengl_1_1platform_1_1IContextImpl.html", "d1/d0e/classxl7_1_1graphics_1_1impl_1_1opengl_1_1platform_1_1IContextImpl" ]
+            ] ],
+            [ "shaders", "da/d49/namespacexl7_1_1graphics_1_1impl_1_1opengl_1_1shaders.html", [
+              [ "ConstantBufferImpl", "dc/dff/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1ConstantBufferImpl.html", "dc/dff/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1ConstantBufferImpl" ],
+              [ "PixelShaderImpl", "d9/dd4/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1PixelShaderImpl.html", "d9/dd4/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1PixelShaderImpl" ],
+              [ "BindingOffsets", "d2/d25/structxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1BindingOffsets.html", "d2/d25/structxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1BindingOffsets" ],
+              [ "UniformBufferWrapper", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html", "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper" ],
+              [ "VertexShaderImpl", "d5/de8/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1VertexShaderImpl.html", "d5/de8/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1VertexShaderImpl" ]
+            ] ],
+            [ "states", "d5/da0/namespacexl7_1_1graphics_1_1impl_1_1opengl_1_1states.html", [
+              [ "BlendStateImpl", "d7/d5a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1BlendStateImpl.html", "d7/d5a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1BlendStateImpl" ],
+              [ "DepthStencilStateImpl", "d7/d46/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1DepthStencilStateImpl.html", "d7/d46/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1DepthStencilStateImpl" ],
+              [ "RasterizerStateImpl", "d4/dfa/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1RasterizerStateImpl.html", "d4/dfa/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1RasterizerStateImpl" ],
+              [ "SamplerStateImpl", "d7/dc4/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1SamplerStateImpl.html", "d7/dc4/classxl7_1_1graphics_1_1impl_1_1opengl_1_1states_1_1SamplerStateImpl" ]
+            ] ],
+            [ "textures", "d3/d94/namespacexl7_1_1graphics_1_1impl_1_1opengl_1_1textures.html", [
+              [ "Texture2DImpl", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl" ]
+            ] ],
+            [ "GraphicsSystemImpl", "d3/de5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1GraphicsSystemImpl.html", "d3/de5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1GraphicsSystemImpl" ],
+            [ "RenderingContextImpl", "d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html", "d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl" ],
+            [ "RenderingDeviceImpl", "d1/d7b/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingDeviceImpl.html", "d1/d7b/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingDeviceImpl" ],
+            [ "ResourceFactoryImpl", "d8/ddd/classxl7_1_1graphics_1_1impl_1_1opengl_1_1ResourceFactoryImpl.html", "d8/ddd/classxl7_1_1graphics_1_1impl_1_1opengl_1_1ResourceFactoryImpl" ]
           ] ],
           [ "shared", "d1/d8f/namespacexl7_1_1graphics_1_1impl_1_1shared.html", [
             [ "meshes", "d5/de8/namespacexl7_1_1graphics_1_1impl_1_1shared_1_1meshes.html", [
