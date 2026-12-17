@@ -1,5 +1,11 @@
 var NAVTREEINDEX76 =
 {
+"de/d70/structxl7_1_1DriverResolver.html#aea816ce14a4e14ddddc4f804213a35cc":[7,0,7,11,2],
+"de/d70/structxl7_1_1DriverResolver.html#aea816ce14a4e14ddddc4f804213a35cc":[9,0,8,10,2],
+"de/d78/structdl7_1_1config_1_1Binding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html":[7,0,2,1,45],
+"de/d78/structdl7_1_1config_1_1Binding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html":[9,0,2,1,45],
+"de/d78/structdl7_1_1config_1_1Binding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html#aff28471af36445e641e31af4aae82ac9":[7,0,2,1,45,0],
+"de/d78/structdl7_1_1config_1_1Binding_3_01ml7_1_1Vector2_3_01T_01_4_01_4.html#aff28471af36445e641e31af4aae82ac9":[9,0,2,1,45,0],
 "de/d7b/IWindowImpl_8h.html":[10,0,7,0,2],
 "de/d7b/IWindowImpl_8h_source.html":[10,0,7,0,2],
 "de/d7b/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1states_1_1SamplerStateImpl.html":[7,0,7,2,1,1,4,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX76 =
 "de/da7/Config_8cpp.html":[10,0,7,9],
 "de/da8/classal7_1_1packing_1_1GuillotinePacker.html":[7,0,0,1,2],
 "de/da8/classal7_1_1packing_1_1GuillotinePacker.html":[9,0,0,0,2],
-"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a0518f3117f81bbd73e666d24dfe81079":[7,0,0,1,2,6],
-"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a0518f3117f81bbd73e666d24dfe81079":[9,0,0,0,2,6],
-"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a06888879690d430a8d4fa98cb466cea4":[7,0,0,1,2,3],
-"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a06888879690d430a8d4fa98cb466cea4":[9,0,0,0,2,3],
-"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a097854beb0cbacc703c9dce75f715f61":[7,0,0,1,2,7],
-"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a097854beb0cbacc703c9dce75f715f61":[9,0,0,0,2,7],
-"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a357e107d6393d4a089597eb9a34b858c":[7,0,0,1,2,8]
+"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a0518f3117f81bbd73e666d24dfe81079":[7,0,0,1,2,6]
 };

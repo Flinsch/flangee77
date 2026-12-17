@@ -1,5 +1,11 @@
 var NAVTREEINDEX67 =
 {
+"dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html#aa6d860d65cc0083a5bd02c9493097cd7":[7,0,7,2,1,1,3,3,0,1],
+"dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html#aa6d860d65cc0083a5bd02c9493097cd7":[9,0,8,1,1,1,1,3,0,1],
+"dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html#ae6bdfefff4ad46b0a26b28eaaeaf831e":[7,0,7,2,1,1,3,3,0,0],
+"dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html#ae6bdfefff4ad46b0a26b28eaaeaf831e":[9,0,8,1,1,1,1,3,0,0],
+"dc/db3/inspect_8cpp.html":[10,0,1,8,5],
+"dc/db4/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl_1_1HardwareStates_1_1TextureSamplerStates.html":[7,0,7,2,1,0,7,0,0],
 "dc/db4/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl_1_1HardwareStates_1_1TextureSamplerStates.html":[9,0,8,1,1,0,5,0,0],
 "dc/db4/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl_1_1HardwareStates_1_1TextureSamplerStates.html#a558c2075425a3a40cbdff03c11d93821":[7,0,7,2,1,0,7,0,0,0],
 "dc/db4/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl_1_1HardwareStates_1_1TextureSamplerStates.html#a558c2075425a3a40cbdff03c11d93821":[9,0,8,1,1,0,5,0,0,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX67 =
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html":[9,0,8,1,1,3,0,1,1],
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#a2e9033a74e074949f18d73ff293765b4":[7,0,7,2,1,3,1,1,1,2],
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#a2e9033a74e074949f18d73ff293765b4":[9,0,8,1,1,3,0,1,1,2],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#aad154f1d69fbffd7b80dabd60d1a35e4":[7,0,7,2,1,3,1,1,1,0],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#aad154f1d69fbffd7b80dabd60d1a35e4":[9,0,8,1,1,3,0,1,1,0],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#af4ba4065d234e2269ba63b54aee237ac":[7,0,7,2,1,3,1,1,1,1],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#af4ba4065d234e2269ba63b54aee237ac":[9,0,8,1,1,3,0,1,1,1],
-"dc/dea/find__cubic__roots_8cpp.html":[10,0,0,0,0],
-"dc/def/structml7_1_1Ray2.html":[7,0,4,20],
-"dc/def/structml7_1_1Ray2.html":[9,0,4,20]
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#aad154f1d69fbffd7b80dabd60d1a35e4":[7,0,7,2,1,3,1,1,1,0]
 };

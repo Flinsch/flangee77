@@ -1,5 +1,11 @@
 var NAVTREEINDEX77 =
 {
+"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a0518f3117f81bbd73e666d24dfe81079":[9,0,0,0,2,6],
+"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a06888879690d430a8d4fa98cb466cea4":[7,0,0,1,2,3],
+"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a06888879690d430a8d4fa98cb466cea4":[9,0,0,0,2,3],
+"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a097854beb0cbacc703c9dce75f715f61":[7,0,0,1,2,7],
+"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a097854beb0cbacc703c9dce75f715f61":[9,0,0,0,2,7],
+"de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a357e107d6393d4a089597eb9a34b858c":[7,0,0,1,2,8],
 "de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a357e107d6393d4a089597eb9a34b858c":[9,0,0,0,2,8],
 "de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a4e82b431de8d3bfb568aa6a603884ccf":[7,0,0,1,2,13],
 "de/da8/classal7_1_1packing_1_1GuillotinePacker.html#a4e82b431de8d3bfb568aa6a603884ccf":[9,0,0,0,2,13],
@@ -243,11 +249,5 @@ var NAVTREEINDEX77 =
 "de/dcb/structml7_1_1ops_1_1ramp.html":[7,0,4,3,2],
 "de/dcb/structml7_1_1ops_1_1ramp.html":[9,0,4,3,2],
 "de/dcb/structml7_1_1ops_1_1ramp.html#a88181489e6bb12b4c72dbf2eb0ed432c":[7,0,4,3,2,0],
-"de/dcb/structml7_1_1ops_1_1ramp.html#a88181489e6bb12b4c72dbf2eb0ed432c":[9,0,4,3,2,0],
-"de/dd1/Button_8cpp.html":[10,0,3,1,2,0],
-"de/dd1/toml_2detail_2Lexer_8cpp.html":[10,0,2,5,0,8],
-"de/dd2/PixelOffset_8h.html":[10,0,3,0,1,13],
-"de/dd2/PixelOffset_8h_source.html":[10,0,3,0,1,13],
-"de/dd3/BackgroundHelper_8cpp.html":[10,0,3,1,4,2],
-"de/dd3/structml7_1_1detail_1_1distance_1_1PointResult__distance__squared.html":[7,0,4,0,0,1]
+"de/dcb/structml7_1_1ops_1_1ramp.html#a88181489e6bb12b4c72dbf2eb0ed432c":[9,0,4,3,2,0]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX62 =
 {
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a17178dcf844313df60c3dfed19f000":[9,0,8,3,7,0,1],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a6a52c404b7fa68bc0fcf80d3ad8dfa":[7,0,7,4,7,0,2],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a6a52c404b7fa68bc0fcf80d3ad8dfa":[9,0,8,3,7,0,2],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a90e55e88d31a686da1f068022ca5b96b":[7,0,7,4,7,0,8],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a90e55e88d31a686da1f068022ca5b96b":[9,0,8,3,7,0,8],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a97b6ece3fd8f3cada6bed92ffe8854f8":[7,0,7,4,7,0,3],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a97b6ece3fd8f3cada6bed92ffe8854f8":[9,0,8,3,7,0,3],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#afe3389a50f185101dad8d53e228aac70":[7,0,7,4,7,0,6],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#afe3389a50f185101dad8d53e228aac70":[9,0,8,3,7,0,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX62 =
 "db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[9,0,8,1,4,6],
 "db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html#a16b87d566f4741d7a754b3f99f273d99":[7,0,7,2,4,6,0],
 "db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html#a16b87d566f4741d7a754b3f99f273d99":[9,0,8,1,4,6,0],
-"db/de4/direct3d11_2RenderingDeviceImpl_8h.html":[10,0,7,1,1,0,14],
-"db/de4/direct3d11_2RenderingDeviceImpl_8h_source.html":[10,0,7,1,1,0,14],
-"db/de6/TextField_8h.html":[10,0,3,1,2,23],
-"db/de6/TextField_8h_source.html":[10,0,3,1,2,23],
-"db/dee/namespacedl7_1_1compression.html":[7,0,2,0],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html":[7,0,4,0,0,3],
-"db/df0/structml7_1_1detail_1_1distance_1_1PointResult__t.html":[9,0,4,0,0,3]
+"db/de4/direct3d11_2RenderingDeviceImpl_8h.html":[10,0,7,1,1,0,14]
 };

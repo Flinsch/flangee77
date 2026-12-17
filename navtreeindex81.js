@@ -1,5 +1,11 @@
 var NAVTREEINDEX81 =
 {
+"df/d57/classfl7_1_1fonts_1_1render_1_1BitmapRenderer.html#add49611745b911460045bb508601636f":[9,0,3,0,2,2,2],
+"df/d57/classfl7_1_1fonts_1_1render_1_1BitmapRenderer.html#af1e2d72213493d12754a75734759fa7c":[7,0,3,0,2,2,0],
+"df/d57/classfl7_1_1fonts_1_1render_1_1BitmapRenderer.html#af1e2d72213493d12754a75734759fa7c":[9,0,3,0,2,2,0],
+"df/d59/TextureRect_8h.html":[10,0,7,1,7,39],
+"df/d59/TextureRect_8h_source.html":[10,0,7,1,7,39],
+"df/d5a/AnalyticalCoverageRasterizer_8h.html":[10,0,3,0,1,6],
 "df/d5a/AnalyticalCoverageRasterizer_8h_source.html":[10,0,3,0,1,6],
 "df/d5d/HtmlLogHandler_8h.html":[10,0,1,4,7],
 "df/d5d/HtmlLogHandler_8h_source.html":[10,0,1,4,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX81 =
 "df/d84/classcl7_1_1io_1_1AsciiReader.html#a809ac0d1aa03cea8dd07cdb5ba1b5b29":[9,0,1,4,0,8],
 "df/d84/classcl7_1_1io_1_1AsciiReader.html#a8eaecbf6a37fd86a3090893588b2edeb":[7,0,1,5,0,5],
 "df/d84/classcl7_1_1io_1_1AsciiReader.html#a8eaecbf6a37fd86a3090893588b2edeb":[9,0,1,4,0,5],
-"df/d84/classcl7_1_1io_1_1AsciiReader.html#a8f50dd7a129a77e374ef190d73a9bc4c":[7,0,1,5,0,6],
-"df/d84/classcl7_1_1io_1_1AsciiReader.html#a8f50dd7a129a77e374ef190d73a9bc4c":[9,0,1,4,0,6],
-"df/d84/classcl7_1_1io_1_1AsciiReader.html#ac3641bda2f6f57297ba397fd7581ab9f":[7,0,1,5,0,0],
-"df/d84/classcl7_1_1io_1_1AsciiReader.html#ac3641bda2f6f57297ba397fd7581ab9f":[9,0,1,4,0,0],
-"df/d84/classcl7_1_1io_1_1AsciiReader.html#ac9e320e1233495dbafeb8e852c892789":[7,0,1,5,0,2],
-"df/d84/classcl7_1_1io_1_1AsciiReader.html#ac9e320e1233495dbafeb8e852c892789":[9,0,1,4,0,2],
-"df/d84/classcl7_1_1io_1_1AsciiReader.html#ae83c64c43166a7a44e558bcd3988f900":[7,0,1,5,0,9]
+"df/d84/classcl7_1_1io_1_1AsciiReader.html#a8f50dd7a129a77e374ef190d73a9bc4c":[7,0,1,5,0,6]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX72 =
 {
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#afc0352c9536d62c27fcc713f5378e6b7":[7,0,7,2,1,0,7,1],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#afc0352c9536d62c27fcc713f5378e6b7":[9,0,8,1,1,0,5,1],
+"dd/d8c/Vector3_8h.html":[10,0,4,31],
+"dd/d8c/Vector3_8h_source.html":[10,0,4,31],
+"dd/d8d/direct3d9_2shaders_2D3DShaderReflection_8h.html":[10,0,7,1,1,1,1,3],
+"dd/d8d/direct3d9_2shaders_2D3DShaderReflection_8h_source.html":[10,0,7,1,1,1,1,3],
 "dd/d8e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1meshes_1_1IndexBufferImpl.html":[7,0,7,2,1,1,2,0],
 "dd/d8e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1meshes_1_1IndexBufferImpl.html":[9,0,8,1,1,1,0,0],
 "dd/d8e/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1meshes_1_1IndexBufferImpl.html#a10ec11fc132495abdc647ab513ec508f":[7,0,7,2,1,1,2,0,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX72 =
 "dd/dc6/Texture2DArrayUpdater_8cpp.html":[10,0,7,1,7,19],
 "dd/dc6/namespacedl7_1_1ini.html":[7,0,2,2],
 "dd/dc6/namespacedl7_1_1ini.html#a03c45abbe4b452eb2b4c25d1ec417f3c":[7,0,2,2,8],
-"dd/dc6/namespacedl7_1_1ini.html#a18d013f89096bf64ae57e1cbfe4d6d04":[7,0,2,2,11],
-"dd/dc6/namespacedl7_1_1ini.html#a36989e8e8385269b884d5cc2be11956c":[7,0,2,2,10],
-"dd/dc6/namespacedl7_1_1ini.html#ad36c10ab32af1e18c5315bf2fa2d5f44":[7,0,2,2,9],
-"dd/dc6/namespacedl7_1_1ini.html#adc55f4c529e153633eeb63766d69796b":[7,0,2,2,7],
-"dd/dd0/PlainErrorHandler_8h.html":[10,0,1,8,0,20],
-"dd/dd0/PlainErrorHandler_8h_source.html":[10,0,1,8,0,20],
-"dd/dd3/direct3d11_2meshes_2VertexBufferImpl_8h.html":[10,0,7,1,1,0,0,3]
+"dd/dc6/namespacedl7_1_1ini.html#a18d013f89096bf64ae57e1cbfe4d6d04":[7,0,2,2,11]
 };

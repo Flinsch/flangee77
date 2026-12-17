@@ -141,7 +141,7 @@ Private Types</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a22734001e781f928166d88dee605f5d8" id="r_a22734001e781f928166d88dee605f5d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22734001e781f928166d88dee605f5d8">_emit_quad</a> (<a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a> position_min, <a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a> position_max, <a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a> uv_min, <a class="el" href="../../d3/d53/namespaceml7.html#add70e3ce89c6f3e39fa3a52d54713255">ml7::Vector2f</a> uv_max, const <a class="el" href="../../de/df3/structxl7_1_1graphics_1_1Color.html">Color</a> &amp;color, <a class="el" href="#ab9ca288a2fe3196562b9f51c01b3bd90">BatchKind</a> kind, textures::Texture2D::Id texture_id)</td></tr>
-<tr class="memitem:a004bda4bddc65ddb57ed92a5bc3c776b" id="r_a004bda4bddc65ddb57ed92a5bc3c776b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a004bda4bddc65ddb57ed92a5bc3c776b">_ensure_gpu_resources</a> ()</td></tr>
+<tr class="memitem:aacc8658a53c4c0dc8d395991a287a648" id="r_aacc8658a53c4c0dc8d395991a287a648"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aacc8658a53c4c0dc8d395991a287a648">_ensure_gpu_resources</a> ()</td></tr>
 <tr class="memitem:a82433c5b0f9df7bb74619b4877358b3c" id="r_a82433c5b0f9df7bb74619b4877358b3c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82433c5b0f9df7bb74619b4877358b3c">_release_gpu_resources</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
@@ -161,6 +161,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a03d4ec39edd9d1c7f29c62d701b39d56" id="r_a03d4ec39edd9d1c7f29c62d701b39d56"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7b/classxl7_1_1resources_1_1Resource.html#ab9ca19e7ae0f354cd41192dd52cf024d">states::SamplerState::Id</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03d4ec39edd9d1c7f29c62d701b39d56">_sampler_state_id</a> = {}</td></tr>
 <tr class="memitem:a9e305d4a130828e7bd21c927799de828" id="r_a9e305d4a130828e7bd21c927799de828"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7b/classxl7_1_1resources_1_1Resource.html#ab9ca19e7ae0f354cd41192dd52cf024d">states::BlendState::Id</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e305d4a130828e7bd21c927799de828">_blend_state_id</a> = {}</td></tr>
 <tr class="memitem:a101874490395a57f9ba80555f1d4abbe" id="r_a101874490395a57f9ba80555f1d4abbe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d7b/classxl7_1_1resources_1_1Resource.html#ab9ca19e7ae0f354cd41192dd52cf024d">states::DepthStencilState::Id</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a101874490395a57f9ba80555f1d4abbe">_depth_stencil_state_id</a> = {}</td></tr>
+<tr class="memitem:a1370e28aa5ac7238953b6711add00221" id="r_a1370e28aa5ac7238953b6711add00221"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1370e28aa5ac7238953b6711add00221">_gpu_resources_failed</a> = false</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Generic batched 2D quad renderer: flat-colored and simple-textured axis-aligned rects, with clip-rect support. </p>
@@ -332,8 +333,8 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a004bda4bddc65ddb57ed92a5bc3c776b" name="a004bda4bddc65ddb57ed92a5bc3c776b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a004bda4bddc65ddb57ed92a5bc3c776b">&#9670;&#160;</a></span>_ensure_gpu_resources()</h2>
+<a id="aacc8658a53c4c0dc8d395991a287a648" name="aacc8658a53c4c0dc8d395991a287a648"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacc8658a53c4c0dc8d395991a287a648">&#9670;&#160;</a></span>_ensure_gpu_resources()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -342,7 +343,7 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void xl7::graphics::QuadRenderer::_ensure_gpu_resources </td>
+          <td class="memname">bool xl7::graphics::QuadRenderer::_ensure_gpu_resources </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -354,7 +355,7 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Lazily creates the GPU resources (shaders, constant buffer, states) this renderer needs, the first time they are needed. </p>
+<p>Lazily creates the GPU resources (shaders, constant buffer, states) this renderer needs, the first time they are needed. Returns false if they are not available. A failed attempt releases what was created and is not repeated. </p>
 
 </div>
 </div>
@@ -789,6 +790,29 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1370e28aa5ac7238953b6711add00221" name="a1370e28aa5ac7238953b6711add00221"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1370e28aa5ac7238953b6711add00221">&#9670;&#160;</a></span>_gpu_resources_failed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool xl7::graphics::QuadRenderer::_gpu_resources_failed = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The flag specifying whether creating the GPU resources has failed. </p>
 
 </div>
 </div>

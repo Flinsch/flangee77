@@ -1,5 +1,11 @@
 var NAVTREEINDEX68 =
 {
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#aad154f1d69fbffd7b80dabd60d1a35e4":[9,0,8,1,1,3,0,1,1,0],
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#af4ba4065d234e2269ba63b54aee237ac":[7,0,7,2,1,3,1,1,1,1],
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#af4ba4065d234e2269ba63b54aee237ac":[9,0,8,1,1,3,0,1,1,1],
+"dc/dea/find__cubic__roots_8cpp.html":[10,0,0,0,0],
+"dc/def/structml7_1_1Ray2.html":[7,0,4,20],
+"dc/def/structml7_1_1Ray2.html":[9,0,4,20],
 "dc/def/structml7_1_1Ray2.html#a011f4b01ad2db4bd0b685f417b09324e":[7,0,4,20,4],
 "dc/def/structml7_1_1Ray2.html#a011f4b01ad2db4bd0b685f417b09324e":[9,0,4,20,4],
 "dc/def/structml7_1_1Ray2.html#a1651b0ae1184ffe34d55c74f09224d62":[7,0,4,20,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX68 =
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da16760a05f60cfc161743c1c3e9513110":[9,0,2,6,1,0,1,1],
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da3040f82fb47c8a8fea6a1cf95e3a4c6a":[7,0,2,6,1,0,1,2],
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da3040f82fb47c8a8fea6a1cf95e3a4c6a":[9,0,2,6,1,0,1,2],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#ac4d0bd44a7e8d5543babd5989c10c3b0":[7,0,2,6,1,0,4],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#ac4d0bd44a7e8d5543babd5989c10c3b0":[9,0,2,6,1,0,4],
-"dc/dfe/yaml_8h.html":[10,0,2,1,11],
-"dc/dfe/yaml_8h_source.html":[10,0,2,1,11],
-"dc/dff/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1ConstantBufferImpl.html":[7,0,7,2,1,2,4,0],
-"dc/dff/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1ConstantBufferImpl.html":[9,0,8,1,1,2,3,0],
-"dc/dff/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1ConstantBufferImpl.html#a03ce112dabdb4cd81563e8eb34345bb1":[7,0,7,2,1,2,4,0,8]
+"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#ac4d0bd44a7e8d5543babd5989c10c3b0":[7,0,2,6,1,0,4]
 };
