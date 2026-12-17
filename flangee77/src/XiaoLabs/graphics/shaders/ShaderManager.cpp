@@ -1,5 +1,7 @@
 #include "ShaderManager.h"
 
+#include <CoreLabs/logging.h>
+
 
 
 namespace xl7::graphics::shaders {
@@ -14,6 +16,12 @@ namespace xl7::graphics::shaders {
         resources::Resource::CreateContext ctx{.manager = this, .id = _next_id(), .identifier = identifier};
 
         auto* constant_buffer = _factory->create_constant_buffer(ctx, desc);
+        if (!constant_buffer)
+        {
+            LOG_ERROR(u8"The constant buffer \"" + cl7::u8string{identifier} + u8"\" could not be created.");
+            return {};
+        }
+
         ResourcePtr resource_ptr(constant_buffer, _destroy_resource);
 
         if (initial_write)
@@ -34,6 +42,12 @@ namespace xl7::graphics::shaders {
         resources::Resource::CreateContext ctx{.manager = this, .id = _next_id(), .identifier = identifier};
 
         auto* vertex_shader = _factory->create_vertex_shader(ctx, desc);
+        if (!vertex_shader)
+        {
+            LOG_ERROR(u8"The vertex shader \"" + cl7::u8string{identifier} + u8"\" could not be created.");
+            return {};
+        }
+
         ResourcePtr resource_ptr(vertex_shader, _destroy_resource);
 
         assert(write.shader_code);
@@ -55,6 +69,12 @@ namespace xl7::graphics::shaders {
         resources::Resource::CreateContext ctx{.manager = this, .id = _next_id(), .identifier = identifier};
 
         auto* pixel_shader = _factory->create_pixel_shader(ctx, desc);
+        if (!pixel_shader)
+        {
+            LOG_ERROR(u8"The pixel shader \"" + cl7::u8string{identifier} + u8"\" could not be created.");
+            return {};
+        }
+
         ResourcePtr resource_ptr(pixel_shader, _destroy_resource);
 
         assert(write.shader_code);

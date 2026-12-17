@@ -16,6 +16,12 @@ namespace xl7::graphics::meshes {
         resources::Resource::CreateContext ctx{.manager = this, .id = _next_id(), .identifier = identifier};
 
         auto* vertex_buffer = _factory->create_vertex_buffer(ctx, desc);
+        if (!vertex_buffer)
+        {
+            LOG_ERROR(u8"The vertex buffer \"" + cl7::u8string{identifier} + u8"\" could not be created.");
+            return {};
+        }
+
         ResourcePtr resource_ptr(vertex_buffer, _destroy_resource);
 
         if (initial_write)
@@ -34,6 +40,12 @@ namespace xl7::graphics::meshes {
         resources::Resource::CreateContext ctx{.manager = this, .id = _next_id(), .identifier = identifier};
 
         auto* index_buffer = _factory->create_index_buffer(ctx, desc);
+        if (!index_buffer)
+        {
+            LOG_ERROR(u8"The index buffer \"" + cl7::u8string{identifier} + u8"\" could not be created.");
+            return {};
+        }
+
         ResourcePtr resource_ptr(index_buffer, _destroy_resource);
 
         if (initial_write)
