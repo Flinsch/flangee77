@@ -5,6 +5,9 @@
 #include "./prerequisites.h"
 
 #include "./RenderingDeviceImpl.h"
+#include "./states/RasterizerStateImpl.h"
+#include "./states/DepthStencilStateImpl.h"
+#include "./states/BlendStateImpl.h"
 
 #include <vector>
 
@@ -53,6 +56,13 @@ private:
 
         GLuint vs_program = 0;
         GLuint ps_program = 0;
+
+        // Unknown (empty) values force the states to be set.
+        std::optional<states::RasterizerStateImpl::GlValues> rasterizer;
+        std::optional<states::DepthStencilStateImpl::GlValues> depth_stencil;
+        unsigned stencil_reference_value = 0;
+        std::optional<states::BlendStateImpl::GlValues> blend;
+        std::optional<Color> blend_factor;
 
         HardwareStates() = default;
     };
@@ -142,6 +152,27 @@ private:
      * Binds the given uniform buffers of the specified shader stage.
      */
     static void _bind_uniform_buffers(const RenderingDeviceImpl::UniformBufferWrappers& uniform_buffer_wrappers, graphics::shaders::Shader::Type shader_type);
+
+    /**
+     * Binds the sampler objects of the indirectly/implicitly specified shader
+     * stage.
+     */
+    void _flush_sampler_states(const ResolvedTextureSamplerStates& resolved_texture_sampler_states, graphics::shaders::Shader::Type shader_type);
+
+    /**
+     * Transfers the specified rasterizer state to the device if necessary.
+     */
+    void _flush_rasterizer_state(const graphics::states::RasterizerState* rasterizer_state);
+
+    /**
+     * Transfers the specified depth/stencil state to the device if necessary.
+     */
+    void _flush_depth_stencil_state(const graphics::states::DepthStencilState* depth_stencil_state, unsigned stencil_reference_value);
+
+    /**
+     * Transfers the specified blend state to the device if necessary.
+     */
+    void _flush_blend_state(const graphics::states::BlendState* blend_state, const Color& blend_factor);
 
 
 

@@ -6,6 +6,7 @@
 #include "../../meshes/MeshBufferUsage.h"
 #include "../../meshes/IndexType.h"
 #include "../../meshes/Topology.h"
+#include "../../states/ComparisonFunction.h"
 
 
 
@@ -18,6 +19,8 @@ namespace xl7::graphics::impl::opengl::mappings {
     GLenum _gl_index_type_from(graphics::meshes::IndexType index_type);
 
     GLenum _gl_primitive_mode_from(graphics::meshes::Topology topology);
+
+    GLenum _gl_comparison_function_from(graphics::states::ComparisonFunction comparison_function);
 
 
 

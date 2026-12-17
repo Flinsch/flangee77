@@ -67,6 +67,32 @@ XL7_GL_FUNCTION(void, glUseProgramStages, (GLuint pipeline, GLbitfield stages, G
 XL7_GL_FUNCTION(void, glDrawArrays, (GLenum mode, GLint first, GLsizei count))
 XL7_GL_FUNCTION(void, glDrawElementsBaseVertex, (GLenum mode, GLsizei count, GLenum type, const void* indices, GLint basevertex))
 
+// Rasterizer states
+XL7_GL_FUNCTION(void, glPolygonMode, (GLenum face, GLenum mode))
+XL7_GL_FUNCTION(void, glCullFace, (GLenum mode))
+XL7_GL_FUNCTION(void, glFrontFace, (GLenum mode))
+
+// Depth and stencil states
+XL7_GL_FUNCTION(void, glDepthMask, (GLboolean flag))
+XL7_GL_FUNCTION(void, glDepthFunc, (GLenum func))
+XL7_GL_FUNCTION(void, glStencilFuncSeparate, (GLenum face, GLenum func, GLint ref, GLuint mask))
+XL7_GL_FUNCTION(void, glStencilOpSeparate, (GLenum face, GLenum sfail, GLenum dpfail, GLenum dppass))
+XL7_GL_FUNCTION(void, glStencilMaskSeparate, (GLenum face, GLuint mask))
+
+// Blend states
+XL7_GL_FUNCTION(void, glBlendFuncSeparate, (GLenum sfactor_rgb, GLenum dfactor_rgb, GLenum sfactor_alpha, GLenum dfactor_alpha))
+XL7_GL_FUNCTION(void, glBlendEquationSeparate, (GLenum mode_rgb, GLenum mode_alpha))
+XL7_GL_FUNCTION(void, glBlendColor, (GLfloat red, GLfloat green, GLfloat blue, GLfloat alpha))
+XL7_GL_FUNCTION(void, glColorMask, (GLboolean red, GLboolean green, GLboolean blue, GLboolean alpha))
+
+// Samplers
+XL7_GL_FUNCTION(void, glCreateSamplers, (GLsizei n, GLuint* samplers))
+XL7_GL_FUNCTION(void, glDeleteSamplers, (GLsizei count, const GLuint* samplers))
+XL7_GL_FUNCTION(void, glSamplerParameteri, (GLuint sampler, GLenum pname, GLint param))
+XL7_GL_FUNCTION(void, glSamplerParameterf, (GLuint sampler, GLenum pname, GLfloat param))
+XL7_GL_FUNCTION(void, glSamplerParameterfv, (GLuint sampler, GLenum pname, const GLfloat* param))
+XL7_GL_FUNCTION(void, glBindSamplers, (GLuint first, GLsizei count, const GLuint* samplers))
+
 // Debug output
 XL7_GL_FUNCTION(void, glDebugMessageCallback, (GLDEBUGPROC callback, const void* user_param))
 XL7_GL_FUNCTION(void, glDebugMessageControl, (GLenum source, GLenum type, GLenum severity, GLsizei count, const GLuint* ids, GLboolean enabled))

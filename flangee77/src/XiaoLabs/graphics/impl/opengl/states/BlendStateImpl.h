@@ -2,6 +2,8 @@
 #define XL7_GRAPHICS_IMPL_OPENGL_STATES_BLENDSTATEIMPL_H
 #include "../../../states/BlendState.h"
 
+#include "../prerequisites.h"
+
 
 
 namespace xl7::graphics::impl::opengl {
@@ -23,12 +25,47 @@ public:
 
 
 
+    /**
+     * The OpenGL values of a blend state. OpenGL has no state objects (apart
+     * from samplers), so the rendering context applies the values individually.
+     */
+    struct GlValues
+    {
+        bool is_blending_enabled;
+        GLenum src_color_factor;
+        GLenum dest_color_factor;
+        GLenum color_operation;
+        GLenum src_alpha_factor;
+        GLenum dest_alpha_factor;
+        GLenum alpha_operation;
+        GLboolean color_mask[4];
+
+        bool operator==(const GlValues& other) const = default;
+    };
+
+
+
     BlendStateImpl() = delete;
 
     BlendStateImpl(const BlendStateImpl&) = delete;
     BlendStateImpl& operator=(const BlendStateImpl&) = delete;
     BlendStateImpl(BlendStateImpl&&) = delete;
     BlendStateImpl& operator=(BlendStateImpl&&) = delete;
+
+
+
+    /**
+     * Returns the OpenGL values of this blend state.
+     */
+    const GlValues& get_gl_values() const { return _gl_values; }
+
+
+
+    /**
+     * Maps the specified blend state descriptor to corresponding OpenGL
+     * values.
+     */
+    static GlValues map_gl_values(const graphics::states::BlendStateDesc& desc);
 
 
 
@@ -60,6 +97,17 @@ private:
      * called. Any cleanup work that is necessary should still be carried out.
      */
     bool _dispose_impl() override;
+
+
+
+    // #############################################################################
+    // Attributes
+    // #############################################################################
+
+    /**
+     * The OpenGL values of this blend state.
+     */
+    GlValues _gl_values;
 
 }; // class BlendStateImpl
 

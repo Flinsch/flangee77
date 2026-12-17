@@ -2,6 +2,8 @@
 #define XL7_GRAPHICS_IMPL_OPENGL_STATES_RASTERIZERSTATEIMPL_H
 #include "../../../states/RasterizerState.h"
 
+#include "../prerequisites.h"
+
 
 
 namespace xl7::graphics::impl::opengl {
@@ -23,12 +25,43 @@ public:
 
 
 
+    /**
+     * The OpenGL values of a rasterizer state. OpenGL has no state objects (apart
+     * from samplers), so the rendering context applies the values individually.
+     */
+    struct GlValues
+    {
+        GLenum polygon_mode;
+        bool is_culling_enabled;
+        GLenum cull_face;
+        GLenum front_face;
+
+        bool operator==(const GlValues& other) const = default;
+    };
+
+
+
     RasterizerStateImpl() = delete;
 
     RasterizerStateImpl(const RasterizerStateImpl&) = delete;
     RasterizerStateImpl& operator=(const RasterizerStateImpl&) = delete;
     RasterizerStateImpl(RasterizerStateImpl&&) = delete;
     RasterizerStateImpl& operator=(RasterizerStateImpl&&) = delete;
+
+
+
+    /**
+     * Returns the OpenGL values of this rasterizer state.
+     */
+    const GlValues& get_gl_values() const { return _gl_values; }
+
+
+
+    /**
+     * Maps the specified rasterizer state descriptor to corresponding OpenGL
+     * values.
+     */
+    static GlValues map_gl_values(const graphics::states::RasterizerStateDesc& desc);
 
 
 
@@ -60,6 +93,17 @@ private:
      * called. Any cleanup work that is necessary should still be carried out.
      */
     bool _dispose_impl() override;
+
+
+
+    // #############################################################################
+    // Attributes
+    // #############################################################################
+
+    /**
+     * The OpenGL values of this rasterizer state.
+     */
+    GlValues _gl_values;
 
 }; // class RasterizerStateImpl
 

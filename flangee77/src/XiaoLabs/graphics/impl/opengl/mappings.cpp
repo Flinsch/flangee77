@@ -50,6 +50,25 @@ namespace xl7::graphics::impl::opengl::mappings {
         return GL_TRIANGLES;
     }
 
+    GLenum _gl_comparison_function_from(graphics::states::ComparisonFunction comparison_function)
+    {
+        switch (comparison_function)
+        {
+        case graphics::states::ComparisonFunction::Never:          return GL_NEVER;
+        case graphics::states::ComparisonFunction::Less:           return GL_LESS;
+        case graphics::states::ComparisonFunction::Equal:          return GL_EQUAL;
+        case graphics::states::ComparisonFunction::LessEqual:      return GL_LEQUAL;
+        case graphics::states::ComparisonFunction::Greater:        return GL_GREATER;
+        case graphics::states::ComparisonFunction::NotEqual:       return GL_NOTEQUAL;
+        case graphics::states::ComparisonFunction::GreaterEqual:   return GL_GEQUAL;
+        case graphics::states::ComparisonFunction::Always:         return GL_ALWAYS;
+        default:
+            assert(false);
+        }
+
+        return GL_ALWAYS;
+    }
+
 
 
 } // namespace xl7::graphics::impl::opengl::mappings

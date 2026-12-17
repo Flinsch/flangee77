@@ -6,6 +6,7 @@
 #include "./shaders/PixelShaderImpl.h"
 #include "./shaders/VertexShaderImpl.h"
 #include "./shaders/shader_programs.h"
+#include "./states/SamplerStateImpl.h"
 
 #include "../../meshes/MeshUtil.h"
 
@@ -83,11 +84,31 @@ namespace xl7::graphics::impl::opengl {
 
         const GLuint framebuffer = _hardware_states.draw_framebuffer;
 
-        if ((clear_flags & ClearFlags::ColorBuffer) == ClearFlags::ColorBuffer)
-            glClearNamedFramebufferfv(framebuffer, GL_COLOR, 0, color.get_rgba().data());
-
+        const bool clear_color = (clear_flags & ClearFlags::ColorBuffer) == ClearFlags::ColorBuffer;
         const bool clear_depth = (clear_flags & ClearFlags::DepthBuffer) == ClearFlags::DepthBuffer;
         const bool clear_stencil = (clear_flags & ClearFlags::StencilBuffer) == ClearFlags::StencilBuffer;
+
+        // Unlike in Direct3D, clearing is subject to the write masks, so they are
+        // opened up as needed. The affected states are set again for the next draw.
+        static constexpr GLboolean ALL_CHANNELS[4] = {GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE};
+        if (clear_color && (!_hardware_states.blend || !std::ranges::equal(_hardware_states.blend->color_mask, ALL_CHANNELS)))
+        {
+            glColorMask(GL_TRUE, GL_TRUE, GL_TRUE, GL_TRUE);
+            _hardware_states.blend.reset();
+        }
+        if (clear_depth && (!_hardware_states.depth_stencil || _hardware_states.depth_stencil->depth_mask != GL_TRUE))
+        {
+            glDepthMask(GL_TRUE);
+            _hardware_states.depth_stencil.reset();
+        }
+        if (clear_stencil && (!_hardware_states.depth_stencil || _hardware_states.depth_stencil->stencil_write_mask != ~0u))
+        {
+            glStencilMaskSeparate(GL_FRONT_AND_BACK, ~0u);
+            _hardware_states.depth_stencil.reset();
+        }
+
+        if (clear_color)
+            glClearNamedFramebufferfv(framebuffer, GL_COLOR, 0, color.get_rgba().data());
         const auto stencil_value = static_cast<GLint>(stencil);
 
         if (clear_depth && clear_stencil)
@@ -216,7 +237,14 @@ namespace xl7::graphics::impl::opengl {
 
         _flush_uniform_buffers(resolved_draw_states);
 
+        _flush_sampler_states(resolved_draw_states.vs, graphics::shaders::Shader::Type::VertexShader);
+        _flush_sampler_states(resolved_draw_states.ps, graphics::shaders::Shader::Type::PixelShader);
+
         _flush_viewport(resolved_draw_states.viewport);
+
+        _flush_rasterizer_state(resolved_draw_states.rasterizer_state);
+        _flush_depth_stencil_state(resolved_draw_states.depth_stencil_state, resolved_draw_states.stencil_reference_value);
+        _flush_blend_state(resolved_draw_states.blend_state, resolved_draw_states.blend_factor);
 
         return true;
     }
@@ -365,6 +393,124 @@ namespace xl7::graphics::impl::opengl {
         {
             if (uniform_buffer_wrappers[slot_index])
                 glBindBufferBase(GL_UNIFORM_BUFFER, binding_offset + slot_index, uniform_buffer_wrappers[slot_index]->get_gl_buffer());
+        }
+    }
+
+    /**
+     * Binds the sampler objects of the indirectly/implicitly specified shader
+     * stage.
+     */
+    void RenderingContextImpl::_flush_sampler_states(const ResolvedTextureSamplerStates& resolved_texture_sampler_states, graphics::shaders::Shader::Type shader_type)
+    {
+        const unsigned slot_count = get_rendering_device()->get_capabilities().max_texture_sampler_slot_count;
+
+        GLuint gl_samplers[pipeline::AbstractShaderStage::MAX_TEXTURE_SAMPLER_SLOTS] = {};
+        for (unsigned slot_index = 0; slot_index < slot_count; ++slot_index)
+        {
+            const auto* sampler_state = static_cast<const states::SamplerStateImpl*>(resolved_texture_sampler_states.sampler_states[slot_index]); // NOLINT(*-pro-type-static-cast-downcast)
+            gl_samplers[slot_index] = sampler_state ? sampler_state->get_gl_sampler() : 0;
+        }
+
+        // Sampler objects can be deleted (and their names reused) at any time, so
+        // they are bound for each draw call instead of being tracked.
+        glBindSamplers(shaders::get_binding_offsets(shader_type).texture_unit, static_cast<GLsizei>(slot_count), gl_samplers);
+    }
+
+    /**
+     * Transfers the specified rasterizer state to the device if necessary.
+     */
+    void RenderingContextImpl::_flush_rasterizer_state(const graphics::states::RasterizerState* rasterizer_state)
+    {
+        const auto gl_values = rasterizer_state
+            ? static_cast<const states::RasterizerStateImpl*>(rasterizer_state)->get_gl_values() // NOLINT(*-pro-type-static-cast-downcast)
+            : states::RasterizerStateImpl::map_gl_values({});
+
+        if (_hardware_states.rasterizer == gl_values)
+            return;
+
+        glPolygonMode(GL_FRONT_AND_BACK, gl_values.polygon_mode);
+
+        if (gl_values.is_culling_enabled)
+        {
+            glEnable(GL_CULL_FACE);
+            glCullFace(gl_values.cull_face);
+        }
+        else
+        {
+            glDisable(GL_CULL_FACE);
+        }
+
+        glFrontFace(gl_values.front_face);
+
+        _hardware_states.rasterizer = gl_values;
+    }
+
+    /**
+     * Transfers the specified depth/stencil state to the device if necessary.
+     */
+    void RenderingContextImpl::_flush_depth_stencil_state(const graphics::states::DepthStencilState* depth_stencil_state, unsigned stencil_reference_value)
+    {
+        const auto gl_values = depth_stencil_state
+            ? static_cast<const states::DepthStencilStateImpl*>(depth_stencil_state)->get_gl_values() // NOLINT(*-pro-type-static-cast-downcast)
+            : states::DepthStencilStateImpl::map_gl_values({});
+
+        if (_hardware_states.depth_stencil == gl_values && _hardware_states.stencil_reference_value == stencil_reference_value)
+            return;
+
+        // Disabling the depth test also disables writing to the depth buffer, just
+        // like in Direct3D.
+        if (gl_values.is_depth_testing_enabled)
+            glEnable(GL_DEPTH_TEST);
+        else
+            glDisable(GL_DEPTH_TEST);
+        glDepthMask(gl_values.depth_mask);
+        glDepthFunc(gl_values.depth_function);
+
+        if (gl_values.is_stenciling_enabled)
+            glEnable(GL_STENCIL_TEST);
+        else
+            glDisable(GL_STENCIL_TEST);
+
+        const auto reference_value = static_cast<GLint>(stencil_reference_value);
+        glStencilFuncSeparate(GL_FRONT, gl_values.front_face.function, reference_value, gl_values.stencil_test_mask);
+        glStencilFuncSeparate(GL_BACK, gl_values.back_face.function, reference_value, gl_values.stencil_test_mask);
+        glStencilOpSeparate(GL_FRONT, gl_values.front_face.stencil_fail_operation, gl_values.front_face.depth_fail_operation, gl_values.front_face.pass_operation);
+        glStencilOpSeparate(GL_BACK, gl_values.back_face.stencil_fail_operation, gl_values.back_face.depth_fail_operation, gl_values.back_face.pass_operation);
+        glStencilMaskSeparate(GL_FRONT_AND_BACK, gl_values.stencil_write_mask);
+
+        _hardware_states.depth_stencil = gl_values;
+        _hardware_states.stencil_reference_value = stencil_reference_value;
+    }
+
+    /**
+     * Transfers the specified blend state to the device if necessary.
+     */
+    void RenderingContextImpl::_flush_blend_state(const graphics::states::BlendState* blend_state, const Color& blend_factor)
+    {
+        const auto gl_values = blend_state
+            ? static_cast<const states::BlendStateImpl*>(blend_state)->get_gl_values() // NOLINT(*-pro-type-static-cast-downcast)
+            : states::BlendStateImpl::map_gl_values({});
+
+        if (_hardware_states.blend != gl_values)
+        {
+            if (gl_values.is_blending_enabled)
+                glEnable(GL_BLEND);
+            else
+                glDisable(GL_BLEND);
+
+            glBlendFuncSeparate(gl_values.src_color_factor, gl_values.dest_color_factor, gl_values.src_alpha_factor, gl_values.dest_alpha_factor);
+            glBlendEquationSeparate(gl_values.color_operation, gl_values.alpha_operation);
+            glColorMask(gl_values.color_mask[0], gl_values.color_mask[1], gl_values.color_mask[2], gl_values.color_mask[3]);
+
+            _hardware_states.blend = gl_values;
+        }
+
+        if (_hardware_states.blend_factor != blend_factor)
+        {
+            const auto& rgba = blend_factor.get_rgba();
+            glBlendColor(rgba[0], rgba[1], rgba[2], rgba[3]);
+
+            _hardware_states.blend_factor = blend_factor;
         }
     }
 

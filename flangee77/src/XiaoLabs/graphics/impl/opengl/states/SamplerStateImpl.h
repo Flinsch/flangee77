@@ -2,6 +2,8 @@
 #define XL7_GRAPHICS_IMPL_OPENGL_STATES_SAMPLERSTATEIMPL_H
 #include "../../../states/SamplerState.h"
 
+#include "../prerequisites.h"
+
 
 
 namespace xl7::graphics::impl::opengl {
@@ -29,6 +31,13 @@ public:
     SamplerStateImpl& operator=(const SamplerStateImpl&) = delete;
     SamplerStateImpl(SamplerStateImpl&&) = delete;
     SamplerStateImpl& operator=(SamplerStateImpl&&) = delete;
+
+
+
+    /**
+     * Returns the name of the OpenGL sampler object.
+     */
+    GLuint get_gl_sampler() const { return _gl_sampler; }
 
 
 
@@ -60,6 +69,17 @@ private:
      * called. Any cleanup work that is necessary should still be carried out.
      */
     bool _dispose_impl() override;
+
+
+
+    // #############################################################################
+    // Attributes
+    // #############################################################################
+
+    /**
+     * The name of the OpenGL sampler object.
+     */
+    GLuint _gl_sampler = 0;
 
 }; // class SamplerStateImpl
 

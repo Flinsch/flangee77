@@ -180,6 +180,82 @@ namespace xl7::graphics::impl::opengl {
     static constexpr GLenum GL_UNSIGNED_INT_SAMPLER_1D_ARRAY                = 0x8DD6;
     static constexpr GLenum GL_UNSIGNED_INT_SAMPLER_2D_ARRAY                = 0x8DD7;
 
+    // Rasterizer states
+    static constexpr GLenum GL_POINT                                        = 0x1B00;
+    static constexpr GLenum GL_LINE                                         = 0x1B01;
+    static constexpr GLenum GL_FILL                                         = 0x1B02;
+    static constexpr GLenum GL_CULL_FACE                                    = 0x0B44;
+    static constexpr GLenum GL_FRONT                                        = 0x0404;
+    static constexpr GLenum GL_BACK                                         = 0x0405;
+    static constexpr GLenum GL_FRONT_AND_BACK                               = 0x0408;
+    static constexpr GLenum GL_CW                                           = 0x0900;
+    static constexpr GLenum GL_CCW                                          = 0x0901;
+
+    // Comparison functions
+    static constexpr GLenum GL_NEVER                                        = 0x0200;
+    static constexpr GLenum GL_LESS                                         = 0x0201;
+    static constexpr GLenum GL_EQUAL                                        = 0x0202;
+    static constexpr GLenum GL_LEQUAL                                       = 0x0203;
+    static constexpr GLenum GL_GREATER                                      = 0x0204;
+    static constexpr GLenum GL_NOTEQUAL                                     = 0x0205;
+    static constexpr GLenum GL_GEQUAL                                       = 0x0206;
+    static constexpr GLenum GL_ALWAYS                                       = 0x0207;
+
+    // Depth and stencil states
+    static constexpr GLenum GL_DEPTH_TEST                                   = 0x0B71;
+    static constexpr GLenum GL_STENCIL_TEST                                 = 0x0B90;
+    static constexpr GLenum GL_ZERO                                         = 0x0000;
+    static constexpr GLenum GL_KEEP                                         = 0x1E00;
+    static constexpr GLenum GL_REPLACE                                      = 0x1E01;
+    static constexpr GLenum GL_INCR                                         = 0x1E02;
+    static constexpr GLenum GL_DECR                                         = 0x1E03;
+    static constexpr GLenum GL_INVERT                                       = 0x150A;
+    static constexpr GLenum GL_INCR_WRAP                                    = 0x8507;
+    static constexpr GLenum GL_DECR_WRAP                                    = 0x8508;
+
+    // Blend states
+    static constexpr GLenum GL_BLEND                                        = 0x0BE2;
+    static constexpr GLenum GL_ONE                                          = 0x0001;
+    static constexpr GLenum GL_SRC_COLOR                                    = 0x0300;
+    static constexpr GLenum GL_ONE_MINUS_SRC_COLOR                          = 0x0301;
+    static constexpr GLenum GL_SRC_ALPHA                                    = 0x0302;
+    static constexpr GLenum GL_ONE_MINUS_SRC_ALPHA                          = 0x0303;
+    static constexpr GLenum GL_DST_ALPHA                                    = 0x0304;
+    static constexpr GLenum GL_ONE_MINUS_DST_ALPHA                          = 0x0305;
+    static constexpr GLenum GL_DST_COLOR                                    = 0x0306;
+    static constexpr GLenum GL_ONE_MINUS_DST_COLOR                          = 0x0307;
+    static constexpr GLenum GL_SRC_ALPHA_SATURATE                           = 0x0308;
+    static constexpr GLenum GL_CONSTANT_COLOR                               = 0x8001;
+    static constexpr GLenum GL_ONE_MINUS_CONSTANT_COLOR                     = 0x8002;
+    static constexpr GLenum GL_FUNC_ADD                                     = 0x8006;
+    static constexpr GLenum GL_MIN                                          = 0x8007;
+    static constexpr GLenum GL_MAX                                          = 0x8008;
+    static constexpr GLenum GL_FUNC_SUBTRACT                                = 0x800A;
+    static constexpr GLenum GL_FUNC_REVERSE_SUBTRACT                        = 0x800B;
+
+    // Samplers
+    static constexpr GLenum GL_TEXTURE_MAG_FILTER                           = 0x2800;
+    static constexpr GLenum GL_TEXTURE_MIN_FILTER                           = 0x2801;
+    static constexpr GLenum GL_TEXTURE_WRAP_S                               = 0x2802;
+    static constexpr GLenum GL_TEXTURE_WRAP_T                               = 0x2803;
+    static constexpr GLenum GL_TEXTURE_WRAP_R                               = 0x8072;
+    static constexpr GLenum GL_TEXTURE_BORDER_COLOR                         = 0x1004;
+    static constexpr GLenum GL_TEXTURE_MIN_LOD                              = 0x813A;
+    static constexpr GLenum GL_TEXTURE_MAX_LOD                              = 0x813B;
+    static constexpr GLenum GL_TEXTURE_LOD_BIAS                             = 0x8501;
+    static constexpr GLenum GL_TEXTURE_MAX_ANISOTROPY                       = 0x84FE;
+    static constexpr GLenum GL_NEAREST                                      = 0x2600;
+    static constexpr GLenum GL_LINEAR                                       = 0x2601;
+    static constexpr GLenum GL_NEAREST_MIPMAP_NEAREST                       = 0x2700;
+    static constexpr GLenum GL_LINEAR_MIPMAP_NEAREST                        = 0x2701;
+    static constexpr GLenum GL_NEAREST_MIPMAP_LINEAR                        = 0x2702;
+    static constexpr GLenum GL_LINEAR_MIPMAP_LINEAR                         = 0x2703;
+    static constexpr GLenum GL_REPEAT                                       = 0x2901;
+    static constexpr GLenum GL_CLAMP_TO_BORDER                              = 0x812D;
+    static constexpr GLenum GL_CLAMP_TO_EDGE                                = 0x812F;
+    static constexpr GLenum GL_MIRRORED_REPEAT                              = 0x8370;
+    static constexpr GLenum GL_MIRROR_CLAMP_TO_EDGE                         = 0x8743;
+
     // Debug output
     static constexpr GLenum GL_DONT_CARE                                    = 0x1100;
     static constexpr GLenum GL_DEBUG_OUTPUT                                 = 0x92E0;
