@@ -2,8 +2,8 @@
 [![License](https://img.shields.io/github/license/Flinsch/flangee77?label=License)](https://github.com/Flinsch/flangee77/blob/main/LICENSE.md)
 [![C++](https://img.shields.io/badge/C%2B%2B-20-blue?logo=C%2B%2B)](https://en.cppreference.com/w/cpp/20)
 [![Build & Test](https://github.com/Flinsch/flangee77/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/Flinsch/flangee77/actions/workflows/cmake-multi-platform.yml)
-[![Documentation](https://github.com/Flinsch/flangee77/actions/workflows/documentation.yml/badge.svg)](https://github.com/Flinsch/flangee77/actions/workflows/documentation.yml)
 [![Clang-Tidy](https://github.com/Flinsch/flangee77/actions/workflows/clang-tidy.yml/badge.svg?event=schedule)](https://github.com/Flinsch/flangee77/actions/workflows/clang-tidy.yml)
+[![Documentation](https://github.com/Flinsch/flangee77/actions/workflows/documentation.yml/badge.svg)](https://github.com/Flinsch/flangee77/actions/workflows/documentation.yml)
 
 # flangee77
 *An unlikely modular game framework*
@@ -63,6 +63,13 @@ But hey, maybe you're thinking, _what kind of framework is so unlikely that its 
 In this case, yes: Welcome, my friend!
 
 ---
+
+## Getting Started
+
+Still here? Then pick your path:
+
+- [Using flangee77](docs/using-flangee77.md): set up a project of your own (a game, hopefully) that builds on the framework.
+- [Developing flangee77](docs/developing-flangee77.md): set up toolchain and IDE to work on the framework itself.
 
 ## API Reference and Source Code
 
