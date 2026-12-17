@@ -79,6 +79,24 @@ namespace xl7::graphics::impl::opengl {
     static constexpr GLenum GL_STENCIL                                      = 0x1802;
     static constexpr GLenum GL_DEPTH_STENCIL                                = 0x84F9;
 
+    // Data types
+    static constexpr GLenum GL_UNSIGNED_BYTE                                = 0x1401;
+    static constexpr GLenum GL_UNSIGNED_SHORT                               = 0x1403;
+    static constexpr GLenum GL_UNSIGNED_INT                                 = 0x1405;
+    static constexpr GLenum GL_FLOAT                                        = 0x1406;
+
+    // Buffers
+    static constexpr GLenum GL_STREAM_DRAW                                  = 0x88E0;
+    static constexpr GLenum GL_STATIC_DRAW                                  = 0x88E4;
+    static constexpr GLenum GL_DYNAMIC_DRAW                                 = 0x88E8;
+    static constexpr GLbitfield GL_MAP_READ_BIT                             = 0x0001;
+    static constexpr GLbitfield GL_MAP_WRITE_BIT                            = 0x0002;
+    static constexpr GLbitfield GL_MAP_INVALIDATE_RANGE_BIT                 = 0x0004;
+    static constexpr GLbitfield GL_MAP_INVALIDATE_BUFFER_BIT                = 0x0008;
+    static constexpr GLbitfield GL_MAP_FLUSH_EXPLICIT_BIT                   = 0x0010;
+    static constexpr GLbitfield GL_MAP_UNSYNCHRONIZED_BIT                   = 0x0020;
+    static constexpr GLbitfield GL_DYNAMIC_STORAGE_BIT                      = 0x0100;
+
     // Debug output
     static constexpr GLenum GL_DONT_CARE                                    = 0x1100;
     static constexpr GLenum GL_DEBUG_OUTPUT                                 = 0x92E0;

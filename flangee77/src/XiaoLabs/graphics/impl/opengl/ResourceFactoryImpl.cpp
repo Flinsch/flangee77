@@ -1,5 +1,8 @@
 #include "ResourceFactoryImpl.h"
 
+#include "./meshes/VertexBufferImpl.h"
+#include "./meshes/IndexBufferImpl.h"
+
 #include "./states/SamplerStateImpl.h"
 #include "./states/RasterizerStateImpl.h"
 #include "./states/DepthStencilStateImpl.h"
@@ -33,14 +36,14 @@ namespace xl7::graphics::impl::opengl {
 
 
 
-    graphics::meshes::VertexBuffer* ResourceFactoryImpl::create_vertex_buffer(const resources::Resource::CreateContext& /*ctx*/, const graphics::meshes::VertexBufferDesc& /*desc*/)
+    graphics::meshes::VertexBuffer* ResourceFactoryImpl::create_vertex_buffer(const resources::Resource::CreateContext& ctx, const graphics::meshes::VertexBufferDesc& desc)
     {
-        return nullptr;
+        return meshes::VertexBufferImpl::Attorney::create(ctx, desc);
     }
 
-    graphics::meshes::IndexBuffer* ResourceFactoryImpl::create_index_buffer(const resources::Resource::CreateContext& /*ctx*/, const graphics::meshes::IndexBufferDesc& /*desc*/)
+    graphics::meshes::IndexBuffer* ResourceFactoryImpl::create_index_buffer(const resources::Resource::CreateContext& ctx, const graphics::meshes::IndexBufferDesc& desc)
     {
-        return nullptr;
+        return meshes::IndexBufferImpl::Attorney::create(ctx, desc);
     }
 
 

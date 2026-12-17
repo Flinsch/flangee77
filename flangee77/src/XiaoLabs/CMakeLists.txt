@@ -268,11 +268,16 @@ if(XL7_GRAPHICS_OPENGL)
         PRIVATE
         graphics/impl/opengl/errors.cpp
         graphics/impl/opengl/GraphicsSystemImpl.cpp
+        graphics/impl/opengl/mappings.cpp
         graphics/impl/opengl/RenderingContextImpl.cpp
         graphics/impl/opengl/RenderingDeviceImpl.cpp
         graphics/impl/opengl/ResourceFactoryImpl.cpp
 
         graphics/impl/opengl/gl/functions.cpp
+
+        graphics/impl/opengl/meshes/IndexBufferImpl.cpp
+        graphics/impl/opengl/meshes/mesh_buffers.cpp
+        graphics/impl/opengl/meshes/VertexBufferImpl.cpp
 
         graphics/impl/opengl/states/BlendStateImpl.cpp
         graphics/impl/opengl/states/DepthStencilStateImpl.cpp

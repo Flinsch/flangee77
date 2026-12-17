@@ -25,6 +25,15 @@ XL7_GL_FUNCTION(void, glClearNamedFramebufferiv, (GLuint framebuffer, GLenum buf
 XL7_GL_FUNCTION(void, glClearNamedFramebufferfv, (GLuint framebuffer, GLenum buffer, GLint drawbuffer, const GLfloat* value))
 XL7_GL_FUNCTION(void, glClearNamedFramebufferfi, (GLuint framebuffer, GLenum buffer, GLint drawbuffer, GLfloat depth, GLint stencil))
 
+// Buffers
+XL7_GL_FUNCTION(void, glCreateBuffers, (GLsizei n, GLuint* buffers))
+XL7_GL_FUNCTION(void, glDeleteBuffers, (GLsizei n, const GLuint* buffers))
+XL7_GL_FUNCTION(void, glNamedBufferStorage, (GLuint buffer, GLsizeiptr size, const void* data, GLbitfield flags))
+XL7_GL_FUNCTION(void, glNamedBufferData, (GLuint buffer, GLsizeiptr size, const void* data, GLenum usage))
+XL7_GL_FUNCTION(void, glNamedBufferSubData, (GLuint buffer, GLintptr offset, GLsizeiptr size, const void* data))
+XL7_GL_FUNCTION(void*, glMapNamedBufferRange, (GLuint buffer, GLintptr offset, GLsizeiptr length, GLbitfield access))
+XL7_GL_FUNCTION(GLboolean, glUnmapNamedBuffer, (GLuint buffer))
+
 // Debug output
 XL7_GL_FUNCTION(void, glDebugMessageCallback, (GLDEBUGPROC callback, const void* user_param))
 XL7_GL_FUNCTION(void, glDebugMessageControl, (GLenum source, GLenum type, GLenum severity, GLsizei count, const GLuint* ids, GLboolean enabled))
