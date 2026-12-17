@@ -93,11 +93,11 @@ $(function(){initNavTree('de/d95/md_code-style-guide.html','../../',''); });
   <div class="headertitle"><div class="title">Code Style Guide </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md5"></a></p>
+<div class="textblock"><p><a class="anchor" id="autotoc_md6"></a></p>
 <p>This document outlines the coding conventions for the project. Following these guidelines ensures consistent and readable code throughout the project.</p>
 <p>Note on exceptions to the rules and special cases: While consistency is key to readability and maintainability, there are cases where deviating from the rule improves clarity or expressiveness. Such exceptions should be rare, deliberate, and justifiable. Some exceptions are mentioned below specifically or at least by way of example, but generally speaking: The rules can (and should) be explicitly deviated from if the individual case &ldquo;requires&rdquo; this in terms of readability, comprehensibility, and/or maintainability.</p>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
 Class Structure and Member Order</h1>
 <ul>
 <li><b>Access specifiers</b>: <span class="tt">public</span> &rarr; <span class="tt">protected</span> &rarr; <span class="tt">private</span></li>
@@ -153,7 +153,7 @@ Class Structure and Member Order</h1>
 <p>The same order tends to apply to a <span class="tt">struct</span> as well, but with one crucial difference: variables are all public and come immediately after constants and type definitions; if there are any, otherwise variables are right at the beginning of the <span class="tt">struct</span>, in any case before possible constructors etc.</p>
 <p>A concrete example of (possible) exceptions to the above rules: Static factory methods should be placed immediately after the default and/or parameterized constructors, rather than grouped later with other &ldquo;regular&rdquo; static functions. This order may be semantically more appropriate and improve code readability.</p>
 <p>And another one: Even though friend declarations usually go at the end (or optionally at the top) of a class, it's fine to place a friend operator with the other operator overloads if it replaces what would otherwise be a regular member operator. <span class="tt">friend bool operator==(Foo a, Foo b) noexcept</span> instead of <span class="tt">bool operator==(Foo other) const noexcept</span> would be such a case, for example. This can make the class interface easier to read and understand.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
 <span class="tt">class</span> vs. <span class="tt">struct</span></h1>
 <ul>
 <li>If <b>any member variable</b> is <b>non-public</b> then there is an <b>invariant</b> and you should use <span class="tt">class</span>.</li>
@@ -161,7 +161,7 @@ Class Structure and Member Order</h1>
 <li>However, in (rather rare) cases of need, a <span class="tt">struct</span> <em>may</em> also contain private auxiliary methods, etc.</li>
 <li>When in doubt, use <span class="tt">class</span> rather than <span class="tt">struct</span>.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
 Constructors, Destructors, etc.</h1>
 <ul>
 <li>If you can avoid defining any default operation, do so (<b>rule of zero</b>).</li>
@@ -175,7 +175,7 @@ Constructors, Destructors, etc.</h1>
 <li>Make copy/move assignments safe for self-assignment.</li>
 <li>Use factory functions if you need &ldquo;virtual behavior&rdquo; during construction/destruction.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 Other Default Operations</h1>
 <ul>
 <li>Make <span class="tt">==</span> etc. symmetric with respect of operand types and <span class="tt">noexcept</span>.</li>
@@ -183,13 +183,13 @@ Other Default Operations</h1>
 <li>Make <span class="tt">hash</span> etc. <span class="tt">noexcept</span>.</li>
 </ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
 Spacing and Indentation</h1>
 <ul>
 <li>Use <b>4 spaces</b> per indentation level. Do not use tabs (the tab key is okay, but not the tab character <span class="tt">\t</span>).</li>
 <li>Use <b>4 spaces</b> indent width for line continuation as well.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
 Line Breaks</h1>
 <ul>
 <li>Place <b>one to three blank lines</b> between logical sections of code for readability.</li>
@@ -197,7 +197,7 @@ Line Breaks</h1>
 <li>Avoid trailing whitespace at the end of lines.</li>
 <li>Insert an empty line at the end of a file.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
 Maximum Line Length</h1>
 <ul>
 <li>Limit lines to <b>80-120</b> characters.</li>
@@ -206,7 +206,7 @@ Maximum Line Length</h1>
 <li>For multi-line comments, 84 characters is both the limit and the target, but still only a soft one: don't wrap a line just to dodge a trailing comma past it (especially after an already-long word), and don't split an inseparable term like &ldquo;horizontal/vertical&rdquo; just to stay under it.</li>
 </ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
 Curly Bracket Placement</h1>
 <ul>
 <li>(Nearly) always break before braces.</li>
@@ -215,7 +215,7 @@ Curly Bracket Placement</h1>
 <li>Don't indent braces themselves.</li>
 </ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
 Naming Conventions</h1>
 <ul>
 <li>Use <b>UPPERCASE_UNDERSCORE</b> for constants, constant expressions, and macros.</li>
@@ -226,7 +226,7 @@ Naming Conventions</h1>
 <li>Use <b>lowercase letters (without underscores)</b> for namespaces.</li>
 <li>Prefix <b>protected</b> and <b>private</b> functions and variables with a single underscore (<span class="tt">_</span>).</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
 Prefixes</h2>
 <p>Names that could collide with names from other code get a prefix. Which one depends on where the name lives and what it belongs to:</p>
 <ul>
@@ -235,7 +235,7 @@ Prefixes</h2>
 <li>Outside of C++ code, too, names that belong to a module keep the module prefix (e.g., the CMake option <span class="tt">XL7_GRAPHICS_DIRECT3D11</span> or the function <span class="tt">xl7_declare_backend</span>), as they correspond directly to the module's macros.</li>
 </ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 Comments</h1>
 <ul>
 <li>Write comments in <b>American English</b>, regardless of the language used in commit messages or discussions.</li>
@@ -246,7 +246,7 @@ Comments</h1>
 <li>This extends to type names and keywords too: say &ldquo;a collection&rdquo; rather than &ldquo;a <span class="tt">Collection</span>&rdquo;, or &ldquo;null&rdquo;/&ldquo;NULL&rdquo; rather than &ldquo;<span class="tt">nullptr</span>&rdquo;, whenever the exact identifier isn't actually what the reader would need to go look up. The same goes for a parameter name that's already an ordinary word (style, key, state, overlay, ...): just use it as prose. Reserve backticks for an actual pointer to a specific symbol (e.g., &ldquo;see <span class="tt">_is_focusable()</span>&rdquo;) or for telling apart two different senses of the same word appearing close together. Backticks are great at marking a technical identifier as such, but they also break up a human reader's flow, so use them only where that's worth it.</li>
 <li>This isn't about whether the word happens to look ordinary, though: naming a specific value to state a precise, checkable fact (e.g., contrasting two exact enum values, <span class="tt">Baseline</span> vs. <span class="tt">Middle</span>) still calls for backticks, even though both read as plain English words, because the exact spelling is the point, not just the general idea. Lowercasing into plain prose (baseline, middle) is a fine alternative there instead, but don't leave a PascalCase name bare without either.</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 Doc Comments (<span class="tt">/** ... */</span>)</h2>
 <ul>
 <li>A function's doc comment is its <b>public contract</b>: describe <em>what</em> it does/returns and, briefly, <em>why</em>, at the level a caller needs, not <em>how</em> it's implemented. One or two sentences is usually enough. Reserve more for something genuinely non-obvious.</li>
@@ -260,7 +260,7 @@ Doc Comments (<span class="tt">/** ... */</span>)</h2>
 </li>
 <li>Single-line <span class="tt">/** ... */</span> is mainly for members/attributes and other declarations without a separate out-of-line definition. For a function declared in a header and defined in a <span class="tt">.cpp</span>, decide on single-line or multi-line once and use it consistently in both places. When in doubt, prefer multi-line.</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
 Inline Comments (<span class="tt">//</span>)</h2>
 <ul>
 <li>Use inline comments sparingly, and only where the <em>why</em> isn't obvious from the code itself (a hidden constraint, a workaround, a non-obvious invariant).</li>
@@ -270,7 +270,7 @@ Inline Comments (<span class="tt">//</span>)</h2>
 <li>Being more implementation-focused than doc comments, and not formatted for tooling like Doxygen, inline comments may get more technical, and don't strictly need backticks around a code reference the way doc comments do. Plain prose is still preferable regardless, which usually makes backticks unnecessary anyway.</li>
 </ul>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
 Other Stuff</h1>
 <ul>
 <li>Prefer <span class="tt">enum struct</span> over <span class="tt">enum class</span> for defining scoped enumerations. While both are functionally identical, <span class="tt">struct</span> has <span class="tt">public</span> as the default access specifier, whereas <span class="tt">class</span> defaults to <span class="tt">private</span>. Using <span class="tt">enum struct</span> ensures consistency with this expected behavior. It also aligns with the convention that <span class="tt">struct</span> is the default choice for POD-like types.</li>

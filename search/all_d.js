@@ -143,7 +143,7 @@ var searchData=
   ['max_5fvertex_5fstreams_140',['MAX_VERTEX_STREAMS',['../d8/d9d/classxl7_1_1graphics_1_1pipeline_1_1InputAssemblerStage.html#aae0c6e03ae3ffc67f312d662ef6057f2',1,'xl7::graphics::pipeline::InputAssemblerStage']]],
   ['max_5fwidth_141',['max_width',['../df/d82/structfl7_1_1fonts_1_1FontMetrics.html#acd4265ec1c202c08af918538fd7dea62',1,'fl7::fonts::FontMetrics']]],
   ['max_5fz_142',['max_z',['../dc/d8f/structxl7_1_1graphics_1_1Viewport.html#a07c5d7b1f9e0d415dca2d1a191619f7c',1,'xl7::graphics::Viewport']]],
-  ['maximum_20line_20length_143',['Maximum Line Length',['../de/d95/md_code-style-guide.html#autotoc_md14',1,'']]],
+  ['maximum_20line_20length_143',['Maximum Line Length',['../de/d95/md_code-style-guide.html#autotoc_md15',1,'']]],
   ['maximumprofile_144',['MaximumProfile',['../db/dae/structfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader_1_1MaximumProfile.html',1,'fl7::fonts::detail::ttf::TrueTypeFontLoader']]],
   ['maxrectspacker_145',['MaxRectsPacker',['../de/d15/classal7_1_1packing_1_1MaxRectsPacker.html',1,'al7::packing::MaxRectsPacker'],['../de/d15/classal7_1_1packing_1_1MaxRectsPacker.html#abcb902b95520b4a4c5f9e03ea846a9fa',1,'al7::packing::MaxRectsPacker::MaxRectsPacker()']]],
   ['maxrectspacker_2ecpp_146',['MaxRectsPacker.cpp',['../d1/d28/MaxRectsPacker_8cpp.html',1,'']]],
@@ -151,7 +151,7 @@ var searchData=
   ['measure_5fadvance_148',['measure_advance',['../dc/d6e/namespacefl7_1_1fonts_1_1TextLayout.html#a74298d154fd4a869cfe5474dd334db85',1,'fl7::fonts::TextLayout::measure_advance(std::span&lt; const cl7::text::codec::codepoint &gt; codepoints, Font &amp;font, const TextStyle &amp;text_style)'],['../dc/d6e/namespacefl7_1_1fonts_1_1TextLayout.html#a796fbf5d479fd822db12c1fccbe365af',1,'fl7::fonts::TextLayout::measure_advance(Tstring_view_like &amp;&amp;text, Font &amp;font, const TextStyle &amp;text_style)']]],
   ['measure_5fwidth_149',['measure_width',['../dc/d6e/namespacefl7_1_1fonts_1_1TextLayout.html#a1ab89e1f0c5d2df777d78e2449db7b76',1,'fl7::fonts::TextLayout']]],
   ['member_150',['member',['../d1/ddf/structdl7_1_1config_1_1Field.html#a20b9f37ee62dcfd1acf7798017f8e4cc',1,'dl7::config::Field']]],
-  ['member_20order_151',['Class Structure and Member Order',['../de/d95/md_code-style-guide.html#autotoc_md7',1,'']]],
+  ['member_20order_151',['Class Structure and Member Order',['../de/d95/md_code-style-guide.html#autotoc_md8',1,'']]],
   ['memory_152',['Memory',['../da/dd9/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities_1_1Memory.html',1,'xl7::graphics::RenderingDevice::Capabilities']]],
   ['memory_153',['memory',['../dc/def/structxl7_1_1graphics_1_1RenderingDevice_1_1Capabilities.html#afa91d27656ea53c522528f7317ddc6af',1,'xl7::graphics::RenderingDevice::Capabilities']]],
   ['memory_2ecpp_154',['memory.cpp',['../d8/d71/memory_8cpp.html',1,'(Global Namespace)'],['../d5/d1f/platform_2detail_2linux_2memory_8cpp.html',1,'(Global Namespace)'],['../dd/dfd/platform_2detail_2windows_2memory_8cpp.html',1,'(Global Namespace)'],['../da/d8c/platform_2memory_8cpp.html',1,'(Global Namespace)']]],
@@ -253,5 +253,5 @@ var searchData=
   ['multilinestringmatcher_250',['MultilineStringMatcher',['../df/d3f/structdl7_1_1toml_1_1detail_1_1MultilineStringMatcher.html',1,'dl7::toml::detail']]],
   ['multilinestringmatcher_2ecpp_251',['MultilineStringMatcher.cpp',['../d5/da9/MultilineStringMatcher_8cpp.html',1,'']]],
   ['multilinestringmatcher_2eh_252',['MultilineStringMatcher.h',['../da/d25/MultilineStringMatcher_8h.html',1,'']]],
-  ['my_20framework_253',['The Journey of (Re)building My Framework',['../d1/d55/md_personal-intention.html#autotoc_md27',1,'']]]
+  ['my_20framework_253',['The Journey of (Re)building My Framework',['../d1/d55/md_personal-intention.html#autotoc_md53',1,'']]]
 ];
