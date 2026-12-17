@@ -9,7 +9,7 @@ var classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl =
     [ "_acquire_impl", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html#a9ee32296174b40282db338932523920d", null ],
     [ "_dispose_impl", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html#a0e560b20da9608c2d745989d0fdcf76d", null ],
     [ "_flush_data_impl", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html#aa81b60dabf04330b7bb312ad9b87f26b", null ],
-    [ "_upload_mipmaps", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html#a31defd31af23f5f2f66122d934b00a9b", null ],
+    [ "_upload_mipmaps", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html#a9d541e949d25c0d191e22f10ec812283", null ],
     [ "get_gl_texture", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html#a2471c6800d6a20dafd96155bbf9f20cb", null ],
     [ "operator=", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html#ad8a15cc93c73f34524a6455e6a134bad", null ],
     [ "operator=", "df/d32/classxl7_1_1graphics_1_1impl_1_1opengl_1_1textures_1_1Texture2DImpl.html#ac10fa900fc7dd6b30d8c4a6c117a3a37", null ],
