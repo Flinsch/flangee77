@@ -2,8 +2,9 @@
 (() => {
     const originalInitNavTree = window.initNavTree;
 
-    window.initNavTree = function(toroot, relpath) {
-        originalInitNavTree(toroot, relpath);
+    // Passes on all arguments, as their number varies between Doxygen versions.
+    window.initNavTree = function(...args) {
+        originalInitNavTree(...args);
 
         scheduleInitCustomNavTree();
     };
@@ -36,6 +37,7 @@
             .replace(/\s+/g, '-')
             .replace(/-+/g,'-')
         ;
+
         const id = 'custom-item-' + idSuffix;
 
         if ($element.prev('#' + id).length > 0) {
