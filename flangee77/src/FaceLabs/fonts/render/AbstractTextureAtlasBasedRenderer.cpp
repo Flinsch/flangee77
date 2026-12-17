@@ -6,6 +6,7 @@
 #include <XiaoLabs/graphics/PixelLayout.h>
 #include <XiaoLabs/graphics/meshes/ClippedQuad.h>
 
+#include <CoreLabs/logging.h>
 #include <CoreLabs/platform/filesystem.h>
 #include <CoreLabs/io/File.h>
 #include <CoreLabs/io/Utf8Reader.h>
@@ -43,21 +44,19 @@ namespace fl7::fonts::render {
 
     void AbstractTextureAtlasBasedRenderer::_after_end()
     {
-        _bg_vertices.clear();
-
-        _glyph_vertices.clear();
-        _glyph_batches.clear();
-        _current_glyph_batch_font_size = 0.0f;
-
-        _icon_vertices.clear();
-        _icon_batches.clear();
-        _current_icon_batch_texture_id = {};
+        _discard_geometry();
     }
 
     void AbstractTextureAtlasBasedRenderer::_do_flush()
     {
         if (_bg_vertices.empty() && _glyph_vertices.empty() && _icon_vertices.empty())
             return;
+
+        if (!_ensure_gpu_resources())
+        {
+            _discard_geometry();
+            return;
+        }
 
         auto* rendering_context = xl7::graphics::primary_context();
 
@@ -215,13 +214,7 @@ namespace fl7::fonts::render {
 
         // Content drawn above must not be resubmitted by a later flush (e.g., a
         // manual flush() call or a nested ScopedBatch closing early).
-        _bg_vertices.clear();
-        _glyph_vertices.clear();
-        _glyph_batches.clear();
-        _current_glyph_batch_font_size = 0.0f;
-        _icon_vertices.clear();
-        _icon_batches.clear();
-        _current_icon_batch_texture_id = {};
+        _discard_geometry();
     }
 
     void AbstractTextureAtlasBasedRenderer::_emit_background(ml7::Vector2f position, ml7::Vector2f size, const State& state)
@@ -489,10 +482,25 @@ namespace fl7::fonts::render {
         });
     }
 
-    void AbstractTextureAtlasBasedRenderer::_ensure_gpu_resources()
+    void AbstractTextureAtlasBasedRenderer::_discard_geometry()
+    {
+        _bg_vertices.clear();
+
+        _glyph_vertices.clear();
+        _glyph_batches.clear();
+        _current_glyph_batch_font_size = 0.0f;
+
+        _icon_vertices.clear();
+        _icon_batches.clear();
+        _current_icon_batch_texture_id = {};
+    }
+
+    bool AbstractTextureAtlasBasedRenderer::_ensure_gpu_resources()
     {
         if (_glyph_vertex_shader_id)
-            return;
+            return true;
+        if (_gpu_resources_failed)
+            return false;
 
         _vertex_layout.elements = {
             {.semantic = xl7::graphics::meshes::VertexLayout::Semantic::POSITION, .semantic_index = 0, .data_type = xl7::graphics::meshes::VertexLayout::DataType::FLOAT2},
@@ -599,6 +607,19 @@ namespace fl7::fonts::render {
             .is_depth_writing_enabled = false,
         };
         _depth_stencil_state_id = xl7::graphics::state_manager()->ensure_depth_stencil_state(depth_stencil_desc);
+
+        if (!_bg_vertex_shader_id || !_bg_pixel_shader_id || !_glyph_vertex_shader_id || !_glyph_pixel_shader_id || !_icon_vertex_shader_id || !_icon_pixel_shader_id || !_constant_buffer_id || !_sampler_state_id || !_blend_state_id || !_depth_stencil_state_id)
+        {
+            // Without all of them, nothing can be drawn. Retrying (once per frame)
+            // would only fail again, flood the log, and collide with the resources
+            // that succeeded the first time.
+            LOG_ERROR(u8"The GPU resources of the " + _resource_prefix + u8"renderer could not be created, so it will not draw anything.");
+            _release_gpu_resources();
+            _gpu_resources_failed = true;
+            return false;
+        }
+
+        return true;
     }
 
     void AbstractTextureAtlasBasedRenderer::_release_gpu_resources()

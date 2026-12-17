@@ -140,7 +140,8 @@ private:
     const GlyphCacheEntry* _get_or_rasterize_glyph(const Glyph& glyph, float font_size);
     void _clear_atlas_region(AtlasLayer& layer, const al7::packing::Rect& rect);
     void _blit_into_atlas(AtlasLayer& layer, const al7::packing::Rect& rect, const xl7::graphics::images::Image& image);
-    void _ensure_gpu_resources();
+    void _discard_geometry();
+    bool _ensure_gpu_resources();
     void _release_gpu_resources();
 
 
@@ -190,6 +191,8 @@ private:
     xl7::graphics::states::SamplerState::Id _sampler_state_id = {};
     xl7::graphics::states::BlendState::Id _blend_state_id = {};
     xl7::graphics::states::DepthStencilState::Id _depth_stencil_state_id = {};
+    /** The flag specifying whether creating the GPU resources has failed. */
+    bool _gpu_resources_failed = false;
 
 }; // class AbstractTextureAtlasBasedRenderer
 

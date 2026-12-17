@@ -273,9 +273,11 @@ private:
 
     /**
      * Lazily creates the GPU resources (shaders, constant buffer, states) this
-     * renderer needs, the first time they are needed.
+     * renderer needs, the first time they are needed. Returns false if they are
+     * not available. A failed attempt releases what was created and is not
+     * repeated.
      */
-    void _ensure_gpu_resources();
+    bool _ensure_gpu_resources();
 
     /**
      * Releases all GPU resources held by this renderer.
@@ -313,6 +315,9 @@ private:
     states::SamplerState::Id _sampler_state_id = {};
     states::BlendState::Id _blend_state_id = {};
     states::DepthStencilState::Id _depth_stencil_state_id = {};
+
+    /** The flag specifying whether creating the GPU resources has failed. */
+    bool _gpu_resources_failed = false;
 
 }; // class QuadRenderer
 

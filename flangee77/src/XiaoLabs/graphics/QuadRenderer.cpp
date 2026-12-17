@@ -5,6 +5,7 @@
 #include <XiaoLabs/graphics.h>
 #include <XiaoLabs/resources/ResourceId.h>
 
+#include <CoreLabs/logging.h>
 #include <CoreLabs/io/File.h>
 #include <CoreLabs/io/Utf8Reader.h>
 #include <CoreLabs/platform/filesystem.h>
@@ -86,6 +87,13 @@ namespace xl7::graphics {
     {
         if (_batches.empty())
             return;
+
+        if (!_ensure_gpu_resources())
+        {
+            _vertices.clear();
+            _batches.clear();
+            return;
+        }
 
         RenderingContext* rendering_context = primary_context();
 
@@ -268,12 +276,16 @@ namespace xl7::graphics {
 
     /**
      * Lazily creates the GPU resources (shaders, constant buffer, states) this
-     * renderer needs, the first time they are needed.
+     * renderer needs, the first time they are needed. Returns false if they are
+     * not available. A failed attempt releases what was created and is not
+     * repeated.
      */
-    void QuadRenderer::_ensure_gpu_resources()
+    bool QuadRenderer::_ensure_gpu_resources()
     {
         if (_vertex_shader_id)
-            return;
+            return true;
+        if (_gpu_resources_failed)
+            return false;
 
         _vertex_layout.elements = {
             {.semantic = meshes::VertexLayout::Semantic::POSITION, .semantic_index = 0, .data_type = meshes::VertexLayout::DataType::FLOAT2},
@@ -349,6 +361,19 @@ namespace xl7::graphics {
             .is_depth_writing_enabled = false,
         };
         _depth_stencil_state_id = state_manager()->ensure_depth_stencil_state(depth_stencil_desc);
+
+        if (!_vertex_shader_id || !_solid_pixel_shader_id || !_textured_pixel_shader_id || !_constant_buffer_id || !_sampler_state_id || !_blend_state_id || !_depth_stencil_state_id)
+        {
+            // Without all of them, nothing can be drawn. Retrying (once per frame)
+            // would only fail again, flood the log, and collide with the resources
+            // that succeeded the first time.
+            LOG_ERROR(u8"The GPU resources of the quad renderer could not be created, so it will not draw anything.");
+            _release_gpu_resources();
+            _gpu_resources_failed = true;
+            return false;
+        }
+
+        return true;
     }
 
     /**
