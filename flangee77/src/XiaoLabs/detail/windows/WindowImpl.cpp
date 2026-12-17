@@ -113,7 +113,7 @@ namespace xl7::detail::windows {
         // Fill the data structure.
         WNDCLASSEXW wnd_class;
         wnd_class.cbSize = sizeof(wnd_class);
-        wnd_class.style = CS_CLASSDC;
+        wnd_class.style = CS_OWNDC; // Recommended for OpenGL (and harmless otherwise).
         wnd_class.lpfnWndProc = wnd_proc;
         wnd_class.cbClsExtra = 0;
         wnd_class.cbWndExtra = 0;
@@ -154,20 +154,26 @@ namespace xl7::detail::windows {
             style = WS_OVERLAPPEDWINDOW;
         }
 
+        // The requested position and size refer to the client area (which is
+        // what the back buffer covers), so the window is enlarged by its frame.
+        RECT window_rect = {.left = x, .top = y, .right = x + width, .bottom = y + height};
+        if (!::AdjustWindowRectEx(&window_rect, style, FALSE, 0))
+            LOG_WARNING(cl7::platform::errors::system_result(::GetLastError(), u8"::AdjustWindowRectEx"));
+
         // Create the window.
         HWND handle = ::CreateWindowExW(
-            0,                              // dwExStyle
-            L"flangee77_window_class",      // lpClassName
-            window_name.c_str(),            // lpWindowName
-            style,                          // dwStyle
-            x,                              // X
-            y,                              // Y
-            width,                          // nWidth
-            height,                         // nHeight
-            nullptr,                        // hWndParent
-            nullptr,                        // hMenu
-            ::GetModuleHandleW(nullptr),    // hInstance
-            this);                          // lpParam (gets delivered to the WndProc via the CREATESTRUCT's lpCreateParams)
+            0,                                      // dwExStyle
+            L"flangee77_window_class",              // lpClassName
+            window_name.c_str(),                    // lpWindowName
+            style,                                  // dwStyle
+            window_rect.left,                       // X
+            window_rect.top,                        // Y
+            window_rect.right - window_rect.left,   // nWidth
+            window_rect.bottom - window_rect.top,   // nHeight
+            nullptr,                                // hWndParent
+            nullptr,                                // hMenu
+            ::GetModuleHandleW(nullptr),            // hInstance
+            this);                                  // lpParam (gets delivered to the WndProc via the CREATESTRUCT's lpCreateParams)
 
         if (!handle)
         {

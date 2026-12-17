@@ -170,6 +170,7 @@ endfunction()
 
 xl7_declare_backend(XL7_GRAPHICS_DIRECT3D11 "graphics" "Direct3D 11" WIN32 AND MSVC)
 xl7_declare_backend(XL7_GRAPHICS_DIRECT3D9 "graphics" "Direct3D 9" WIN32)
+xl7_declare_backend(XL7_GRAPHICS_OPENGL "graphics" "OpenGL" WIN32)
 xl7_declare_backend(XL7_INPUT_RAWINPUT "keyboard/mouse input" "Raw Input" WIN32)
 xl7_declare_backend(XL7_INPUT_XINPUT "game controller input" "XInput" WIN32)
 
@@ -260,6 +261,36 @@ if(XL7_GRAPHICS_DIRECT3D11)
         d3d11
         dxguid
     )
+endif()
+
+if(XL7_GRAPHICS_OPENGL)
+    target_sources(flangee77
+        PRIVATE
+        graphics/impl/opengl/errors.cpp
+        graphics/impl/opengl/GraphicsSystemImpl.cpp
+        graphics/impl/opengl/RenderingContextImpl.cpp
+        graphics/impl/opengl/RenderingDeviceImpl.cpp
+        graphics/impl/opengl/ResourceFactoryImpl.cpp
+
+        graphics/impl/opengl/gl/functions.cpp
+
+        graphics/impl/opengl/states/BlendStateImpl.cpp
+        graphics/impl/opengl/states/DepthStencilStateImpl.cpp
+        graphics/impl/opengl/states/RasterizerStateImpl.cpp
+        graphics/impl/opengl/states/SamplerStateImpl.cpp
+    )
+
+    if(WIN32)
+        target_sources(flangee77
+            PRIVATE
+            graphics/impl/opengl/platform/windows/ContextImpl.cpp
+        )
+
+        target_link_libraries(flangee77
+            PUBLIC
+            opengl32
+        )
+    endif()
 endif()
 
 if(XL7_INPUT_RAWINPUT)

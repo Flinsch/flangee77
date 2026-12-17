@@ -42,12 +42,12 @@ public:
     DisplayMode get_display_mode() const { return _display_mode; }
 
     /**
-     * Returns the window width, in pixels.
+     * Returns the width of the window's client area, in pixels.
      */
     unsigned get_width() const { return _width; }
 
     /**
-     * Returns the window height, in pixels.
+     * Returns the height of the window's client area, in pixels.
      */
     unsigned get_height() const { return _height; }
 
@@ -161,12 +161,12 @@ private:
     DisplayMode _display_mode = DisplayMode::Unknown;
 
     /**
-     * The window width, in pixels.
+     * The width of the window's client area, in pixels.
      */
     unsigned _width = 0;
 
     /**
-     * The window height, in pixels.
+     * The height of the window's client area, in pixels.
      */
     unsigned _height = 0;
 

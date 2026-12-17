@@ -117,7 +117,7 @@ A starting point for a `CMakePresets.json` of your own, in the style of flangee7
 
 ### Backends
 
-Which backends are compiled in is decided by the CMake options `XL7_GRAPHICS_DIRECT3D11`, `XL7_GRAPHICS_DIRECT3D9`, `XL7_INPUT_RAWINPUT`, and `XL7_INPUT_XINPUT`.
+Which backends are compiled in is decided by the CMake options `XL7_GRAPHICS_DIRECT3D11`, `XL7_GRAPHICS_DIRECT3D9`, `XL7_GRAPHICS_OPENGL`, `XL7_INPUT_RAWINPUT`, and `XL7_INPUT_XINPUT`.
 Each defaults to whether the platform and compiler support it.
 To leave a backend out, turn its option off, either on the command line or in a preset (`-DXL7_GRAPHICS_DIRECT3D9=OFF`), or in your `CMakeLists.txt` before including flangee77:
 

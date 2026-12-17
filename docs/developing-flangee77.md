@@ -96,7 +96,7 @@ They are on by default here and off when flangee77 is included in another projec
 ### Backends
 
 Which backends are compiled in is decided by CMake options declared in `flangee77/src/XiaoLabs/CMakeLists.txt`:
-`XL7_GRAPHICS_DIRECT3D11`, `XL7_GRAPHICS_DIRECT3D9`, `XL7_INPUT_RAWINPUT`, `XL7_INPUT_XINPUT`.
+`XL7_GRAPHICS_DIRECT3D11`, `XL7_GRAPHICS_DIRECT3D9`, `XL7_GRAPHICS_OPENGL`, `XL7_INPUT_RAWINPUT`, `XL7_INPUT_XINPUT`.
 Each defaults to whether the platform and compiler support it, so usually there is nothing to set.
 To leave a backend out, turn its option off (e.g., `-DXL7_GRAPHICS_DIRECT3D9=OFF`).
 Which of the compiled-in backends is actually used is decided at runtime by the configuration.

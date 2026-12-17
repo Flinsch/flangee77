@@ -11,6 +11,10 @@
 #include "./impl/direct3d9/GraphicsSystemImpl.h"
 #endif
 
+#if XL7_GRAPHICS_IMPL_OPENGL_ENABLED
+#include "./impl/opengl/GraphicsSystemImpl.h"
+#endif
+
 #include <CoreLabs/logging.h>
 
 
