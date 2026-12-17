@@ -133,7 +133,8 @@ namespace fl7::fonts::render {
         // Reuses atlas-renderer-common.hlsli's vertex transform and vertex
         // layout (position/texcoord/color) as-is; texcoord just goes unused.
         // Also shared with AbstractTextureAtlasBasedRenderer's background quads.
-        cl7::io::File shader_file(cl7::platform::filesystem::get_working_directory() + u8"assets/shaders/fonts/solid-color-renderer.hlsl");
+        const cl7::u8string shader_file_extension{xl7::graphics::shaders::get_source_file_extension(xl7::graphics::rendering_device()->get_capabilities().shaders.language)};
+        cl7::io::File shader_file(cl7::platform::filesystem::get_working_directory() + u8"assets/shaders/fonts/solid-color-renderer" + shader_file_extension);
         cl7::io::Utf8Reader shader_reader(&shader_file);
         cl7::u8string shader_code_str = shader_reader.read_all();
 

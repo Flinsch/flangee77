@@ -1,0 +1,50 @@
+
+#include "../include/compat.glsli"
+
+VARYING(0, vec2, vertex_uv);
+VARYING(1, vec4, vertex_color);
+VARYING(2, float, vertex_weight);
+VARYING(3, vec4, vertex_outline_color);
+VARYING(4, float, vertex_outline_width);
+
+
+
+#if defined(XL7_VERTEX_SHADER)
+
+layout(std140, binding = 0) uniform Constants
+{
+    vec2 InvTargetSize;
+};
+
+in vec2 POSITION0;
+in vec2 TEXCOORD0;
+in vec4 COLOR0;
+in float TEXCOORD1;
+in vec4 COLOR1;
+in float TEXCOORD2;
+
+void mainVertex()
+{
+    vec2 ndc;
+    ndc.x = POSITION0.x * InvTargetSize.x * 2.0 - 1.0;
+    ndc.y = 1.0 - POSITION0.y * InvTargetSize.y * 2.0;
+
+    gl_Position = vec4(ndc, 0.5, 1.0);
+    vertex_uv = TEXCOORD0;
+    vertex_color = COLOR0;
+    vertex_weight = TEXCOORD1;
+    vertex_outline_color = COLOR1;
+    vertex_outline_width = TEXCOORD2;
+}
+
+#endif // XL7_VERTEX_SHADER
+
+
+
+#if defined(XL7_PIXEL_SHADER)
+
+layout(binding = 0) uniform sampler2D GlyphAtlas;
+
+layout(location = 0) out vec4 pixel_color;
+
+#endif // XL7_PIXEL_SHADER

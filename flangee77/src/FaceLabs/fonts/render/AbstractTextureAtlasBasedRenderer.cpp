@@ -511,7 +511,11 @@ namespace fl7::fonts::render {
 
         // Background quads need a solid-fill shader: the glyph shader above
         // always samples the atlas texture, so it can't produce a flat color.
-        cl7::io::File bg_shader_file(cl7::platform::filesystem::get_working_directory() + u8"assets/shaders/fonts/solid-color-renderer.hlsl");
+        // The shader files are available in each shading language, so the file
+        // extension depends on the rendering device.
+        const cl7::u8string shader_file_extension{xl7::graphics::shaders::get_source_file_extension(xl7::graphics::rendering_device()->get_capabilities().shaders.language)};
+
+        cl7::io::File bg_shader_file(cl7::platform::filesystem::get_working_directory() + u8"assets/shaders/fonts/solid-color-renderer" + shader_file_extension);
         cl7::io::Utf8Reader bg_shader_reader(&bg_shader_file);
         cl7::u8string bg_shader_code_str = bg_shader_reader.read_all();
 
@@ -527,7 +531,7 @@ namespace fl7::fonts::render {
         _bg_pixel_shader_id = xl7::graphics::shader_manager()->create_pixel_shader(_resource_prefix + u8"BG PS", shader_desc, bg_shader_write);
 
         // Glyph quads use the renderer-specific shader.
-        cl7::io::File glyph_shader_file(cl7::platform::filesystem::get_working_directory() + _get_shader_path());
+        cl7::io::File glyph_shader_file(cl7::platform::filesystem::get_working_directory() + _get_shader_path() + shader_file_extension);
         cl7::io::Utf8Reader glyph_shader_reader(&glyph_shader_file);
         cl7::u8string glyph_shader_code_str = glyph_shader_reader.read_all();
 
@@ -545,7 +549,7 @@ namespace fl7::fonts::render {
         // Icons need their own shader too: unlike the glyph shader above (which
         // treats its texture as coverage/distance data, tinted by vertex color),
         // icons sample their texture directly and keep its own colors.
-        cl7::io::File icon_shader_file(cl7::platform::filesystem::get_working_directory() + u8"assets/shaders/fonts/icon-renderer.hlsl");
+        cl7::io::File icon_shader_file(cl7::platform::filesystem::get_working_directory() + u8"assets/shaders/fonts/icon-renderer" + shader_file_extension);
         cl7::io::Utf8Reader icon_shader_reader(&icon_shader_file);
         cl7::u8string icon_shader_code_str = icon_shader_reader.read_all();
 

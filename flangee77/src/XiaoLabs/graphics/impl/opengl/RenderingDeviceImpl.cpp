@@ -365,6 +365,8 @@ namespace {
      */
     void RenderingDeviceImpl::_determine_capabilities(Capabilities& capabilities) const
     {
+        capabilities.shaders.language = graphics::shaders::ShadingLanguage::GLSL;
+
         // Since OpenGL 3.3, the GLSL version matches the OpenGL version.
         capabilities.shaders.max_vertex_shader_profile = {.major = _gl_version.major, .minor = _gl_version.minor};
         capabilities.shaders.max_pixel_shader_profile = {.major = _gl_version.major, .minor = _gl_version.minor};

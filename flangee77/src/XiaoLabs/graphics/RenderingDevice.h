@@ -9,6 +9,7 @@
 #include "./textures/TextureManager.h"
 #include "./meshes/MeshManager.h"
 #include "./shaders/ShaderManager.h"
+#include "./shaders/ShadingLanguage.h"
 #include "./states/StateManager.h"
 
 #include <CoreLabs/Version.h>
@@ -49,6 +50,8 @@ public:
 
         struct
         {
+            /** The high-level shading language of the shader code to compile. */
+            shaders::ShadingLanguage language;
             /** The maximum supported vertex shader profile. */
             cl7::Version max_vertex_shader_profile;
             /** The maximum supported pixel shader profile. */

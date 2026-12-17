@@ -284,7 +284,8 @@ namespace xl7::graphics {
 
         // Load the shader source once; compile it twice (solid/textured
         // pixel shader variants share the same vertex shader).
-        cl7::io::File shader_file(cl7::platform::filesystem::get_working_directory() + u8"assets/shaders/graphics/quad-renderer.hlsl");
+        const cl7::u8string shader_file_extension{shaders::get_source_file_extension(rendering_device()->get_capabilities().shaders.language)};
+        cl7::io::File shader_file(cl7::platform::filesystem::get_working_directory() + u8"assets/shaders/graphics/quad-renderer" + shader_file_extension);
         cl7::io::Utf8Reader shader_reader(&shader_file);
         const cl7::u8string shader_code_str = shader_reader.read_all();
 

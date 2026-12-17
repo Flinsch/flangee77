@@ -65,8 +65,10 @@ public:
 
 protected:
     /**
-     * Returns the path to the HLSL shader file (relative to the working directory).
-     * The file must contain both `mainVertex` and `mainPixel` entry points.
+     * Returns the path to the shader file (relative to the working directory),
+     * without the file extension, which depends on the shading language of the
+     * rendering device. The file must contain both `mainVertex` and `mainPixel`
+     * entry points.
      */
     virtual cl7::u8string _get_shader_path() const = 0;
 

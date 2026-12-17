@@ -15,7 +15,7 @@ namespace fl7::fonts::render {
 
     cl7::u8string MsdfRenderer::_get_shader_path() const
     {
-        return u8"assets/shaders/fonts/msdf-renderer.hlsl";
+        return u8"assets/shaders/fonts/msdf-renderer";
     }
 
 

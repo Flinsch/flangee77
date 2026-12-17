@@ -1,0 +1,33 @@
+
+#ifndef COMPAT_GLSLI
+#define COMPAT_GLSLI
+
+// The GLSL counterpart of compat.hlsli. Both stages share one file; the stage
+// macro (XL7_VERTEX_SHADER or XL7_PIXEL_SHADER) selects the relevant parts, and
+// the entry point (mainVertex or mainPixel) is renamed to main. The vertex
+// shader inputs are named after their semantics (e.g., POSITION0, TEXCOORD0),
+// and the bindings are stage-local (as with the registers of Direct3D).
+
+// The vertex shader outputs and the pixel shader inputs are matched by their
+// locations, because the stages are linked into separate programs. VARYING
+// declares one of them in both stages alike, so it can be shared by both.
+
+#if defined(XL7_VERTEX_SHADER)
+
+// Separable programs require the built-in output block to be redeclared.
+out gl_PerVertex
+{
+    vec4 gl_Position;
+};
+
+#define VARYING(location_, type_, name_) \
+    layout(location = location_) out type_ name_
+
+#elif defined(XL7_PIXEL_SHADER)
+
+#define VARYING(location_, type_, name_) \
+    layout(location = location_) in type_ name_
+
+#endif
+
+#endif // COMPAT_GLSLI

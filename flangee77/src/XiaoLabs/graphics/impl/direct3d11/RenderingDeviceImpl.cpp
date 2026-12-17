@@ -311,6 +311,8 @@ namespace {
         d3d_device.As(&_d3d_device);
         d3d_immediate_context.As(&_d3d_immediate_context);
 
+        capabilities.shaders.language = graphics::shaders::ShadingLanguage::HLSL;
+
         // Determine the supported shader profiles
         // based on a hard-coded feature level mapping.
         // NOLINTBEGIN(*-use-designated-initializers)
