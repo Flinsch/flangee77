@@ -4,6 +4,7 @@
 #include "./RenderingContextImpl.h"
 #include "./ResourceFactoryImpl.h"
 #include "./errors.h"
+#include "./mappings.h"
 #include "./shaders/VertexShaderImpl.h"
 
 #include <XiaoLabs/MainWindow.h>
@@ -146,6 +147,9 @@ namespace {
         // Like Direct3D 10 and later, restart strips at the maximum index value.
         glEnable(GL_PRIMITIVE_RESTART_FIXED_INDEX);
 
+        // The rows of the pixel data are tightly packed, without any alignment.
+        glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
+
         return true;
     }
 
@@ -211,10 +215,12 @@ namespace {
      * Checks whether the device (generally) supports the specified combination of
      * pixel format and channel order for the specified texture type.
      */
-    bool RenderingDeviceImpl::_check_texture_format_impl(graphics::textures::Texture::Type /*texture_type*/, PixelFormat /*pixel_format*/, ChannelOrder /*channel_order*/)
+    bool RenderingDeviceImpl::_check_texture_format_impl(graphics::textures::Texture::Type /*texture_type*/, PixelFormat pixel_format, ChannelOrder channel_order)
     {
-        // Textures are not supported yet.
-        return false;
+        // OpenGL (4.5) supports all of its sized internal formats for all texture
+        // types, so it only depends on whether the pixel data can be taken as they
+        // are.
+        return mappings::_gl_pixel_format_from(pixel_format, channel_order).has_value();
     }
 
 

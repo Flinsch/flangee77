@@ -87,6 +87,7 @@ namespace xl7::graphics::impl::opengl {
     static constexpr GLenum GL_INT                                          = 0x1404;
     static constexpr GLenum GL_UNSIGNED_INT                                 = 0x1405;
     static constexpr GLenum GL_FLOAT                                        = 0x1406;
+    static constexpr GLenum GL_HALF_FLOAT                                   = 0x140B;
     static constexpr GLenum GL_BGRA                                         = 0x80E1;
 
     // Buffers
@@ -255,6 +256,89 @@ namespace xl7::graphics::impl::opengl {
     static constexpr GLenum GL_CLAMP_TO_EDGE                                = 0x812F;
     static constexpr GLenum GL_MIRRORED_REPEAT                              = 0x8370;
     static constexpr GLenum GL_MIRROR_CLAMP_TO_EDGE                         = 0x8743;
+
+    // Textures and pixel transfer
+    static constexpr GLenum GL_TEXTURE_2D                                   = 0x0DE1;
+    static constexpr GLenum GL_TEXTURE_SWIZZLE_RGBA                         = 0x8E46;
+    static constexpr GLenum GL_UNPACK_ROW_LENGTH                            = 0x0CF2;
+    static constexpr GLenum GL_UNPACK_ALIGNMENT                             = 0x0CF5;
+    static constexpr GLenum GL_RED                                          = 0x1903;
+    static constexpr GLenum GL_RG                                           = 0x8227;
+    static constexpr GLenum GL_RGB                                          = 0x1907;
+    static constexpr GLenum GL_RGBA                                         = 0x1908;
+    static constexpr GLenum GL_BGR                                          = 0x80E0;
+    static constexpr GLenum GL_RED_INTEGER                                  = 0x8D94;
+    static constexpr GLenum GL_RG_INTEGER                                   = 0x8228;
+    static constexpr GLenum GL_RGB_INTEGER                                  = 0x8D98;
+    static constexpr GLenum GL_RGBA_INTEGER                                 = 0x8D99;
+    static constexpr GLenum GL_BGR_INTEGER                                  = 0x8D9A;
+    static constexpr GLenum GL_BGRA_INTEGER                                 = 0x8D9B;
+    static constexpr GLenum GL_UNSIGNED_SHORT_4_4_4_4                       = 0x8033;
+    static constexpr GLenum GL_UNSIGNED_SHORT_5_5_5_1                       = 0x8034;
+    static constexpr GLenum GL_UNSIGNED_INT_8_8_8_8                         = 0x8035;
+    static constexpr GLenum GL_UNSIGNED_INT_10_10_10_2                      = 0x8036;
+    static constexpr GLenum GL_UNSIGNED_SHORT_5_6_5                         = 0x8363;
+    static constexpr GLenum GL_UNSIGNED_SHORT_5_6_5_REV                     = 0x8364;
+    static constexpr GLenum GL_UNSIGNED_SHORT_4_4_4_4_REV                   = 0x8365;
+    static constexpr GLenum GL_UNSIGNED_SHORT_1_5_5_5_REV                   = 0x8366;
+    static constexpr GLenum GL_UNSIGNED_INT_8_8_8_8_REV                     = 0x8367;
+    static constexpr GLenum GL_UNSIGNED_INT_2_10_10_10_REV                  = 0x8368;
+    static constexpr GLenum GL_UNSIGNED_INT_10F_11F_11F_REV                 = 0x8C3B;
+
+    // Sized internal formats
+    static constexpr GLenum GL_R8                                           = 0x8229;
+    static constexpr GLenum GL_R8_SNORM                                     = 0x8F94;
+    static constexpr GLenum GL_R8UI                                         = 0x8232;
+    static constexpr GLenum GL_R8I                                          = 0x8231;
+    static constexpr GLenum GL_R16                                          = 0x822A;
+    static constexpr GLenum GL_R16_SNORM                                    = 0x8F98;
+    static constexpr GLenum GL_R16UI                                        = 0x8234;
+    static constexpr GLenum GL_R16I                                         = 0x8233;
+    static constexpr GLenum GL_R16F                                         = 0x822D;
+    static constexpr GLenum GL_R32UI                                        = 0x8236;
+    static constexpr GLenum GL_R32I                                         = 0x8235;
+    static constexpr GLenum GL_R32F                                         = 0x822E;
+    static constexpr GLenum GL_RG8                                          = 0x822B;
+    static constexpr GLenum GL_RG8_SNORM                                    = 0x8F95;
+    static constexpr GLenum GL_RG8UI                                        = 0x8238;
+    static constexpr GLenum GL_RG8I                                         = 0x8237;
+    static constexpr GLenum GL_RG16                                         = 0x822C;
+    static constexpr GLenum GL_RG16_SNORM                                   = 0x8F99;
+    static constexpr GLenum GL_RG16UI                                       = 0x823A;
+    static constexpr GLenum GL_RG16I                                        = 0x8239;
+    static constexpr GLenum GL_RG16F                                        = 0x822F;
+    static constexpr GLenum GL_RG32UI                                       = 0x823C;
+    static constexpr GLenum GL_RG32I                                        = 0x823B;
+    static constexpr GLenum GL_RG32F                                        = 0x8230;
+    static constexpr GLenum GL_RGB4                                         = 0x804F;
+    static constexpr GLenum GL_RGB5                                         = 0x8050;
+    static constexpr GLenum GL_RGB565                                       = 0x8D62;
+    static constexpr GLenum GL_RGB8                                         = 0x8051;
+    static constexpr GLenum GL_RGB8_SNORM                                   = 0x8F96;
+    static constexpr GLenum GL_RGB8UI                                       = 0x8D7D;
+    static constexpr GLenum GL_RGB8I                                        = 0x8D8F;
+    static constexpr GLenum GL_R11F_G11F_B10F                               = 0x8C3A;
+    static constexpr GLenum GL_RGB16                                        = 0x8054;
+    static constexpr GLenum GL_RGB16F                                       = 0x881B;
+    static constexpr GLenum GL_RGB32UI                                      = 0x8D71;
+    static constexpr GLenum GL_RGB32I                                       = 0x8D83;
+    static constexpr GLenum GL_RGB32F                                       = 0x8815;
+    static constexpr GLenum GL_RGBA4                                        = 0x8056;
+    static constexpr GLenum GL_RGB5_A1                                      = 0x8057;
+    static constexpr GLenum GL_RGBA8                                        = 0x8058;
+    static constexpr GLenum GL_RGBA8_SNORM                                  = 0x8F97;
+    static constexpr GLenum GL_RGBA8UI                                      = 0x8D7C;
+    static constexpr GLenum GL_RGBA8I                                       = 0x8D8E;
+    static constexpr GLenum GL_RGB10_A2                                     = 0x8059;
+    static constexpr GLenum GL_RGB10_A2UI                                   = 0x906F;
+    static constexpr GLenum GL_RGBA16                                       = 0x805B;
+    static constexpr GLenum GL_RGBA16_SNORM                                 = 0x8F9B;
+    static constexpr GLenum GL_RGBA16UI                                     = 0x8D76;
+    static constexpr GLenum GL_RGBA16I                                      = 0x8D88;
+    static constexpr GLenum GL_RGBA16F                                      = 0x881A;
+    static constexpr GLenum GL_RGBA32UI                                     = 0x8D70;
+    static constexpr GLenum GL_RGBA32I                                      = 0x8D82;
+    static constexpr GLenum GL_RGBA32F                                      = 0x8814;
 
     // Debug output
     static constexpr GLenum GL_DONT_CARE                                    = 0x1100;

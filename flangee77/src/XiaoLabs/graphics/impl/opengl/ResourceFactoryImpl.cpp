@@ -1,5 +1,7 @@
 #include "ResourceFactoryImpl.h"
 
+#include "./textures/Texture2DImpl.h"
+
 #include "./meshes/VertexBufferImpl.h"
 #include "./meshes/IndexBufferImpl.h"
 
@@ -18,9 +20,9 @@ namespace xl7::graphics::impl::opengl {
 
 
 
-    graphics::textures::Texture2D* ResourceFactoryImpl::create_texture_2d(const resources::Resource::CreateContext& /*ctx*/, const graphics::textures::Texture2DDesc& /*desc*/)
+    graphics::textures::Texture2D* ResourceFactoryImpl::create_texture_2d(const resources::Resource::CreateContext& ctx, const graphics::textures::Texture2DDesc& desc)
     {
-        return nullptr;
+        return textures::Texture2DImpl::Attorney::create(ctx, desc);
     }
 
     graphics::textures::Texture3D* ResourceFactoryImpl::create_texture_3d(const resources::Resource::CreateContext& /*ctx*/, const graphics::textures::Texture3DDesc& /*desc*/)

@@ -7,6 +7,7 @@
 #include "./shaders/VertexShaderImpl.h"
 #include "./shaders/shader_programs.h"
 #include "./states/SamplerStateImpl.h"
+#include "./textures/Texture2DImpl.h"
 
 #include "../../meshes/MeshUtil.h"
 
@@ -237,8 +238,8 @@ namespace xl7::graphics::impl::opengl {
 
         _flush_uniform_buffers(resolved_draw_states);
 
-        _flush_sampler_states(resolved_draw_states.vs, graphics::shaders::Shader::Type::VertexShader);
-        _flush_sampler_states(resolved_draw_states.ps, graphics::shaders::Shader::Type::PixelShader);
+        _flush_texture_sampler_states(resolved_draw_states.vs, graphics::shaders::Shader::Type::VertexShader);
+        _flush_texture_sampler_states(resolved_draw_states.ps, graphics::shaders::Shader::Type::PixelShader);
 
         _flush_viewport(resolved_draw_states.viewport);
 
@@ -397,23 +398,30 @@ namespace xl7::graphics::impl::opengl {
     }
 
     /**
-     * Binds the sampler objects of the indirectly/implicitly specified shader
-     * stage.
+     * Binds the textures and sampler objects of the indirectly/implicitly
+     * specified shader stage.
      */
-    void RenderingContextImpl::_flush_sampler_states(const ResolvedTextureSamplerStates& resolved_texture_sampler_states, graphics::shaders::Shader::Type shader_type)
+    void RenderingContextImpl::_flush_texture_sampler_states(const ResolvedTextureSamplerStates& resolved_texture_sampler_states, graphics::shaders::Shader::Type shader_type)
     {
         const unsigned slot_count = get_rendering_device()->get_capabilities().max_texture_sampler_slot_count;
 
+        GLuint gl_textures[pipeline::AbstractShaderStage::MAX_TEXTURE_SAMPLER_SLOTS] = {};
         GLuint gl_samplers[pipeline::AbstractShaderStage::MAX_TEXTURE_SAMPLER_SLOTS] = {};
         for (unsigned slot_index = 0; slot_index < slot_count; ++slot_index)
         {
+            const auto* texture = resolved_texture_sampler_states.textures[slot_index];
+            if (texture && texture->get_type() == graphics::textures::Texture::Type::Texture2D)
+                gl_textures[slot_index] = static_cast<const textures::Texture2DImpl*>(texture)->get_gl_texture(); // NOLINT(*-pro-type-static-cast-downcast)
+
             const auto* sampler_state = static_cast<const states::SamplerStateImpl*>(resolved_texture_sampler_states.sampler_states[slot_index]); // NOLINT(*-pro-type-static-cast-downcast)
             gl_samplers[slot_index] = sampler_state ? sampler_state->get_gl_sampler() : 0;
         }
 
-        // Sampler objects can be deleted (and their names reused) at any time, so
-        // they are bound for each draw call instead of being tracked.
-        glBindSamplers(shaders::get_binding_offsets(shader_type).texture_unit, static_cast<GLsizei>(slot_count), gl_samplers);
+        // Textures and sampler objects can be deleted (and their names reused) at
+        // any time, so they are bound for each draw call instead of being tracked.
+        const unsigned texture_unit_offset = shaders::get_binding_offsets(shader_type).texture_unit;
+        glBindTextures(texture_unit_offset, static_cast<GLsizei>(slot_count), gl_textures);
+        glBindSamplers(texture_unit_offset, static_cast<GLsizei>(slot_count), gl_samplers);
     }
 
     /**

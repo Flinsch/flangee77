@@ -291,6 +291,8 @@ if(XL7_GRAPHICS_OPENGL)
         graphics/impl/opengl/states/DepthStencilStateImpl.cpp
         graphics/impl/opengl/states/RasterizerStateImpl.cpp
         graphics/impl/opengl/states/SamplerStateImpl.cpp
+
+        graphics/impl/opengl/textures/Texture2DImpl.cpp
     )
 
     if(WIN32)

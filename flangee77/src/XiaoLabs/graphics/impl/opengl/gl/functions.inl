@@ -93,6 +93,16 @@ XL7_GL_FUNCTION(void, glSamplerParameterf, (GLuint sampler, GLenum pname, GLfloa
 XL7_GL_FUNCTION(void, glSamplerParameterfv, (GLuint sampler, GLenum pname, const GLfloat* param))
 XL7_GL_FUNCTION(void, glBindSamplers, (GLuint first, GLsizei count, const GLuint* samplers))
 
+// Textures
+XL7_GL_FUNCTION(void, glCreateTextures, (GLenum target, GLsizei n, GLuint* textures))
+XL7_GL_FUNCTION(void, glDeleteTextures, (GLsizei n, const GLuint* textures))
+XL7_GL_FUNCTION(void, glTextureStorage2D, (GLuint texture, GLsizei levels, GLenum internalformat, GLsizei width, GLsizei height))
+XL7_GL_FUNCTION(void, glTextureSubImage2D, (GLuint texture, GLint level, GLint xoffset, GLint yoffset, GLsizei width, GLsizei height, GLenum format, GLenum type, const void* pixels))
+XL7_GL_FUNCTION(void, glTextureParameteriv, (GLuint texture, GLenum pname, const GLint* param))
+XL7_GL_FUNCTION(void, glInvalidateTexImage, (GLuint texture, GLint level))
+XL7_GL_FUNCTION(void, glBindTextures, (GLuint first, GLsizei count, const GLuint* textures))
+XL7_GL_FUNCTION(void, glPixelStorei, (GLenum pname, GLint param))
+
 // Debug output
 XL7_GL_FUNCTION(void, glDebugMessageCallback, (GLDEBUGPROC callback, const void* user_param))
 XL7_GL_FUNCTION(void, glDebugMessageControl, (GLenum source, GLenum type, GLenum severity, GLsizei count, const GLuint* ids, GLboolean enabled))

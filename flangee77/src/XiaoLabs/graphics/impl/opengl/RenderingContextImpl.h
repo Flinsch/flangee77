@@ -154,10 +154,10 @@ private:
     static void _bind_uniform_buffers(const RenderingDeviceImpl::UniformBufferWrappers& uniform_buffer_wrappers, graphics::shaders::Shader::Type shader_type);
 
     /**
-     * Binds the sampler objects of the indirectly/implicitly specified shader
-     * stage.
+     * Binds the textures and sampler objects of the indirectly/implicitly
+     * specified shader stage.
      */
-    void _flush_sampler_states(const ResolvedTextureSamplerStates& resolved_texture_sampler_states, graphics::shaders::Shader::Type shader_type);
+    void _flush_texture_sampler_states(const ResolvedTextureSamplerStates& resolved_texture_sampler_states, graphics::shaders::Shader::Type shader_type);
 
     /**
      * Transfers the specified rasterizer state to the device if necessary.
