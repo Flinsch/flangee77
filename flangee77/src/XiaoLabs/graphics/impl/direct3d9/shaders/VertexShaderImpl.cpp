@@ -39,20 +39,7 @@ namespace xl7::graphics::impl::direct3d9::shaders {
      */
     bool VertexShaderImpl::_acquire_impl()
     {
-        auto* d3d_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->get_raw_d3d_device();
-        assert(d3d_device);
-
-        HRESULT hresult = d3d_device->CreateVertexShader(
-            reinterpret_cast<const DWORD*>(get_bytecode().data()),
-            &_d3d_vertex_shader);
-
-        if (FAILED(hresult))
-        {
-            LOG_ERROR(errors::d3d9_result(hresult, u8"IDirect3DDevice9::CreateVertexShader"));
-            return false;
-        }
-
-        return true;
+        return _create_d3d_vertex_shader(get_bytecode());
     }
 
     /**
@@ -103,7 +90,38 @@ namespace xl7::graphics::impl::direct3d9::shaders {
      */
     bool VertexShaderImpl::_on_recompile_impl(cl7::byte_view bytecode)
     {
-        return _acquire_impl();
+        // Unlike on acquiring, the new bytecode has not been adopted yet.
+        return _create_d3d_vertex_shader(bytecode);
+    }
+
+
+
+    // #############################################################################
+    // Helpers
+    // #############################################################################
+
+    /**
+     * Creates the Direct3D 9 vertex shader from the given bytecode, replacing the
+     * current one only on success.
+     */
+    bool VertexShaderImpl::_create_d3d_vertex_shader(cl7::byte_view bytecode)
+    {
+        auto* d3d_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->get_raw_d3d_device();
+        assert(d3d_device);
+
+        wrl::ComPtr<IDirect3DVertexShader9> d3d_vertex_shader;
+        HRESULT hresult = d3d_device->CreateVertexShader(
+            reinterpret_cast<const DWORD*>(bytecode.data()),
+            &d3d_vertex_shader);
+
+        if (FAILED(hresult))
+        {
+            LOG_ERROR(errors::d3d9_result(hresult, u8"IDirect3DDevice9::CreateVertexShader"));
+            return false;
+        }
+
+        _d3d_vertex_shader = std::move(d3d_vertex_shader);
+        return true;
     }
 
 

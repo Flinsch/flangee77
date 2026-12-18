@@ -39,22 +39,7 @@ namespace xl7::graphics::impl::direct3d11::shaders {
      */
     bool VertexShaderImpl::_acquire_impl()
     {
-        auto* d3d_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->get_raw_d3d_device();
-        assert(d3d_device);
-
-        HRESULT hresult = d3d_device->CreateVertexShader(
-            get_bytecode().data(),
-            get_bytecode().size(),
-            nullptr,
-            &_d3d_vertex_shader);
-
-        if (FAILED(hresult))
-        {
-            LOG_ERROR(errors::d3d11_result(hresult, u8"ID3D11Device::CreateVertexShader"));
-            return false;
-        }
-
-        return true;
+        return _create_d3d_vertex_shader(get_bytecode());
     }
 
     /**
@@ -107,7 +92,46 @@ namespace xl7::graphics::impl::direct3d11::shaders {
      */
     bool VertexShaderImpl::_on_recompile_impl(cl7::byte_view bytecode)
     {
-        return _acquire_impl();
+        // Unlike on acquiring, the new bytecode has not been adopted yet.
+        if (!_create_d3d_vertex_shader(bytecode))
+            return false;
+
+        // The constant buffers may have changed.
+        GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->_release_d3d_constant_buffers(get_id());
+
+        return true;
+    }
+
+
+
+    // #############################################################################
+    // Helpers
+    // #############################################################################
+
+    /**
+     * Creates the Direct3D 11 vertex shader from the given bytecode, replacing the
+     * current one only on success.
+     */
+    bool VertexShaderImpl::_create_d3d_vertex_shader(cl7::byte_view bytecode)
+    {
+        auto* d3d_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->get_raw_d3d_device();
+        assert(d3d_device);
+
+        wrl::ComPtr<ID3D11VertexShader> d3d_vertex_shader;
+        HRESULT hresult = d3d_device->CreateVertexShader(
+            bytecode.data(),
+            bytecode.size(),
+            nullptr,
+            &d3d_vertex_shader);
+
+        if (FAILED(hresult))
+        {
+            LOG_ERROR(errors::d3d11_result(hresult, u8"ID3D11Device::CreateVertexShader"));
+            return false;
+        }
+
+        _d3d_vertex_shader = std::move(d3d_vertex_shader);
+        return true;
     }
 
 
