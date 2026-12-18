@@ -133,7 +133,7 @@ namespace {
 
                 d3d_input_element_descs.push_back(d3d_input_element_desc);
 
-                offset += static_cast<unsigned>(element.get_size());
+                offset += element.get_size();
             } // for each vertex element
         } // for each vertex stream
 
