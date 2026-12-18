@@ -476,7 +476,7 @@ namespace {
         if (!resolved_shader_states.abstract_shader)
             return true;
 
-        auto constant_buffer_wrappers = get_rendering_device_impl<RenderingDeviceImpl>()->_find_or_create_d3d_constant_buffers(resolved_shader_states.abstract_shader->get_id());
+        const auto& constant_buffer_wrappers = get_rendering_device_impl<RenderingDeviceImpl>()->_find_or_create_d3d_constant_buffers(resolved_shader_states.abstract_shader->get_id());
 
         for (unsigned mapping_index = 0; mapping_index < resolved_shader_states.constant_buffer_count; ++mapping_index)
         {

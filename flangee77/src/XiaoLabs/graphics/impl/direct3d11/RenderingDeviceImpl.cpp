@@ -149,7 +149,7 @@ namespace {
      * Tries to find actual Direct3D 11 constant buffers for the specified shader,
      * and otherwise creates some.
      */
-    std::span<shaders::D3DConstantBufferWrapper*> RenderingDeviceImpl::_find_or_create_d3d_constant_buffers(resources::ResourceId shader_id)
+    const RenderingDeviceImpl::ConstantBufferWrappers& RenderingDeviceImpl::_find_or_create_d3d_constant_buffers(resources::ResourceId shader_id)
     {
         auto it = _d3d_constant_buffers_by_shader_id.find(shader_id);
         if (it != _d3d_constant_buffers_by_shader_id.end())
@@ -158,23 +158,27 @@ namespace {
         auto* shader = get_shader_manager()->find_resource<graphics::shaders::Shader>(shader_id);
         assert(shader);
         if (!shader)
-            return {};
+        {
+            static constexpr ConstantBufferWrappers no_constant_buffer_wrappers = {};
+            return no_constant_buffer_wrappers;
+        }
 
-        _d3d_constant_buffers_by_shader_id.insert(std::make_pair(shader_id, std::vector<shaders::D3DConstantBufferWrapper*>()));
-        std::vector<shaders::D3DConstantBufferWrapper*>& d3d_constant_buffer_wrappers = _d3d_constant_buffers_by_shader_id[shader_id];
+        ConstantBufferWrappers& d3d_constant_buffer_wrappers = _d3d_constant_buffers_by_shader_id[shader_id];
+        d3d_constant_buffer_wrappers.fill(nullptr);
 
         for (const auto& constant_buffer_declaration : shader->get_reflection_result().constant_buffer_declarations)
         {
+            assert(constant_buffer_declaration.index < d3d_constant_buffer_wrappers.size());
+            if (constant_buffer_declaration.index >= d3d_constant_buffer_wrappers.size())
+                continue;
+
             shaders::D3DConstantBufferWrapper* d3d_constant_buffer_wrapper = _find_or_create_d3d_constant_buffer(constant_buffer_declaration.layout);
             assert(d3d_constant_buffer_wrapper);
             if (!d3d_constant_buffer_wrapper)
                 continue;
 
-            d3d_constant_buffer_wrappers.push_back(d3d_constant_buffer_wrapper);
-
-            for (const auto& entry_ptr : _d3d_constant_buffer_registry)
-                if (entry_ptr.get() == d3d_constant_buffer_wrapper)
-                    entry_ptr->add_reference();
+            d3d_constant_buffer_wrapper->add_reference();
+            d3d_constant_buffer_wrappers[constant_buffer_declaration.index] = d3d_constant_buffer_wrapper;
         } // for each constant buffer declaration
 
         return d3d_constant_buffer_wrappers;
@@ -192,6 +196,9 @@ namespace {
 
         for (shaders::D3DConstantBufferWrapper* d3d_constant_buffer_wrapper : it->second)
         {
+            if (!d3d_constant_buffer_wrapper)
+                continue;
+
             for (auto it = _d3d_constant_buffer_registry.begin(); it != _d3d_constant_buffer_registry.end(); )
             {
                 auto& entry_ptr = *it;

@@ -17,7 +17,7 @@ struct ConstantBufferDeclaration
     /** The name of the constant buffer. */
     cl7::astring name;
 
-    /** The 0-based index of the constant buffer. */
+    /** The 0-based stage-local slot index the constant buffer is bound to. */
     unsigned index;
 
     /** The layout specification of the constant buffer. */

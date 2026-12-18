@@ -9,6 +9,9 @@
 #include "../shared/meshes/VertexBufferBinding.h"
 #include "../shared/meshes/ComposedVertexLayout.h"
 
+#include "../../pipeline/AbstractShaderStage.h"
+
+#include <array>
 #include <unordered_map>
 #include <vector>
 
@@ -59,6 +62,11 @@ public:
     // #############################################################################
 
     /**
+     * The Direct3D 11 constant buffers of a shader, indexed by slot (register).
+     */
+    using ConstantBufferWrappers = std::array<shaders::D3DConstantBufferWrapper*, pipeline::AbstractShaderStage::MAX_CONSTANT_BUFFER_SLOTS>;
+
+    /**
      * Tries to find a suitable Direct3D 11 input layout based on the currently set
      * vertex buffer(s).
      */
@@ -81,7 +89,7 @@ public:
      * Tries to find actual Direct3D 11 constant buffers for the specified shader,
      * and otherwise creates some.
      */
-    std::span<shaders::D3DConstantBufferWrapper*> _find_or_create_d3d_constant_buffers(resources::ResourceId shader_id);
+    const ConstantBufferWrappers& _find_or_create_d3d_constant_buffers(resources::ResourceId shader_id);
 
     /**
      * Releases the actual Direct3D 11 constant buffers associated with the
@@ -217,7 +225,7 @@ private:
     std::unordered_map<shared::meshes::ComposedVertexLayout, wrl::ComPtr<ID3D11InputLayout>> _d3d_input_layouts_by_layout;
 
     std::vector<std::unique_ptr<shaders::D3DConstantBufferWrapper>> _d3d_constant_buffer_registry;
-    std::unordered_map<resources::ResourceId, std::vector<shaders::D3DConstantBufferWrapper*>> _d3d_constant_buffers_by_shader_id;
+    std::unordered_map<resources::ResourceId, ConstantBufferWrappers> _d3d_constant_buffers_by_shader_id;
 
 }; // class RenderingDeviceImpl
 

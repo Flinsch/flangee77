@@ -74,7 +74,19 @@ namespace xl7::graphics::impl::direct3d11::shaders {
             if (d3d_shader_buffer_desc.Type != D3D_CT_CBUFFER)
                 continue;
 
-            constant_buffer_declarations.emplace_back(graphics::shaders::ConstantBufferDeclaration{.name = cl7::astring{d3d_shader_buffer_desc.Name}, .index = cbuffer_index, .layout = {}});
+            // The position in this enumeration is not necessarily
+            // the slot (register) the constant buffer is bound to,
+            // for example if a single constant buffer is bound to b1.
+            D3D11_SHADER_INPUT_BIND_DESC d3d_shader_input_bind_desc;
+            hresult = d3d_shader_reflection->GetResourceBindingDescByName(d3d_shader_buffer_desc.Name, &d3d_shader_input_bind_desc);
+
+            if (FAILED(hresult))
+            {
+                LOG_ERROR(errors::d3d11_result(hresult, u8"ID3D11ShaderReflection::GetResourceBindingDescByName"));
+                continue;
+            }
+
+            constant_buffer_declarations.emplace_back(graphics::shaders::ConstantBufferDeclaration{.name = cl7::astring{d3d_shader_buffer_desc.Name}, .index = d3d_shader_input_bind_desc.BindPoint, .layout = {}});
             auto& constant_declarations = constant_buffer_declarations.back().layout.constant_declarations;
 
             for (unsigned variable_index = 0; variable_index < d3d_shader_buffer_desc.Variables; ++variable_index)
