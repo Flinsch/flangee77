@@ -1,5 +1,7 @@
 #include "mappings.h"
 
+#include "../../PixelLayout.h"
+
 
 
 namespace xl7::graphics::impl::opengl::mappings {
@@ -205,9 +207,10 @@ namespace {
         // The channel order is the order of the components in memory (with the
         // first one in the least significant bits of a packed format). Relative to
         // RGBA, the color components may be reversed (BGR), and the alpha component
-        // (or padding) may come first.
+        // may come first. Padding instead of alpha always comes last.
+        const bool has_alpha = PixelLayout::determine_channel_count(pixel_format) == 4;
         const bool is_reversed = channel_order == ChannelOrder::ABGR || channel_order == ChannelOrder::BGRA;
-        const bool is_alpha_first = channel_order == ChannelOrder::ARGB || channel_order == ChannelOrder::ABGR;
+        const bool is_alpha_first = has_alpha && (channel_order == ChannelOrder::ARGB || channel_order == ChannelOrder::ABGR);
 
         GLenum format = 0;
         GLenum type = 0;

@@ -14,6 +14,12 @@ namespace xl7::graphics {
  * channel order affects how component data in memory is mapped to semantic color
  * channels (R, G, B, A).
  *
+ * The channels follow one another in this order, starting at the least significant
+ * bits of a pixel. As flangee77 assumes a little-endian byte order, this is also
+ * their order in memory, wherever the channels are whole bytes. Channels a pixel
+ * format does not have are skipped, and padding (X) always comes last: for
+ * R8G8B8X8, for example, RGBA and ARGB describe the same layout.
+ *
  * PixelFormat and ChannelOrder together fully describe the in-memory layout.
  */
 enum struct ChannelOrder

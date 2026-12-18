@@ -6,6 +6,30 @@ namespace xl7::graphics::impl::direct3d9::mappings {
 
 
 
+namespace {
+
+    /**
+     * Returns whether the color channels of the specified channel order follow one
+     * another in the order R, G, B (rather than B, G, R).
+     */
+    bool _is_rgb(ChannelOrder channel_order)
+    {
+        return channel_order == ChannelOrder::RGBA || channel_order == ChannelOrder::ARGB;
+    }
+
+    /**
+     * Returns the specified Direct3D 9 format if the given condition is met, the
+     * "unknown" format otherwise.
+     */
+    D3DFORMAT _d3d_format_if(bool condition, D3DFORMAT d3d_format)
+    {
+        return condition ? d3d_format : D3DFMT_UNKNOWN;
+    }
+
+} // namespace
+
+
+
     DWORD _d3d_usage_from(graphics::meshes::MeshBufferUsage mesh_buffer_usage)
     {
         // Compare if necessary:
@@ -88,10 +112,15 @@ namespace xl7::graphics::impl::direct3d9::mappings {
 
     D3DFORMAT _d3d_format_from(PixelFormat pixel_format, ChannelOrder channel_order)
     {
-        static_assert(static_cast<unsigned>(ChannelOrder::RGBA) == 0);
-        static_assert(static_cast<unsigned>(ChannelOrder::ARGB) == 1);
-        static_assert(static_cast<unsigned>(ChannelOrder::ABGR) == 2);
-        static_assert(static_cast<unsigned>(ChannelOrder::BGRA) == 3);
+        // The channel order is the order of the channels starting at the least
+        // significant bits of a pixel, whereas the components of a Direct3D 9
+        // format are named starting at the most significant bits: RGBA corresponds
+        // to A8B8G8R8, BGRA to A8R8G8B8. Formats without alpha (or with padding
+        // instead) do not care about where the alpha channel would be, formats with
+        // a single channel do not care about the order at all.
+        const bool is_rgb = _is_rgb(channel_order);
+        const bool is_rgba = channel_order == ChannelOrder::RGBA;
+        const bool is_bgra = channel_order == ChannelOrder::BGRA;
 
         // Also compare the following overview:
         // https://learn.microsoft.com/en-us/windows/win32/direct3d10/d3d10-graphics-programming-guide-resources-legacy-formats
@@ -125,33 +154,33 @@ namespace xl7::graphics::impl::direct3d9::mappings {
         case PixelFormat::R8G8_UNORM:
             return D3DFMT_UNKNOWN;
         case PixelFormat::R8G8_SNORM:
-            return D3DFMT_V8U8;
+            return _d3d_format_if(is_rgb, D3DFMT_V8U8);
         case PixelFormat::R8G8_UINT:
         case PixelFormat::R8G8_SINT:
             return D3DFMT_UNKNOWN;
 
         case PixelFormat::R16G16_UNORM:
-            return D3DFMT_G16R16;
+            return _d3d_format_if(is_rgb, D3DFMT_G16R16);
         case PixelFormat::R16G16_SNORM:
-            return D3DFMT_V16U16;
+            return _d3d_format_if(is_rgb, D3DFMT_V16U16);
         case PixelFormat::R16G16_UINT:
         case PixelFormat::R16G16_SINT:
             return D3DFMT_UNKNOWN;
         case PixelFormat::R16G16_FLOAT:
-            return D3DFMT_G16R16F;
+            return _d3d_format_if(is_rgb, D3DFMT_G16R16F);
 
         case PixelFormat::R32G32_UINT:
         case PixelFormat::R32G32_SINT:
             return D3DFMT_UNKNOWN;
         case PixelFormat::R32G32_FLOAT:
-            return D3DFMT_G32R32F;
+            return _d3d_format_if(is_rgb, D3DFMT_G32R32F);
 
         case PixelFormat::R4G4B4X4_UNORM:
-            return D3DFMT_X4R4G4B4;
+            return _d3d_format_if(!is_rgb, D3DFMT_X4R4G4B4);
         case PixelFormat::R5G5B5X1_UNORM:
-            return D3DFMT_X1R5G5B5;
+            return _d3d_format_if(!is_rgb, D3DFMT_X1R5G5B5);
         case PixelFormat::R5G6B5_UNORM:
-            return D3DFMT_R5G6B5;
+            return _d3d_format_if(!is_rgb, D3DFMT_R5G6B5);
 
         case PixelFormat::R8G8B8_UNORM:
         case PixelFormat::R8G8B8_SNORM:
@@ -160,15 +189,7 @@ namespace xl7::graphics::impl::direct3d9::mappings {
             return D3DFMT_UNKNOWN;
 
         case PixelFormat::R8G8B8X8_UNORM:
-            {
-                constexpr D3DFORMAT r8g8b8x8_map[4] = {
-                    D3DFMT_X8B8G8R8, // RGBA
-                    D3DFMT_X8R8G8B8, // ARGB
-                    D3DFMT_X8B8G8R8, // ABGR
-                    D3DFMT_X8R8G8B8, // BGRA
-                };
-                return r8g8b8x8_map[static_cast<unsigned>(channel_order)];
-            }
+            return is_rgb ? D3DFMT_X8B8G8R8 : D3DFMT_X8R8G8B8;
 
         case PixelFormat::R11G11B10_FLOAT:
             return D3DFMT_UNKNOWN;
@@ -183,54 +204,42 @@ namespace xl7::graphics::impl::direct3d9::mappings {
             return D3DFMT_UNKNOWN;
 
         case PixelFormat::R4G4B4A4_UNORM:
-            return D3DFMT_A4R4G4B4;
+            return _d3d_format_if(is_bgra, D3DFMT_A4R4G4B4);
         case PixelFormat::R5G5B5A1_UNORM:
-            return D3DFMT_A1R5G5B5;
+            return _d3d_format_if(is_bgra, D3DFMT_A1R5G5B5);
 
         case PixelFormat::R8G8B8A8_UNORM:
-            {
-                constexpr D3DFORMAT r8g8b8a8_map[4] = {
-                    D3DFMT_A8B8G8R8, // RGBA
-                    D3DFMT_A8R8G8B8, // ARGB
-                    D3DFMT_A8B8G8R8, // ABGR
-                    D3DFMT_A8R8G8B8, // BGRA
-                };
-                return r8g8b8a8_map[static_cast<unsigned>(channel_order)];
-            }
+            if (is_rgba)
+                return D3DFMT_A8B8G8R8;
+            return _d3d_format_if(is_bgra, D3DFMT_A8R8G8B8);
         case PixelFormat::R8G8B8A8_SNORM:
-            return D3DFMT_Q8W8V8U8;
+            return _d3d_format_if(is_rgba, D3DFMT_Q8W8V8U8);
         case PixelFormat::R8G8B8A8_UINT:
         case PixelFormat::R8G8B8A8_SINT:
             return D3DFMT_UNKNOWN;
 
         case PixelFormat::R10G10B10A2_UNORM:
-            {
-                constexpr D3DFORMAT r10g10b10a2_map[4] = {
-                    D3DFMT_A2B10G10R10, // RGBA
-                    D3DFMT_A2R10G10B10, // ARGB
-                    D3DFMT_A2B10G10R10, // ABGR
-                    D3DFMT_A2R10G10B10, // BGRA
-                };
-                return r10g10b10a2_map[static_cast<unsigned>(channel_order)];
-            }
+            if (is_rgba)
+                return D3DFMT_A2B10G10R10;
+            return _d3d_format_if(is_bgra, D3DFMT_A2R10G10B10);
         case PixelFormat::R10G10B10A2_UINT:
             return D3DFMT_UNKNOWN;
 
         case PixelFormat::R16G16B16A16_UNORM:
-            return D3DFMT_A16B16G16R16;
+            return _d3d_format_if(is_rgba, D3DFMT_A16B16G16R16);
         case PixelFormat::R16G16B16A16_SNORM:
-            return D3DFMT_Q16W16V16U16;
+            return _d3d_format_if(is_rgba, D3DFMT_Q16W16V16U16);
         case PixelFormat::R16G16B16A16_UINT:
         case PixelFormat::R16G16B16A16_SINT:
             return D3DFMT_UNKNOWN;
         case PixelFormat::R16G16B16A16_FLOAT:
-            return D3DFMT_A16B16G16R16F;
+            return _d3d_format_if(is_rgba, D3DFMT_A16B16G16R16F);
 
         case PixelFormat::R32G32B32A32_UINT:
         case PixelFormat::R32G32B32A32_SINT:
             return D3DFMT_UNKNOWN;
         case PixelFormat::R32G32B32A32_FLOAT:
-            return D3DFMT_A32B32G32R32F;
+            return _d3d_format_if(is_rgba, D3DFMT_A32B32G32R32F);
 
         case PixelFormat::A8_UNORM:
             return D3DFMT_A8;
@@ -275,16 +284,16 @@ namespace xl7::graphics::impl::direct3d9::mappings {
             return {PixelFormat::R32G32_FLOAT, rgb(preferred_channel_order)};
 
         case D3DFMT_X4R4G4B4:
-            return {PixelFormat::R4G4B4X4_UNORM, ChannelOrder::BGRA};
+            return {PixelFormat::R4G4B4X4_UNORM, bgr(preferred_channel_order)};
         case D3DFMT_X1R5G5B5:
-            return {PixelFormat::R5G5B5X1_UNORM, ChannelOrder::BGRA};
+            return {PixelFormat::R5G5B5X1_UNORM, bgr(preferred_channel_order)};
         case D3DFMT_R5G6B5:
             return {PixelFormat::R5G6B5_UNORM, bgr(preferred_channel_order)};
 
         case D3DFMT_X8B8G8R8:
-            return {PixelFormat::R8G8B8X8_UNORM, ChannelOrder::RGBA};
+            return {PixelFormat::R8G8B8X8_UNORM, rgb(preferred_channel_order)};
         case D3DFMT_X8R8G8B8:
-            return {PixelFormat::R8G8B8X8_UNORM, ChannelOrder::BGRA};
+            return {PixelFormat::R8G8B8X8_UNORM, bgr(preferred_channel_order)};
 
         case D3DFMT_A4R4G4B4:
             return {PixelFormat::R4G4B4A4_UNORM, ChannelOrder::BGRA};

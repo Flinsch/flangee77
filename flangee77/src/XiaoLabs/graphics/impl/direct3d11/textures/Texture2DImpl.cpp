@@ -107,7 +107,9 @@ namespace xl7::graphics::impl::direct3d11::textures {
             return false;
         }
 
-        auto pair = mappings::_map_dxgi_format(_dxgi_format, get_desc().preferred_channel_order);
+        // Several channel orders may describe the same layout (like RGBA and ARGB
+        // for a format without alpha), so the actual one is "preferred" here.
+        auto pair = mappings::_map_dxgi_format(_dxgi_format, get_channel_order());
         assert(pair.first == get_desc().pixel_format);
         assert(pair.second == get_channel_order());
 
