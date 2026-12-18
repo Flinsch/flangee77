@@ -1,4 +1,3 @@
-
 #ifndef COMPAT_GLSLI
 #define COMPAT_GLSLI
 
@@ -8,9 +7,61 @@
 // shader inputs are named after their semantics (e.g., POSITION0, TEXCOORD0),
 // and the bindings are stage-local (as with the registers of Direct3D).
 
-// The vertex shader outputs and the pixel shader inputs are matched by their
-// locations, because the stages are linked into separate programs. VARYING
-// declares one of them in both stages alike, so it can be shared by both.
+// Code shared by both languages (in .inc files) is written in the vocabulary of
+// HLSL, which is mapped to GLSL below, and requires compat.hlsli or this file to
+// be included first. Where both languages differ beyond names, shared code has
+// to avoid the constructs in question:
+// - assigning a scalar to a vector (use a constructor, like float3(x, x, x)),
+// - casts in C style (use constructor syntax, like float(i)),
+// - comparing vectors (which yields one bool per component only in HLSL),
+// - fmod (which rounds toward zero, unlike mod in GLSL),
+// - global constants (which are uniforms in HLSL unless static; use macros),
+// - indexing matrices and constructing them from scalars or vectors (rows in
+//   HLSL, columns in GLSL),
+// - names reserved in GLSL, like sample, input, output, filter, or half,
+// - derivatives in functions available to the vertex stage (GLSL refuses them
+//   even if they are never called there).
+
+// Matrices are stored row by row (like in the math library), and vectors are
+// column vectors that are transformed by MUL(M, v), as in M * v.
+layout(std140, row_major) uniform;
+
+#define MUL(a_, b_) ((a_) * (b_))
+
+#define bool2 bvec2
+#define bool3 bvec3
+#define bool4 bvec4
+#define int2 ivec2
+#define int3 ivec3
+#define int4 ivec4
+#define uint2 uvec2
+#define uint3 uvec3
+#define uint4 uvec4
+#define float2 vec2
+#define float3 vec3
+#define float4 vec4
+
+// The dimensions of HLSL name rows first, those of GLSL columns first.
+#define float2x2 mat2
+#define float2x3 mat3x2
+#define float2x4 mat4x2
+#define float3x2 mat2x3
+#define float3x3 mat3
+#define float3x4 mat4x3
+#define float4x2 mat2x4
+#define float4x3 mat3x4
+#define float4x4 mat4
+
+#define atan2(y_, x_) atan(y_, x_)
+#define ddx dFdx
+#define ddy dFdy
+#define frac fract
+#define lerp mix
+#define rsqrt inversesqrt
+#define saturate(x_) clamp(x_, 0.0, 1.0)
+
+#define SAMPLE_TEX2D(tex_name, samp_name, uv) \
+    texture(tex_name, uv)
 
 #if defined(XL7_VERTEX_SHADER)
 
@@ -20,6 +71,9 @@ out gl_PerVertex
     vec4 gl_Position;
 };
 
+// The vertex shader outputs and the pixel shader inputs are matched by their
+// locations, because the stages are linked into separate programs. VARYING
+// declares one of them in both stages alike, so it can be shared by both.
 #define VARYING(location_, type_, name_) \
     layout(location = location_) out type_ name_
 

@@ -1,5 +1,6 @@
 
 #include "../include/compat.glsli"
+#include "../include/screen.inc"
 
 VARYING(0, vec2, vertex_uv);
 VARYING(1, vec4, vertex_color);
@@ -25,11 +26,7 @@ in float TEXCOORD2;
 
 void mainVertex()
 {
-    vec2 ndc;
-    ndc.x = POSITION0.x * InvTargetSize.x * 2.0 - 1.0;
-    ndc.y = 1.0 - POSITION0.y * InvTargetSize.y * 2.0;
-
-    gl_Position = vec4(ndc, 0.5, 1.0);
+    gl_Position = vec4(pixel_to_ndc(POSITION0, InvTargetSize), 0.5, 1.0);
     vertex_uv = TEXCOORD0;
     vertex_color = COLOR0;
     vertex_weight = TEXCOORD1;
@@ -42,6 +39,8 @@ void mainVertex()
 
 
 #if defined(XL7_PIXEL_SHADER)
+
+#include "atlas-renderer-common.inc"
 
 layout(binding = 0) uniform sampler2D GlyphAtlas;
 

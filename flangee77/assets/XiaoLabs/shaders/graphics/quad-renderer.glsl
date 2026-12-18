@@ -1,6 +1,7 @@
 #version 450 core
 
 #include "../include/compat.glsli"
+#include "../include/screen.inc"
 
 VARYING(0, vec2, vertex_uv);
 VARYING(1, vec4, vertex_color);
@@ -21,11 +22,7 @@ in vec4 COLOR0;
 // Screen pixel space (y-down, origin top-left) to NDC, no projection matrix.
 void mainVertex()
 {
-    vec2 ndc;
-    ndc.x = POSITION0.x * InvTargetSize.x * 2.0 - 1.0;
-    ndc.y = 1.0 - POSITION0.y * InvTargetSize.y * 2.0;
-
-    gl_Position = vec4(ndc, 0.5, 1.0);
+    gl_Position = vec4(pixel_to_ndc(POSITION0, InvTargetSize), 0.5, 1.0);
     vertex_uv = TEXCOORD0;
     vertex_color = COLOR0;
 }

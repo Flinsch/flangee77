@@ -1,8 +1,18 @@
-
 #ifndef COMPAT_HLSLI
 #define COMPAT_HLSLI
 
+// The HLSL counterpart of compat.glsli. Code shared by both languages (in .inc
+// files) is written in the vocabulary of HLSL, which compat.glsli maps to GLSL,
+// and requires one of the two to be included first. See compat.glsli for what
+// shared code has to avoid.
+
 // D3D9_COMPAT is defined by D3DShaderCompiler for shader model < 4 (SM3 / D3D9).
+
+// Matrices are stored row by row (like in the math library), and vectors are
+// column vectors that are transformed by MUL(M, v), as in M * v.
+#pragma pack_matrix(row_major)
+
+#define MUL(a_, b_) mul(a_, b_)
 
 // Any PixelIn struct must declare VS_POSITION as its first member (even if
 // unused in the pixel shader body). D3D11 links VS outputs to PS inputs by
