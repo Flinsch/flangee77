@@ -1,5 +1,9 @@
 var NAVTREEINDEX85 =
 {
+"functions_func_u.html":[9,3,1,21],
+"functions_func_v.html":[9,3,1,22],
+"functions_func_w.html":[9,3,1,23],
+"functions_func_x.html":[9,3,1,24],
 "functions_func_y.html":[9,3,1,25],
 "functions_func_z.html":[9,3,1,26],
 "functions_func_~.html":[9,3,1,27],

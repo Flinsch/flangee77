@@ -1,5 +1,9 @@
 var NAVTREEINDEX71 =
 {
+"dd/d48/classfl7_1_1fonts_1_1raster_1_1OversampledBitmapRasterizer.html#a1233e8883d08cfb6a3fd0ff4a8456337":[7,0,3,0,1,6,3],
+"dd/d48/classfl7_1_1fonts_1_1raster_1_1OversampledBitmapRasterizer.html#a1233e8883d08cfb6a3fd0ff4a8456337":[9,0,3,0,1,5,3],
+"dd/d48/classfl7_1_1fonts_1_1raster_1_1OversampledBitmapRasterizer.html#a14ddd448cba746bc10ae3bca2a069b55":[7,0,3,0,1,6,5],
+"dd/d48/classfl7_1_1fonts_1_1raster_1_1OversampledBitmapRasterizer.html#a14ddd448cba746bc10ae3bca2a069b55":[9,0,3,0,1,5,5],
 "dd/d48/classfl7_1_1fonts_1_1raster_1_1OversampledBitmapRasterizer.html#a355a9fc85c08f361b3291894aacd3200":[7,0,3,0,1,6,2],
 "dd/d48/classfl7_1_1fonts_1_1raster_1_1OversampledBitmapRasterizer.html#a355a9fc85c08f361b3291894aacd3200":[9,0,3,0,1,5,2],
 "dd/d48/classfl7_1_1fonts_1_1raster_1_1OversampledBitmapRasterizer.html#a618b33bc9ee41f5ddbcb5d7aad930f21":[7,0,3,0,1,6,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX71 =
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html":[9,0,8,1,1,0,5],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a0039f384fac3a5776c06bdc88dba99a9":[7,0,7,2,1,0,7,26],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a0039f384fac3a5776c06bdc88dba99a9":[9,0,8,1,1,0,5,26],
-"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a02841fce087dda35afef10bd145d2572":[7,0,7,2,1,0,7,24],
-"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a02841fce087dda35afef10bd145d2572":[9,0,8,1,1,0,5,24],
-"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a0be4d69bbe91a84428962b0d7cd4c853":[7,0,7,2,1,0,7,11],
-"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a0be4d69bbe91a84428962b0d7cd4c853":[9,0,8,1,1,0,5,11],
-"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a4818d4efcd8d1c5e0e956129f834a6a7":[7,0,7,2,1,0,7,20]
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a02841fce087dda35afef10bd145d2572":[7,0,7,2,1,0,7,24]
 };

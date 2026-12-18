@@ -1,5 +1,9 @@
 var NAVTREEINDEX72 =
 {
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a02841fce087dda35afef10bd145d2572":[9,0,8,1,1,0,5,24],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a0be4d69bbe91a84428962b0d7cd4c853":[7,0,7,2,1,0,7,11],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a0be4d69bbe91a84428962b0d7cd4c853":[9,0,8,1,1,0,5,11],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a4818d4efcd8d1c5e0e956129f834a6a7":[7,0,7,2,1,0,7,20],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a4818d4efcd8d1c5e0e956129f834a6a7":[9,0,8,1,1,0,5,20],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a581294542cd0413a6ee9540b26a79efb":[7,0,7,2,1,0,7,14],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#a581294542cd0413a6ee9540b26a79efb":[9,0,8,1,1,0,5,14],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab028d6f7ff315462d3ccc61d6410d0a0":[7,0,3,0,0,0,1,19],
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab028d6f7ff315462d3ccc61d6410d0a0":[9,0,3,0,0,0,1,19],
 "dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab0922bf6af32a6af9345b9abfd12be7d":[7,0,3,0,0,0,1,33],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab0922bf6af32a6af9345b9abfd12be7d":[9,0,3,0,0,0,1,33],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab0fb1e1402e8ed7dd4fa8b16353a4fd1":[7,0,3,0,0,0,1,23],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab0fb1e1402e8ed7dd4fa8b16353a4fd1":[9,0,3,0,0,0,1,23],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab4dae6203fd63e74eaa6d5e6a7ede9b5":[7,0,3,0,0,0,1,36],
-"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab4dae6203fd63e74eaa6d5e6a7ede9b5":[9,0,3,0,0,0,1,36]
+"dd/dbc/classfl7_1_1fonts_1_1detail_1_1ttf_1_1TrueTypeFontLoader.html#ab0922bf6af32a6af9345b9abfd12be7d":[9,0,3,0,0,0,1,33]
 };

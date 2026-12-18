@@ -1,5 +1,9 @@
 var NAVTREEINDEX80 =
 {
+"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a6322bb60e5f343da7823210199a9eb17":[9,0,2,2,4,8],
+"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a73e88d5c8c0d4c672b3df8f7d4d39d26":[7,0,2,2,4,1],
+"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a73e88d5c8c0d4c672b3df8f7d4d39d26":[9,0,2,2,4,1],
+"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a843ae098543d5ee38e6c28412e6d9459":[7,0,2,2,4,5],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a843ae098543d5ee38e6c28412e6d9459":[9,0,2,2,4,5],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a9f5aab3ca281ba214b9216050910b90c":[7,0,2,2,4,4],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a9f5aab3ca281ba214b9216050910b90c":[9,0,2,2,4,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX80 =
 "df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html":[7,0,7,2,0,0,1,5,1],
 "df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html":[9,0,8,1,0,0,1,5,1],
 "df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html#a217deb86a25b82511c1ea4cc0fa1912d":[7,0,7,2,0,0,1,5,1,0],
-"df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html#a217deb86a25b82511c1ea4cc0fa1912d":[9,0,8,1,0,0,1,5,1,0],
-"df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html#a2aef26f11f9f317fd4e818fd9fb9a0b3":[7,0,7,2,0,0,1,5,1,6],
-"df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html#a2aef26f11f9f317fd4e818fd9fb9a0b3":[9,0,8,1,0,0,1,5,1,6],
-"df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html#a92a85aa57eea0765d5ded5b111ac5c1b":[7,0,7,2,0,0,1,5,1,4],
-"df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html#a92a85aa57eea0765d5ded5b111ac5c1b":[9,0,8,1,0,0,1,5,1,4]
+"df/d50/structxl7_1_1graphics_1_1images_1_1codecs_1_1png_1_1Reader_1_1Header.html#a217deb86a25b82511c1ea4cc0fa1912d":[9,0,8,1,0,0,1,5,1,0]
 };

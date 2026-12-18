@@ -1,5 +1,7 @@
 var NAVTREEINDEX52 =
 {
+"d9/dfa/classxl7_1_1input_1_1Keyboard.html#a1c50a3e810bb79360facc411bc81c918":[7,0,7,3,4,2],
+"d9/dfa/classxl7_1_1input_1_1Keyboard.html#a1c50a3e810bb79360facc411bc81c918":[9,0,8,2,4,2],
 "d9/dfa/classxl7_1_1input_1_1Keyboard.html#a1f8b3afd7b97a9ee33cf3c92619ee923":[7,0,7,3,4,3],
 "d9/dfa/classxl7_1_1input_1_1Keyboard.html#a1f8b3afd7b97a9ee33cf3c92619ee923":[9,0,8,2,4,3],
 "d9/dfa/classxl7_1_1input_1_1Keyboard.html#a33c540cdd71c7bb6ee291d9fb561ba38":[7,0,7,3,4,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX52 =
 "da/d29/classdl7_1_1ini_1_1Value.html#a00ac98b2648153e3b9721056f30e7a18aec0fc0100c4fc1ce4eea230c3dc10360":[9,0,2,2,6,0,0],
 "da/d29/classdl7_1_1ini_1_1Value.html#a07f2ad3ff455592b3867ece187c23ba3":[7,0,2,2,6,33],
 "da/d29/classdl7_1_1ini_1_1Value.html#a07f2ad3ff455592b3867ece187c23ba3":[9,0,2,2,6,33],
-"da/d29/classdl7_1_1ini_1_1Value.html#a0b2db7e4665abad8d24471867308ca32":[7,0,2,2,6,50],
-"da/d29/classdl7_1_1ini_1_1Value.html#a0b2db7e4665abad8d24471867308ca32":[7,0,2,2,6,51],
-"da/d29/classdl7_1_1ini_1_1Value.html#a0b2db7e4665abad8d24471867308ca32":[9,0,2,2,6,50]
+"da/d29/classdl7_1_1ini_1_1Value.html#a0b2db7e4665abad8d24471867308ca32":[7,0,2,2,6,50]
 };

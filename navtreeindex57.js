@@ -1,5 +1,7 @@
 var NAVTREEINDEX57 =
 {
+"da/dbf/classcl7_1_1text_1_1codec_1_1Transcoder.html#ad6fbe6e409b2b8b1c1922e17e6da8ae6":[9,0,1,9,0,19,7],
+"da/dbf/classcl7_1_1text_1_1codec_1_1Transcoder.html#ae4ed9d19e8abdfeaf0d5de3002b0d521":[7,0,1,11,0,19,1],
 "da/dbf/classcl7_1_1text_1_1codec_1_1Transcoder.html#ae4ed9d19e8abdfeaf0d5de3002b0d521":[9,0,1,9,0,19,1],
 "da/dbf/classcl7_1_1text_1_1codec_1_1Transcoder.html#ae8efffb481251563b9850c8f9e10c7f7":[7,0,1,11,0,19,14],
 "da/dbf/classcl7_1_1text_1_1codec_1_1Transcoder.html#ae8efffb481251563b9850c8f9e10c7f7":[9,0,1,9,0,19,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX57 =
 "db/d02/classtl7_1_1reporting_1_1CoutLogger.html#ab8bc0dddb9e739a939a632220baeb259":[9,0,7,1,0,5],
 "db/d02/classtl7_1_1reporting_1_1CoutLogger.html#ad5d7f754cc09116ab79b0da44610dbcd":[7,0,6,2,0,12],
 "db/d02/classtl7_1_1reporting_1_1CoutLogger.html#ad5d7f754cc09116ab79b0da44610dbcd":[9,0,7,1,0,12],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#ae1a8e9b7b183031ae24d0de7ba21bf2b":[7,0,6,2,0,8],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#ae1a8e9b7b183031ae24d0de7ba21bf2b":[9,0,7,1,0,8],
-"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#af87786f510d07565d8dd9a37e1bb41ab":[7,0,6,2,0,4]
+"db/d02/classtl7_1_1reporting_1_1CoutLogger.html#ae1a8e9b7b183031ae24d0de7ba21bf2b":[7,0,6,2,0,8]
 };

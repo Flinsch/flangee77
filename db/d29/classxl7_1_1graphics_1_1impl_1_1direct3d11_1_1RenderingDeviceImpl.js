@@ -15,6 +15,7 @@ var classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl =
     [ "_find_or_create_d3d_input_layout", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#ae7fd164c1b0893020718484ab2fb1f69", null ],
     [ "_handle_device_lost_impl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#ab9f5212aee735dc4d4a672ca33d91fb1", null ],
     [ "_init_impl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#ae1ddc7888b5e637a305f6d951114a311", null ],
+    [ "_log_implementation_info", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a52be29b69f9c019fe0ccf7cad7cbf908", null ],
     [ "_present_impl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a7fa1069c90523c24c0ed2ed1e7243b36", null ],
     [ "_release_d3d_constant_buffers", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#ae8c9288ca3071047b1d96d01ff0a9707", null ],
     [ "_release_d3d_input_layouts_of_vertex_buffer", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#abe4f6ba29b299d07f928042534089731", null ],

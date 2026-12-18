@@ -10,6 +10,7 @@ var classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl =
     [ "_determine_video_memory", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html#ad80a16a32e37502bc8663f2c524da037", null ],
     [ "_handle_device_lost_impl", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html#ad4bbf5ac55943d2f81e2c0de247e5d97", null ],
     [ "_init_impl", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html#a5451b36f1d8ce1c0e24aaf9477c2c99c", null ],
+    [ "_log_implementation_info", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html#a44ff25961f009e769dbe3504a227dd31", null ],
     [ "_present_impl", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html#a0ad441f91e602140eb645b87bae01d0d", null ],
     [ "_shutdown_impl", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html#a2f8085c03de07e3592da02cd02ed4d0c", null ],
     [ "get_d3d_adapter_identifier", "d3/dd1/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingDeviceImpl.html#ab0f4cd16476fb0175d565a8ef42f1b1c", null ],

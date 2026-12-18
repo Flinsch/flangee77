@@ -188,6 +188,7 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:ab9f5212aee735dc4d4a672ca33d91fb1" id="r_ab9f5212aee735dc4d4a672ca33d91fb1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9f5212aee735dc4d4a672ca33d91fb1">_handle_device_lost_impl</a> () override</td></tr>
 <tr class="memitem:a7fa1069c90523c24c0ed2ed1e7243b36" id="r_a7fa1069c90523c24c0ed2ed1e7243b36"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fa1069c90523c24c0ed2ed1e7243b36">_present_impl</a> () override</td></tr>
 <tr class="memitem:a293127b9a714f6aeb663c9d95aa94d26" id="r_a293127b9a714f6aeb663c9d95aa94d26"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a293127b9a714f6aeb663c9d95aa94d26">_check_texture_format_impl</a> (<a class="el" href="../../d3/d94/classxl7_1_1graphics_1_1textures_1_1Texture.html#aec19ff6b1326410f7415a57864356402">graphics::textures::Texture::Type</a> texture_type, <a class="el" href="../../d8/d30/namespacexl7_1_1graphics.html#a87b0232522b5f61ad70e5451fdd7082d">PixelFormat</a> pixel_format, <a class="el" href="../../d8/d30/namespacexl7_1_1graphics.html#ae277203cd02d27d7cc9fe2f265338be2">ChannelOrder</a> channel_order) override</td></tr>
+<tr class="memitem:a52be29b69f9c019fe0ccf7cad7cbf908" id="r_a52be29b69f9c019fe0ccf7cad7cbf908"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52be29b69f9c019fe0ccf7cad7cbf908">_log_implementation_info</a> (IDXGIAdapter *dxgi_adapter, const DXGI_ADAPTER_DESC &amp;dxgi_adapter_desc) const</td></tr>
 <tr class="memitem:aadcf9ebe106dd24a92dfc95c3eee8756" id="r_aadcf9ebe106dd24a92dfc95c3eee8756"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aadcf9ebe106dd24a92dfc95c3eee8756">_find_d3d_constant_buffer</a> (const <a class="el" href="../../d8/d12/structxl7_1_1graphics_1_1shaders_1_1ConstantBufferLayout.html">graphics::shaders::ConstantBufferLayout</a> &amp;constant_buffer_layout)</td></tr>
 <tr class="memitem:a6a9e005405f33a7e2def865616cce1f5" id="r_a6a9e005405f33a7e2def865616cce1f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a9e005405f33a7e2def865616cce1f5">_find_or_create_d3d_constant_buffer</a> (const <a class="el" href="../../d8/d12/structxl7_1_1graphics_1_1shaders_1_1ConstantBufferLayout.html">graphics::shaders::ConstantBufferLayout</a> &amp;constant_buffer_layout)</td></tr>
 </table><table class="memberdecls">
@@ -595,6 +596,36 @@ Additional Inherited Members</h2></td></tr>
 <p>Initializes the rendering device and determines the capabilities (as far as they can be determined). </p>
 
 <p>Implements <a class="el" href="../../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#a28cabcab2590659bd9e318dfb2ed1fd2">xl7::graphics::RenderingDevice</a>.</p>
+
+</div>
+</div>
+<a id="a52be29b69f9c019fe0ccf7cad7cbf908" name="a52be29b69f9c019fe0ccf7cad7cbf908"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52be29b69f9c019fe0ccf7cad7cbf908">&#9670;&#160;</a></span>_log_implementation_info()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void xl7::graphics::impl::direct3d11::RenderingDeviceImpl::_log_implementation_info </td>
+          <td>(</td>
+          <td class="paramtype">IDXGIAdapter *</td>          <td class="paramname"><span class="paramname"><em>dxgi_adapter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const DXGI_ADAPTER_DESC &amp;</td>          <td class="paramname"><span class="paramname"><em>dxgi_adapter_desc</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Logs the information about the Direct3D 11 implementation. </p>
 
 </div>
 </div>

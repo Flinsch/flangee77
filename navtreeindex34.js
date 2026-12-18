@@ -1,5 +1,7 @@
 var NAVTREEINDEX34 =
 {
+"d7/db1/structcl7_1_1text_1_1codec_1_1traits_3_01cl7_1_1achar__t_01_4.html#aa101f2903b470f906e445ed8aaeece7c":[9,0,1,9,0,15,1],
+"d7/db1/structml7_1_1Vector2.html":[7,0,4,22],
 "d7/db1/structml7_1_1Vector2.html":[9,0,4,22],
 "d7/db1/structml7_1_1Vector2.html#a01ef7ac80e5b2c96762d1f676d9c790f":[7,0,4,22,14],
 "d7/db1/structml7_1_1Vector2.html#a01ef7ac80e5b2c96762d1f676d9c790f":[9,0,4,22,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX34 =
 "d7/dbb/classdl7_1_1toml_1_1Value.html#a826bf240043ae4afa5c6154816f273a0":[7,0,2,5,5,52],
 "d7/dbb/classdl7_1_1toml_1_1Value.html#a826bf240043ae4afa5c6154816f273a0":[9,0,2,5,5,52],
 "d7/dbb/classdl7_1_1toml_1_1Value.html#a82f26cbf0de0e4653820a8c300a999ed":[7,0,2,5,5,64],
-"d7/dbb/classdl7_1_1toml_1_1Value.html#a82f26cbf0de0e4653820a8c300a999ed":[9,0,2,5,5,64],
-"d7/dbb/classdl7_1_1toml_1_1Value.html#a84566ef608c79127079ff4459a7e78e9":[7,0,2,5,5,19],
-"d7/dbb/classdl7_1_1toml_1_1Value.html#a84566ef608c79127079ff4459a7e78e9":[9,0,2,5,5,19]
+"d7/dbb/classdl7_1_1toml_1_1Value.html#a82f26cbf0de0e4653820a8c300a999ed":[9,0,2,5,5,64]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX61 =
 {
+"db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#a8942e41d410f95456ca395af93bc81ca":[9,0,1,9,0,2,11],
+"db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#a99c9a524f2c769dc14d4f408e4ccff83":[7,0,1,11,0,2,13],
+"db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#a99c9a524f2c769dc14d4f408e4ccff83":[9,0,1,9,0,2,13],
+"db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#aceaa2e57c6ed275c556646c930ead547":[7,0,1,11,0,2,8],
 "db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#aceaa2e57c6ed275c556646c930ead547":[9,0,1,9,0,2,8],
 "db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#ae6fdb431c8c80395e6cfd412b1703dd8":[7,0,1,11,0,2,4],
 "db/d9a/structcl7_1_1text_1_1codec_1_1codepoint.html#ae6fdb431c8c80395e6cfd412b1703dd8":[9,0,1,9,0,2,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX61 =
 "db/dba/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1DiscardThresholds.html#a4c8f2979d9d849247153150587098dd3":[7,0,7,2,1,3,1,1,0,2],
 "db/dba/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1DiscardThresholds.html#a4c8f2979d9d849247153150587098dd3":[9,0,8,1,1,3,0,1,0,2],
 "db/dba/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1DiscardThresholds.html#a5e05acb5b58e4ec8cbe72573fc5db12d":[7,0,7,2,1,3,1,1,0,1],
-"db/dba/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1DiscardThresholds.html#a5e05acb5b58e4ec8cbe72573fc5db12d":[9,0,8,1,1,3,0,1,0,1],
-"db/dba/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1DiscardThresholds.html#a7384e9044b750d1efd14165cc7116049":[7,0,7,2,1,3,1,1,0,0],
-"db/dba/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1DiscardThresholds.html#a7384e9044b750d1efd14165cc7116049":[9,0,8,1,1,3,0,1,0,0],
-"db/dbb/ChromeManager_8cpp.html":[10,0,3,1,6],
-"db/dbb/structfl7_1_1fonts_1_1render_1_1AbstractRenderer_1_1ClipRect.html":[7,0,3,0,2,0,2]
+"db/dba/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1DiscardThresholds.html#a5e05acb5b58e4ec8cbe72573fc5db12d":[9,0,8,1,1,3,0,1,0,1]
 };

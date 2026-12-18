@@ -1,5 +1,9 @@
 var NAVTREEINDEX64 =
 {
+"dc/d37/structcl7_1_1logging_1_1HtmlLogHandler_1_1Block.html#aef13ed192e9ed450ea389bfe9527d65b":[9,0,1,5,3,0,0],
+"dc/d37/structcl7_1_1logging_1_1HtmlLogHandler_1_1Block.html#af9d3b8f88622ef77ce7f5e3a8fedbb5c":[7,0,1,6,3,0,1],
+"dc/d37/structcl7_1_1logging_1_1HtmlLogHandler_1_1Block.html#af9d3b8f88622ef77ce7f5e3a8fedbb5c":[9,0,1,5,3,0,1],
+"dc/d38/ini_2detail_2Generator_8cpp.html":[10,0,2,2,0,6],
 "dc/d38/namespacexl7_1_1graphics_1_1impl_1_1shared_1_1errors.html":[7,0,7,2,1,3,0],
 "dc/d38/namespacexl7_1_1graphics_1_1impl_1_1shared_1_1errors.html#a1c453f025db5e4112560d913a69fd2fd":[7,0,7,2,1,3,0,0],
 "dc/d38/namespacexl7_1_1graphics_1_1impl_1_1shared_1_1errors.html#aac7d03c1e330c4cbd9865360f02bd38a":[7,0,7,2,1,3,0,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX64 =
 "dc/d6a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeLevelConfig_01_4.html":[7,0,2,1,39],
 "dc/d6a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeLevelConfig_01_4.html":[9,0,2,1,39],
 "dc/d6a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeLevelConfig_01_4.html#aea648275489cf97fa1f3889f3d985e72":[7,0,2,1,39,0],
-"dc/d6a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeLevelConfig_01_4.html#aea648275489cf97fa1f3889f3d985e72":[9,0,2,1,39,0],
-"dc/d6e/direct3d11_2RenderingDeviceImpl_8cpp.html":[10,0,7,1,1,0,13],
-"dc/d6e/namespacefl7_1_1fonts_1_1TextLayout.html":[7,0,3,0,3],
-"dc/d6e/namespacefl7_1_1fonts_1_1TextLayout.html#a1ab89e1f0c5d2df777d78e2449db7b76":[7,0,3,0,3,8],
-"dc/d6e/namespacefl7_1_1fonts_1_1TextLayout.html#a6e468a61e71ed82fe5986e8bf7859033":[7,0,3,0,3,1]
+"dc/d6a/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1ThemeLevelConfig_01_4.html#aea648275489cf97fa1f3889f3d985e72":[9,0,2,1,39,0]
 };

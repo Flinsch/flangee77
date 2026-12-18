@@ -1,5 +1,7 @@
 var NAVTREEINDEX29 =
 {
+"d6/d96/RenderingContext_8h.html":[10,0,7,1,26],
+"d6/d96/RenderingContext_8h_source.html":[10,0,7,1,26],
 "d6/d9c/classdl7_1_1json_1_1util_1_1Validator.html":[7,0,2,3,1,2],
 "d6/d9c/classdl7_1_1json_1_1util_1_1Validator.html":[9,0,2,3,1,2],
 "d6/d9c/classdl7_1_1json_1_1util_1_1Validator.html#a01d9758dd533388c2dfdb4b50a08534a":[7,0,2,3,1,2,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX29 =
 "d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html":[9,0,2,1,17],
 "d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html#aa56b788c1446047d7c3e831e76ab953f":[7,0,2,1,17,0],
 "d6/dba/structdl7_1_1config_1_1EnumNames_3_01fl7_1_1gui_1_1Anchor_01_4.html#aa56b788c1446047d7c3e831e76ab953f":[9,0,2,1,17,0],
-"d6/dbb/classxl7_1_1graphics_1_1impl_1_1opengl_1_1ResourceFactoryImpl_1_1Attorney.html":[7,0,7,2,1,2,10,0],
-"d6/dbb/classxl7_1_1graphics_1_1impl_1_1opengl_1_1ResourceFactoryImpl_1_1Attorney.html":[9,0,8,1,1,2,9,0],
-"d6/dbb/classxl7_1_1graphics_1_1impl_1_1opengl_1_1ResourceFactoryImpl_1_1Attorney.html#a71660db6f5fb63a3baa73c6d3fa72e82":[7,0,7,2,1,2,10,0,1]
+"d6/dbb/classxl7_1_1graphics_1_1impl_1_1opengl_1_1ResourceFactoryImpl_1_1Attorney.html":[7,0,7,2,1,2,10,0]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX51 =
 {
+"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a1aaba5baba77c1637dbc0caa2e433a78":[9,0,2,7,3,70],
+"d9/de4/classdl7_1_1yaml_1_1Yaml.html#a1cef444dc68f7a8a8e8ca977d9f07fef":[7,0,2,7,3,18],
 "d9/de4/classdl7_1_1yaml_1_1Yaml.html#a1cef444dc68f7a8a8e8ca977d9f07fef":[9,0,2,7,3,18],
 "d9/de4/classdl7_1_1yaml_1_1Yaml.html#a1cfd5ac75b4356c70e3a908c7c2ced4e":[7,0,2,7,3,52],
 "d9/de4/classdl7_1_1yaml_1_1Yaml.html#a1cfd5ac75b4356c70e3a908c7c2ced4e":[9,0,2,7,3,52],
@@ -247,7 +249,5 @@ var NAVTREEINDEX51 =
 "d9/dfa/classxl7_1_1graphics_1_1textures_1_1DirtyBox.html#af58bf3fa63ff16eebb1845eaa3bf1b6f":[7,0,7,2,7,4,13],
 "d9/dfa/classxl7_1_1graphics_1_1textures_1_1DirtyBox.html#af58bf3fa63ff16eebb1845eaa3bf1b6f":[9,0,8,1,7,4,13],
 "d9/dfa/classxl7_1_1input_1_1Keyboard.html":[7,0,7,3,4],
-"d9/dfa/classxl7_1_1input_1_1Keyboard.html":[9,0,8,2,4],
-"d9/dfa/classxl7_1_1input_1_1Keyboard.html#a1c50a3e810bb79360facc411bc81c918":[7,0,7,3,4,2],
-"d9/dfa/classxl7_1_1input_1_1Keyboard.html#a1c50a3e810bb79360facc411bc81c918":[9,0,8,2,4,2]
+"d9/dfa/classxl7_1_1input_1_1Keyboard.html":[9,0,8,2,4]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX79 =
 {
+"de/df3/structxl7_1_1graphics_1_1Color.html#ad5f483d2cd18594925821e0b64620ee2":[7,0,7,2,8,22],
+"de/df3/structxl7_1_1graphics_1_1Color.html#ad5f483d2cd18594925821e0b64620ee2":[9,0,8,1,8,22],
+"de/df3/structxl7_1_1graphics_1_1Color.html#adf25aadbff000b93fc33df7a660cc814":[7,0,7,2,8,48],
+"de/df3/structxl7_1_1graphics_1_1Color.html#adf25aadbff000b93fc33df7a660cc814":[9,0,8,1,8,48],
 "de/df3/structxl7_1_1graphics_1_1Color.html#ae4ad39284908e136d66863e7e46ba029":[7,0,7,2,8,1],
 "de/df3/structxl7_1_1graphics_1_1Color.html#ae4ad39284908e136d66863e7e46ba029":[9,0,8,1,8,1],
 "de/df3/structxl7_1_1graphics_1_1Color.html#ae7dd9ce5aee17add9e87012878f974fc":[7,0,7,2,8,57],
@@ -245,9 +249,5 @@ var NAVTREEINDEX79 =
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a4943888b8a9e67c9921992ef3bac6bb0":[9,0,2,2,4,3],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a56256312446934c85488f7a09079a109":[7,0,2,2,4,2],
 "df/d0b/classdl7_1_1ini_1_1IniWriter.html#a56256312446934c85488f7a09079a109":[9,0,2,2,4,2],
-"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a6322bb60e5f343da7823210199a9eb17":[7,0,2,2,4,8],
-"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a6322bb60e5f343da7823210199a9eb17":[9,0,2,2,4,8],
-"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a73e88d5c8c0d4c672b3df8f7d4d39d26":[7,0,2,2,4,1],
-"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a73e88d5c8c0d4c672b3df8f7d4d39d26":[9,0,2,2,4,1],
-"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a843ae098543d5ee38e6c28412e6d9459":[7,0,2,2,4,5]
+"df/d0b/classdl7_1_1ini_1_1IniWriter.html#a6322bb60e5f343da7823210199a9eb17":[7,0,2,2,4,8]
 };
