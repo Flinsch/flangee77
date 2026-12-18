@@ -1,5 +1,7 @@
 var NAVTREEINDEX73 =
 {
+"dd/dc6/Collection_8h.html":[10,0,3,1,9],
+"dd/dc6/Collection_8h_source.html":[10,0,3,1,9],
 "dd/dc6/Texture2DArrayUpdater_8cpp.html":[10,0,7,1,7,19],
 "dd/dc6/namespacedl7_1_1ini.html":[7,0,2,2],
 "dd/dc6/namespacedl7_1_1ini.html#a03c45abbe4b452eb2b4c25d1ec417f3c":[7,0,2,2,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX73 =
 "de/d0a/classxl7_1_1graphics_1_1RenderingContext.html#a427c419dc0b7eff12d9df514067722ed":[9,0,8,1,13,14],
 "de/d0a/classxl7_1_1graphics_1_1RenderingContext.html#a4c02872b5f63de62c87aa93020296de5":[7,0,7,2,13,32],
 "de/d0a/classxl7_1_1graphics_1_1RenderingContext.html#a4c02872b5f63de62c87aa93020296de5":[9,0,8,1,13,32],
-"de/d0a/classxl7_1_1graphics_1_1RenderingContext.html#a4e0a934bed79ed2c96ede66702d0eab6":[7,0,7,2,13,11],
-"de/d0a/classxl7_1_1graphics_1_1RenderingContext.html#a4e0a934bed79ed2c96ede66702d0eab6":[9,0,8,1,13,11],
-"de/d0a/classxl7_1_1graphics_1_1RenderingContext.html#a5374b3af02c0ab9aa062fcf91ac96469":[7,0,7,2,13,25]
+"de/d0a/classxl7_1_1graphics_1_1RenderingContext.html#a4e0a934bed79ed2c96ede66702d0eab6":[7,0,7,2,13,11]
 };

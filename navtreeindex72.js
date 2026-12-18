@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af09f0c404b78d6c6da5d926281aa483f":[7,0,7,2,1,0,7,19],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af09f0c404b78d6c6da5d926281aa483f":[9,0,8,1,1,0,5,19],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af5562a9eb6291fbe40292309a45136a0":[7,0,7,2,1,0,7,25],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af5562a9eb6291fbe40292309a45136a0":[9,0,8,1,1,0,5,25],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af61fe32f80fda40e289abcc4c379360d":[7,0,7,2,1,0,7,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "dd/dc2/ImageHelper_8h.html":[10,0,3,1,4,9],
 "dd/dc2/ImageHelper_8h_source.html":[10,0,3,1,4,9],
 "dd/dc3/md_strings-and-encodings.html":[4],
-"dd/dc5/direct3d11_2states_2SamplerStateImpl_8cpp.html":[10,0,7,1,1,0,2,6],
-"dd/dc6/Collection_8h.html":[10,0,3,1,9],
-"dd/dc6/Collection_8h_source.html":[10,0,3,1,9]
+"dd/dc5/direct3d11_2states_2SamplerStateImpl_8cpp.html":[10,0,7,1,1,0,2,6]
 };

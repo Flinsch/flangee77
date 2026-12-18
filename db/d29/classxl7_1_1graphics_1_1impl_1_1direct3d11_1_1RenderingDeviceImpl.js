@@ -1,5 +1,6 @@
 var classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl =
 [
+    [ "ConstantBufferWrappers", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6f456ad08fb3867a6cac809f2872235d", null ],
     [ "RenderingDeviceImpl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a00b2a60d66d075043852ad12e4deb017", null ],
     [ "RenderingDeviceImpl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6a9d0a55ab096efba814c492dd738d1f", null ],
     [ "RenderingDeviceImpl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a49d7074c79f2a93d1b8142c227525064", null ],
@@ -11,7 +12,7 @@ var classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl =
     [ "_find_d3d_constant_buffer", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#adfbdf653703d1982a6586622eb989567", null ],
     [ "_find_d3d_input_layout", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#aedc1bcf8bc196d2c99097755bc0ce3e2", null ],
     [ "_find_or_create_d3d_constant_buffer", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6a9e005405f33a7e2def865616cce1f5", null ],
-    [ "_find_or_create_d3d_constant_buffers", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a354565819bc18606220d22c8f4a7944a", null ],
+    [ "_find_or_create_d3d_constant_buffers", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a6aecf0b8062dc541d4b458e3bf69ff83", null ],
     [ "_find_or_create_d3d_input_layout", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a8401eddb5a0a59bd7284b930047001b2", null ],
     [ "_handle_device_lost_impl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#ab9f5212aee735dc4d4a672ca33d91fb1", null ],
     [ "_init_impl", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#ae1ddc7888b5e637a305f6d951114a311", null ],
@@ -27,7 +28,7 @@ var classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl =
     [ "_allow_tearing", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#ad910449a9d169746df1e8d9a6c11632f", null ],
     [ "_d3d_back_buffer_render_target_views", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#ab4098633603fc0ac599d1b2afa83cfa2", null ],
     [ "_d3d_constant_buffer_registry", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#adc15ceb2ac641d8539ffeed9507e6f2e", null ],
-    [ "_d3d_constant_buffers_by_shader_id", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a8f4c74578dc3bcf592fae07f6508a6eb", null ],
+    [ "_d3d_constant_buffers_by_shader_id", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a5ad3a2f4d0869ea2adf3b028413caff5", null ],
     [ "_d3d_depth_stencil_view", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a4d81253e217059344a4a298c1121ae24", null ],
     [ "_d3d_device", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a29b95f52003a7557f343e687ba9f0312", null ],
     [ "_d3d_feature_level", "db/d29/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingDeviceImpl.html#a47b53ebce6b410d3cbe8120867dee62f", null ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX77 =
 {
+"de/da5/classdl7_1_1json_1_1JsonReader.html#ab617e90169624f1631dc4c70630dae24":[7,0,2,3,4,0],
+"de/da5/classdl7_1_1json_1_1JsonReader.html#ab617e90169624f1631dc4c70630dae24":[9,0,2,3,4,0],
 "de/da5/classdl7_1_1json_1_1JsonReader.html#ad2735b9d1a4d8fe7b76127ba1fda7d94":[7,0,2,3,4,1],
 "de/da5/classdl7_1_1json_1_1JsonReader.html#ad2735b9d1a4d8fe7b76127ba1fda7d94":[9,0,2,3,4,1],
 "de/da7/Config_8cpp.html":[10,0,7,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX77 =
 "de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#a5476919c123b1dc56bd03224463c1267":[7,0,7,2,14,0,1],
 "de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#a5476919c123b1dc56bd03224463c1267":[9,0,8,1,14,0,1],
 "de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#a9778d1ee5d16b1ce8afda909275daae0":[7,0,7,2,14,0,3],
-"de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#a9778d1ee5d16b1ce8afda909275daae0":[9,0,8,1,14,0,3],
-"de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#aa47b7cb40158e996c7dbf99d8afe0277":[7,0,7,2,14,0,2],
-"de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#aa47b7cb40158e996c7dbf99d8afe0277":[9,0,8,1,14,0,2]
+"de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#a9778d1ee5d16b1ce8afda909275daae0":[9,0,8,1,14,0,3]
 };

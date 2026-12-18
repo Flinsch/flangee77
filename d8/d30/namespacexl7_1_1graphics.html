@@ -297,6 +297,7 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Describes the logical ordering of color channels within a pixel or texel. The channel order affects how component data in memory is mapped to semantic color channels (R, G, B, A).</p>
+<p>The channels follow one another in this order, starting at the least significant bits of a pixel. As flangee77 assumes a little-endian byte order, this is also their order in memory, wherever the channels are whole bytes. Channels a pixel format does not have are skipped, and padding (X) always comes last: for R8G8B8X8, for example, RGBA and ARGB describe the same layout.</p>
 <p><a class="el" href="#a87b0232522b5f61ad70e5451fdd7082d">PixelFormat</a> and <a class="el" href="#ae277203cd02d27d7cc9fe2f265338be2">ChannelOrder</a> together fully describe the in-memory layout. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae277203cd02d27d7cc9fe2f265338be2aea3495a278957dc58165e48a8945469f" name="ae277203cd02d27d7cc9fe2f265338be2aea3495a278957dc58165e48a8945469f"></a>RGBA&#160;</td><td class="fielddoc"><p>RGBA: Most common modern graphics API convention. </p>

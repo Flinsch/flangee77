@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#af8c83e20f87fb800a7112a6049863d75":[9,0,8,3,6,0],
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html":[7,0,7,2,1,3,1,1,1],
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html":[9,0,8,1,1,3,0,1,1],
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#a2e9033a74e074949f18d73ff293765b4":[7,0,7,2,1,3,1,1,1,2],
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#a2e9033a74e074949f18d73ff293765b4":[9,0,8,1,1,3,0,1,1,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#a7ff7352ce14adf906f7823a65927e28e":[9,0,2,6,1,0,3],
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369d":[7,0,2,6,1,0,1],
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369d":[9,0,2,6,1,0,1],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da025dc4e6605b8720db6c5df0e3123dd7":[7,0,2,6,1,0,1,0],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da025dc4e6605b8720db6c5df0e3123dd7":[9,0,2,6,1,0,1,0],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da16760a05f60cfc161743c1c3e9513110":[7,0,2,6,1,0,1,1]
+"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da025dc4e6605b8720db6c5df0e3123dd7":[7,0,2,6,1,0,1,0]
 };

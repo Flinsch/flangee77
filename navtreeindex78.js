@@ -1,5 +1,7 @@
 var NAVTREEINDEX78 =
 {
+"de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#aa47b7cb40158e996c7dbf99d8afe0277":[7,0,7,2,14,0,2],
+"de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#aa47b7cb40158e996c7dbf99d8afe0277":[9,0,8,1,14,0,2],
 "de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#ae446c6fab25a3b56ef700c6ac4162640":[7,0,7,2,14,0,0],
 "de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#ae446c6fab25a3b56ef700c6ac4162640":[9,0,8,1,14,0,0],
 "de/dcb/structml7_1_1ops_1_1ramp.html":[7,0,4,3,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX78 =
 "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a81fe1b6dca9ae687b06d32256ac848dc":[9,0,8,1,1,2,3,3,16],
 "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a842b5752f93e4bcda456302011ebc419":[7,0,7,2,1,2,4,3,6],
 "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a842b5752f93e4bcda456302011ebc419":[9,0,8,1,1,2,3,3,6],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a8ea90d854a419a276fa022ac0176b1a6":[7,0,7,2,1,2,4,3,0],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a8ea90d854a419a276fa022ac0176b1a6":[9,0,8,1,1,2,3,3,0],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a95c12a8ef56daa9c02020b008f48f5a6":[7,0,7,2,1,2,4,3,18]
+"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a8ea90d854a419a276fa022ac0176b1a6":[7,0,7,2,1,2,4,3,0]
 };

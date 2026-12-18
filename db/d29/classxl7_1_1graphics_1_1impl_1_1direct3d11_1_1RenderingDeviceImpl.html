@@ -124,6 +124,10 @@ Collaboration diagram for xl7::graphics::impl::direct3d11::RenderingDeviceImpl:<
 </map>
 <center><span class="legend">[<a target="top" href="../../graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a6f456ad08fb3867a6cac809f2872235d" id="r_a6f456ad08fb3867a6cac809f2872235d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f456ad08fb3867a6cac809f2872235d">ConstantBufferWrappers</a> = std::array&lt;<a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a>*, <a class="el" href="../../d1/d95/classxl7_1_1graphics_1_1pipeline_1_1AbstractShaderStage.html#aea2a9fc8947b662c498af7db1ee85318">pipeline::AbstractShaderStage::MAX_CONSTANT_BUFFER_SLOTS</a>&gt;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a00b2a60d66d075043852ad12e4deb017" id="r_a00b2a60d66d075043852ad12e4deb017"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00b2a60d66d075043852ad12e4deb017">RenderingDeviceImpl</a> (const RenderingDeviceImpl &amp;)=delete</td></tr>
@@ -136,7 +140,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aedc1bcf8bc196d2c99097755bc0ce3e2" id="r_aedc1bcf8bc196d2c99097755bc0ce3e2"><td class="memItemLeft" align="right" valign="top">ID3D11InputLayout *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aedc1bcf8bc196d2c99097755bc0ce3e2">_find_d3d_input_layout</a> (const <a class="el" href="../../d8/de4/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1VertexBufferBinding.html">shared::meshes::VertexBufferBinding</a> &amp;vertex_buffer_binding)</td></tr>
 <tr class="memitem:a8401eddb5a0a59bd7284b930047001b2" id="r_a8401eddb5a0a59bd7284b930047001b2"><td class="memItemLeft" align="right" valign="top">ID3D11InputLayout *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8401eddb5a0a59bd7284b930047001b2">_find_or_create_d3d_input_layout</a> (const <a class="el" href="../../d8/de4/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1VertexBufferBinding.html">shared::meshes::VertexBufferBinding</a> &amp;vertex_buffer_binding, const void *shader_bytecode_with_input_signature, size_t bytecode_length)</td></tr>
 <tr class="memitem:adfbdf653703d1982a6586622eb989567" id="r_adfbdf653703d1982a6586622eb989567"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfbdf653703d1982a6586622eb989567">_find_d3d_constant_buffer</a> (const <a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a> *d3d_constant_buffer_wrapper)</td></tr>
-<tr class="memitem:a354565819bc18606220d22c8f4a7944a" id="r_a354565819bc18606220d22c8f4a7944a"><td class="memItemLeft" align="right" valign="top">std::span&lt; <a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a354565819bc18606220d22c8f4a7944a">_find_or_create_d3d_constant_buffers</a> (<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a> shader_id)</td></tr>
+<tr class="memitem:a6aecf0b8062dc541d4b458e3bf69ff83" id="r_a6aecf0b8062dc541d4b458e3bf69ff83"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#a6f456ad08fb3867a6cac809f2872235d">ConstantBufferWrappers</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6aecf0b8062dc541d4b458e3bf69ff83">_find_or_create_d3d_constant_buffers</a> (<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a> shader_id)</td></tr>
 <tr class="memitem:ae8c9288ca3071047b1d96d01ff0a9707" id="r_ae8c9288ca3071047b1d96d01ff0a9707"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8c9288ca3071047b1d96d01ff0a9707">_release_d3d_constant_buffers</a> (<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a> shader_id)</td></tr>
 <tr class="inherit_header pub_methods_classxl7_1_1graphics_1_1RenderingDevice"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classxl7_1_1graphics_1_1RenderingDevice')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="../../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html">xl7::graphics::RenderingDevice</a></td></tr>
 <tr class="memitem:aa00ad22094c96f1e9fad3c968f22961d inherit pub_methods_classxl7_1_1graphics_1_1RenderingDevice" id="r_aa00ad22094c96f1e9fad3c968f22961d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#aa00ad22094c96f1e9fad3c968f22961d">RenderingDevice</a> ()=delete</td></tr>
@@ -198,7 +202,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a817c123cde1ec5685438cb2711f0d9ba" id="r_a817c123cde1ec5685438cb2711f0d9ba"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../d8/de4/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1VertexBufferBinding.html">shared::meshes::VertexBufferBinding</a>, wrl::ComPtr&lt; ID3D11InputLayout &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a817c123cde1ec5685438cb2711f0d9ba">_d3d_input_layouts_by_binding</a></td></tr>
 <tr class="memitem:a72f3ae9240f1bb2a7d7c167d3d41a806" id="r_a72f3ae9240f1bb2a7d7c167d3d41a806"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../d2/d0c/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout.html">shared::meshes::ComposedVertexLayout</a>, wrl::ComPtr&lt; ID3D11InputLayout &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72f3ae9240f1bb2a7d7c167d3d41a806">_d3d_input_layouts_by_layout</a></td></tr>
 <tr class="memitem:adc15ceb2ac641d8539ffeed9507e6f2e" id="r_adc15ceb2ac641d8539ffeed9507e6f2e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::unique_ptr&lt; <a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc15ceb2ac641d8539ffeed9507e6f2e">_d3d_constant_buffer_registry</a></td></tr>
-<tr class="memitem:a8f4c74578dc3bcf592fae07f6508a6eb" id="r_a8f4c74578dc3bcf592fae07f6508a6eb"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a>, std::vector&lt; <a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a> * &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f4c74578dc3bcf592fae07f6508a6eb">_d3d_constant_buffers_by_shader_id</a></td></tr>
+<tr class="memitem:a5ad3a2f4d0869ea2adf3b028413caff5" id="r_a5ad3a2f4d0869ea2adf3b028413caff5"><td class="memItemLeft" align="right" valign="top">std::unordered_map&lt; <a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a>, <a class="el" href="#a6f456ad08fb3867a6cac809f2872235d">ConstantBufferWrappers</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ad3a2f4d0869ea2adf3b028413caff5">_d3d_constant_buffers_by_shader_id</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
@@ -215,6 +219,22 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:aba0131a5b84132354afbe373976cbc0b inherit pro_types_classxl7_1_1graphics_1_1RenderingDevice" id="r_aba0131a5b84132354afbe373976cbc0b"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#aba0131a5b84132354afbe373976cbc0b">ShaderManagerPtr</a> = <a class="el" href="../../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#af577f48f34820f2b6b335f4edfc8cd08">ResourceManagerPtr</a>&lt;<a class="el" href="../../d4/d43/classxl7_1_1graphics_1_1shaders_1_1ShaderManager.html">shaders::ShaderManager</a>&gt;</td></tr>
 <tr class="memitem:a5cbf395a76e8eaab300086416382f698 inherit pro_types_classxl7_1_1graphics_1_1RenderingDevice" id="r_a5cbf395a76e8eaab300086416382f698"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#a5cbf395a76e8eaab300086416382f698">StateManagerPtr</a> = <a class="el" href="../../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html#af577f48f34820f2b6b335f4edfc8cd08">ResourceManagerPtr</a>&lt;<a class="el" href="../../d2/d7e/classxl7_1_1graphics_1_1states_1_1StateManager.html">states::StateManager</a>&gt;</td></tr>
 </table>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
+<a id="a6f456ad08fb3867a6cac809f2872235d" name="a6f456ad08fb3867a6cac809f2872235d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f456ad08fb3867a6cac809f2872235d">&#9670;&#160;</a></span>ConstantBufferWrappers</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a6f456ad08fb3867a6cac809f2872235d">xl7::graphics::impl::direct3d11::RenderingDeviceImpl::ConstantBufferWrappers</a> = std::array&lt;<a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a>*, <a class="el" href="../../d1/d95/classxl7_1_1graphics_1_1pipeline_1_1AbstractShaderStage.html#aea2a9fc8947b662c498af7db1ee85318">pipeline::AbstractShaderStage::MAX_CONSTANT_BUFFER_SLOTS</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The Direct3D 11 constant buffers of a shader, indexed by slot (register). </p>
+
+</div>
+</div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a00b2a60d66d075043852ad12e4deb017" name="a00b2a60d66d075043852ad12e4deb017"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a00b2a60d66d075043852ad12e4deb017">&#9670;&#160;</a></span>RenderingDeviceImpl() <span class="overload">[1/3]</span></h2>
@@ -499,14 +519,14 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a354565819bc18606220d22c8f4a7944a" name="a354565819bc18606220d22c8f4a7944a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a354565819bc18606220d22c8f4a7944a">&#9670;&#160;</a></span>_find_or_create_d3d_constant_buffers()</h2>
+<a id="a6aecf0b8062dc541d4b458e3bf69ff83" name="a6aecf0b8062dc541d4b458e3bf69ff83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6aecf0b8062dc541d4b458e3bf69ff83">&#9670;&#160;</a></span>_find_or_create_d3d_constant_buffers()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::span&lt; <a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a> * &gt; xl7::graphics::impl::direct3d11::RenderingDeviceImpl::_find_or_create_d3d_constant_buffers </td>
+          <td class="memname">const <a class="el" href="#a6f456ad08fb3867a6cac809f2872235d">RenderingDeviceImpl::ConstantBufferWrappers</a> &amp; xl7::graphics::impl::direct3d11::RenderingDeviceImpl::_find_or_create_d3d_constant_buffers </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a></td>          <td class="paramname"><span class="paramname"><em>shader_id</em></span></td><td>)</td>
           <td></td>
@@ -887,8 +907,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a8f4c74578dc3bcf592fae07f6508a6eb" name="a8f4c74578dc3bcf592fae07f6508a6eb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8f4c74578dc3bcf592fae07f6508a6eb">&#9670;&#160;</a></span>_d3d_constant_buffers_by_shader_id</h2>
+<a id="a5ad3a2f4d0869ea2adf3b028413caff5" name="a5ad3a2f4d0869ea2adf3b028413caff5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ad3a2f4d0869ea2adf3b028413caff5">&#9670;&#160;</a></span>_d3d_constant_buffers_by_shader_id</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -897,7 +917,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::unordered_map&lt;<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a>, std::vector&lt;<a class="el" href="../../d6/da0/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders_1_1D3DConstantBufferWrapper.html">shaders::D3DConstantBufferWrapper</a>*&gt; &gt; xl7::graphics::impl::direct3d11::RenderingDeviceImpl::_d3d_constant_buffers_by_shader_id</td>
+          <td class="memname">std::unordered_map&lt;<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a>, <a class="el" href="#a6f456ad08fb3867a6cac809f2872235d">ConstantBufferWrappers</a>&gt; xl7::graphics::impl::direct3d11::RenderingDeviceImpl::_d3d_constant_buffers_by_shader_id</td>
         </tr>
       </table>
   </td>

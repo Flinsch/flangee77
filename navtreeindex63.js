@@ -1,5 +1,7 @@
 var NAVTREEINDEX63 =
 {
+"db/de4/Encoder_8h_source.html":[10,0,1,8,0,11],
+"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[7,0,7,2,4,6],
 "db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[9,0,8,1,4,6],
 "db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html#a16b87d566f4741d7a754b3f99f273d99":[7,0,7,2,4,6,0],
 "db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html#a16b87d566f4741d7a754b3f99f273d99":[9,0,8,1,4,6,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "dc/d3a/classdl7_1_1ini_1_1Section.html#a7c342732c06d5c81842ad41ea446ee24":[7,0,2,2,5,18],
 "dc/d3a/classdl7_1_1ini_1_1Section.html#a7c342732c06d5c81842ad41ea446ee24":[9,0,2,2,5,18],
 "dc/d3a/classdl7_1_1ini_1_1Section.html#a81e3184e4261a46c956114d380a1e581":[7,0,2,2,5,9],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#a81e3184e4261a46c956114d380a1e581":[9,0,2,2,5,9],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#a8d1e863da8f415adf6490f4756313a0d":[7,0,2,2,5,14],
-"dc/d3a/classdl7_1_1ini_1_1Section.html#a8d1e863da8f415adf6490f4756313a0d":[9,0,2,2,5,14]
+"dc/d3a/classdl7_1_1ini_1_1Section.html#a81e3184e4261a46c956114d380a1e581":[9,0,2,2,5,9]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"dc/d3a/classdl7_1_1ini_1_1Section.html#a8d1e863da8f415adf6490f4756313a0d":[7,0,2,2,5,14],
+"dc/d3a/classdl7_1_1ini_1_1Section.html#a8d1e863da8f415adf6490f4756313a0d":[9,0,2,2,5,14],
 "dc/d3a/classdl7_1_1ini_1_1Section.html#aa701ccf9816956b8dfe2c8d096a59db7":[7,0,2,2,5,21],
 "dc/d3a/classdl7_1_1ini_1_1Section.html#aa701ccf9816956b8dfe2c8d096a59db7":[9,0,2,2,5,21],
 "dc/d3a/classdl7_1_1ini_1_1Section.html#ab08d64349f6f64775837a796df545b86":[7,0,2,2,5,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "dc/d77/structfl7_1_1fonts_1_1detail_1_1ttf_1_1RawGlyph_1_1Point.html#a0940e5c82c03751048a135fd7a417c9f":[7,0,3,0,0,0,0,0,4],
 "dc/d77/structfl7_1_1fonts_1_1detail_1_1ttf_1_1RawGlyph_1_1Point.html#a0940e5c82c03751048a135fd7a417c9f":[9,0,3,0,0,0,0,0,4],
 "dc/d77/structfl7_1_1fonts_1_1detail_1_1ttf_1_1RawGlyph_1_1Point.html#aaefe24081081307fa1381e1b52e5f6b0":[7,0,3,0,0,0,0,0,2],
-"dc/d77/structfl7_1_1fonts_1_1detail_1_1ttf_1_1RawGlyph_1_1Point.html#aaefe24081081307fa1381e1b52e5f6b0":[9,0,3,0,0,0,0,0,2],
-"dc/d77/structfl7_1_1fonts_1_1detail_1_1ttf_1_1RawGlyph_1_1Point.html#ab996ed57fbc62ccaa4d6ce7a7c735626":[7,0,3,0,0,0,0,0,3],
-"dc/d77/structfl7_1_1fonts_1_1detail_1_1ttf_1_1RawGlyph_1_1Point.html#ab996ed57fbc62ccaa4d6ce7a7c735626":[9,0,3,0,0,0,0,0,3]
+"dc/d77/structfl7_1_1fonts_1_1detail_1_1ttf_1_1RawGlyph_1_1Point.html#aaefe24081081307fa1381e1b52e5f6b0":[9,0,3,0,0,0,0,0,2]
 };
