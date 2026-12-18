@@ -131,6 +131,11 @@ static_assert(sizeof(float) == 4);
 static_assert(sizeof(double) == 8);
 static_assert(sizeof(long double) >= 8);
 
+// Packed values, like the pixels of an image, are stored by copying the bytes
+// of an integer value, which only yields the intended order in memory on
+// little-endian machines (to which all targets belong anyway).
+static_assert(F77_IS_LITTLE_ENDIAN);
+
 
 
 // For the following preprocessor definitions, see
