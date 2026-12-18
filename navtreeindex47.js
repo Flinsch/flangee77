@@ -1,5 +1,9 @@
 var NAVTREEINDEX47 =
 {
+"d9/d1a/classfl7_1_1gui_1_1Face.html#a9866e132198a7de7a47e02e7347abe48":[9,0,3,1,9,27],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#aa93b03c249e632ffe19d3e6fbc43ec27":[7,0,3,1,10,75],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#aa93b03c249e632ffe19d3e6fbc43ec27":[9,0,3,1,9,75],
+"d9/d1a/classfl7_1_1gui_1_1Face.html#aaacb7d53560c066f7feaf96ed934637a":[7,0,3,1,10,63],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#aaacb7d53560c066f7feaf96ed934637a":[9,0,3,1,9,63],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#aabe8c9d50dd8a0529daad824add0226f":[7,0,3,1,10,77],
 "d9/d1a/classfl7_1_1gui_1_1Face.html#aabe8c9d50dd8a0529daad824add0226f":[9,0,3,1,9,77],
@@ -245,9 +249,5 @@ var NAVTREEINDEX47 =
 "d9/d44/structdl7_1_1syntax_1_1matchers_1_1HexadecimalLiteralMatcher.html#a932ab8c09d4f7c25d79716cd38e04020":[7,0,2,4,0,4,0],
 "d9/d44/structdl7_1_1syntax_1_1matchers_1_1HexadecimalLiteralMatcher.html#a932ab8c09d4f7c25d79716cd38e04020":[9,0,2,4,0,4,0],
 "d9/d4c/structcl7_1_1logging_1_1LogContext.html":[7,0,1,6,4],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html":[9,0,1,5,4],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a41f9377e52ff096c9db717a399dd7bb8":[7,0,1,6,4,1],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a41f9377e52ff096c9db717a399dd7bb8":[9,0,1,5,4,1],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a76e529536f3bfc42aade1232a223109b":[7,0,1,6,4,3],
-"d9/d4c/structcl7_1_1logging_1_1LogContext.html#a76e529536f3bfc42aade1232a223109b":[9,0,1,5,4,3]
+"d9/d4c/structcl7_1_1logging_1_1LogContext.html":[9,0,1,5,4]
 };

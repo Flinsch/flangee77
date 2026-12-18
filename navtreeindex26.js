@@ -1,5 +1,7 @@
 var NAVTREEINDEX26 =
 {
+"d6/d1a/structxl7_1_1graphics_1_1meshes_1_1VertexBufferWrite.html#ac184058d51a8b1bab2bb228df3eb7db4":[9,0,8,1,2,16,2],
+"d6/d1a/structxl7_1_1graphics_1_1meshes_1_1VertexBufferWrite.html#ae661737705f39999fcbffda460f7d717":[7,0,7,2,2,16,0],
 "d6/d1a/structxl7_1_1graphics_1_1meshes_1_1VertexBufferWrite.html#ae661737705f39999fcbffda460f7d717":[9,0,8,1,2,16,0],
 "d6/d1a/yaml_2detail_2Symbol_8h.html":[10,0,2,7,0,12],
 "d6/d1a/yaml_2detail_2Symbol_8h_source.html":[10,0,2,7,0,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX26 =
 "d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html#a77aae572fe7cf22cf65abee11d0ac310":[9,0,8,1,1,2,7,11],
 "d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html#a7cdcab134c0e0dcdd8d9c5a8c16df325":[7,0,7,2,1,2,8,6],
 "d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html#a7cdcab134c0e0dcdd8d9c5a8c16df325":[9,0,8,1,1,2,7,6],
-"d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html#a831f6a60cc16f831d58142976c550d5f":[7,0,7,2,1,2,8,27],
-"d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html#a831f6a60cc16f831d58142976c550d5f":[9,0,8,1,1,2,7,27],
-"d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html#a8c4899f13c115dc8ec7616add3bc63fe":[7,0,7,2,1,2,8,25]
+"d6/d3a/classxl7_1_1graphics_1_1impl_1_1opengl_1_1RenderingContextImpl.html#a831f6a60cc16f831d58142976c550d5f":[7,0,7,2,1,2,8,27]
 };

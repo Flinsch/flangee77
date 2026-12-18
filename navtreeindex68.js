@@ -1,5 +1,9 @@
 var NAVTREEINDEX68 =
 {
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html":[9,0,8,1,1,3,0,1,1],
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#a2e9033a74e074949f18d73ff293765b4":[7,0,7,2,1,3,1,1,1,2],
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#a2e9033a74e074949f18d73ff293765b4":[9,0,8,1,1,3,0,1,1,2],
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#aad154f1d69fbffd7b80dabd60d1a35e4":[7,0,7,2,1,3,1,1,1,0],
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#aad154f1d69fbffd7b80dabd60d1a35e4":[9,0,8,1,1,3,0,1,1,0],
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#af4ba4065d234e2269ba63b54aee237ac":[7,0,7,2,1,3,1,1,1,1],
 "dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#af4ba4065d234e2269ba63b54aee237ac":[9,0,8,1,1,3,0,1,1,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX68 =
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369d":[9,0,2,6,1,0,1],
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da025dc4e6605b8720db6c5df0e3123dd7":[7,0,2,6,1,0,1,0],
 "dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da025dc4e6605b8720db6c5df0e3123dd7":[9,0,2,6,1,0,1,0],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da16760a05f60cfc161743c1c3e9513110":[7,0,2,6,1,0,1,1],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da16760a05f60cfc161743c1c3e9513110":[9,0,2,6,1,0,1,1],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da3040f82fb47c8a8fea6a1cf95e3a4c6a":[7,0,2,6,1,0,1,2],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da3040f82fb47c8a8fea6a1cf95e3a4c6a":[9,0,2,6,1,0,1,2],
-"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#ac4d0bd44a7e8d5543babd5989c10c3b0":[7,0,2,6,1,0,4]
+"dc/dfe/classdl7_1_1xml_1_1util_1_1Escaper.html#aa281d968081ca9caa9f23bd1171a369da16760a05f60cfc161743c1c3e9513110":[7,0,2,6,1,0,1,1]
 };

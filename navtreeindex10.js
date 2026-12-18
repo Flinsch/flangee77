@@ -1,5 +1,7 @@
 var NAVTREEINDEX10 =
 {
+"d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#a5452566f5a3acd42cdda74880ca28049":[9,0,8,1,7,23,6],
+"d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#a991fd104f64a001912b4a0ae64aad5af":[7,0,7,2,7,23,5],
 "d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#a991fd104f64a001912b4a0ae64aad5af":[9,0,8,1,7,23,5],
 "d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#ab6ce42029f43557025cc7538689ef552":[7,0,7,2,7,23,0],
 "d2/d7e/structxl7_1_1graphics_1_1textures_1_1TextureDesc.html#ab6ce42029f43557025cc7538689ef552":[9,0,8,1,7,23,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX10 =
 "d2/db1/classcl7_1_1text_1_1codec_1_1Utf8Codec.html#af0365df64a81f417db6227c77afc929c":[9,0,1,9,0,22,0],
 "d2/db6/Application_8cpp.html":[10,0,5,0],
 "d2/db9/Static_8h.html":[10,0,3,1,31],
-"d2/db9/Static_8h_source.html":[10,0,3,1,31],
-"d2/dba/namespacecl7_1_1platform_1_1memory.html":[7,0,1,8,2],
-"d2/dba/namespacexl7_1_1graphics_1_1impl_1_1direct3d9_1_1textures.html":[7,0,7,2,1,1,5]
+"d2/db9/Static_8h_source.html":[10,0,3,1,31]
 };

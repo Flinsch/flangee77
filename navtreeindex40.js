@@ -1,5 +1,9 @@
 var NAVTREEINDEX40 =
 {
+"d8/d1f/structml7_1_1Quaternion.html#ab1482c3d4dc281b9798c004acc379cce":[9,0,4,19,43],
+"d8/d1f/structml7_1_1Quaternion.html#ab7e8ab08daa747183870a03bf7dfcf7c":[7,0,4,19,7],
+"d8/d1f/structml7_1_1Quaternion.html#ab7e8ab08daa747183870a03bf7dfcf7c":[9,0,4,19,7],
+"d8/d1f/structml7_1_1Quaternion.html#ab80ca4c38bd9a2543f9efc58ad3c1db7":[7,0,4,19,19],
 "d8/d1f/structml7_1_1Quaternion.html#ab80ca4c38bd9a2543f9efc58ad3c1db7":[9,0,4,19,19],
 "d8/d1f/structml7_1_1Quaternion.html#ab98245be519d21641889344f3806d6df":[7,0,4,19,12],
 "d8/d1f/structml7_1_1Quaternion.html#ab98245be519d21641889344f3806d6df":[9,0,4,19,12],
@@ -245,9 +249,5 @@ var NAVTREEINDEX40 =
 "d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html#a61aa19a6266da6c92d890c0f32dd5fdc":[9,0,1,0,2,1,0],
 "d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html#a9712278fcc90d657365001e55da61f20":[7,0,1,0,2,1,1],
 "d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html#a9712278fcc90d657365001e55da61f20":[9,0,1,0,2,1,1],
-"d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html#aa3f0bb04890db31cdf77ea032a5069aa":[7,0,1,0,2,1,2],
-"d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html#aa3f0bb04890db31cdf77ea032a5069aa":[9,0,1,0,2,1,2],
-"d8/d5a/Collection_8cpp.html":[10,0,3,1,8],
-"d8/d5c/AbstractTextureAtlasBasedRenderer_8cpp.html":[10,0,3,0,2,2],
-"d8/d60/CubemapWrite_8h.html":[10,0,7,1,7,6]
+"d8/d59/structcl7_1_1behavioral_1_1Signal_1_1Impl.html#aa3f0bb04890db31cdf77ea032a5069aa":[7,0,1,0,2,1,2]
 };

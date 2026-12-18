@@ -8,6 +8,7 @@ var classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl =
     [ "~PixelShaderImpl", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html#a353b492218e107fd72e066369fa3cb2e", null ],
     [ "_acquire_impl", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html#a2352ce7bf4179a4368e19824709d3311", null ],
     [ "_compile_impl", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html#aa47e15f23449e23ab43d0352e0e11999", null ],
+    [ "_create_d3d_pixel_shader", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html#aeff580541dbf835fdc3b4179b8cf6d07", null ],
     [ "_dispose_impl", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html#ae9f6a69ada39f2bc4ef9cc8f7764aabb", null ],
     [ "_get_raw_resource_impl", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html#a477368b558a03a2874e288a2922656d1", null ],
     [ "_on_recompile_impl", "d7/d58/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1PixelShaderImpl.html#a48e1102551165e010e2d18619aaeb656", null ],

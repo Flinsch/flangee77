@@ -1,5 +1,9 @@
 var NAVTREEINDEX62 =
 {
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a24859ccfa32085715891dd9a421f1b01":[9,0,8,3,7,0,5],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a33a98d4dd89c59d3b5d19b870639608e":[7,0,7,4,7,0,4],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a33a98d4dd89c59d3b5d19b870639608e":[9,0,8,3,7,0,4],
+"db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a17178dcf844313df60c3dfed19f000":[7,0,7,4,7,0,1],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a17178dcf844313df60c3dfed19f000":[9,0,8,3,7,0,1],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a6a52c404b7fa68bc0fcf80d3ad8dfa":[7,0,7,4,7,0,2],
 "db/dbe/classxl7_1_1resources_1_1UpdatableResource_1_1Edit.html#a5a6a52c404b7fa68bc0fcf80d3ad8dfa":[9,0,8,3,7,0,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX62 =
 "db/de3/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout_01_4.html#a87b5c42b1853d53ebdb683c2849b7f00":[9,0,6,2,0],
 "db/de4/Encoder_8h.html":[10,0,1,8,0,11],
 "db/de4/Encoder_8h_source.html":[10,0,1,8,0,11],
-"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[7,0,7,2,4,6],
-"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[9,0,8,1,4,6],
-"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html#a16b87d566f4741d7a754b3f99f273d99":[7,0,7,2,4,6,0],
-"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html#a16b87d566f4741d7a754b3f99f273d99":[9,0,8,1,4,6,0],
-"db/de4/direct3d11_2RenderingDeviceImpl_8h.html":[10,0,7,1,1,0,14]
+"db/de4/classxl7_1_1graphics_1_1shaders_1_1ConstantBufferUpdater.html":[7,0,7,2,4,6]
 };

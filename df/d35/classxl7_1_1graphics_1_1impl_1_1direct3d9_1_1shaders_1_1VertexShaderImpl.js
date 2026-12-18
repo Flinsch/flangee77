@@ -8,6 +8,7 @@ var classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl =
     [ "~VertexShaderImpl", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html#a10661dbd2d6bb72d081f4ec607e9a1d7", null ],
     [ "_acquire_impl", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html#a8f92e3acf4b80632d84d37d14ee89407", null ],
     [ "_compile_impl", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html#a72a1fb1a5df9c9d93dcefcd74f81e7bd", null ],
+    [ "_create_d3d_vertex_shader", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html#ad4c98e4b2c35f8aba586ba4160ba7b51", null ],
     [ "_dispose_impl", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html#a697fb4eeac6875976054215b9e3013df", null ],
     [ "_get_raw_resource_impl", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html#a4b7adffcbdbbc6e74d22e961ea34fd7d", null ],
     [ "_on_recompile_impl", "df/d35/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl.html#a738c2e52a3f6a1dce69b4d50d1450971", null ],

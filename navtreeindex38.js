@@ -1,5 +1,9 @@
 var NAVTREEINDEX38 =
 {
+"d7/dea/structml7_1_1Matrix4x4.html#afc508a9de75d4567429ea5efe599ce53":[9,0,4,16,75],
+"d7/deb/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1CheckBoxConfig_01_4.html":[7,0,2,1,26],
+"d7/deb/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1CheckBoxConfig_01_4.html":[9,0,2,1,26],
+"d7/deb/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1CheckBoxConfig_01_4.html#ad5d8b804923522d45a62c43c319ed3b5":[7,0,2,1,26,0],
 "d7/deb/structdl7_1_1config_1_1Binding_3_01fl7_1_1gui_1_1config_1_1CheckBoxConfig_01_4.html#ad5d8b804923522d45a62c43c319ed3b5":[9,0,2,1,26,0],
 "d7/dec/Matrix3x3_8h.html":[10,0,4,18],
 "d7/dec/Matrix3x3_8h_source.html":[10,0,4,18],
@@ -245,9 +249,5 @@ var NAVTREEINDEX38 =
 "d8/d11/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1textures_1_1Texture2DImpl.html#afb6a35e8ad077cd60be37a8000c980fc":[9,0,8,1,1,0,3,0,10],
 "d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html":[7,0,7,4,5],
 "d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html":[9,0,8,3,5],
-"d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#a0069a83a6dd811f4dacf4006f39fcfda":[7,0,7,4,5,7],
-"d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#a0069a83a6dd811f4dacf4006f39fcfda":[9,0,8,3,5,7],
-"d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#a042b5b1d88d2ebc0b177c4e39ee7ba63":[7,0,7,4,5,12],
-"d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#a042b5b1d88d2ebc0b177c4e39ee7ba63":[9,0,8,3,5,12],
-"d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#a1e7c5655a769dcf176ff055dad7ff7f1":[7,0,7,4,5,13]
+"d8/d12/classxl7_1_1resources_1_1ResourceUpdaterBase.html#a0069a83a6dd811f4dacf4006f39fcfda":[7,0,7,4,5,7]
 };

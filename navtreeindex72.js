@@ -1,5 +1,9 @@
 var NAVTREEINDEX72 =
 {
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af5562a9eb6291fbe40292309a45136a0":[7,0,7,2,1,0,7,25],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af5562a9eb6291fbe40292309a45136a0":[9,0,8,1,1,0,5,25],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af61fe32f80fda40e289abcc4c379360d":[7,0,7,2,1,0,7,3],
+"dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#af61fe32f80fda40e289abcc4c379360d":[9,0,8,1,1,0,5,3],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#afc0352c9536d62c27fcc713f5378e6b7":[7,0,7,2,1,0,7,1],
 "dd/d8a/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1RenderingContextImpl.html#afc0352c9536d62c27fcc713f5378e6b7":[9,0,8,1,1,0,5,1],
 "dd/d8c/Vector3_8h.html":[10,0,4,31],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "dd/dc3/md_strings-and-encodings.html":[4],
 "dd/dc5/direct3d11_2states_2SamplerStateImpl_8cpp.html":[10,0,7,1,1,0,2,6],
 "dd/dc6/Collection_8h.html":[10,0,3,1,9],
-"dd/dc6/Collection_8h_source.html":[10,0,3,1,9],
-"dd/dc6/Texture2DArrayUpdater_8cpp.html":[10,0,7,1,7,19],
-"dd/dc6/namespacedl7_1_1ini.html":[7,0,2,2],
-"dd/dc6/namespacedl7_1_1ini.html#a03c45abbe4b452eb2b4c25d1ec417f3c":[7,0,2,2,8],
-"dd/dc6/namespacedl7_1_1ini.html#a18d013f89096bf64ae57e1cbfe4d6d04":[7,0,2,2,11]
+"dd/dc6/Collection_8h_source.html":[10,0,3,1,9]
 };

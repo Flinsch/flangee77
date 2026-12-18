@@ -1,5 +1,11 @@
 var NAVTREEINDEX78 =
 {
+"de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#ae446c6fab25a3b56ef700c6ac4162640":[7,0,7,2,14,0,0],
+"de/dca/classxl7_1_1graphics_1_1RenderingDevice_1_1Attorney.html#ae446c6fab25a3b56ef700c6ac4162640":[9,0,8,1,14,0,0],
+"de/dcb/structml7_1_1ops_1_1ramp.html":[7,0,4,3,2],
+"de/dcb/structml7_1_1ops_1_1ramp.html":[9,0,4,3,2],
+"de/dcb/structml7_1_1ops_1_1ramp.html#a88181489e6bb12b4c72dbf2eb0ed432c":[7,0,4,3,2,0],
+"de/dcb/structml7_1_1ops_1_1ramp.html#a88181489e6bb12b4c72dbf2eb0ed432c":[9,0,4,3,2,0],
 "de/dd1/Button_8cpp.html":[10,0,3,1,2,0],
 "de/dd1/toml_2detail_2Lexer_8cpp.html":[10,0,2,5,0,8],
 "de/dd2/PixelOffset_8h.html":[10,0,3,0,1,13],
@@ -243,11 +249,5 @@ var NAVTREEINDEX78 =
 "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a842b5752f93e4bcda456302011ebc419":[9,0,8,1,1,2,3,3,6],
 "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a8ea90d854a419a276fa022ac0176b1a6":[7,0,7,2,1,2,4,3,0],
 "de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a8ea90d854a419a276fa022ac0176b1a6":[9,0,8,1,1,2,3,3,0],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a95c12a8ef56daa9c02020b008f48f5a6":[7,0,7,2,1,2,4,3,18],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a95c12a8ef56daa9c02020b008f48f5a6":[9,0,8,1,1,2,3,3,18],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#aa113dafa900f491cf967c50d66eb7ebb":[7,0,7,2,1,2,4,3,21],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#aa113dafa900f491cf967c50d66eb7ebb":[9,0,8,1,1,2,3,3,21],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#abcb49902e6705955bcebbc29651eb6d3":[7,0,7,2,1,2,4,3,19],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#abcb49902e6705955bcebbc29651eb6d3":[9,0,8,1,1,2,3,3,19],
-"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#abd9b9b9b30932355350d1f2d38cbeb0e":[7,0,7,2,1,2,4,3,7]
+"de/df5/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1UniformBufferWrapper.html#a95c12a8ef56daa9c02020b008f48f5a6":[7,0,7,2,1,2,4,3,18]
 };

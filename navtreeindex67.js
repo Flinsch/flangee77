@@ -1,5 +1,9 @@
 var NAVTREEINDEX67 =
 {
+"dc/dac/io_8h_source.html":[10,0,1,21],
+"dc/dae/DefaultRenderer_8cpp.html":[10,0,3,1,4,6],
+"dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html":[7,0,7,2,1,1,3,3,0],
+"dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html":[9,0,8,1,1,1,1,3,0],
 "dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html#aa6d860d65cc0083a5bd02c9493097cd7":[7,0,7,2,1,1,3,3,0,1],
 "dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html#aa6d860d65cc0083a5bd02c9493097cd7":[9,0,8,1,1,1,1,3,0,1],
 "dc/db3/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1shaders_1_1VertexShaderImpl_1_1Attorney.html#ae6bdfefff4ad46b0a26b28eaaeaf831e":[7,0,7,2,1,1,3,3,0,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX67 =
 "dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#abf7e8015eceea610544689bd78cde56d":[9,0,8,3,6,3],
 "dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#af8c83e20f87fb800a7112a6049863d75":[7,0,7,4,6,0],
 "dc/ddf/classxl7_1_1resources_1_1ResourceWithData.html#af8c83e20f87fb800a7112a6049863d75":[9,0,8,3,6,0],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html":[7,0,7,2,1,3,1,1,1],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html":[9,0,8,1,1,3,0,1,1],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#a2e9033a74e074949f18d73ff293765b4":[7,0,7,2,1,3,1,1,1,2],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#a2e9033a74e074949f18d73ff293765b4":[9,0,8,1,1,3,0,1,1,2],
-"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html#aad154f1d69fbffd7b80dabd60d1a35e4":[7,0,7,2,1,3,1,1,1,0]
+"dc/de3/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1MeshBufferDiscardPolicy_1_1UpdateRecommendation.html":[7,0,7,2,1,3,1,1,1]
 };

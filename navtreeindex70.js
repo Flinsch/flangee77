@@ -1,5 +1,9 @@
 var NAVTREEINDEX70 =
 {
+"dd/d38/structxl7_1_1Config_1_1General.html":[9,0,8,7,0],
+"dd/d38/structxl7_1_1Config_1_1General.html#a1b54f1d2666977afd5763d025ec6f1c8":[7,0,7,8,0,3],
+"dd/d38/structxl7_1_1Config_1_1General.html#a1b54f1d2666977afd5763d025ec6f1c8":[9,0,8,7,0,3],
+"dd/d38/structxl7_1_1Config_1_1General.html#a9613aedcc5d4215e2563d22a539b5a45":[7,0,7,8,0,0],
 "dd/d38/structxl7_1_1Config_1_1General.html#a9613aedcc5d4215e2563d22a539b5a45":[9,0,8,7,0,0],
 "dd/d38/structxl7_1_1Config_1_1General.html#aed68fdfccb12a185bdf86d6403c86667":[7,0,7,8,0,1],
 "dd/d38/structxl7_1_1Config_1_1General.html#aed68fdfccb12a185bdf86d6403c86667":[9,0,8,7,0,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX70 =
 "dd/d5a/ArgumentBag_8h_source.html":[10,0,5,3],
 "dd/d5d/json_2util_2Unescaper_8h.html":[10,0,2,3,1,3],
 "dd/d5d/json_2util_2Unescaper_8h_source.html":[10,0,2,3,1,3],
-"dd/d5d/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1AtlasLayer.html":[7,0,3,0,2,1,1],
-"dd/d5d/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1AtlasLayer.html":[9,0,3,0,2,1,1],
-"dd/d5d/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1AtlasLayer.html#a2bbc7d5f6d13fc3d82c2757ecfc8c2b3":[7,0,3,0,2,1,1,0],
-"dd/d5d/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1AtlasLayer.html#a2bbc7d5f6d13fc3d82c2757ecfc8c2b3":[9,0,3,0,2,1,1,0],
-"dd/d5d/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1AtlasLayer.html#aa550376bf14f0b5b7bbd81c990afd2e0":[7,0,3,0,2,1,1,4]
+"dd/d5d/structfl7_1_1fonts_1_1render_1_1AbstractTextureAtlasBasedRenderer_1_1AtlasLayer.html":[7,0,3,0,2,1,1]
 };

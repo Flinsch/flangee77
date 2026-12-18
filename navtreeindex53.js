@@ -1,5 +1,9 @@
 var NAVTREEINDEX53 =
 {
+"da/d29/classdl7_1_1ini_1_1Value.html#a47bdc3abc2ab2202a867b8080c500c84":[7,0,2,2,6,48],
+"da/d29/classdl7_1_1ini_1_1Value.html#a47bdc3abc2ab2202a867b8080c500c84":[9,0,2,2,6,48],
+"da/d29/classdl7_1_1ini_1_1Value.html#a51fc43f322ddcf3d9164b98b2d3013f5":[7,0,2,2,6,19],
+"da/d29/classdl7_1_1ini_1_1Value.html#a51fc43f322ddcf3d9164b98b2d3013f5":[9,0,2,2,6,19],
 "da/d29/classdl7_1_1ini_1_1Value.html#a53aef39c6bc4307c255618a70b1eb6c4":[7,0,2,2,6,49],
 "da/d29/classdl7_1_1ini_1_1Value.html#a53aef39c6bc4307c255618a70b1eb6c4":[9,0,2,2,6,49],
 "da/d29/classdl7_1_1ini_1_1Value.html#a5be4b71d89b477a538fe6efe2f771646":[7,0,2,2,6,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX53 =
 "da/d46/structfl7_1_1gui_1_1config_1_1ScrollBarConfig.html#a961e586456179cfb19c37b80c2d23dde":[9,0,3,1,0,20,3],
 "da/d46/structfl7_1_1gui_1_1config_1_1ScrollBarConfig.html#a9fa52f89732505c181d793d8d92b4d89":[7,0,3,1,0,20,0],
 "da/d46/structfl7_1_1gui_1_1config_1_1ScrollBarConfig.html#a9fa52f89732505c181d793d8d92b4d89":[9,0,3,1,0,20,0],
-"da/d46/structfl7_1_1gui_1_1config_1_1ScrollBarConfig.html#aa2ba1287f3fcbae328307f4471e0dcdb":[7,0,3,1,0,20,1],
-"da/d46/structfl7_1_1gui_1_1config_1_1ScrollBarConfig.html#aa2ba1287f3fcbae328307f4471e0dcdb":[9,0,3,1,0,20,1],
-"da/d47/namespacecl7_1_1text_1_1codec.html":[7,0,1,11,0],
-"da/d47/namespacecl7_1_1text_1_1codec.html#a0441144dd6bcbe786e98b378bb252f42":[7,0,1,11,0,37],
-"da/d47/namespacecl7_1_1text_1_1codec.html#a063e4b569e26f251fd34d2f219b396d0":[7,0,1,11,0,69]
+"da/d46/structfl7_1_1gui_1_1config_1_1ScrollBarConfig.html#aa2ba1287f3fcbae328307f4471e0dcdb":[7,0,3,1,0,20,1]
 };
