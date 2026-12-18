@@ -108,6 +108,11 @@ private:
     // #############################################################################
 
     /**
+     * Logs the information about the Direct3D 9 implementation.
+     */
+    void _log_implementation_info() const;
+
+    /**
      * Tries to determine the available video memory composition.
      */
     bool _determine_video_memory(Capabilities::Memory& memory_capabilities);

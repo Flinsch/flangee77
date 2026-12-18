@@ -11,12 +11,28 @@
 
 #include <CoreLabs/logging.h>
 #include <CoreLabs/text/codec.h>
+#include <CoreLabs/text/format.h>
 
 #include <dxgi.h>
 
 
 
 namespace xl7::graphics::impl::direct3d9 {
+
+
+
+namespace {
+
+    // The driver version consists of four 16-bit parts (product, version,
+    // subversion, and build), the most significant first.
+    cl7::u8string _format_driver_version(LARGE_INTEGER driver_version)
+    {
+        const auto high = static_cast<unsigned>(driver_version.HighPart);
+        const auto low = static_cast<unsigned>(driver_version.LowPart);
+        return cl7::to_string(high >> 16) + u8"." + cl7::to_string(high & 0xffff) + u8"." + cl7::to_string(low >> 16) + u8"." + cl7::to_string(low & 0xffff);
+    }
+
+} // namespace
 
 
 
@@ -97,6 +113,8 @@ namespace xl7::graphics::impl::direct3d9 {
             &_d3d_adapter_identifier);
         if (FAILED(hresult))
             LOG_WARNING(errors::d3d9_result(hresult, u8"IDirect3D9::GetAdapterIdentifier"));
+        else
+            _log_implementation_info();
 
         // Capture the device capabilities.
         hresult = _d3d_device->GetDeviceCaps(&_d3d_device_caps);
@@ -306,6 +324,19 @@ namespace xl7::graphics::impl::direct3d9 {
     // #############################################################################
     // Helpers
     // #############################################################################
+
+    /**
+     * Logs the information about the Direct3D 9 implementation.
+     */
+    void RenderingDeviceImpl::_log_implementation_info() const
+    {
+        LOG_TYPE(u8"Direct3D 9 implementation:", cl7::logging::LogType::Caption);
+        LOG_TYPE(u8"Adapter\t" + cl7::text::codec::to_utf8(cl7::astring_view{_d3d_adapter_identifier.Description}), cl7::logging::LogType::Item);
+        LOG_TYPE(u8"Vendor ID\t" + cl7::text::format::to_0x_hex<cl7::u8string>(_d3d_adapter_identifier.VendorId, 4), cl7::logging::LogType::Item);
+        LOG_TYPE(u8"Device ID\t" + cl7::text::format::to_0x_hex<cl7::u8string>(_d3d_adapter_identifier.DeviceId, 4), cl7::logging::LogType::Item);
+        LOG_TYPE(u8"Driver\t" + cl7::text::codec::to_utf8(cl7::astring_view{_d3d_adapter_identifier.Driver}), cl7::logging::LogType::Item);
+        LOG_TYPE(u8"Driver version\t" + _format_driver_version(_d3d_adapter_identifier.DriverVersion), cl7::logging::LogType::Item);
+    }
 
     /**
      * Tries to determine the available video memory composition.

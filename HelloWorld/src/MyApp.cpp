@@ -78,7 +78,7 @@ namespace helloworld {
     bool MyApp::_pre_init_impl(xl7::Config& config)
     {
         config.general.use_hardware_cursor = true;
-        config.video.driver_name = u8"OpenGL";
+        //config.video.driver_name = u8"OpenGL";
 
         return true;
     }

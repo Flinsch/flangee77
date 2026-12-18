@@ -11,10 +11,27 @@
 #include <XiaoLabs/graphics.h>
 
 #include <CoreLabs/logging.h>
+#include <CoreLabs/text/codec.h>
+#include <CoreLabs/text/format.h>
 
 
 
 namespace xl7::graphics::impl::direct3d11 {
+
+
+
+namespace {
+
+    // The driver version consists of four 16-bit parts (product, version,
+    // subversion, and build), the most significant first.
+    cl7::u8string _format_driver_version(LARGE_INTEGER driver_version)
+    {
+        const auto high = static_cast<unsigned>(driver_version.HighPart);
+        const auto low = static_cast<unsigned>(driver_version.LowPart);
+        return cl7::to_string(high >> 16) + u8"." + cl7::to_string(high & 0xffff) + u8"." + cl7::to_string(low >> 16) + u8"." + cl7::to_string(low & 0xffff);
+    }
+
+} // namespace
 
 
 
@@ -444,6 +461,8 @@ namespace xl7::graphics::impl::direct3d11 {
         hresult = dxgi_adapter->GetDesc(&dxgi_adapter_desc);
         if (FAILED(hresult))
             LOG_WARNING(errors::dxgi_result(hresult, u8"IDXGIAdapter::GetDesc"));
+        else
+            _log_implementation_info(dxgi_adapter.Get(), dxgi_adapter_desc);
 
         // Adopt the available
         // video memory composition.
@@ -649,6 +668,27 @@ namespace xl7::graphics::impl::direct3d11 {
     // #############################################################################
     // Helpers
     // #############################################################################
+
+    /**
+     * Logs the information about the Direct3D 11 implementation.
+     */
+    void RenderingDeviceImpl::_log_implementation_info(IDXGIAdapter* dxgi_adapter, const DXGI_ADAPTER_DESC& dxgi_adapter_desc) const
+    {
+        LOG_TYPE(u8"Direct3D 11 implementation:", cl7::logging::LogType::Caption);
+        LOG_TYPE(u8"Adapter\t" + cl7::text::codec::to_utf8(cl7::text::codec::reinterpret_utf16(std::wstring_view{dxgi_adapter_desc.Description})), cl7::logging::LogType::Item);
+        LOG_TYPE(u8"Vendor ID\t" + cl7::text::format::to_0x_hex<cl7::u8string>(dxgi_adapter_desc.VendorId, 4), cl7::logging::LogType::Item);
+        LOG_TYPE(u8"Device ID\t" + cl7::text::format::to_0x_hex<cl7::u8string>(dxgi_adapter_desc.DeviceId, 4), cl7::logging::LogType::Item);
+
+        // The adapter only reports the version of its user-mode driver when asked
+        // whether it supports a device interface (which works for the one of DXGI,
+        // unlike for the one of Direct3D 11).
+        LARGE_INTEGER driver_version = {};
+        if (SUCCEEDED(dxgi_adapter->CheckInterfaceSupport(__uuidof(IDXGIDevice), &driver_version)))
+            LOG_TYPE(u8"Driver version\t" + _format_driver_version(driver_version), cl7::logging::LogType::Item);
+
+        const auto feature_level = static_cast<unsigned>(_d3d_feature_level);
+        LOG_TYPE(u8"Feature level\t" + cl7::to_string(feature_level >> 12) + u8"_" + cl7::to_string((feature_level >> 8) & 0xf), cl7::logging::LogType::Item);
+    }
 
     /**
      * Tries to find an actual Direct3D 11 constant buffer that matches the

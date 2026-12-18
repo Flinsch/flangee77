@@ -176,6 +176,11 @@ private:
     // #############################################################################
 
     /**
+     * Logs the information about the Direct3D 11 implementation.
+     */
+    void _log_implementation_info(IDXGIAdapter* dxgi_adapter, const DXGI_ADAPTER_DESC& dxgi_adapter_desc) const;
+
+    /**
      * Tries to find an actual Direct3D 11 constant buffer that matches the
      * specified layout.
      */
