@@ -613,9 +613,16 @@ namespace xl7::graphics::impl::direct3d11 {
      */
     bool RenderingDeviceImpl::_check_texture_format_impl(textures::Texture::Type texture_type, PixelFormat pixel_format, ChannelOrder channel_order)
     {
+        DXGI_FORMAT dxgi_format = mappings::_dxgi_format_from(pixel_format, channel_order);
+
+        // There is no DXGI format for the combination of pixel format and channel
+        // order, but maybe for another channel order.
+        if (dxgi_format == DXGI_FORMAT_UNKNOWN)
+            return false;
+
         unsigned d3d_format_support = 0;
         HRESULT hresult = _d3d_device->CheckFormatSupport(
-            mappings::_dxgi_format_from(pixel_format, channel_order),
+            dxgi_format,
             &d3d_format_support);
 
         if (FAILED(hresult))

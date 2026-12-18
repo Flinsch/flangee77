@@ -263,6 +263,12 @@ namespace xl7::graphics::impl::direct3d9 {
         D3DFORMAT d3d_adapter_format = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->get_d3d_present_parameters().BackBufferFormat;
         D3DFORMAT d3d_texture_format = mappings::_d3d_format_from(pixel_format, channel_order);
 
+        // There is no Direct3D 9 format for the combination of pixel format and
+        // channel order (the device would reject the request as invalid), but maybe
+        // for another channel order.
+        if (d3d_texture_format == D3DFMT_UNKNOWN)
+            return false;
+
         D3DRESOURCETYPE d3d_rtype;
         switch (texture_type)
         {
