@@ -4,6 +4,9 @@
 
 #include "../prerequisites.h"
 
+#include <CoreLabs/byte_vector.h>
+#include <CoreLabs/byte_view.h>
+
 
 
 namespace xl7::graphics::impl::direct3d11 {
@@ -38,6 +41,12 @@ public:
      * Returns the Direct3D 11 vertex shader interface.
      */
     ID3D11VertexShader* get_raw_d3d_vertex_shader() const { return _d3d_vertex_shader.Get(); }
+
+    /**
+     * Returns the input signature of the vertex shader, against which input layouts
+     * are validated.
+     */
+    cl7::byte_view get_input_signature() const { return _input_signature; }
 
 
 
@@ -107,7 +116,7 @@ private:
 
     /**
      * Creates the Direct3D 11 vertex shader from the given bytecode, replacing the
-     * current one only on success.
+     * current one (and its input signature) only on success.
      */
     bool _create_d3d_vertex_shader(cl7::byte_view bytecode);
 
@@ -121,6 +130,12 @@ private:
      * The Direct3D 11 vertex shader interface.
      */
     wrl::ComPtr<ID3D11VertexShader> _d3d_vertex_shader;
+
+    /**
+     * The input signature of the vertex shader, against which input layouts are
+     * validated.
+     */
+    cl7::byte_vector _input_signature;
 
 }; // class VertexShaderImpl
 

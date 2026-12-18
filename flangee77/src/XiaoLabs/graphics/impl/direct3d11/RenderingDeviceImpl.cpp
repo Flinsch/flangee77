@@ -5,6 +5,7 @@
 #include "./ResourceFactoryImpl.h"
 #include "./mappings.h"
 #include "./errors.h"
+#include "./shaders/VertexShaderImpl.h"
 
 #include <XiaoLabs/MainWindow.h>
 #include <XiaoLabs/graphics.h>
@@ -17,119 +18,54 @@ namespace xl7::graphics::impl::direct3d11 {
 
 
 
-namespace {
-
-    LPCSTR _d3d_semantic_name_from(meshes::VertexLayout::Semantic semantic)
-    {
-        switch (semantic)
-        {
-        case meshes::VertexLayout::Semantic::POSITION:       return "POSITION";
-        case meshes::VertexLayout::Semantic::POSITIONT:      return "POSITIONT";
-        case meshes::VertexLayout::Semantic::NORMAL:         return "NORMAL";
-        case meshes::VertexLayout::Semantic::TANGENT:        return "TANGENT";
-        case meshes::VertexLayout::Semantic::BINORMAL:       return "BINORMAL";
-        case meshes::VertexLayout::Semantic::COLOR:          return "COLOR";
-        case meshes::VertexLayout::Semantic::TEXCOORD:       return "TEXCOORD";
-        case meshes::VertexLayout::Semantic::BLENDINDICES:   return "BLENDINDICES";
-        case meshes::VertexLayout::Semantic::BLENDWEIGHT:    return "BLENDWEIGHT";
-        case meshes::VertexLayout::Semantic::PSIZE:          return "PSIZE";
-        default:
-            assert(false);
-        }
-
-        return "";
-    }
-
-    DXGI_FORMAT _dxgi_format_from(meshes::VertexLayout::DataType data_type)
-    {
-        switch (data_type)
-        {
-        case meshes::VertexLayout::DataType::FLOAT1:     return DXGI_FORMAT_R32_FLOAT;
-        case meshes::VertexLayout::DataType::FLOAT2:     return DXGI_FORMAT_R32G32_FLOAT;
-        case meshes::VertexLayout::DataType::FLOAT3:     return DXGI_FORMAT_R32G32B32_FLOAT;
-        case meshes::VertexLayout::DataType::FLOAT4:     return DXGI_FORMAT_R32G32B32A32_FLOAT;
-        case meshes::VertexLayout::DataType::COLOR:      return DXGI_FORMAT_B8G8R8A8_UNORM; // Corresponds to D3DCOLOR/D3DFMT_A8R8G8B8 of Direct3D 9.
-        case meshes::VertexLayout::DataType::UBYTE4:     return DXGI_FORMAT_R8G8B8A8_UINT;
-        default:
-            assert(false);
-        }
-
-        return DXGI_FORMAT_UNKNOWN;
-    }
-
-} // namespace
-
-
-
     // #############################################################################
     // "Public" (Internal) Helpers
     // #############################################################################
 
     /**
-     * Tries to find a suitable Direct3D 11 input layout based on the currently set
-     * vertex buffer(s).
+     * Tries to find a suitable Direct3D 11 input layout for the specified vertex
+     * buffer(s) and vertex shader, and otherwise creates a new one. Returns NULL
+     * on failure.
      */
-    ID3D11InputLayout* RenderingDeviceImpl::_find_d3d_input_layout(const shared::meshes::VertexBufferBinding& vertex_buffer_binding)
+    ID3D11InputLayout* RenderingDeviceImpl::_find_or_create_d3d_input_layout(const shared::meshes::VertexBufferBinding& vertex_buffer_binding, const shaders::VertexShaderImpl& vertex_shader)
     {
-        auto it = _d3d_input_layouts_by_binding.find(vertex_buffer_binding);
+        meshes::InputLayoutBindingKey binding_key{.vertex_buffer_binding = vertex_buffer_binding, .vertex_shader_id = vertex_shader.get_id()};
+
+        auto it = _d3d_input_layouts_by_binding.find(binding_key);
         if (it != _d3d_input_layouts_by_binding.end())
             return it->second.Get();
 
-        return nullptr;
+        const cl7::byte_view input_signature = vertex_shader.get_input_signature();
+        meshes::InputLayoutKey layout_key{.composed_vertex_layout = shared::meshes::ComposedVertexLayout{vertex_buffer_binding}, .input_signature = cl7::byte_vector{input_signature.begin(), input_signature.end()}};
+
+        wrl::ComPtr<ID3D11InputLayout> d3d_input_layout;
+        auto it2 = _d3d_input_layouts_by_layout.find(layout_key);
+        if (it2 != _d3d_input_layouts_by_layout.end())
+        {
+            d3d_input_layout = it2->second;
+        }
+        else
+        {
+            d3d_input_layout = meshes::create_d3d_input_layout(_d3d_device.Get(), layout_key.composed_vertex_layout, layout_key.input_signature);
+            if (!d3d_input_layout)
+                return nullptr;
+            _d3d_input_layouts_by_layout.emplace(std::move(layout_key), d3d_input_layout);
+        }
+
+        _d3d_input_layouts_by_binding.emplace(std::move(binding_key), d3d_input_layout);
+        return d3d_input_layout.Get();
     }
 
     /**
-     * Tries to find a suitable Direct3D 11 input layout, and otherwise creates a
-     * new one, both based on the vertex layout(s) of the currently set vertex
-     * buffer(s).
+     * Releases the lookup entries of the Direct3D 11 input layouts for the
+     * specified vertex shader. The input layouts themselves can be shared by other
+     * vertex shaders and are kept.
      */
-    ID3D11InputLayout* RenderingDeviceImpl::_find_or_create_d3d_input_layout(const shared::meshes::VertexBufferBinding& vertex_buffer_binding, const void* shader_bytecode_with_input_signature, size_t bytecode_length)
+    void RenderingDeviceImpl::_release_d3d_input_layouts(resources::ResourceId vertex_shader_id)
     {
-        shared::meshes::ComposedVertexLayout composed_vertex_layout{vertex_buffer_binding};
-
-        auto it = _d3d_input_layouts_by_layout.find(composed_vertex_layout);
-        if (it != _d3d_input_layouts_by_layout.end())
-            return it->second.Get();
-
-        std::vector<D3D11_INPUT_ELEMENT_DESC> d3d_input_element_descs;
-        for (unsigned stream_index = 0; stream_index < pipeline::InputAssemblerStage::MAX_VERTEX_STREAMS; ++stream_index)
-        {
-            if (!vertex_buffer_binding.vertex_buffer_ids[stream_index].is_valid())
-                continue;
-
-            unsigned offset = 0;
-
-            for (const meshes::VertexLayout::Element& element : composed_vertex_layout.vertex_layouts[stream_index].elements)
-            {
-                D3D11_INPUT_ELEMENT_DESC d3d_input_element_desc;
-                d3d_input_element_desc.SemanticName = _d3d_semantic_name_from(element.semantic);
-                d3d_input_element_desc.SemanticIndex = element.semantic_index;
-                d3d_input_element_desc.Format = _dxgi_format_from(element.data_type);
-                d3d_input_element_desc.InputSlot = stream_index;
-                d3d_input_element_desc.AlignedByteOffset = offset;
-                d3d_input_element_desc.InputSlotClass = composed_vertex_layout.instance_data_step_rates[stream_index] > 0 ? D3D11_INPUT_PER_INSTANCE_DATA : D3D11_INPUT_PER_VERTEX_DATA;
-                d3d_input_element_desc.InstanceDataStepRate = composed_vertex_layout.instance_data_step_rates[stream_index];
-
-                d3d_input_element_descs.push_back(d3d_input_element_desc);
-
-                offset += static_cast<WORD>(element.get_size());
-            } // for each vertex element
-        } // for each vertex stream
-
-        auto num_elements = static_cast<unsigned>(d3d_input_element_descs.size());
-
-        wrl::ComPtr<ID3D11InputLayout> d3d_input_layout;
-        HRESULT hresult = _d3d_device->CreateInputLayout(d3d_input_element_descs.data(), num_elements, shader_bytecode_with_input_signature, bytecode_length, &d3d_input_layout);
-        if (FAILED(hresult))
-        {
-            LOG_ERROR(errors::d3d11_result(hresult, u8"ID3D11Device::CreateInputLayout"));
-            return nullptr;
-        }
-
-        _d3d_input_layouts_by_layout.emplace(std::move(composed_vertex_layout), d3d_input_layout);
-        _d3d_input_layouts_by_binding.insert(std::make_pair(vertex_buffer_binding, d3d_input_layout));
-
-        return d3d_input_layout.Get();
+        std::erase_if(_d3d_input_layouts_by_binding, [vertex_shader_id](const auto& entry) {
+            return entry.first.vertex_shader_id == vertex_shader_id;
+        });
     }
 
     /**

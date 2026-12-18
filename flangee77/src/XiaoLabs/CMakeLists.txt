@@ -238,6 +238,7 @@ if(XL7_GRAPHICS_DIRECT3D11)
         graphics/impl/direct3d11/ResourceFactoryImpl.cpp
 
         graphics/impl/direct3d11/meshes/IndexBufferImpl.cpp
+        graphics/impl/direct3d11/meshes/input_layouts.cpp
         graphics/impl/direct3d11/meshes/VertexBufferImpl.cpp
 
         graphics/impl/direct3d11/shaders/ConstantBufferImpl.cpp

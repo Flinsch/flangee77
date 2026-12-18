@@ -4,10 +4,10 @@
 
 #include "./prerequisites.h"
 
+#include "./meshes/input_layouts.h"
 #include "./shaders/D3DConstantBufferWrapper.h"
 
 #include "../shared/meshes/VertexBufferBinding.h"
-#include "../shared/meshes/ComposedVertexLayout.h"
 
 #include "../../pipeline/AbstractShaderStage.h"
 
@@ -18,6 +18,12 @@
 
 
 namespace xl7::graphics::impl::direct3d11 {
+
+
+
+namespace shaders {
+    class VertexShaderImpl;
+}
 
 
 
@@ -67,17 +73,18 @@ public:
     using ConstantBufferWrappers = std::array<shaders::D3DConstantBufferWrapper*, pipeline::AbstractShaderStage::MAX_CONSTANT_BUFFER_SLOTS>;
 
     /**
-     * Tries to find a suitable Direct3D 11 input layout based on the currently set
-     * vertex buffer(s).
+     * Tries to find a suitable Direct3D 11 input layout for the specified vertex
+     * buffer(s) and vertex shader, and otherwise creates a new one. Returns NULL
+     * on failure.
      */
-    ID3D11InputLayout* _find_d3d_input_layout(const shared::meshes::VertexBufferBinding& vertex_buffer_binding);
+    ID3D11InputLayout* _find_or_create_d3d_input_layout(const shared::meshes::VertexBufferBinding& vertex_buffer_binding, const shaders::VertexShaderImpl& vertex_shader);
 
     /**
-     * Tries to find a suitable Direct3D 11 input layout, and otherwise creates a
-     * new one, both based on the vertex layout(s) of the currently set vertex
-     * buffer(s).
+     * Releases the lookup entries of the Direct3D 11 input layouts for the
+     * specified vertex shader. The input layouts themselves can be shared by other
+     * vertex shaders and are kept.
      */
-    ID3D11InputLayout* _find_or_create_d3d_input_layout(const shared::meshes::VertexBufferBinding& vertex_buffer_binding, const void* shader_bytecode_with_input_signature, size_t bytecode_length);
+    void _release_d3d_input_layouts(resources::ResourceId vertex_shader_id);
 
     /**
      * Tries to find the specified Direct3D 11 constant buffer to determine whether
@@ -221,8 +228,8 @@ private:
     wrl::ComPtr<ID3D11DepthStencilView> _d3d_depth_stencil_view;
 
 
-    std::unordered_map<shared::meshes::VertexBufferBinding, wrl::ComPtr<ID3D11InputLayout>> _d3d_input_layouts_by_binding;
-    std::unordered_map<shared::meshes::ComposedVertexLayout, wrl::ComPtr<ID3D11InputLayout>> _d3d_input_layouts_by_layout;
+    std::unordered_map<meshes::InputLayoutBindingKey, wrl::ComPtr<ID3D11InputLayout>> _d3d_input_layouts_by_binding;
+    std::unordered_map<meshes::InputLayoutKey, wrl::ComPtr<ID3D11InputLayout>> _d3d_input_layouts_by_layout;
 
     std::vector<std::unique_ptr<shaders::D3DConstantBufferWrapper>> _d3d_constant_buffer_registry;
     std::unordered_map<resources::ResourceId, ConstantBufferWrappers> _d3d_constant_buffers_by_shader_id;

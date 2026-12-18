@@ -4,6 +4,8 @@
 #include "../RenderingDeviceImpl.h"
 #include "../errors.h"
 
+#include "../meshes/input_layouts.h"
+
 #include "../../shared/shaders/D3DShaderCompiler.h"
 
 #include "../../../shaders/FileIncludeHandler.h"
@@ -49,9 +51,12 @@ namespace xl7::graphics::impl::direct3d11::shaders {
      */
     bool VertexShaderImpl::_dispose_impl()
     {
-        GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->_release_d3d_constant_buffers(get_id());
+        auto* rendering_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>();
+        rendering_device->_release_d3d_input_layouts(get_id());
+        rendering_device->_release_d3d_constant_buffers(get_id());
 
         _d3d_vertex_shader.Reset();
+        _input_signature.clear();
 
         return true;
     }
@@ -96,8 +101,10 @@ namespace xl7::graphics::impl::direct3d11::shaders {
         if (!_create_d3d_vertex_shader(bytecode))
             return false;
 
-        // The constant buffers may have changed.
-        GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->_release_d3d_constant_buffers(get_id());
+        // The input signature and the constant buffers may have changed.
+        auto* rendering_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>();
+        rendering_device->_release_d3d_input_layouts(get_id());
+        rendering_device->_release_d3d_constant_buffers(get_id());
 
         return true;
     }
@@ -110,12 +117,16 @@ namespace xl7::graphics::impl::direct3d11::shaders {
 
     /**
      * Creates the Direct3D 11 vertex shader from the given bytecode, replacing the
-     * current one only on success.
+     * current one (and its input signature) only on success.
      */
     bool VertexShaderImpl::_create_d3d_vertex_shader(cl7::byte_view bytecode)
     {
         auto* d3d_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->get_raw_d3d_device();
         assert(d3d_device);
+
+        cl7::byte_vector input_signature = meshes::extract_input_signature(bytecode);
+        if (input_signature.empty())
+            return false;
 
         wrl::ComPtr<ID3D11VertexShader> d3d_vertex_shader;
         HRESULT hresult = d3d_device->CreateVertexShader(
@@ -131,6 +142,7 @@ namespace xl7::graphics::impl::direct3d11::shaders {
         }
 
         _d3d_vertex_shader = std::move(d3d_vertex_shader);
+        _input_signature = std::move(input_signature);
         return true;
     }
 

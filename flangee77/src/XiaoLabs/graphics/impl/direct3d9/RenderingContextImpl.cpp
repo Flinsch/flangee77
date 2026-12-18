@@ -720,7 +720,10 @@ namespace {
 
         auto it = _d3d_vertex_declarations_by_layout.find(composed_vertex_layout);
         if (it != _d3d_vertex_declarations_by_layout.end())
+        {
+            _d3d_vertex_declarations_by_binding.insert(std::make_pair(vertex_buffer_binding, it->second));
             return it->second.Get();
+        }
 
         std::vector<D3DVERTEXELEMENT9> d3d_vertex_elements;
         for (unsigned stream_index = 0; stream_index < pipeline::InputAssemblerStage::MAX_VERTEX_STREAMS; ++stream_index)
