@@ -58,10 +58,22 @@ namespace xl7::graphics::impl::direct3d11 {
 
     /**
      * Releases the lookup entries of the Direct3D 11 input layouts for the
+     * specified vertex buffer. The input layouts themselves do not depend on
+     * specific vertex buffers and are kept.
+     */
+    void RenderingDeviceImpl::_release_d3d_input_layouts_of_vertex_buffer(resources::ResourceId vertex_buffer_id)
+    {
+        std::erase_if(_d3d_input_layouts_by_binding, [vertex_buffer_id](const auto& entry) {
+            return entry.first.vertex_buffer_binding.contains(vertex_buffer_id);
+        });
+    }
+
+    /**
+     * Releases the lookup entries of the Direct3D 11 input layouts for the
      * specified vertex shader. The input layouts themselves can be shared by other
      * vertex shaders and are kept.
      */
-    void RenderingDeviceImpl::_release_d3d_input_layouts(resources::ResourceId vertex_shader_id)
+    void RenderingDeviceImpl::_release_d3d_input_layouts_of_vertex_shader(resources::ResourceId vertex_shader_id)
     {
         std::erase_if(_d3d_input_layouts_by_binding, [vertex_shader_id](const auto& entry) {
             return entry.first.vertex_shader_id == vertex_shader_id;

@@ -6,6 +6,18 @@ namespace xl7::graphics::impl::shared::meshes {
 
 
 
+    /**
+     * Returns whether the specified vertex buffer is part of the binding.
+     */
+    bool VertexBufferBinding::contains(resources::ResourceId vertex_buffer_id) const noexcept
+    {
+        for (unsigned i = 0; i < stream_count; ++i)
+            if (vertex_buffer_ids[i] == vertex_buffer_id)
+                return true;
+
+        return false;
+    }
+
     bool VertexBufferBinding::operator==(const VertexBufferBinding& rhs) const noexcept
     {
         if (stream_count != rhs.stream_count)

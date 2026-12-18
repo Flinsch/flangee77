@@ -2,6 +2,9 @@
 
 #include "./mesh_buffers.h"
 
+#include "../GraphicsSystemImpl.h"
+#include "../RenderingDeviceImpl.h"
+
 #include <CoreLabs/logging.h>
 
 
@@ -51,6 +54,8 @@ namespace xl7::graphics::impl::opengl::meshes {
      */
     bool VertexBufferImpl::_dispose_impl()
     {
+        GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->_release_gl_vertex_arrays_of_vertex_buffer(get_id());
+
         if (_gl_buffer)
         {
             glDeleteBuffers(1, &_gl_buffer);

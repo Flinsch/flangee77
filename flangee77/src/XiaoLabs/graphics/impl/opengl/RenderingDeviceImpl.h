@@ -86,10 +86,17 @@ public:
 
     /**
      * Releases the lookup entries of the vertex array objects for the specified
+     * vertex buffer. The vertex array objects themselves do not depend on specific
+     * vertex buffers and are kept.
+     */
+    void _release_gl_vertex_arrays_of_vertex_buffer(resources::ResourceId vertex_buffer_id);
+
+    /**
+     * Releases the lookup entries of the vertex array objects for the specified
      * vertex shader. The vertex array objects themselves can be shared by other
      * vertex shaders and are kept.
      */
-    void _release_gl_vertex_arrays(resources::ResourceId vertex_shader_id);
+    void _release_gl_vertex_arrays_of_vertex_shader(resources::ResourceId vertex_shader_id);
 
     /**
      * Tries to find uniform buffers for the specified shader, and otherwise

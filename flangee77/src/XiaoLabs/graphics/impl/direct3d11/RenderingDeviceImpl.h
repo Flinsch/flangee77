@@ -81,10 +81,17 @@ public:
 
     /**
      * Releases the lookup entries of the Direct3D 11 input layouts for the
+     * specified vertex buffer. The input layouts themselves do not depend on
+     * specific vertex buffers and are kept.
+     */
+    void _release_d3d_input_layouts_of_vertex_buffer(resources::ResourceId vertex_buffer_id);
+
+    /**
+     * Releases the lookup entries of the Direct3D 11 input layouts for the
      * specified vertex shader. The input layouts themselves can be shared by other
      * vertex shaders and are kept.
      */
-    void _release_d3d_input_layouts(resources::ResourceId vertex_shader_id);
+    void _release_d3d_input_layouts_of_vertex_shader(resources::ResourceId vertex_shader_id);
 
     /**
      * Tries to find the specified Direct3D 11 constant buffer to determine whether

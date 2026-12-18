@@ -46,6 +46,19 @@ public:
 
 
 
+    // #############################################################################
+    // "Public" (Internal) Helpers
+    // #############################################################################
+
+    /**
+     * Releases the lookup entries of the Direct3D 9 vertex declarations for the
+     * specified vertex buffer. The vertex declarations themselves do not depend on
+     * specific vertex buffers and are kept.
+     */
+    void _release_d3d_vertex_declarations_of_vertex_buffer(resources::ResourceId vertex_buffer_id);
+
+
+
 protected:
 
     // #############################################################################

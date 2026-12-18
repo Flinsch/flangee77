@@ -52,7 +52,7 @@ namespace xl7::graphics::impl::direct3d11::shaders {
     bool VertexShaderImpl::_dispose_impl()
     {
         auto* rendering_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>();
-        rendering_device->_release_d3d_input_layouts(get_id());
+        rendering_device->_release_d3d_input_layouts_of_vertex_shader(get_id());
         rendering_device->_release_d3d_constant_buffers(get_id());
 
         _d3d_vertex_shader.Reset();
@@ -103,7 +103,7 @@ namespace xl7::graphics::impl::direct3d11::shaders {
 
         // The input signature and the constant buffers may have changed.
         auto* rendering_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>();
-        rendering_device->_release_d3d_input_layouts(get_id());
+        rendering_device->_release_d3d_input_layouts_of_vertex_shader(get_id());
         rendering_device->_release_d3d_constant_buffers(get_id());
 
         return true;

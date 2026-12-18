@@ -264,10 +264,22 @@ namespace {
 
     /**
      * Releases the lookup entries of the vertex array objects for the specified
+     * vertex buffer. The vertex array objects themselves do not depend on specific
+     * vertex buffers and are kept.
+     */
+    void RenderingDeviceImpl::_release_gl_vertex_arrays_of_vertex_buffer(resources::ResourceId vertex_buffer_id)
+    {
+        std::erase_if(_gl_vertex_arrays_by_binding, [vertex_buffer_id](const auto& entry) {
+            return entry.first.vertex_buffer_binding.contains(vertex_buffer_id);
+        });
+    }
+
+    /**
+     * Releases the lookup entries of the vertex array objects for the specified
      * vertex shader. The vertex array objects themselves can be shared by other
      * vertex shaders and are kept.
      */
-    void RenderingDeviceImpl::_release_gl_vertex_arrays(resources::ResourceId vertex_shader_id)
+    void RenderingDeviceImpl::_release_gl_vertex_arrays_of_vertex_shader(resources::ResourceId vertex_shader_id)
     {
         std::erase_if(_gl_vertex_arrays_by_binding, [vertex_shader_id](const auto& entry) {
             return entry.first.vertex_shader_id == vertex_shader_id;

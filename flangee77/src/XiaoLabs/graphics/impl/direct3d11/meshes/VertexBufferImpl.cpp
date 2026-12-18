@@ -81,6 +81,8 @@ namespace xl7::graphics::impl::direct3d11::meshes {
      */
     bool VertexBufferImpl::_dispose_impl()
     {
+        GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>()->_release_d3d_input_layouts_of_vertex_buffer(get_id());
+
         _d3d_vertex_buffer.Reset();
 
         return true;

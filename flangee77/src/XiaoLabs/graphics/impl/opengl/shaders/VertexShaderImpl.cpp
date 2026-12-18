@@ -163,7 +163,7 @@ namespace xl7::graphics::impl::opengl::shaders {
     {
         auto* rendering_device = GraphicsSystem::instance().get_rendering_device_impl<RenderingDeviceImpl>();
         rendering_device->_release_gl_uniform_buffers(shader_id);
-        rendering_device->_release_gl_vertex_arrays(shader_id);
+        rendering_device->_release_gl_vertex_arrays_of_vertex_shader(shader_id);
     }
 
 

@@ -2,6 +2,7 @@
 
 #include "../GraphicsSystemImpl.h"
 #include "../RenderingDeviceImpl.h"
+#include "../RenderingContextImpl.h"
 #include "../mappings.h"
 #include "../errors.h"
 
@@ -76,6 +77,8 @@ namespace {
      */
     bool VertexBufferImpl::_dispose_impl()
     {
+        GraphicsSystem::instance().get_rendering_device()->get_primary_context_impl<RenderingContextImpl>()->_release_d3d_vertex_declarations_of_vertex_buffer(get_id());
+
         _d3d_vertex_buffer.Reset();
 
         return true;

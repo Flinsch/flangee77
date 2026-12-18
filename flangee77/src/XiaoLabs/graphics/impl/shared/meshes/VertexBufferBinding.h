@@ -18,6 +18,11 @@ struct VertexBufferBinding
 
     VertexBufferBinding() = default;
 
+    /**
+     * Returns whether the specified vertex buffer is part of the binding.
+     */
+    bool contains(resources::ResourceId vertex_buffer_id) const noexcept;
+
     bool operator==(const VertexBufferBinding& rhs) const noexcept;
 
     size_t hash() const noexcept;
