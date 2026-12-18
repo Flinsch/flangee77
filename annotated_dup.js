@@ -523,6 +523,8 @@ var annotated_dup =
       [ "ArgumentBag", "dd/d75/classpl7_1_1ArgumentBag.html", "dd/d75/classpl7_1_1ArgumentBag" ]
     ] ],
     [ "std", null, [
+      [ "hash&lt; xl7::graphics::impl::direct3d11::meshes::InputLayoutKey &gt;", "d5/db7/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutKey_01_4.html", "d5/db7/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutKey_01_4" ],
+      [ "hash&lt; xl7::graphics::impl::direct3d11::meshes::InputLayoutBindingKey &gt;", "d6/d37/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutBindingKey_01_4.html", "d6/d37/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutBindingKey_01_4" ],
       [ "hash&lt; xl7::graphics::impl::opengl::meshes::VertexArrayLayoutKey &gt;", "d1/df1/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey_01_4.html", "d1/df1/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey_01_4" ],
       [ "hash&lt; xl7::graphics::impl::opengl::meshes::VertexArrayBindingKey &gt;", "d6/d4c/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey_01_4.html", "d6/d4c/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey_01_4" ],
       [ "hash&lt; xl7::graphics::impl::shared::meshes::ComposedVertexLayout &gt;", "db/de3/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout_01_4.html", "db/de3/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout_01_4" ],
@@ -592,6 +594,8 @@ var annotated_dup =
           [ "direct3d11", "d4/d6d/namespacexl7_1_1graphics_1_1impl_1_1direct3d11.html", [
             [ "meshes", "d7/d76/namespacexl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes.html", [
               [ "IndexBufferImpl", "df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html", "df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl" ],
+              [ "InputLayoutKey", "dc/da6/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutKey.html", "dc/da6/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutKey" ],
+              [ "InputLayoutBindingKey", "d5/d4c/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutBindingKey.html", "d5/d4c/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutBindingKey" ],
               [ "VertexBufferImpl", "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html", "dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl" ]
             ] ],
             [ "shaders", "d9/d7c/namespacexl7_1_1graphics_1_1impl_1_1direct3d11_1_1shaders.html", [

@@ -139,7 +139,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aec0516c8fb403d372e7056b9f71ca80d" id="r_aec0516c8fb403d372e7056b9f71ca80d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec0516c8fb403d372e7056b9f71ca80d">is_extension_supported</a> (const <a class="el" href="../../d1/d2e/namespacecl7.html#a623472b1702b8dde40162bed30334b0d">cl7::astring</a> &amp;extension_name) const</td></tr>
 <tr class="memitem:a970be9c2bbf28f84926575d54a47c18a" id="r_a970be9c2bbf28f84926575d54a47c18a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/dc0/namespacexl7_1_1graphics_1_1impl_1_1opengl.html#ab2051623d10aca16437417f13b896710">GLuint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a970be9c2bbf28f84926575d54a47c18a">get_gl_program_pipeline</a> () const</td></tr>
 <tr class="memitem:a8a632de4a7573cfa880cb6868d17dac5" id="r_a8a632de4a7573cfa880cb6868d17dac5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/dc0/namespacexl7_1_1graphics_1_1impl_1_1opengl.html#ab2051623d10aca16437417f13b896710">GLuint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a632de4a7573cfa880cb6868d17dac5">_find_or_create_gl_vertex_array</a> (const <a class="el" href="../../d8/de4/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1VertexBufferBinding.html">shared::meshes::VertexBufferBinding</a> &amp;vertex_buffer_binding, const <a class="el" href="../../d5/de8/classxl7_1_1graphics_1_1impl_1_1opengl_1_1shaders_1_1VertexShaderImpl.html">shaders::VertexShaderImpl</a> &amp;vertex_shader)</td></tr>
-<tr class="memitem:a3d07d51e1846441e2d92f448ed3ed386" id="r_a3d07d51e1846441e2d92f448ed3ed386"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d07d51e1846441e2d92f448ed3ed386">_release_gl_vertex_arrays</a> (<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a> vertex_shader_id)</td></tr>
+<tr class="memitem:a6749514bc298cf4141664800f1e7b30f" id="r_a6749514bc298cf4141664800f1e7b30f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6749514bc298cf4141664800f1e7b30f">_release_gl_vertex_arrays_of_vertex_buffer</a> (<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a> vertex_buffer_id)</td></tr>
+<tr class="memitem:aa4e1eae7a28ed63dd4876e442ed4f774" id="r_aa4e1eae7a28ed63dd4876e442ed4f774"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4e1eae7a28ed63dd4876e442ed4f774">_release_gl_vertex_arrays_of_vertex_shader</a> (<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a> vertex_shader_id)</td></tr>
 <tr class="memitem:a3cb103e1a2259a3182a572fe6ee9c827" id="r_a3cb103e1a2259a3182a572fe6ee9c827"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#aee91b5b3b77d4738e0335325f315797b">UniformBufferWrappers</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cb103e1a2259a3182a572fe6ee9c827">_find_or_create_gl_uniform_buffers</a> (const <a class="el" href="../../d5/d4a/classxl7_1_1graphics_1_1shaders_1_1Shader.html">graphics::shaders::Shader</a> &amp;shader)</td></tr>
 <tr class="memitem:adab518962e0ac81b92f77bfebf6bbbfa" id="r_adab518962e0ac81b92f77bfebf6bbbfa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adab518962e0ac81b92f77bfebf6bbbfa">_release_gl_uniform_buffers</a> (<a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a> shader_id)</td></tr>
 <tr class="inherit_header pub_methods_classxl7_1_1graphics_1_1RenderingDevice"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classxl7_1_1graphics_1_1RenderingDevice')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="../../dc/d7a/classxl7_1_1graphics_1_1RenderingDevice.html">xl7::graphics::RenderingDevice</a></td></tr>
@@ -710,14 +711,32 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a3d07d51e1846441e2d92f448ed3ed386" name="a3d07d51e1846441e2d92f448ed3ed386"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3d07d51e1846441e2d92f448ed3ed386">&#9670;&#160;</a></span>_release_gl_vertex_arrays()</h2>
+<a id="a6749514bc298cf4141664800f1e7b30f" name="a6749514bc298cf4141664800f1e7b30f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6749514bc298cf4141664800f1e7b30f">&#9670;&#160;</a></span>_release_gl_vertex_arrays_of_vertex_buffer()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void xl7::graphics::impl::opengl::RenderingDeviceImpl::_release_gl_vertex_arrays </td>
+          <td class="memname">void xl7::graphics::impl::opengl::RenderingDeviceImpl::_release_gl_vertex_arrays_of_vertex_buffer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a></td>          <td class="paramname"><span class="paramname"><em>vertex_buffer_id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Releases the lookup entries of the vertex array objects for the specified vertex buffer. The vertex array objects themselves do not depend on specific vertex buffers and are kept. </p>
+
+</div>
+</div>
+<a id="aa4e1eae7a28ed63dd4876e442ed4f774" name="aa4e1eae7a28ed63dd4876e442ed4f774"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4e1eae7a28ed63dd4876e442ed4f774">&#9670;&#160;</a></span>_release_gl_vertex_arrays_of_vertex_shader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void xl7::graphics::impl::opengl::RenderingDeviceImpl::_release_gl_vertex_arrays_of_vertex_shader </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="../../db/d1e/classxl7_1_1resources_1_1ResourceId.html">resources::ResourceId</a></td>          <td class="paramname"><span class="paramname"><em>vertex_shader_id</em></span></td><td>)</td>
           <td></td>

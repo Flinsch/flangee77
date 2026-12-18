@@ -96,6 +96,7 @@ $(function(){initNavTree('db/d8c/direct3d9_2meshes_2VertexBufferImpl_8cpp.html',
 <div class="textblock"><code>#include &quot;<a class="el" href="../../d1/d65/direct3d9_2meshes_2VertexBufferImpl_8h_source.html">VertexBufferImpl.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d6/da0/direct3d9_2GraphicsSystemImpl_8h_source.html">../GraphicsSystemImpl.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d0/d54/direct3d9_2RenderingDeviceImpl_8h_source.html">../RenderingDeviceImpl.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../d3/d63/direct3d9_2RenderingContextImpl_8h_source.html">../RenderingContextImpl.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d9/d54/direct3d9_2mappings_8h_source.html">../mappings.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d3/d52/XiaoLabs_2graphics_2impl_2direct3d9_2errors_8h_source.html">../errors.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d3/d58/MeshBufferDiscardPolicy_8h_source.html">../../shared/meshes/MeshBufferDiscardPolicy.h</a>&quot;</code><br />
@@ -105,132 +106,126 @@ Include dependency graph for VertexBufferImpl.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d2/d16/direct3d9_2meshes_2VertexBufferImpl_8cpp__incl.png" border="0" usemap="#aXiaoLabs_2graphics_2impl_2direct3d9_2meshes_2VertexBufferImpl_8cpp" loading="lazy" alt=""/></div>
 <map name="aXiaoLabs_2graphics_2impl_2direct3d9_2meshes_2VertexBufferImpl_8cpp" id="aXiaoLabs_2graphics_2impl_2direct3d9_2meshes_2VertexBufferImpl_8cpp">
-<area shape="rect" title=" " alt="" coords="1420,5,1646,67"/>
-<area shape="rect" href="../../d1/d65/direct3d9_2meshes_2VertexBufferImpl_8h.html" title=" " alt="" coords="964,124,1107,151"/>
-<area shape="poly" title=" " alt="" coords="1417,59,1127,118,1106,122,1104,117,1126,112,1422,57"/>
-<area shape="rect" href="../../d6/da0/direct3d9_2GraphicsSystemImpl_8h.html" title=" " alt="" coords="1443,208,1623,235"/>
-<area shape="poly" title=" " alt="" coords="1534,66,1535,193,1531,191,1531,70"/>
-<area shape="rect" href="../../d0/d54/direct3d9_2RenderingDeviceImpl_8h.html" title=" " alt="" coords="1659,283,1844,311"/>
-<area shape="poly" title=" " alt="" coords="1559,65,1734,272,1728,271,1557,70"/>
-<area shape="rect" href="../../d9/d54/direct3d9_2mappings_8h.html" title=" " alt="" coords="902,368,1012,395"/>
-<area shape="poly" title=" " alt="" coords="1417,52,1323,77,1274,95,1227,117,1186,144,1146,174,1075,241,1017,306,976,357,973,353,1013,302,1071,237,1143,170,1183,139,1225,113,1272,90,1322,72,1422,51"/>
-<area shape="rect" href="../../d3/d52/XiaoLabs_2graphics_2impl_2direct3d9_2errors_8h.html" title=" " alt="" coords="2535,124,2618,151"/>
-<area shape="poly" title=" " alt="" coords="1646,46,2522,130,2517,131,1647,51"/>
-<area shape="rect" href="../../d3/d58/MeshBufferDiscardPolicy_8h.html" title=" " alt="" coords="1238,115,1436,160"/>
-<area shape="poly" title=" " alt="" coords="1475,66,1394,110,1392,105,1471,69"/>
-<area shape="rect" href="../../d5/d77/logging_8h.html" title=" " alt="" coords="3414,283,3559,311"/>
-<area shape="poly" title=" " alt="" coords="1646,38,1834,45,2079,59,2354,80,2631,112,2860,151,3085,196,3424,279,3419,279,3084,202,2859,156,2630,118,2354,86,2079,64,1834,50,1647,43"/>
-<area shape="rect" href="../../d9/d38/VertexBuffer_8h.html" title=" " alt="" coords="471,208,675,235"/>
-<area shape="poly" title=" " alt="" coords="961,153,663,207,661,202,965,150"/>
-<area shape="rect" href="../../d9/db1/direct3d9_2prerequisites_8h.html" title=" " alt="" coords="1233,460,1363,488"/>
-<area shape="poly" title=" " alt="" coords="1047,149,1281,448,1276,447,1045,154"/>
-<area shape="rect" href="../../d4/d3c/MeshBuffer_8h.html" title=" " alt="" coords="582,283,697,311"/>
-<area shape="poly" title=" " alt="" coords="585,233,620,272,615,272,584,239"/>
-<area shape="rect" href="../../d5/de1/VertexBufferDesc_8h.html" title=" " alt="" coords="280,368,434,395"/>
-<area shape="poly" title=" " alt="" coords="553,238,389,360,385,356,557,234"/>
-<area shape="rect" href="../../dd/d1c/VertexBufferUpdater_8h.html" title=" " alt="" coords="156,283,329,311"/>
-<area shape="poly" title=" " alt="" coords="511,238,318,282,316,277,515,234"/>
-<area shape="rect" href="../../d1/da7/UpdatableResource_8h.html" title=" " alt="" coords="648,359,828,404"/>
-<area shape="poly" title=" " alt="" coords="656,309,703,349,698,349,655,314"/>
-<area shape="rect" href="../../da/de1/MeshBufferDesc_8h.html" title=" " alt="" coords="555,460,702,488"/>
-<area shape="poly" title=" " alt="" coords="697,296,735,301,775,311,812,329,842,357,851,381,842,405,822,417,786,431,694,458,693,453,784,426,820,412,837,402,846,381,837,361,809,334,773,316,734,306,698,301"/>
-<area shape="rect" href="../../d6/def/MeshBufferUpdater_8h.html" title=" " alt="" coords="458,368,624,395"/>
-<area shape="poly" title=" " alt="" coords="626,310,569,360,566,356,621,313"/>
-<area shape="rect" href="../../d5/dd8/MeshBufferUsage_8h.html" title=" " alt="" coords="735,544,891,572"/>
-<area shape="poly" title=" " alt="" coords="659,486,772,538,767,538,658,491"/>
-<area shape="rect" href="../../de/d99/root_8h.html" title=" " alt="" coords="835,620,958,648"/>
-<area shape="poly" title=" " alt="" coords="829,570,873,610,868,609,827,575"/>
-<area shape="rect" title=" " alt="" coords="793,696,894,723"/>
-<area shape="poly" title=" " alt="" coords="890,647,863,685,861,681,885,649"/>
-<area shape="rect" title=" " alt="" coords="917,696,986,723"/>
-<area shape="poly" title=" " alt="" coords="908,646,935,684,930,682,905,651"/>
-<area shape="poly" title=" " alt="" coords="554,393,608,449,603,449,553,398"/>
-<area shape="rect" href="../../df/de1/ResourceUpdaterBase_8h.html" title=" " alt="" coords="5,452,178,496"/>
-<area shape="poly" title=" " alt="" coords="480,397,447,406,194,456,192,451,446,401,485,395"/>
-<area shape="rect" href="../../d8/da3/DirtyRange_8h.html" title=" " alt="" coords="417,460,531,488"/>
-<area shape="poly" title=" " alt="" coords="533,394,495,449,491,446,529,397"/>
-<area shape="poly" title=" " alt="" coords="478,486,495,529,508,552,526,570,548,581,578,591,654,607,740,618,822,628,817,628,740,624,653,612,576,596,546,586,523,574,504,555,490,532,476,491"/>
-<area shape="poly" title=" " alt="" coords="396,393,577,454,572,456,396,398"/>
-<area shape="rect" href="../../d0/dbb/VertexLayout_8h.html" title=" " alt="" coords="265,460,392,488"/>
-<area shape="poly" title=" " alt="" coords="354,393,340,447,335,444,351,398"/>
-<area shape="poly" title=" " alt="" coords="347,486,411,528,453,551,496,569,581,594,668,610,749,621,822,629,817,630,749,626,667,616,580,599,495,575,450,556,408,533,346,491"/>
-<area shape="rect" title=" " alt="" coords="2684,544,2747,572"/>
-<area shape="poly" title=" " alt="" coords="369,486,405,494,556,506,813,517,1508,535,2671,556,2666,557,1508,541,813,522,556,511,404,499,369,491"/>
-<area shape="poly" title=" " alt="" coords="161,314,87,334,56,347,38,361,31,379,34,399,45,420,60,440,55,441,40,423,29,401,25,379,33,357,53,342,85,329,165,310"/>
-<area shape="poly" title=" " alt="" coords="242,309,248,356,256,380,269,402,323,422,419,454,414,456,321,427,266,406,251,383,243,357,241,314"/>
-<area shape="poly" title=" " alt="" coords="260,309,329,358,324,359,261,314"/>
-<area shape="rect" href="../../d4/ddd/VertexBufferWrite_8h.html" title=" " alt="" coords="48,368,205,395"/>
-<area shape="poly" title=" " alt="" coords="222,314,159,360,155,357,225,309"/>
-<area shape="poly" title=" " alt="" coords="1301,486,1298,530,1289,554,1275,574,1253,588,1223,599,1144,616,1056,627,974,632,974,627,1055,621,1143,611,1221,594,1251,583,1271,570,1285,551,1292,529,1297,490"/>
-<area shape="rect" title=" " alt="" coords="1078,544,1143,572"/>
-<area shape="poly" title=" " alt="" coords="1271,488,1155,540,1153,535,1265,489"/>
-<area shape="rect" title=" " alt="" coords="1168,544,1261,572"/>
-<area shape="poly" title=" " alt="" coords="1287,487,1239,536,1237,531,1282,490"/>
-<area shape="poly" title=" " alt="" coords="1554,233,1579,254,1598,282,1612,316,1618,346,1615,375,1597,406,1569,420,1514,435,1380,462,1379,457,1513,430,1567,415,1594,402,1610,373,1613,346,1606,318,1593,285,1575,258,1553,239"/>
-<area shape="rect" href="../../d3/d1e/GraphicsSystem_8h.html" title=" " alt="" coords="1420,283,1584,311"/>
-<area shape="poly" title=" " alt="" coords="1529,234,1515,271,1512,267,1525,238"/>
-<area shape="rect" href="../../d9/d26/DriverBasedComponent_8h.html" title=" " alt="" coords="1273,368,1473,395"/>
-<area shape="poly" title=" " alt="" coords="1484,311,1408,361,1405,356,1479,313"/>
-<area shape="rect" href="../../d4/d3f/RenderingDevice_8h.html" title=" " alt="" coords="2201,368,2353,395"/>
-<area shape="poly" title=" " alt="" coords="1584,304,2188,370,2182,371,1584,310"/>
-<area shape="rect" title=" " alt="" coords="1498,368,1584,395"/>
-<area shape="poly" title=" " alt="" coords="1510,309,1531,354,1526,352,1507,314"/>
-<area shape="rect" href="../../da/d66/string_8h.html" title=" " alt="" coords="1335,544,1469,572"/>
-<area shape="poly" title=" " alt="" coords="1377,394,1400,531,1395,528,1373,398"/>
-<area shape="poly" title=" " alt="" coords="1337,569,1317,575,975,624,974,619,1316,569,1332,570"/>
-<area shape="poly" title=" " alt="" coords="2327,393,2395,416,2465,449,2480,461,2491,473,2501,483,2516,494,2554,512,2595,527,2672,549,2667,549,2594,532,2552,517,2513,499,2497,487,2487,476,2477,465,2462,454,2393,421,2327,398"/>
-<area shape="rect" href="../../d6/d96/RenderingContext_8h.html" title=" " alt="" coords="2526,460,2684,488"/>
-<area shape="poly" title=" " alt="" coords="2325,393,2545,456,2540,455,2324,398"/>
-<area shape="rect" href="../../dc/d89/IResourceFactory_8h.html" title=" " alt="" coords="2708,460,2859,488"/>
-<area shape="poly" title=" " alt="" coords="2354,391,2512,416,2696,449,2719,456,2714,456,2695,454,2511,421,2353,396"/>
-<area shape="rect" href="../../dc/d63/SurfaceManager_8h.html" title=" " alt="" coords="2882,460,3088,488"/>
-<area shape="poly" title=" " alt="" coords="2353,387,2585,412,2871,449,2906,457,2900,457,2870,454,2585,417,2353,393"/>
-<area shape="rect" href="../../db/d72/TextureManager_8h.html" title=" " alt="" coords="3111,460,3314,488"/>
-<area shape="poly" title=" " alt="" coords="2354,384,2679,406,2889,424,3100,449,3136,457,3131,457,3099,454,2888,430,2679,411,2354,389"/>
-<area shape="rect" href="../../d2/d21/MeshManager_8h.html" title=" " alt="" coords="1438,460,1625,488"/>
-<area shape="poly" title=" " alt="" coords="2198,389,1950,415,1794,433,1637,454,1608,459,1607,454,1636,449,1793,427,1949,410,2203,388"/>
-<area shape="rect" href="../../d5/dee/ShaderManager_8h.html" title=" " alt="" coords="1649,460,1846,488"/>
-<area shape="poly" title=" " alt="" coords="2203,394,1859,454,1831,459,1830,454,1858,449,2198,395"/>
-<area shape="rect" href="../../d4/d4c/ShadingLanguage_8h.html" title=" " alt="" coords="2070,460,2281,488"/>
-<area shape="poly" title=" " alt="" coords="2265,394,2203,452,2200,447,2260,397"/>
-<area shape="rect" href="../../df/d7e/StateManager_8h.html" title=" " alt="" coords="1870,460,2046,488"/>
-<area shape="poly" title=" " alt="" coords="2233,395,2020,458,2019,453,2228,396"/>
-<area shape="rect" href="../../de/d3a/Version_8h.html" title=" " alt="" coords="2306,460,2451,488"/>
-<area shape="poly" title=" " alt="" coords="2292,393,2355,450,2350,449,2291,398"/>
-<area shape="poly" title=" " alt="" coords="2111,488,2059,499,1742,534,1485,554,1485,549,1741,528,2058,494,2105,489"/>
-<area shape="poly" title=" " alt="" coords="2334,488,2293,499,2065,527,1838,545,1636,555,1485,559,1485,553,1636,549,1837,540,2064,522,2292,494,2328,489"/>
-<area shape="poly" title=" " alt="" coords="1744,310,1703,359,1673,385,1641,406,1603,418,1536,432,1379,461,1378,456,1535,427,1602,412,1638,401,1670,381,1699,356,1739,313"/>
-<area shape="poly" title=" " alt="" coords="1836,309,2188,366,2183,366,1836,314"/>
-<area shape="poly" title=" " alt="" coords="931,395,892,421,856,453,834,492,821,531,817,527,829,489,852,450,889,417,926,397"/>
-<area shape="poly" title=" " alt="" coords="1007,393,1236,455,1231,456,1006,398"/>
-<area shape="rect" href="../../dd/d12/TextureUsage_8h.html" title=" " alt="" coords="916,544,1046,572"/>
-<area shape="poly" title=" " alt="" coords="931,394,896,420,880,435,869,453,862,474,868,495,890,519,920,538,915,538,887,523,864,498,856,474,864,451,876,432,892,416,926,397"/>
-<area shape="rect" href="../../d6/d04/PixelFormat_8h.html" title=" " alt="" coords="878,460,1001,488"/>
-<area shape="poly" title=" " alt="" coords="956,394,947,447,943,443,953,397"/>
-<area shape="rect" href="../../d1/dc5/ChannelOrder_8h.html" title=" " alt="" coords="1025,460,1158,488"/>
-<area shape="poly" title=" " alt="" coords="977,393,1062,451,1057,451,976,398"/>
-<area shape="rect" href="../../da/d9c/ComparisonFunction_8h.html" title=" " alt="" coords="536,544,711,572"/>
-<area shape="poly" title=" " alt="" coords="934,395,663,539,661,534,929,397"/>
-<area shape="poly" title=" " alt="" coords="968,572,924,612,922,607,963,574"/>
-<area shape="poly" title=" " alt="" coords="982,486,1013,494,1176,524,1322,547,1317,547,1176,529,1012,499,982,491"/>
-<area shape="poly" title=" " alt="" coords="1142,486,1340,540,1335,540,1141,491"/>
-<area shape="poly" title=" " alt="" coords="673,570,836,615,831,616,672,575"/>
-<area shape="rect" href="../../d1/d10/CoreLabs_2platform_2errors_8h.html" title=" " alt="" coords="2507,208,2702,235"/>
-<area shape="poly" title=" " alt="" coords="2583,149,2598,194,2593,192,2580,154"/>
-<area shape="poly" title=" " alt="" coords="2703,225,2806,233,2928,246,3056,265,3176,291,3230,308,3277,326,3316,348,3345,372,3362,399,3367,429,3356,462,3328,499,3305,505,3253,511,3076,522,2530,540,1485,558,1485,553,2530,534,3076,516,3252,506,3304,500,3325,494,3351,460,3361,429,3357,401,3341,375,3313,352,3275,331,3228,313,3175,296,3055,270,2927,251,2806,238,2703,230"/>
-<area shape="poly" title=" " alt="" coords="1300,159,1266,186,1233,217,1208,254,1201,274,1198,296,1198,383,1200,446,1192,472,1172,499,1140,508,1074,520,907,546,906,541,1073,515,1139,503,1169,494,1188,470,1194,445,1193,383,1193,296,1196,273,1203,251,1229,213,1262,182,1295,162"/>
-<area shape="rect" href="../../df/d15/LogContext_8h.html" title=" " alt="" coords="3608,368,3831,395"/>
-<area shape="poly" title=" " alt="" coords="3524,309,3671,362,3665,362,3523,314"/>
-<area shape="rect" href="../../d3/dce/StandardLogger_8h.html" title=" " alt="" coords="3388,359,3584,404"/>
-<area shape="poly" title=" " alt="" coords="3488,310,3488,345,3484,341,3484,314"/>
-<area shape="rect" href="../../dd/da4/Logger_8h.html" title=" " alt="" coords="3563,460,3647,488"/>
-<area shape="poly" title=" " alt="" coords="3706,395,3635,453,3633,448,3701,397"/>
-<area shape="poly" title=" " alt="" coords="3578,488,3551,499,3479,511,3384,522,3156,539,2762,558,2762,553,3156,534,3384,516,3478,506,3550,494,3573,489"/>
-<area shape="poly" title=" " alt="" coords="3515,401,3578,451,3573,450,3514,407"/>
-<area shape="rect" href="../../d5/dae/Singleton_8h.html" title=" " alt="" coords="3388,452,3539,496"/>
-<area shape="poly" title=" " alt="" coords="3483,402,3474,439,3471,435,3479,406"/>
-<area shape="poly" title=" " alt="" coords="3390,493,3371,499,3199,528,3066,546,2758,575,2494,593,2224,607,1703,625,1263,633,974,635,974,630,1263,628,1703,620,2224,601,2494,587,2758,569,3065,541,3199,522,3370,494,3385,493"/>
-<area shape="poly" title=" " alt="" coords="3390,493,3371,499,3195,522,3022,539,2762,557,2762,552,3022,534,3195,517,3370,494,3385,494"/>
+<area shape="rect" title=" " alt="" coords="2325,5,2552,67"/>
+<area shape="rect" href="../../d1/d65/direct3d9_2meshes_2VertexBufferImpl_8h.html" title=" " alt="" coords="923,124,1066,151"/>
+<area shape="poly" title=" " alt="" coords="2322,37,2095,42,1785,52,1433,76,1253,94,1078,118,1055,122,1053,117,1077,112,1252,89,1432,70,1785,47,2095,36,2327,36"/>
+<area shape="rect" href="../../d6/da0/direct3d9_2GraphicsSystemImpl_8h.html" title=" " alt="" coords="1090,124,1270,151"/>
+<area shape="poly" title=" " alt="" coords="2323,48,1286,130,1285,125,2327,45"/>
+<area shape="rect" href="../../d0/d54/direct3d9_2RenderingDeviceImpl_8h.html" title=" " alt="" coords="1150,216,1335,244"/>
+<area shape="poly" title=" " alt="" coords="2322,54,1896,120,1348,210,1321,215,1320,210,1347,205,1895,115,2327,53"/>
+<area shape="rect" href="../../d3/d63/direct3d9_2RenderingContextImpl_8h.html" title=" " alt="" coords="2018,124,2209,151"/>
+<area shape="poly" title=" " alt="" coords="2342,67,2171,121,2170,116,2337,68"/>
+<area shape="rect" href="../../d9/d54/direct3d9_2mappings_8h.html" title=" " alt="" coords="2762,216,2872,244"/>
+<area shape="poly" title=" " alt="" coords="2463,65,2509,113,2537,137,2568,157,2616,179,2656,188,2698,193,2751,205,2765,211,2760,211,2750,210,2697,199,2655,193,2614,184,2565,162,2534,141,2506,117,2461,70"/>
+<area shape="rect" href="../../d3/d52/XiaoLabs_2graphics_2impl_2direct3d9_2errors_8h.html" title=" " alt="" coords="2840,124,2923,151"/>
+<area shape="poly" title=" " alt="" coords="2552,60,2788,112,2827,123,2821,123,2787,118,2552,65"/>
+<area shape="rect" href="../../d3/d58/MeshBufferDiscardPolicy_8h.html" title=" " alt="" coords="2578,115,2776,160"/>
+<area shape="poly" title=" " alt="" coords="2512,65,2613,109,2608,108,2511,70"/>
+<area shape="rect" href="../../d5/d77/logging_8h.html" title=" " alt="" coords="3191,124,3336,151"/>
+<area shape="poly" title=" " alt="" coords="2552,48,3178,125,3173,126,2552,54"/>
+<area shape="rect" href="../../d9/d38/VertexBuffer_8h.html" title=" " alt="" coords="118,216,322,244"/>
+<area shape="poly" title=" " alt="" coords="921,150,338,218,337,212,923,145"/>
+<area shape="rect" href="../../d9/db1/direct3d9_2prerequisites_8h.html" title=" " alt="" coords="1836,309,1966,336"/>
+<area shape="poly" title=" " alt="" coords="1005,149,1053,201,1086,228,1124,250,1182,268,1260,283,1453,303,1656,314,1823,320,1818,321,1656,319,1453,308,1259,288,1180,273,1121,255,1083,233,1049,205,1004,154"/>
+<area shape="rect" href="../../d4/d3c/MeshBuffer_8h.html" title=" " alt="" coords="5,309,120,336"/>
+<area shape="poly" title=" " alt="" coords="196,247,100,303,97,299,198,242"/>
+<area shape="rect" href="../../d5/de1/VertexBufferDesc_8h.html" title=" " alt="" coords="80,393,234,421"/>
+<area shape="poly" title=" " alt="" coords="213,242,185,301,173,341,164,379,159,377,167,340,180,299,210,246"/>
+<area shape="rect" href="../../dd/d1c/VertexBufferUpdater_8h.html" title=" " alt="" coords="194,309,368,336"/>
+<area shape="poly" title=" " alt="" coords="229,242,267,296,261,296,228,247"/>
+<area shape="poly" title=" " alt="" coords="259,339,191,386,188,382,263,335"/>
+<area shape="rect" href="../../de/d99/root_8h.html" title=" " alt="" coords="2698,544,2822,572"/>
+<area shape="poly" title=" " alt="" coords="1967,334,2041,356,2080,372,2117,391,2150,418,2171,445,2191,471,2225,494,2294,509,2417,524,2685,551,2680,551,2416,529,2293,514,2223,499,2188,475,2167,448,2146,421,2114,395,2078,377,2040,361,1967,340"/>
+<area shape="rect" title=" " alt="" coords="2179,393,2244,421"/>
+<area shape="poly" title=" " alt="" coords="1951,334,2167,393,2161,393,1951,340"/>
+<area shape="rect" title=" " alt="" coords="2010,393,2104,421"/>
+<area shape="poly" title=" " alt="" coords="1927,334,2022,386,2016,385,1926,340"/>
+<area shape="poly" title=" " alt="" coords="1170,150,1152,174,1137,200,1130,227,1132,240,1139,250,1152,259,1173,267,1237,281,1324,292,1426,301,1641,312,1823,320,1818,320,1641,318,1426,306,1324,297,1236,286,1171,272,1149,264,1135,254,1127,241,1125,227,1132,198,1148,171,1165,153"/>
+<area shape="rect" href="../../d3/d1e/GraphicsSystem_8h.html" title=" " alt="" coords="861,216,1024,244"/>
+<area shape="poly" title=" " alt="" coords="1148,151,992,213,990,208,1143,153"/>
+<area shape="rect" href="../../d9/d26/DriverBasedComponent_8h.html" title=" " alt="" coords="738,309,939,336"/>
+<area shape="poly" title=" " alt="" coords="930,243,866,301,864,296,925,245"/>
+<area shape="rect" href="../../d4/d3f/RenderingDevice_8h.html" title=" " alt="" coords="1152,309,1304,336"/>
+<area shape="poly" title=" " alt="" coords="984,242,1175,303,1169,304,984,247"/>
+<area shape="rect" title=" " alt="" coords="963,309,1050,336"/>
+<area shape="poly" title=" " alt="" coords="953,242,991,297,986,295,951,247"/>
+<area shape="rect" href="../../d6/d96/RenderingContext_8h.html" title=" " alt="" coords="2285,393,2443,421"/>
+<area shape="poly" title=" " alt="" coords="1304,325,1711,349,1982,368,2257,390,2272,394,2267,394,2257,396,1982,373,1711,354,1304,330"/>
+<area shape="rect" href="../../dc/d89/IResourceFactory_8h.html" title=" " alt="" coords="258,393,408,421"/>
+<area shape="poly" title=" " alt="" coords="1149,335,1061,348,884,363,744,371,604,379,424,395,423,390,603,374,744,365,883,357,1061,342,1154,334"/>
+<area shape="rect" href="../../dc/d63/SurfaceManager_8h.html" title=" " alt="" coords="432,393,637,421"/>
+<area shape="poly" title=" " alt="" coords="1148,334,1061,348,653,395,652,390,1061,342,1154,333"/>
+<area shape="rect" href="../../db/d72/TextureManager_8h.html" title=" " alt="" coords="661,393,864,421"/>
+<area shape="poly" title=" " alt="" coords="1150,338,853,392,852,387,1156,337"/>
+<area shape="rect" href="../../d2/d21/MeshManager_8h.html" title=" " alt="" coords="889,393,1076,421"/>
+<area shape="poly" title=" " alt="" coords="1191,336,1037,390,1035,385,1186,338"/>
+<area shape="rect" href="../../d5/dee/ShaderManager_8h.html" title=" " alt="" coords="1100,393,1297,421"/>
+<area shape="poly" title=" " alt="" coords="1225,335,1210,380,1206,376,1221,339"/>
+<area shape="rect" href="../../d4/d4c/ShadingLanguage_8h.html" title=" " alt="" coords="1321,393,1532,421"/>
+<area shape="poly" title=" " alt="" coords="1260,334,1383,387,1378,387,1259,340"/>
+<area shape="rect" href="../../df/d7e/StateManager_8h.html" title=" " alt="" coords="1556,393,1732,421"/>
+<area shape="poly" title=" " alt="" coords="1295,334,1565,389,1560,390,1295,340"/>
+<area shape="rect" href="../../de/d3a/Version_8h.html" title=" " alt="" coords="1755,393,1900,421"/>
+<area shape="poly" title=" " alt="" coords="1304,331,1742,392,1737,393,1304,337"/>
+<area shape="rect" title=" " alt="" coords="1925,393,1987,421"/>
+<area shape="poly" title=" " alt="" coords="1304,325,1569,344,1737,363,1912,393,1907,393,1736,368,1568,349,1304,330"/>
+<area shape="rect" href="../../da/d1e/Pipeline_8h.html" title=" " alt="" coords="2337,469,2486,496"/>
+<area shape="poly" title=" " alt="" coords="2374,419,2397,457,2393,454,2371,424"/>
+<area shape="rect" href="../../d9/d9e/ClearFlags_8h.html" title=" " alt="" coords="2510,469,2620,496"/>
+<area shape="poly" title=" " alt="" coords="2400,419,2518,463,2512,463,2399,424"/>
+<area shape="rect" href="../../dd/dac/Color_8h.html" title=" " alt="" coords="2235,469,2314,496"/>
+<area shape="poly" title=" " alt="" coords="2350,420,2303,461,2301,456,2345,422"/>
+<area shape="poly" title=" " alt="" coords="2600,494,2714,539,2709,538,2599,500"/>
+<area shape="rect" href="../../d1/dc5/ChannelOrder_8h.html" title=" " alt="" coords="2374,544,2508,572"/>
+<area shape="poly" title=" " alt="" coords="2305,494,2400,538,2395,537,2304,499"/>
+<area shape="poly" title=" " alt="" coords="1304,242,1348,250,1607,286,1823,313,1818,313,1606,291,1347,255,1304,247"/>
+<area shape="poly" title=" " alt="" coords="1242,242,1234,295,1230,292,1239,246"/>
+<area shape="poly" title=" " alt="" coords="2014,144,1883,155,1735,169,1611,187,1569,198,1547,210,1536,225,1531,239,1532,251,1538,261,1564,280,1605,294,1656,305,1712,312,1823,321,1818,321,1712,317,1655,310,1604,300,1562,285,1534,265,1527,252,1526,238,1531,223,1543,206,1567,193,1610,182,1735,163,1883,150,2020,143"/>
+<area shape="poly" title=" " alt="" coords="2209,145,2273,154,2335,166,2388,183,2408,194,2422,206,2428,218,2429,229,2422,253,2416,268,2408,278,2393,302,2380,341,2370,380,2367,376,2374,340,2388,299,2404,275,2411,265,2417,251,2424,228,2423,219,2418,209,2405,198,2386,188,2334,171,2272,159,2210,150"/>
+<area shape="rect" href="../../d8/d08/D3DSamplerStateTypeValues_8h.html" title=" " alt="" coords="2218,208,2408,252"/>
+<area shape="poly" title=" " alt="" coords="2143,149,2254,201,2248,200,2142,154"/>
+<area shape="rect" href="../../df/d89/D3DRasterizerStateTypeValues_8h.html" title=" " alt="" coords="1558,208,1759,252"/>
+<area shape="poly" title=" " alt="" coords="2044,152,1775,208,1774,203,2050,151"/>
+<area shape="rect" href="../../d2/d16/D3DDepthStencilStateTypeValues_8h.html" title=" " alt="" coords="1784,208,1968,252"/>
+<area shape="poly" title=" " alt="" coords="2081,151,1948,204,1946,199,2076,152"/>
+<area shape="rect" href="../../d7/d77/D3DBlendStateTypeValues_8h.html" title=" " alt="" coords="1992,208,2194,252"/>
+<area shape="poly" title=" " alt="" coords="2112,150,2103,194,2099,190,2108,153"/>
+<area shape="rect" href="../../db/d69/VertexBufferBinding_8h.html" title=" " alt="" coords="2402,300,2619,345"/>
+<area shape="poly" title=" " alt="" coords="2209,145,2282,154,2357,167,2421,184,2447,194,2466,206,2481,223,2493,243,2507,286,2503,284,2488,245,2477,226,2462,210,2444,199,2420,189,2355,172,2281,159,2209,150"/>
+<area shape="rect" href="../../d4/dd5/ComposedVertexLayout_8h.html" title=" " alt="" coords="2533,208,2738,252"/>
+<area shape="poly" title=" " alt="" coords="2190,149,2515,205,2521,208,2515,208,2514,210,2190,154"/>
+<area shape="rect" title=" " alt="" coords="1360,216,1483,244"/>
+<area shape="poly" title=" " alt="" coords="2014,146,1782,170,1641,188,1502,210,1482,215,1481,209,1501,205,1641,182,1781,165,2020,145"/>
+<area shape="poly" title=" " alt="" coords="2221,252,1977,308,1976,302,2215,253"/>
+<area shape="rect" title=" " alt="" coords="2040,309,2096,336"/>
+<area shape="poly" title=" " alt="" coords="2257,252,2111,308,2109,303,2252,253"/>
+<area shape="poly" title=" " alt="" coords="1717,250,1854,303,1849,303,1716,256"/>
+<area shape="poly" title=" " alt="" coords="1760,250,1979,298,2028,311,2022,311,1978,303,1759,255"/>
+<area shape="poly" title=" " alt="" coords="1883,250,1896,295,1891,292,1880,255"/>
+<area shape="poly" title=" " alt="" coords="1922,250,2029,302,2024,302,1921,256"/>
+<area shape="poly" title=" " alt="" coords="2050,252,1943,304,1942,299,2045,254"/>
+<area shape="poly" title=" " alt="" coords="2089,251,2077,296,2074,292,2085,254"/>
+<area shape="poly" title=" " alt="" coords="2609,252,2554,294,2552,289,2604,254"/>
+<area shape="poly" title=" " alt="" coords="2784,244,2751,255,2642,273,2549,282,2390,287,2231,288,2138,293,2028,303,1982,309,1981,304,2028,298,2138,287,2231,283,2390,282,2549,277,2641,267,2750,250,2778,245"/>
+<area shape="poly" title=" " alt="" coords="2787,244,2727,274,2701,289,2685,302,2669,327,2662,352,2662,400,2663,424,2661,449,2652,473,2634,498,2610,518,2582,533,2524,552,2523,546,2580,528,2607,514,2630,495,2647,471,2655,447,2658,424,2657,400,2657,351,2664,325,2680,299,2698,284,2724,269,2782,245"/>
+<area shape="rect" href="../../d5/dd8/MeshBufferUsage_8h.html" title=" " alt="" coords="2943,309,3099,336"/>
+<area shape="poly" title=" " alt="" coords="2847,242,2980,303,2975,302,2846,247"/>
+<area shape="rect" href="../../dd/d12/TextureUsage_8h.html" title=" " alt="" coords="2695,469,2825,496"/>
+<area shape="poly" title=" " alt="" coords="2823,242,2833,289,2835,317,2832,346,2822,377,2808,407,2779,458,2776,453,2804,405,2817,375,2827,344,2830,317,2828,290,2820,247"/>
+<area shape="rect" href="../../d6/d04/PixelFormat_8h.html" title=" " alt="" coords="2695,309,2817,336"/>
+<area shape="poly" title=" " alt="" coords="2811,243,2774,298,2772,294,2806,246"/>
+<area shape="rect" href="../../da/d9c/ComparisonFunction_8h.html" title=" " alt="" coords="2849,469,3023,496"/>
+<area shape="poly" title=" " alt="" coords="2825,242,2926,456,2921,453,2822,247"/>
+<area shape="poly" title=" " alt="" coords="3029,335,3043,368,3053,410,3054,456,3048,478,3037,498,3023,509,3005,519,2954,534,2895,546,2837,553,2837,548,2894,540,2953,529,3003,514,3020,505,3032,495,3043,476,3049,455,3048,411,3038,369,3026,339"/>
+<area shape="poly" title=" " alt="" coords="2762,495,2762,530,2758,527,2758,499"/>
+<area shape="poly" title=" " alt="" coords="2907,496,2806,541,2804,535,2902,497"/>
+<area shape="rect" href="../../d1/d10/CoreLabs_2platform_2errors_8h.html" title=" " alt="" coords="2946,216,3142,244"/>
+<area shape="poly" title=" " alt="" coords="2905,149,3009,209,3004,208,2904,154"/>
+<area shape="poly" title=" " alt="" coords="2768,158,2827,178,2885,205,2912,226,2936,250,2995,300,2990,298,2933,254,2909,230,2882,210,2825,183,2767,163"/>
+<area shape="rect" href="../../df/d15/LogContext_8h.html" title=" " alt="" coords="3386,216,3609,244"/>
+<area shape="poly" title=" " alt="" coords="3298,149,3452,211,3447,210,3297,154"/>
+<area shape="rect" href="../../d3/dce/StandardLogger_8h.html" title=" " alt="" coords="3166,208,3362,252"/>
+<area shape="poly" title=" " alt="" coords="3266,150,3266,194,3262,190,3262,154"/>
 </map>
 </div>
 </div><table class="memberdecls">

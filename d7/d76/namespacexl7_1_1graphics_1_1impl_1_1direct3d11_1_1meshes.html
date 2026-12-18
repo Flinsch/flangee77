@@ -97,8 +97,61 @@ $(function(){initNavTree('d7/d76/namespacexl7_1_1graphics_1_1impl_1_1direct3d11_
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:IndexBufferImpl" id="r_IndexBufferImpl"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dd3/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1IndexBufferImpl.html">IndexBufferImpl</a></td></tr>
+<tr class="memitem:InputLayoutKey" id="r_InputLayoutKey"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/da6/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutKey.html">InputLayoutKey</a></td></tr>
+<tr class="memitem:InputLayoutBindingKey" id="r_InputLayoutBindingKey"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d4c/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutBindingKey.html">InputLayoutBindingKey</a></td></tr>
 <tr class="memitem:VertexBufferImpl" id="r_VertexBufferImpl"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d98/classxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1VertexBufferImpl.html">VertexBufferImpl</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:abb3fab48439f585de04a100b98abe8bd" id="r_abb3fab48439f585de04a100b98abe8bd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/d2e/namespacecl7.html#af85068e142694295d1901592a6831c31">cl7::byte_vector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb3fab48439f585de04a100b98abe8bd">extract_input_signature</a> (<a class="el" href="../../d1/d2e/namespacecl7.html#acf0834458db57238903bc252a0364df8">cl7::byte_view</a> bytecode)</td></tr>
+<tr class="memitem:a8f5bb0d96464f4c4b951f0a41e27b4a6" id="r_a8f5bb0d96464f4c4b951f0a41e27b4a6"><td class="memItemLeft" align="right" valign="top">wrl::ComPtr&lt; ID3D11InputLayout &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f5bb0d96464f4c4b951f0a41e27b4a6">create_d3d_input_layout</a> (<a class="el" href="../../d8/d42/direct3d11_2prerequisites_8h.html#a3d166b3e2d4feeefeb91ed2cbbb380b4">ID3D11DeviceN</a> *d3d_device, const <a class="el" href="../../d2/d0c/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout.html">shared::meshes::ComposedVertexLayout</a> &amp;composed_vertex_layout, <a class="el" href="../../d1/d2e/namespacecl7.html#acf0834458db57238903bc252a0364df8">cl7::byte_view</a> input_signature)</td></tr>
 </table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a8f5bb0d96464f4c4b951f0a41e27b4a6" name="a8f5bb0d96464f4c4b951f0a41e27b4a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f5bb0d96464f4c4b951f0a41e27b4a6">&#9670;&#160;</a></span>create_d3d_input_layout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">wrl::ComPtr&lt; ID3D11InputLayout &gt; xl7::graphics::impl::direct3d11::meshes::create_d3d_input_layout </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/d42/direct3d11_2prerequisites_8h.html#a3d166b3e2d4feeefeb91ed2cbbb380b4">ID3D11DeviceN</a> *</td>          <td class="paramname"><span class="paramname"><em>d3d_device</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d2/d0c/structxl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout.html">shared::meshes::ComposedVertexLayout</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>composed_vertex_layout</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d2e/namespacecl7.html#acf0834458db57238903bc252a0364df8">cl7::byte_view</a></td>          <td class="paramname"><span class="paramname"><em>input_signature</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Creates a Direct3D 11 input layout of the elements of the specified vertex layout, validated against the specified input signature. The vertex streams correspond to the input slots. Returns NULL on failure. </p>
+
+</div>
+</div>
+<a id="abb3fab48439f585de04a100b98abe8bd" name="abb3fab48439f585de04a100b98abe8bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb3fab48439f585de04a100b98abe8bd">&#9670;&#160;</a></span>extract_input_signature()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d1/d2e/namespacecl7.html#af85068e142694295d1901592a6831c31">cl7::byte_vector</a> xl7::graphics::impl::direct3d11::meshes::extract_input_signature </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d1/d2e/namespacecl7.html#acf0834458db57238903bc252a0364df8">cl7::byte_view</a></td>          <td class="paramname"><span class="paramname"><em>bytecode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Extracts the input signature from the specified (compiled) vertex shader bytecode. Returns empty data on failure. </p>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">

@@ -464,6 +464,8 @@ var hierarchy =
       [ "fl7::gui::faces::RadioButton", "dd/d2d/classfl7_1_1gui_1_1faces_1_1RadioButton.html", null ]
     ] ],
     [ "tl7::Signature::hash", "dd/dc0/structtl7_1_1Signature_1_1hash.html", null ],
+    [ "std::hash&lt; xl7::graphics::impl::direct3d11::meshes::InputLayoutBindingKey &gt;", "d6/d37/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutBindingKey_01_4.html", null ],
+    [ "std::hash&lt; xl7::graphics::impl::direct3d11::meshes::InputLayoutKey &gt;", "d5/db7/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutKey_01_4.html", null ],
     [ "std::hash&lt; xl7::graphics::impl::opengl::meshes::VertexArrayBindingKey &gt;", "d6/d4c/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayBindingKey_01_4.html", null ],
     [ "std::hash&lt; xl7::graphics::impl::opengl::meshes::VertexArrayLayoutKey &gt;", "d1/df1/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1opengl_1_1meshes_1_1VertexArrayLayoutKey_01_4.html", null ],
     [ "std::hash&lt; xl7::graphics::impl::shared::meshes::ComposedVertexLayout &gt;", "db/de3/structstd_1_1hash_3_01xl7_1_1graphics_1_1impl_1_1shared_1_1meshes_1_1ComposedVertexLayout_01_4.html", null ],
@@ -538,6 +540,8 @@ var hierarchy =
     [ "dl7::ini::IniReader", "d0/d99/classdl7_1_1ini_1_1IniReader.html", null ],
     [ "dl7::ini::IniWriter", "df/d0b/classdl7_1_1ini_1_1IniWriter.html", null ],
     [ "xl7::Config::Input", "db/d03/structxl7_1_1Config_1_1Input.html", null ],
+    [ "xl7::graphics::impl::direct3d11::meshes::InputLayoutBindingKey", "d5/d4c/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutBindingKey.html", null ],
+    [ "xl7::graphics::impl::direct3d11::meshes::InputLayoutKey", "dc/da6/structxl7_1_1graphics_1_1impl_1_1direct3d11_1_1meshes_1_1InputLayoutKey.html", null ],
     [ "fl7::gui::layout::DefaultLayout::Insets", "db/d19/structfl7_1_1gui_1_1layout_1_1DefaultLayout_1_1Insets.html", null ],
     [ "dl7::syntax::matchers::IntegerLiteralMatcher", "d9/d3c/structdl7_1_1syntax_1_1matchers_1_1IntegerLiteralMatcher.html", null ],
     [ "cl7::text::format::IntFormatOptions", "dd/d3c/structcl7_1_1text_1_1format_1_1IntFormatOptions.html", null ],

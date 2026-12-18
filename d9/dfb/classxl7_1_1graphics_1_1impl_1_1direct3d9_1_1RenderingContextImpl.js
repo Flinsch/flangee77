@@ -17,6 +17,7 @@ var classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl =
     [ "_flush_shader_constant_states", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html#ae279fb102a04f35a1af5bacef5a9f156", null ],
     [ "_flush_target_states", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html#a343637e1e56406afa049be990152b6f9", null ],
     [ "_flush_texture_sampler_states", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html#a4b4a3cc35710460bc93d4224f7887b71", null ],
+    [ "_release_d3d_vertex_declarations_of_vertex_buffer", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html#aa2746ed2877fb342d3f0ef9243b0dabb", null ],
     [ "_synchronize_hardware_state_impl", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html#a4ba4426c47d12c4e3555b7e073c26f7f", null ],
     [ "get_raw_d3d_device", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html#a7c83f2893235961a49247c4fe175a9d4", null ],
     [ "operator=", "d9/dfb/classxl7_1_1graphics_1_1impl_1_1direct3d9_1_1RenderingContextImpl.html#a38e10ba8a2d9bc0574e9fdf164e17c55", null ],
